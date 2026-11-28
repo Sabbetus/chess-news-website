@@ -204,7 +204,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
   jsonLd={jsonLd}
 >
   <article class="story">
-    <ArticleThumb lens={article.data.lens ?? 'historical-parallel'} size="lead" image={article.data.image} alt={article.data.image?.caption ?? article.data.title} />
+    <ArticleThumb lens={article.data.lens ?? 'historical-parallel'} size="lead" credit image={article.data.image} alt={article.data.image?.caption ?? article.data.title} />
     {article.data.image?.caption && <p class="photo-caption">{article.data.image.caption}</p>}
 
     <div class="story-head">
