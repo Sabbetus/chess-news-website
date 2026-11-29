@@ -122,3 +122,57 @@ def broadcast_facts(event: str, around: datetime | None = None) -> str | None:
     text = "\n\n".join(blocks)
     print(f"    broadcast facts: {len(text)} chars for {event!r}", file=sys.stderr)
     return text[:MAX_CHARS]
+
+
+_BOARD_RE = re.compile(r"lichess\.org/(?:embed/)?broadcast/([^/\s\"]+)/([^/\s\"]+)/([A-Za-z0-9]{8})")
+
+
+def _score(res: str) -> tuple[float, float]:
+    return {"1-0": (1.0, 0.0), "0-1": (0.0, 1.0), "1/2-1/2": (0.5, 0.5)}.get(res, (0.0, 0.0))
+
+
+def later_rounds(text_with_board_url: str, after_round: int) -> str | None:
+    """Results of the board's broadcast rounds finished after `after_round`,
+    plus standings over every finished round, as plain text for extending
+    an overtaken round report (user's call, 2026-11-29: when the source is
+    late, add the newer rounds' results ourselves). None on any failure."""
+    m = _BOARD_RE.search(text_with_board_url or "")
+    if not m or not after_round:
+        return None
+    first = _get(f"https://lichess.org/api/broadcast/{m.group(1)}/{m.group(2)}/{m.group(3)}", accept="application/json")
+    try:
+        tour = first.json()["tour"] if first is not None else None
+        data = _get(f"https://lichess.org/api/broadcast/{tour['id']}", accept="application/json").json()
+    except Exception:  # noqa: BLE001 -- best effort
+        return None
+    totals: dict[str, float] = {}
+    games_played: dict[str, int] = {}
+    later_lines: list[str] = []
+    for rd in data.get("rounds", []):
+        if not rd.get("finished"):
+            continue
+        pgn = _get(f"https://lichess.org/api/broadcast/round/{rd['id']}.pgn")
+        if pgn is None:
+            return None
+        n = re.search(r"(\d+)", rd.get("name", ""))
+        is_later = bool(n and int(n.group(1)) > after_round)
+        if is_later:
+            later_lines.append(f"{rd.get('name')} (finished):")
+            later_lines += _games(pgn.text)
+        for game in re.split(r"\n\n\n+", pgn.text.strip()):
+            w = re.search(r'\[White\s+"([^"]+)"\]', game)
+            b = re.search(r'\[Black\s+"([^"]+)"\]', game)
+            r = re.search(r'\[Result\s+"([^"]+)"\]', game)
+            if not (w and b and r) or r.group(1) == "*":
+                continue
+            sw, sb = _score(r.group(1))
+            for name, pts in ((w.group(1), sw), (b.group(1), sb)):
+                totals[name] = totals.get(name, 0.0) + pts
+                games_played[name] = games_played.get(name, 0) + 1
+    if not later_lines:
+        return None
+    table = sorted(totals.items(), key=lambda kv: -kv[1])
+    standings = [f"  {name}: {pts:g}/{games_played[name]}" for name, pts in table]
+    name = tour.get("name") or ""
+    return (f"Broadcast: {name}\nRounds finished after round {after_round}:\n" + "\n".join(later_lines)
+            + "\n\nStandings after all finished rounds (points/games, from the broadcast PGNs):\n" + "\n".join(standings))[:MAX_CHARS]

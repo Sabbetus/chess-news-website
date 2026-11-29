@@ -56,6 +56,16 @@
   "Round N: White - Black, result" caption. Reviews check it is from the
   right event and section.
 
+- **Late sources get the newer rounds added** (user's call, 2026-11-29,
+  after the London round 3 report was dropped as stale on a day round 4
+  was already played). When a drafted round report's board broadcast
+  has finished later rounds, draft.py fetches those rounds' results and
+  the standings from the Lichess broadcast (broadcast_facts.later_rounds)
+  and rewrites the piece as a multi-round report led by the latest round,
+  adding only who played whom, colours and results for the new rounds.
+  The PR report lists each extended piece; reviews check every added
+  result and the standings against the broadcast.
+
 - **A game named in the headline is the board** (user's call,
   2026-11-08: the Bullet Grandpa piece showed one of Dubov's 99 wins, not
   game 28, Smith's only win, which Chess.com's report gave only as a video

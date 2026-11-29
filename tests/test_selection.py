@@ -53,3 +53,20 @@ def test_reported_round_uses_board_round_and_cardinal_words():
     assert L.latest_round_named(body) == 4
     assert L.reported_round(url, body) == 3
     assert L.reported_round("", body) == 4
+
+
+def test_extend_with_later_rounds_and_set_fm():
+    import json, draft
+    from types import SimpleNamespace as N
+    out = {"title": "Abdusattorov and Aronian Share the London Lead",
+           "socialCopy": "s", "metaDescription": "m", "bodyMarkdown": "**Round four**\n\nText."}
+    class M:
+        def create(self, **k):
+            assert "LATER ROUNDS" in k["messages"][0]["content"]
+            return N(content=[N(type="text", text="```json\n" + json.dumps(out) + "\n```")])
+    got = draft.extend_with_later_rounds(N(messages=M()), {"title": "t", "socialCopy": "s", "metaDescription": "m", "bodyMarkdown": "b"}, "Round 4 ...")
+    assert got == out
+    fm = ["---", 'title: "Old"', "image:", '  caption: "x"', "---"]
+    draft._set_fm(fm, "title", 'New "one"')
+    draft._set_fm(fm, "metaDescription", "d")
+    assert fm[1] == 'title: "New \\"one\\""' and fm[-2] == 'metaDescription: "d"' and fm[-1] == "---"

@@ -39,7 +39,7 @@ from chess_results_standings import (
     standings_markdown_table,
 )
 from board_fix import matching_pair_game
-from broadcast_facts import broadcast_facts
+from broadcast_facts import broadcast_facts, later_rounds
 from continents import CONTINENT_SLUGS
 from game_links import check_embed_sentence, fix_embed_link, illegal_lines, link_moves
 from club_cup import FINNISH_SUBSECTION_INSTRUCTION, finnish_clubs_facts, is_club_cup
@@ -2075,6 +2075,62 @@ def history_lens_used_on(day: str) -> bool:
     return count >= HISTORY_LENS_DAILY_CAP
 
 
+_LATER_ROUNDS_PROMPT = """You update a chess round report whose source was published late: \
+the event has finished more rounds since. You get the article (headline, social \
+copy, meta description, body in Markdown) and the official results of the later \
+rounds plus current standings from the event's Lichess broadcast.
+
+Rewrite it as a report covering every round through the latest finished one:
+- Lead with the latest round and the current standings; keep the source's earlier
+  round as context further down, shortened if needed. Keep its quotes, links and
+  analysis exactly as they are, in the past tense, attached to their round.
+- Add only what the broadcast data says for the new rounds: who played whom, with
+  which colour, and the result. No moves, no descriptions of how a game went, no
+  quotes and no reasons for the new rounds -- the data has none.
+- Remove or rewrite every line the new results have overtaken: leads, "next round"
+  previews and pairings, "sole leader" claims and the like.
+- Standings: use the given points/games; name players as the article does.
+- Never mention the broadcast, the data, or that the source was late.
+- Keep the article's style, its bold subheads and paragraphs of at most 3 sentences.
+- Headline 30-80 characters, no semicolons, about the latest round. Social copy
+  under 280 characters. Meta description under 160 characters.
+
+Return JSON only: {"title": "...", "socialCopy": "...", "metaDescription": "...", "bodyMarkdown": "..."}"""
+
+
+def extend_with_later_rounds(client: anthropic.Anthropic, fields: dict, later_text: str) -> dict | None:
+    """The article rewritten to cover the rounds finished after its source's
+    round (user's call, 2026-11-29), or None when the call or its JSON fails."""
+    user = (
+        f"HEADLINE: {fields['title']}\nSOCIAL COPY: {fields['socialCopy']}\n"
+        f"META DESCRIPTION: {fields['metaDescription']}\n\nBODY:\n{fields['bodyMarkdown']}\n\n"
+        f"LATER ROUNDS (official):\n{later_text}"
+    )
+    try:
+        response = client.messages.create(
+            model=MODEL, max_tokens=4096, system=_LATER_ROUNDS_PROMPT,
+            output_config={"effort": "medium"},
+            messages=[{"role": "user", "content": user}],
+        )
+        text = "".join(b.text for b in response.content if getattr(b, "type", "") == "text")
+        out = json.loads(text[text.find("{"): text.rfind("}") + 1])
+    except Exception as exc:  # noqa: BLE001
+        print(f"  later rounds: rewrite failed: {exc}", file=sys.stderr)
+        return None
+    if not all(isinstance(out.get(k), str) and out[k].strip() for k in ("title", "socialCopy", "metaDescription", "bodyMarkdown")):
+        return None
+    return out
+
+
+def _set_fm(fm_lines: list[str], key: str, value: str) -> None:
+    line = f"{key}: {json.dumps(value, ensure_ascii=False)}"
+    for i, old in enumerate(fm_lines):
+        if old.startswith(f"{key}:"):
+            fm_lines[i] = line
+            return
+    fm_lines.insert(len(fm_lines) - 1, line)
+
+
 def draft_one(
     client: anthropic.Anthropic, item: dict, publish_date: str | None = None
 ) -> tuple[Path, list[tuple[int, int]]]:
@@ -2505,8 +2561,24 @@ def draft_one(
     covered = lichess_game.reported_round(board_ref, body_markdown)
     later = lichess_game.finished_rounds_after(board_ref, covered)
     if later:
-        STALE_ROUND_NOTES.append((out_path.stem, f"reports round {covered}, but the broadcast has finished: {', '.join(later)}"))
-        print(f"  possibly overtaken: {later} for '{item['title']}'", file=sys.stderr)
+        # The source is late: add the newer rounds' official results ourselves
+        # (user's call, 2026-11-29) rather than publish an overtaken report.
+        later_text = later_rounds(board_ref, covered)
+        fm_get = lambda k: next((json.loads(l.split(":", 1)[1]) for l in fm_lines if l.startswith(f"{k}:")), "")
+        extended = later_text and extend_with_later_rounds(client, {
+            "title": fm_get("title"), "socialCopy": fm_get("socialCopy"),
+            "metaDescription": fm_get("metaDescription"), "bodyMarkdown": body_markdown,
+        }, later_text)
+        if extended:
+            _set_fm(fm_lines, "title", no_semicolons(extended["title"]))
+            _set_fm(fm_lines, "socialCopy", fit_for_x(strip_russia_labels(delink(extended["socialCopy"])))[0])
+            _set_fm(fm_lines, "metaDescription", extended["metaDescription"])
+            body_markdown = strip_russia_labels(bold_subheads(extended["bodyMarkdown"]))
+            STALE_ROUND_NOTES.append((out_path.stem, f"source reported round {covered}; extended with {', '.join(later)} from the broadcast -- check every added result and the standings"))
+            print(f"  later rounds: extended with {later} for '{item['title']}'", file=sys.stderr)
+        else:
+            STALE_ROUND_NOTES.append((out_path.stem, f"reports round {covered}, but the broadcast has finished: {', '.join(later)}"))
+            print(f"  possibly overtaken: {later} for '{item['title']}'", file=sys.stderr)
     out_path.write_text("\n".join(fm_lines) + "\n\n" + body_markdown.strip() + "\n")
     return out_path, offenders, bad_links
 
@@ -2651,7 +2723,7 @@ def write_run_report(
         lines += ["", "**Photo headline rewrites that failed the check against the body** (fix by hand, keeping the photographed person named):", ""]
         lines += [f"- {old} — {note}" for old, note in RETITLE_NOTES]
     if STALE_ROUND_NOTES:
-        lines += ["", "**Possibly overtaken round reports** (later rounds are finished: update from the broadcast or drop as stale):", ""]
+        lines += ["", "**Round reports overtaken by later rounds** (extended from the broadcast -- check every added result -- or, where that failed, update or drop as stale):", ""]
         lines += [f"- {slug} — {note}" for slug, note in STALE_ROUND_NOTES]
     if TIME_WORD_NOTES:
         lines += ["", "**Date or time words that don't fit the publication date** (check each):", ""]
