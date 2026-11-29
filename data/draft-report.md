@@ -1,9 +1,17 @@
-Drafted 2 of 2 selected item(s).
-
-**Quoted moves not in the game's main line** (side lines are expected; anything else is a typo to check):
-
-- firouzja-runs-out-the-clock-beats-artemiev-11-7 — 37.Ng6, 21...e3?
+Drafted 3 of 3 selected item(s).
 
 **Reactions from followed X accounts** (ADDED: check each sentence against its post and that the author is a party to the story; leads and opinions were not added -- add one by hand if it deserves it):
 
-- Geneva Joins Swiss Chess History Where Smyslov Won Zurich 1953 — opinion, not added @anishgiri: Anish Giri (top name, not a party) on the match: Sindarov looks more energetic than Gukesh, but his impulsiveness is his biggest weakness and could be costly. -- https://x.com/anishgiri/status/2126037873409327315
+- Game 4 Is a 34-Move Petroff Draw, and the Match Stays Level — lead, not quoted @ChessbaseIndia: ChessBase India quotes Gukesh on his 9.Qb1 ('so beautiful, I had to play it') and says he played it in 7 seconds. This is the player's own explanation, but it comes second-hand from a news account. -- https://x.com/ChessbaseIndia/status/2126881334094069881
+- Game 4 Is a 34-Move Petroff Draw, and the Match Stays Level — lead, not quoted @ChessbaseIndia: Reports the players' post-game analysis: Gukesh suggested 25...Qd6, Sindarov showed a line with Bg4 and Qc6, and Gukesh concluded the game was a draw after Bxd5+. The article lacks this. -- https://x.com/ChessbaseIndia/status/2126824722830619067
+- Game 4 Is a 34-Move Petroff Draw, and the Match Stays Level — lead, not quoted @ChessbaseIndia: Report says the game ended by repetition and that Gukesh's 5.Be2 had been seen in only 26 games. It also says Sindarov's 6...a6 took the game into new territory. The article has none of these details. -- https://x.com/ChessbaseIndia/status/2126801788187885824
+- Game 4 Is a 34-Move Petroff Draw, and the Match Stays Level — opinion, not added @BruvschessMedia: Anish Giri, commentating, says Sindarov's speed and aggression are both his greatest strength and a weakness. This is relayed by a news account, not Giri's own post. -- https://x.com/BruvschessMedia/status/2126722244596678959
+- Game 4 Is a 34-Move Petroff Draw, and the Match Stays Level — opinion, not added @PHChess: Peter Heine Nielsen says Gukesh had prepared 6...Be7 7.Nc3 Be6 8.Be3 a6 9.Qb1 and blitzed out 9.Qb1 after thinking at 6...a6. He is not a party to the story. -- https://x.com/PHChess/status/2126691038832042228
+- Game 4 Is a 34-Move Petroff Draw, and the Match Stays Level — opinion, not added @WesleySo_: Wesley So, a top player, calls 6...a6 and 9.Qb1 weird-looking moves. It is a light reaction, so it does not meet the bar for adding. -- https://x.com/WesleySo_/status/2126711182790975869
+- Aronian Beats Adams to Take Sole Lead at London Classic — lead, not quoted @BruvschessMedia: BruvsChess reports that after round four Aronian and Abdusattorov share the lead on 3/4 and that round five is underway. The article lacks this result, and the round-four pairings it previews appear to have been played. -- https://x.com/BruvschessMedia/status/2126914017218424921
+- Ethan Vaz Wins World Junior Open on 9/11, Savitha Shri Takes Girls — lead, not quoted @BruvschessMedia: Reports India is the first nation to win both the Open and Girls titles at the World Juniors twice (previously in 2008). The article lacks this historical context, but the post is a media account's claim and needs verification. -- https://x.com/BruvschessMedia/status/2126695820854464589
+- Ethan Vaz Wins World Junior Open on 9/11, Savitha Shri Takes Girls — lead, not quoted @BruvschessMedia: Reports that IM Thomas Oparaugo sponsored Nigerian player Tyover Collins Tyowase and coach Lucky Musa Keyi to the event in Caracas. This is a new fact, but it comes from a secondhand media report. -- https://x.com/BruvschessMedia/status/2126682232379060708
+
+**Photo headline rewrites that failed the check against the body** (fix by hand, keeping the photographed person named):
+
+- Game 4 Is a 34-Move Petroff Draw, and the Match Stays Level — no headline naming Gukesh Dommaraju could be written; the photo and headline disagree
