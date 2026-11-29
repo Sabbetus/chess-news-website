@@ -48,6 +48,8 @@ In the Speed Chess Championship Round of 16, Alireza Firouzja [beat Vladislav Ar
 
 The London Classic Masters opened with two wins and three draws. [Defending champion Nodirbek Abdusattorov and 16-year-old Andy Woodward won in round one](/articles/abdusattorov-and-woodward-open-london-classic-with-wins/). Abdusattorov beat Shreyas Royal with White, and Woodward beat Ihor Samunenkov with Black.
 
+After four rounds, [Abdusattorov and Levon Aronian share the lead on 3/4](/articles/abdusattorov-and-aronian-share-the-london-classic-lead-after-four-rounds/), half a point ahead of Samunenkov and Woodward.
+
 In Caracas, [Ethan Vaz won the World Junior Open on 9/11 and Savitha Shri took the Girls section](/articles/ethan-vaz-wins-world-junior-open-on-9-11-savitha-shri-takes-girls/) on 9.5/11. The event drew 103 players from 32 countries.
 
 **December calendar**

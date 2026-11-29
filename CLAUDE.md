@@ -467,6 +467,14 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   the London piece named the coming "round four" (spelled out, which it
   didn't read either); it now uses the board's broadcast round and reads
   "round four"-style numbers.
+  Then (user's call): the London piece was brought back as a rounds 3-4
+  report by hand from the Lichess broadcast ("Abdusattorov and Aronian
+  Share the London Classic Lead After Four Rounds"; Masters and
+  Challengers round 4 results and standings), and the weekly recap got a
+  line linking it. The original draft also had Aronian on "a perfect
+  3/3" (he drew McShane in round 1: 2½/3) -- corrected. New pipeline
+  feature the same day: overtaken round reports are extended from the
+  broadcast (rule above).
 - 2026-11-28: drafts/2026-11-28 clean (streak 1 -> 2; borderline, user
   to rule). Run started by the morning check (07:53); the new prompt
   cache read 15k tokens. Two pieces: ChessBase's Swiss chess history
