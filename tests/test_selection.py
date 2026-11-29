@@ -44,3 +44,12 @@ def test_same_game_number_merges_and_how_to_watch_skipped():
          "sourceName": "ChessBase", "kind": "rss"}
     assert selection._same_game_number(a, b)
     assert selection.is_promotional({"title": "How To Watch FIDE World Championship 2026 Game 3", "summary": "", "sourceName": "Chess.com"})
+
+
+def test_reported_round_uses_board_round_and_cardinal_words():
+    import lichess_game as L
+    url = "https://lichess.org/embed/broadcast/london-chess-classic-2026-masters/round-3/EuUwFT5O/KDVEQSTV"
+    body = "He won in round three. Round four is next."
+    assert L.latest_round_named(body) == 4
+    assert L.reported_round(url, body) == 3
+    assert L.reported_round("", body) == 4

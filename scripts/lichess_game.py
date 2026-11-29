@@ -835,6 +835,8 @@ def find_player_game(event: str, players: list[str], around: datetime | None = N
 
 _ORDINALS = {w: i for i, w in enumerate(
     "first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth".split(), 1)}
+_CARDINALS = {w: i for i, w in enumerate(
+    "one two three four five six seven eight nine ten eleven twelve thirteen".split(), 1)}
 _BROADCAST_RE = re.compile(r"lichess\.org/(?:embed/)?broadcast/([^/\s\"]+)/([^/\s\"]+)/([A-Za-z0-9]{8})")
 
 
@@ -842,7 +844,21 @@ def latest_round_named(body: str) -> int:
     """The highest round number the text names ("round 6", "sixth round"); 0 if none."""
     nums = [int(n) for n in re.findall(r"\b[Rr]ounds?\s+(\d{1,2})\b", body)]
     nums += [_ORDINALS[w.lower()] for w in re.findall(r"\b(" + "|".join(_ORDINALS) + r")\s+round\b", body, re.I)]
+    nums += [_CARDINALS[w.lower()] for w in re.findall(r"\b[Rr]ounds?\s+(" + "|".join(_CARDINALS) + r")\b", body, re.I)]
     return max(nums, default=0)
+
+
+def reported_round(text_with_board_url: str, body: str) -> int:
+    """The round a report covers: the board's broadcast round when it has a
+    number (2026-11-29: the London round 3 report also previewed "round
+    four", so the highest round named hid that round 4 was already played),
+    else the highest round the text names."""
+    m = _BROADCAST_RE.search(text_with_board_url or "")
+    if m:
+        n = re.search(r"(\d+)", m.group(2))
+        if n:
+            return int(n.group(1))
+    return latest_round_named(body)
 
 
 def finished_rounds_after(text_with_board_url: str, named_round: int) -> list[str]:

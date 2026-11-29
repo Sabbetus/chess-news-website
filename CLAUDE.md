@@ -256,6 +256,7 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 3.**
+- 2026-11-29: pending (morning batch below).
 - 2026-11-28: accepted ("All good", 2 -> 3). New request the same day:
   a Speed Chess Championship event page (added).
 - 2026-11-27: accepted (silence, 1 -> 2).
@@ -422,7 +423,30 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 2 consecutive clean batches.**
+- **Current streak: 0 consecutive clean batches.**
+- 2026-11-29: drafts/2026-11-29 reset (streak 2 -> 0). Run started by
+  the morning check (07:51; drafting took 15 minutes on Lichess rate
+  limits). Three drafts: Daniel King's Game 4 video (130), ChessBase's
+  London Classic round 3 (118), FIDE's World Junior final (100). Reset:
+  the London piece ("Aronian Beats Adams to Take Sole Lead") was stale
+  -- round 4 was played on Saturday (Aronian and Abdusattorov share the
+  lead on 3/4) and its "Aronian has black against Ivanchuk on Saturday"
+  had passed -- dropped. Minor: Game 4 piece written from a video teaser
+  with no game detail -- ChessBase India's report added (5.Be2 in 26
+  games, 6...a6, 9.Qb1 in seven seconds, Gukesh's quote, perpetual check
+  on move 34, the post-game 24.Bxd5+ verdict); headline retitled to name
+  Gukesh (the photo retitle had failed): "Gukesh's 9.Qb1 Surprise Can't
+  Crack Sindarov's Petroff in Game 4"; Tata photo captioned "(left)
+  against Arjun Erigaisi in 2023"; World Junior podium sentence muddled
+  (now two Indian medallists in each section, plus the 2008 Gupta/Harika
+  double). Checked: every claim against ChessBase, ChessBase India and
+  FIDE (103 players, 32 countries, scores, Buchholz, titles, quotes,
+  time control, draw rule, tiebreaks, prize fund, schedule), both
+  photos, the built pages' automatic links. Fixed at the source: the
+  overtaken-round check took the highest round named in the text, and
+  the London piece named the coming "round four" (spelled out, which it
+  didn't read either); it now uses the board's broadcast round and reads
+  "round four"-style numbers.
 - 2026-11-28: drafts/2026-11-28 clean (streak 1 -> 2; borderline, user
   to rule). Run started by the morning check (07:53); the new prompt
   cache read 15k tokens. Two pieces: ChessBase's Swiss chess history

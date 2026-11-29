@@ -6,7 +6,7 @@ sourceUrl: "https://www.fide.com/ethan-vaz-and-savitha-shri-b-crowned-under-20-w
 lens: "results"
 continent: "south-america"
 selectionScore: 100
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "India takes both titles at the 2026 World Junior (U-20) Championship in Caracas: IM Ethan Vaz wins the Open on 9/11, and Savitha Shri takes the Girls on 9.5/11, a full point clear."
 metaDescription: "IM Ethan Vaz won the Open at the 2026 World Junior Championship in Caracas on 9/11, and Savitha Shri took the Girls section on 9.5/11."
 image:
@@ -31,7 +31,7 @@ Vaz is an International Master, and two of the three Open medallists are IMs. Pr
 
 Savitha Shri, an International Master, was the clear winner of the Girls tournament. Her 9.5/11 left her a full point ahead of FM Chen Yining of China, who took silver.
 
-WFM V.C. Nivedita, also from India, won bronze. That means India placed two players on the Girls podium and one on the Open podium in addition to Vaz's gold, with Prraneeth's bronze making two Indians there.
+WFM V.C. Nivedita, also from India, won bronze, so India had two medallists in each section. It is the second time India has won both titles at the World Juniors; Abhijeet Gupta and Harika Dronavalli did it in 2008.
 
 **A first for Caracas**
 

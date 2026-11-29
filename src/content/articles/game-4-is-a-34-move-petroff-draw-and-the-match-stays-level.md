@@ -1,13 +1,13 @@
 ---
-title: "Game 4 Is a 34-Move Petroff Draw, and the Match Stays Level"
+title: "Gukesh's 9.Qb1 Surprise Can't Crack Sindarov's Petroff in Game 4"
 publishDate: "2026-11-29"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2"
 lens: "results"
 continent: "europe"
 selectionScore: 130
-reviewStatus: "draft"
-socialCopy: "Gukesh and Sindarov drew game 4 of the World Championship in 34 moves after a Petroff with novel ideas. Four draws, a rest day behind them, and 10 classical games still to go."
+reviewStatus: "published"
+socialCopy: "Gukesh blitzed out 9.Qb1 in seven seconds, but Sindarov held game 4 of the World Championship to a 34-move draw by repetition. Four games, four draws: 2-2 with 10 to play."
 metaDescription: "Gukesh and Sindarov drew game 4 of the 2026 World Championship in 34 moves, a Petroff Defence with novel ideas, with Daniel King's analysis."
 additionalSources:
   - sourceName: "ChessBase"
@@ -16,12 +16,18 @@ image:
   src: "./_images/Dommaraju_Gukesh_v_Arjun_Erigaisi_Tata_2023_-_13.webp"
   credit: "Frans Peeters Photography, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ADommaraju_Gukesh_v_Arjun_Erigaisi_Tata_2023_-_13.jpg"
-  caption: "Gukesh Dommaraju"
+  caption: "Gukesh Dommaraju (left) against Arjun Erigaisi in 2023"
 ---
 
 The fourth game of the 2026 World Chess Championship in Switzerland [ended in a draw after 34 moves](https://en.chessbase.com/post/world-championship-2026-live). Yesterday's game between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov was a Petroff Defence, and ChessBase describes it as featuring interesting and novel ideas.
 
 Daniel King has published a [video analysis of the key moments](https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2) for those who want to see where the game turned.
+
+**The 9.Qb1 surprise**
+
+According to [ChessBase India's report](https://chessbase.in/news/world-championship-2026-game-4-report), Gukesh answered the Petroff with the rare 5.Be2, seen in only 26 games in the Mega Database, and Sindarov's 6...a6 took the game into new territory. Sindarov spent 18 minutes on those moves, while Gukesh blitzed out 9.Qb1 in seven seconds. "Qb1 was so beautiful, I had to play it," Gukesh said.
+
+Sindarov met every threat. Most of the pieces were traded off, and with queens left on the board Gukesh gave perpetual check, a draw by repetition on move 34. Afterwards the players analysed together, and Gukesh concluded that after 24.Bxd5+ the game was simply a draw.
 
 **What the colours tell us**
 
@@ -33,7 +39,7 @@ That fits the pattern of the match so far. Game one was a draw in the Berlin, "n
 
 The match is a maximum of 14 classical games, and the first to 7½ points becomes champion. With every game drawn, both players sit on 2 points, and 10 classical games remain, so nobody is near the finish line yet.
 
-Draws are also not negotiable early. Players may not agree a draw before Black's 40th move, so a 34-move result means the game was played out to a position where neither side could make progress, not settled by a handshake. That rule is what makes a quiet-looking Petroff worth watching.
+Draws are also not negotiable early. Players may not agree a draw before Black's 40th move, so a 34-move result had to come from the board, here a repetition, not from a handshake.
 
 The time control is 120 minutes for the first 40 moves and 30 minutes for the rest, with a 30-second increment from move 41. A game ending at move 34 never reached the extra half hour.
 

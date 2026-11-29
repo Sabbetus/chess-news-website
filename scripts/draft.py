@@ -2502,9 +2502,10 @@ def draft_one(
     pgn_file = GAMES_DIR / f"{out_path.stem}.pgn"
     if pgn_file.exists():
         board_ref += "\n" + pgn_file.read_text()
-    later = lichess_game.finished_rounds_after(board_ref, lichess_game.latest_round_named(body_markdown))
+    covered = lichess_game.reported_round(board_ref, body_markdown)
+    later = lichess_game.finished_rounds_after(board_ref, covered)
     if later:
-        STALE_ROUND_NOTES.append((out_path.stem, f"names round {lichess_game.latest_round_named(body_markdown)} at most, but the broadcast has finished: {', '.join(later)}"))
+        STALE_ROUND_NOTES.append((out_path.stem, f"reports round {covered}, but the broadcast has finished: {', '.join(later)}"))
         print(f"  possibly overtaken: {later} for '{item['title']}'", file=sys.stderr)
     out_path.write_text("\n".join(fm_lines) + "\n\n" + body_markdown.strip() + "\n")
     return out_path, offenders, bad_links
