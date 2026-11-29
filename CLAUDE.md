@@ -424,6 +424,16 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-11-29: weekly recap clean (streak stays at 0 after the morning
+  reset). Started by hand right after the morning push. Minor: "The
+  match is number 44 in the title's 140-year history" (the 24 Nov reset,
+  repeated from the old slug; now "follows 44 title matches"). Checked:
+  all 19 links resolve to published pieces and every claim against its
+  linked article (Berlin endgame repetition on 38, London 20-move
+  repetition, 60 moves, 9.Qb1, Carlsen-Artemiev blitz and fast classic,
+  2.5-1.5 and 16 points, round-1 colours and ages, 103 players, Kampala
+  3-6 December, all 15 Oceania events in Australia, Sandler); the photo
+  (Gukesh, Tata 2023; recaps exempt from the front-page check).
 - 2026-11-29: drafts/2026-11-29 reset (streak 2 -> 0). Run started by
   the morning check (07:51; drafting took 15 minutes on Lichess rate
   limits). Three drafts: Daniel King's Game 4 video (130), ChessBase's

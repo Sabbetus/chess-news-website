@@ -4,7 +4,7 @@ type: "recap"
 publishDate: "2026-11-29"
 continent: "global"
 selectionScore: 0
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Four games, four draws in Geneva. Our weekly recap covers Gukesh vs Sindarov, the Total Chess dispute in Budapest, Lagno's Stuttgart title, the London Classic and India's sweep in Caracas."
 image:
   src: "./_images/Dommaraju_Gukesh_v_Arjun_Erigaisi_Tata_2023_-_13.webp"
@@ -16,7 +16,7 @@ Geneva dominated the week, with the World Championship match producing nothing b
 
 **The match in Geneva**
 
-The build-up started early. [Gukesh and Sindarov set the tone before Game 1](/articles/gukesh-and-sindarov-set-the-tone-before-game-1-in-geneva/) at the opening ceremony, with Sindarov holding White on Tuesday, 24 November. [The match is number 44 in the title's 140-year history](/articles/gukesh-vs-sindarov-opens-match-no-44-built-on-blunders/), and ChessBase marked it with 20 remarkable moments drawn from 871 classical and 19 rapid games.
+The build-up started early. [Gukesh and Sindarov set the tone before Game 1](/articles/gukesh-and-sindarov-set-the-tone-before-game-1-in-geneva/) at the opening ceremony, with Sindarov holding White on Tuesday, 24 November. [The match follows 44 title matches in 140 years](/articles/gukesh-vs-sindarov-opens-match-no-44-built-on-blunders/), and ChessBase marked it with 20 remarkable moments drawn from 871 classical and 19 rapid games.
 
 Viswanathan Anand [called the pairing roughly 50-50](/articles/anand-calls-gukesh-vs-sindarov-50-50-and-waits-for-first-blood/) in an interview with Chess.com. Games run from November 24 to December 12. Our [format explainer covers the $2.5M prize fund](/articles/gukesh-sindarov-game-1-2-5m-prize-fund-and-match-format/) and the start times, with Game 1 at 15:00 in Geneva.
 
