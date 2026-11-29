@@ -1,6 +1,7 @@
 ---
 title: "Gukesh's 9.Qb1 Surprise Can't Crack Sindarov's Petroff in Game 4"
 publishDate: "2026-11-29"
+publishedAt: "2026-11-29T08:12:13Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2"
 lens: "results"

@@ -1,6 +1,7 @@
 ---
 title: "Ethan Vaz Wins World Junior Open on 9/11, Savitha Shri Takes Girls"
 publishDate: "2026-11-29"
+publishedAt: "2026-11-29T08:12:13Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/ethan-vaz-and-savitha-shri-b-crowned-under-20-world-champions-in-caracas/"
 lens: "results"
