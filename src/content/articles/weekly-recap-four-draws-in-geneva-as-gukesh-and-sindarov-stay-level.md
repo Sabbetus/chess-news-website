@@ -2,6 +2,7 @@
 title: "Weekly Recap: Four Draws in Geneva as Gukesh and Sindarov Stay Level"
 type: "recap"
 publishDate: "2026-11-29"
+publishedAt: "2026-11-29T08:14:37Z"
 continent: "global"
 selectionScore: 0
 reviewStatus: "published"
