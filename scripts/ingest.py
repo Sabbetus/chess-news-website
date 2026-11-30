@@ -425,6 +425,27 @@ def dedupe_key(item: dict) -> str:
     return item.get("dedupeKey") or item["sourceUrl"]
 
 
+def title_key(item: dict) -> str:
+    """URL plus headline. Chess.com reuses one URL per World Championship
+    game -- the day before it carries "How To Watch ... Game N", after the
+    game the report -- so a URL seen once hid every report (2026-11-30,
+    user's call: remember URL and title together, so a changed title is a
+    new item)."""
+    title = re.sub(r"\s+", " ", (item.get("title") or "").strip().lower())
+    return f"{dedupe_key(item)}#title:{title}"
+
+
+def is_new(item: dict, seen: set[str]) -> bool:
+    """Unseen URL, or a seen URL whose headline has changed. A URL seen
+    before titles were recorded counts as seen (seed_title_keys records
+    the feeds' current titles once)."""
+    key = dedupe_key(item)
+    if key not in seen:
+        return True
+    prefix = f"{key}#title:"
+    return any(k.startswith(prefix) for k in seen) and title_key(item) not in seen
+
+
 def main() -> None:
     seen = load_seen()
 
@@ -439,7 +460,7 @@ def main() -> None:
         print(f"ChessBase feed unavailable ({type(exc).__name__}: {exc}) -- continuing without it.")
     raw_items += fetch_calendar_aggregates()
 
-    new_items = [item for item in raw_items if dedupe_key(item) not in seen]
+    new_items = [item for item in raw_items if is_new(item, seen)]
     new_items, retry_later, no_substance = restore_full_text(new_items)
     # retry_later is deliberately left out of `seen`: a transient fetch
     # failure shouldn't permanently cost us the story, so the next run
@@ -458,6 +479,7 @@ def main() -> None:
     CANDIDATES_PATH.write_text(json.dumps(new_items, indent=2))
 
     seen.update(dedupe_key(item) for item in new_items + no_substance)
+    seen.update(title_key(item) for item in new_items + no_substance)
     save_seen(seen)
 
     print(f"Ingested {len(new_items)} new candidate(s) out of {len(raw_items)} fetched.")
