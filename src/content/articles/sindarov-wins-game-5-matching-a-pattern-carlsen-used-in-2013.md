@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Wins Game 5 in Geneva, as Carlsen Did Against Anand in 2013"
 publishDate: "2026-11-30"
+publishedAt: "2026-11-30T08:10:07Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/world-championship-2026-5"
 lens: "historical-parallel"
