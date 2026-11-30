@@ -100,3 +100,15 @@ def test_lichess_name_match_and_round_hint():
     assert draft.article_round_hint("Sindarov Wins Game 5 in Geneva", "") == 5
     assert draft.article_round_hint("Aronian Leads", "He won in round 3 on Friday.") == 3
     assert draft.article_round_hint("Profile", "No numbers here.") is None
+
+
+def test_fide_ticket_footer_is_not_a_notice_and_cadets_score():
+    import selection
+    report = {"sourceName": "FIDE", "title": "Salesforce FIDE World Championship Match 2026, Game 5: Sindarov strikes first",
+              "summary": "Javokhir Sindarov took the first decisive game. " * 30 + "Tickets: https://tickets.fide.com/en"}
+    assert not selection.is_promotional(report)
+    notice = {"sourceName": "FIDE", "title": "Fan zone opens in Geneva",
+              "summary": "Secure your place now at https://tickets.fide.com/en for the fan zone."}
+    assert selection.is_promotional(notice)
+    cadets = {"sourceName": "FIDE", "title": "Winners crowned at FIDE World Cadet Chess Championship 2026", "summary": "Batumi crowned its champions."}
+    assert selection.score_item(cadets)[0] >= selection.MIN_PUBLISH_SCORE

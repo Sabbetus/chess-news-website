@@ -464,6 +464,20 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   page's automatic links. Fixed at the source: the same-game merge reads
   the game number from the opening lines (and "fifth game"-style words)
   when the headline has none.
+  Then (user's calls, same day): FIDE's own World Championship game
+  reports had all been discarded unseen -- the notice rule from
+  2026-10-21 (a body linking tickets.fide.com) caught FIDE's standard
+  ticket footer; it now reads only an article's opening 600 characters,
+  and every promotion/notice skip and zero-score drop is logged. FIDE's
+  World Cadet (under-8 to under-12) results had scored 0 and were dropped
+  unseen; world age-group championship results now get 30 points when
+  the keyword rescale left them below that. The cadet piece was written
+  by hand ("India and China Win Two Each of Six World Titles for
+  Under-12s in Batumi", neutral photo: Commons was rate-limited and no
+  player photo is in our store). Ingest: a seen URL whose headline
+  changed is new (Chess.com reuses one URL per World Championship game,
+  "How to watch" first, then the report). Board lookup order changed
+  (rule above).
 - 2026-11-29: weekly recap clean (streak stays at 0 after the morning
   reset). Started by hand right after the morning push. Minor: "The
   match is number 44 in the title's 140-year history" (the 24 Nov reset,

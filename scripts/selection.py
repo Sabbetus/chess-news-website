@@ -162,6 +162,7 @@ ADMIN_NOTICE_TITLE_PATTERNS = [
 
 # The same kind of notice can hide behind a neutral headline; its body sends
 # readers to a ticket or sign-up page.
+NOTICE_LEAD_CHARS = 600
 ADMIN_NOTICE_BODY_RE = re.compile(
     r"tickets\.fide\.com|secure your (place|spot|seat)"
     # A course or programme's sign-up pitch (caught 2026-10-27: KCF Academy).
@@ -178,7 +179,11 @@ def is_promotional(item: dict) -> bool:
         return True
     if any(re.search(pattern, title) for pattern in ADMIN_NOTICE_TITLE_PATTERNS):
         return True
-    if ADMIN_NOTICE_BODY_RE.search(item.get("summary") or ""):
+    # Only the opening: a notice leads with its ticket or sign-up link, while
+    # FIDE ends every World Championship game report with a ticket footer
+    # (caught 2026-11-30: that footer silently discarded its Game 5 report,
+    # and most likely Games 1-4).
+    if ADMIN_NOTICE_BODY_RE.search((item.get("summary") or "")[:NOTICE_LEAD_CHARS]):
         return True
     return item.get("sourceName") == "ChessBase" and any(
         re.search(pattern, title) for pattern in CHESSBASE_PROMO_TITLE_PATTERNS
@@ -467,6 +472,12 @@ def tournament_has_round_context(text_lower: str, tournament_key: str) -> bool:
 # Junior's opening report took "world championship" and "world champion").
 _AGE_GROUP_RE = re.compile(r"\b(junior|youth|cadet|senior|u-?\d{2}|under[- ]\d{2}|school|amateur|girls)\b", re.IGNORECASE)
 _WORLD_TITLE_KEYWORDS = {"world champion", "world championship"}
+AGE_GROUP_WORLDS_BONUS = 30
+AGE_GROUP_WORLDS_RE = re.compile(
+    r"\bworld\b[^.]*\b(cadets?|youth|juniors?|u-?\d{1,2}|under[- ]\d{1,2})\b[^.]*\b(winners?|champions?|crowned|wins?|won|titles?|gold)\b"
+    r"|\b(winners?|champions?|crowned)\b[^.]*\bworld\b[^.]*\b(cadets?|youth|juniors?)\b",
+    re.IGNORECASE,
+)
 
 
 def score_keywords(text: str, title: str = "") -> int:
@@ -910,6 +921,13 @@ def score_item(item: dict, trend_titles: list[str] | None = None) -> tuple[int, 
     if PRESS_ROUNDUP_RE.search(item.get("title") or ""):
         for key in ("followUp", "eventPage", "liveEvent", "eliteField", "majorTournament"):
             breakdown[key] = 0
+
+    # A world age-group championship result (cadets, youth, juniors) lost
+    # the world-title keyword in the 2026-11-20 rescale and could score 0
+    # (2026-11-30, user's call: FIDE's World Cadet champions were dropped
+    # unseen). Its winners get back what the keyword gave.
+    if not feature and AGE_GROUP_WORLDS_RE.search(item.get("title") or "") and breakdown["keywords"] < AGE_GROUP_WORLDS_BONUS:
+        breakdown["ageGroupWorlds"] = AGE_GROUP_WORLDS_BONUS
 
     raw_total = sum(breakdown.values())
     total = raw_total if anniversary else _apply_priority_band(raw_total, breakdown, governance)
@@ -1502,12 +1520,14 @@ def main() -> None:
     scored = []
     for item in candidates:
         if is_promotional(item):
+            print(f"  Skipping promotion/notice: {item.get('sourceName')}: {item.get('title')}")
             continue
         total, breakdown = score_item(item, trend_titles)
         # Calendar pieces always run on their scheduled day, whatever they
         # score: since source points were removed (2026-11-20) they score 0,
         # and Africa's December preview was silently dropped on 22 November.
         if total <= 0 and item.get("kind") not in CALENDAR_KINDS:
+            print(f"  Scored 0, not considered: {item.get('sourceName')}: {item.get('title')}")
             continue
         scored.append({**item, "selectionScore": total, "scoreBreakdown": breakdown})
 
