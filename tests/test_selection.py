@@ -78,3 +78,15 @@ def test_game_number_from_lede_when_headline_has_none():
          "summary": "The fifth game of the World Championship match ... Daniel King shows the key moments of Game 5."}
     assert selection._game_numbers(a) == {5}
     assert selection._game_numbers({"title": "World Championship Game 5: Sindarov breaks the deadlock"}) == {5}
+
+
+def test_reused_url_with_new_title_is_new():
+    import ingest
+    url = "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6"
+    notice = {"sourceUrl": url, "title": "How To Watch FIDE World Championship 2026 Game 6"}
+    report = {"sourceUrl": url, "title": "Gukesh Strikes Back In Game 6"}
+    seen = {url, ingest.title_key(notice)}
+    assert not ingest.is_new(notice, seen)
+    assert ingest.is_new(report, seen)
+    assert not ingest.is_new(report, {url})
+    assert ingest.is_new({"sourceUrl": "https://x/new", "title": "t"}, seen)
