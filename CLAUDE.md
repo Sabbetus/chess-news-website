@@ -265,8 +265,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 3.**
-- 2026-11-29: pending (morning batch below).
+- **Current review-acceptance streak: 4.**
+- 2026-11-30: pending (morning batch below).
+- 2026-11-29: accepted (3 -> 4); the London rounds 3-4 report and the
+  late-source feature were new requests.
 - 2026-11-28: accepted ("All good", 2 -> 3). New request the same day:
   a Speed Chess Championship event page (added).
 - 2026-11-27: accepted (silence, 1 -> 2).
@@ -434,6 +436,23 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-11-30: drafts/2026-11-30 reset (streak stays at 0). Run started
+  by the morning check (07:53). Reset: two Game 5 pieces drafted from
+  ChessBase -- its Game 5 report (110) and Daniel King's video page
+  (130), headlined "the first decisive game of the match" with no game
+  number, so the same-game merge missed it. The King piece (thin, no
+  game detail) was dropped and its link folded into the report as a
+  second source. Minor: headline "Matching a Pattern Carlsen Used in
+  2013" (now "Sindarov Wins Game 5 in Geneva, as Carlsen Did Against
+  Anand in 2013"). Added under the X rule: Giri's verdict on the ending
+  (the king march to c5 Gukesh may have missed). Checked: every claim
+  against ChessBase's report (47 moves, 31...Qd2??, the four earlier
+  4-draws-then-a-challenger-win matches and their results, 1.Nf3,
+  10...Rd8 and 11.Nc4 after 25 minutes each, 13.e5 novelty, 15.h4,
+  quotes, clocks, Mueller's notes), the board, the photo, the built
+  page's automatic links. Fixed at the source: the same-game merge reads
+  the game number from the opening lines (and "fifth game"-style words)
+  when the headline has none.
 - 2026-11-29: weekly recap clean (streak stays at 0 after the morning
   reset). Started by hand right after the morning push. Minor: "The
   match is number 44 in the title's 140-year history" (the 24 Nov reset,

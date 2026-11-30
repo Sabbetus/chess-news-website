@@ -70,3 +70,11 @@ def test_extend_with_later_rounds_and_set_fm():
     draft._set_fm(fm, "title", 'New "one"')
     draft._set_fm(fm, "metaDescription", "d")
     assert fm[1] == 'title: "New \\"one\\""' and fm[-2] == 'metaDescription: "d"' and fm[-1] == "---"
+
+
+def test_game_number_from_lede_when_headline_has_none():
+    import selection
+    a = {"title": "Daniel King goes over the first decisive game of the match in Geneva",
+         "summary": "The fifth game of the World Championship match ... Daniel King shows the key moments of Game 5."}
+    assert selection._game_numbers(a) == {5}
+    assert selection._game_numbers({"title": "World Championship Game 5: Sindarov breaks the deadlock"}) == {5}

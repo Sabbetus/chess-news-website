@@ -1,12 +1,12 @@
 ---
-title: "Sindarov Wins Game 5, Matching a Pattern Carlsen Used in 2013"
+title: "Sindarov Wins Game 5 in Geneva, as Carlsen Did Against Anand in 2013"
 publishDate: "2026-11-30"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/world-championship-2026-5"
 lens: "historical-parallel"
 continent: "europe"
 selectionScore: 110
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Sindarov beat Gukesh in 47 moves to take the lead in Geneva. In four earlier title matches with four draws and a decisive game 5, the challenger won it every time."
 metaDescription: "Javokhir Sindarov beat Gukesh in 47 moves in Game 5 in Geneva. Four earlier title matches began the same way, each with a challenger win in game five."
 image:
@@ -14,6 +14,16 @@ image:
   credit: "MiroJP, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov.jpg"
   caption: "Javokhir Sindarov"
+additionalSources:
+  - sourceName: "ChessBase"
+    sourceUrl: "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5"
+tweetEmbeds:
+  - url: "https://x.com/anishgiri/status/2127097804405280928"
+    author: "Anish Giri"
+    handle: "anishgiri"
+    after: "Anish Giri suggested on X"
+    text: "Maybe Gukesh missed that after Rd8 here, White has the idea of getting the king to e4 and then Ra8 Rd8 Rxd8! Kxd8 Kd4 to c5 with winning pawn endgame. \n\nOtherwise it would have been a fortress..."
+    date: "2026-11-29"
 gamePgn: "sindarov-wins-game-5-matching-a-pattern-carlsen-used-in-2013.pgn"
 ---
 
@@ -49,7 +59,9 @@ Sindarov needed less than two minutes to accept the queen trade.
 
 "I was a hundred percent sure it's winning because I calculated everything there," he said.
 
-He then converted the rook ending, and Gukesh resigned on move 47. GM Karsten Müller annotated the endgame for ChessBase.
+He then converted the rook ending, and Gukesh resigned on move 47. GM Karsten Müller annotated the endgame for ChessBase, and Daniel King has [a video analysis of the key moments](https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5).
+
+Anish Giri suggested on X that Gukesh may have missed a winning plan in the ending: White's king heading to e4, a trade of rooks on d8 and the king marching on to c5 with a won pawn endgame. Otherwise, Giri thought, it would have been a fortress.
 
 There is a reversal here too. In [Game 4](/articles/game-4-is-a-34-move-petroff-draw-and-the-match-stays-level/) Gukesh had come out better from the opening preparation and put Sindarov under pressure, and Sindarov held. In Game 5 Sindarov was the one who came out ahead on the clock and in the opening.
 

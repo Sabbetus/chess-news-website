@@ -1324,9 +1324,27 @@ def _same_game_number(a: dict, b: dict) -> bool:
     story even from one outlet (2026-11-26: ChessBase's "World Championship
     Game 2" report and its Daniel King analysis "London System in Game 2"
     were both drafted -- the merge skipped same-source pairs)."""
-    na = {int(n) for n in _GAME_NO_RE.findall(a.get("title") or "")}
-    nb = {int(n) for n in _GAME_NO_RE.findall(b.get("title") or "")}
+    na, nb = _game_numbers(a), _game_numbers(b)
     return bool(na & nb) and _same_major_event(a, b)
+
+
+_GAME_ORDINALS = {w: i for i, w in enumerate(
+    "first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth".split(), 1)}
+_GAME_ORD_RE = re.compile(r"\b(" + "|".join(_GAME_ORDINALS) + r")\s+game\b", re.IGNORECASE)
+
+
+def _game_numbers(item: dict) -> set[int]:
+    """Game numbers the headline names, else the opening 300 characters
+    (2026-11-30: ChessBase's "Daniel King goes over the first decisive game
+    of the match" names Game 5 only in its first lines, so it was drafted
+    next to ChessBase's own Game 5 report)."""
+    nums = {int(n) for n in _GAME_NO_RE.findall(item.get("title") or "")}
+    if nums:
+        return nums
+    lede = (item.get("summary") or item.get("body") or "")[:300]
+    nums = {int(n) for n in _GAME_NO_RE.findall(lede)}
+    nums |= {_GAME_ORDINALS[w.lower()] for w in _GAME_ORD_RE.findall(lede)}
+    return nums
 
 
 def _same_round_reports(a: dict, b: dict) -> bool:
