@@ -9,6 +9,7 @@ import Pager from '../../../components/Pager.astro';
 import { excerptFrom } from '../../../lib/excerpt';
 import { estimateReadMinutes } from '../../../lib/reading';
 import { sourceLabel } from '../../../lib/sources';
+import { trimDescription } from '../../../lib/meta';
 import { LENS_META, LENS_ORDER, LENS_SLUGS } from '../../../lib/lens';
 
 // 24 a page: the biggest lens had grown to 99 stories on one page
@@ -36,7 +37,7 @@ const dateFmt = (d: Date) => d.toLocaleDateString('en-US', { day: 'numeric', mon
 
 <BaseLayout
   title={page.currentPage === 1 ? `${heading} | The Chess Herald` : `${heading} - Page ${page.currentPage} | The Chess Herald`}
-  description={meta.description}
+  description={page.currentPage === 1 ? meta.seo : trimDescription(`Page ${page.currentPage} of ${page.lastPage}. ${meta.seo}`)}
   activeSection={lens}
 >
   <header class="section-head">

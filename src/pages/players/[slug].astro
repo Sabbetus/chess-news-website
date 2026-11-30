@@ -3,6 +3,7 @@ import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Portrait from '../../components/Portrait.astro';
 import CoverageList from '../../components/CoverageList.astro';
+import { fitDescription } from '../../lib/meta';
 import '../../styles/hubs.css';
 import {
   TOP100, playerPages, articlesMentioning, titlesFor, federationName, periodLabel, ageOn, longDate, shortDate,
@@ -54,7 +55,18 @@ const ogImage = d.image
   : undefined;
 
 const rankText = ranking ? `, ${ranking.phrase} ${ranking.entry.rank} on ${ranking.entry.rating}` : '';
-const description = `${d.name}: ${d.title} from ${federationName(d.federation)}${rankText}. Profile, key results and The Chess Herald's coverage.`;
+const latestTitle = titles[0];
+const description = fitDescription(`${d.name}: ${d.title} from ${federationName(d.federation)}${rankText}.`, [
+  latestTitle && `${latestTitle.name} winner ${latestTitle.years[latestTitle.years.length - 1]}.`,
+  d.peakRating && `Peak rating ${d.peakRating.rating} (${d.peakRating.month}).`,
+  d.born && `Born ${d.born.getUTCFullYear()}.`,
+  [
+    coverage.length > 0 && `Profile, key results and ${coverage.length} ${coverage.length === 1 ? 'story' : 'stories'} from The Chess Herald.`,
+    "Profile, key results and The Chess Herald's coverage.",
+    'Profile, results and news.',
+    'Profile and results.',
+  ],
+]);
 
 const jsonLd = [
   {

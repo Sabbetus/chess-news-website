@@ -21,7 +21,7 @@ const dateFmt = (d: Date) => d.toLocaleDateString('en-US', { day: 'numeric', mon
 const pageTitle = page.currentPage === 1 ? 'All Articles | The Chess Herald' : `All Articles - Page ${page.currentPage} | The Chess Herald`;
 ---
 
-<BaseLayout title={pageTitle} description="Every The Chess Herald article, newest first." activeSection="archive">
+<BaseLayout title={pageTitle} description={page.currentPage === 1 ? `All ${page.total} stories from The Chess Herald, newest first: tournament results, interviews, chess history, controversies and where to play next.` : `Page ${page.currentPage} of ${page.lastPage} of The Chess Herald archive: all ${page.total} stories, newest first, from tournament results to interviews and chess history.`} activeSection="archive">
   <header class="section-head">
     <h1>All Articles</h1>
     <p>{page.total} {page.total === 1 ? 'story' : 'stories'}</p>

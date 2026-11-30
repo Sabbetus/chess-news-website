@@ -31,7 +31,7 @@ const articles = page.data;
 // Since 2026-11-21 only calendar pieces carry a continent, so these are
 // the "Where to play" pages for each continent.
 const heading = `Where to play: ${meta.label}`;
-const description = `Upcoming over-the-board tournaments in ${meta.label}, and a look back at the past month's, from The Chess Herald.`;
+const description = `Where to play chess in ${meta.label}: the coming month's biggest over-the-board classical and rapid tournaments, and a look back at last month's${page.currentPage > 1 ? ` (page ${page.currentPage})` : ''}.`;
 
 const dateFmt = (d: Date) => d.toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' });
 ---

@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Portrait from '../../components/Portrait.astro';
 import CoverageList from '../../components/CoverageList.astro';
 import '../../styles/hubs.css';
+import { fitDescription } from '../../lib/meta';
 import { eventPages, playerPages, articlesMentioning, dateRange, longDate, shortDate } from '../../lib/hubs';
 
 export async function getStaticPaths() {
@@ -37,7 +38,11 @@ const ogImage = d.image
   ? new URL((await getImage({ src: d.image.src, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src, Astro.site).toString()
   : undefined;
 const next = d.nextEdition;
-const description = `${d.summary}${next?.start ? ` Next edition: ${dateRange(next.start, next.end)}.` : ''}`;
+const description = fitDescription(d.summary, [
+  latest && `Latest winner: ${latest.names.join(' and ')} (${latest.year}).`,
+  next?.start && `Next edition: ${dateRange(next.start, next.end)}.`,
+  [d.winners.length > 1 && 'Full winners list and our coverage.', 'Winners and coverage.'],
+]);
 
 const jsonLd = [
   ...(next?.start
