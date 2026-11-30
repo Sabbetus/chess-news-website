@@ -1,6 +1,7 @@
 ---
 title: "India and China Win Two Each of Six World Titles for Under-12s in Batumi"
 publishDate: "2026-11-30"
+publishedAt: "2026-11-30T10:21:31Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/winners-crowned-at-fide-world-cadet-chess-championship-2026/"
 lens: "results"
