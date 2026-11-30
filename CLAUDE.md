@@ -56,6 +56,17 @@
   "Round N: White - Black, result" caption. Reviews check it is from the
   right event and section.
 
+- **Board lookup order** (user's call, 2026-11-30, after the Lichess
+  search was the costliest step and still found nothing): (1) the Lichess
+  broadcast through the free lookups -- our known broadcasts and
+  Lichess's own search, each broadcast read in one request (its full
+  export, cached for the run), players matched on any name part ("Gukesh
+  D"), and among several games of one pair the game or round the piece
+  names; (2) the source's own game file on our board; (3) only when both
+  find nothing, the web-search finder (Haiku, once per article), whose
+  game must still match both players. Lichess first everywhere: readers
+  can scroll the round's other games.
+
 - **Late sources get the newer rounds added** (user's call, 2026-11-29,
   after the London round 3 report was dropped as stale on a day round 4
   was already played). When a drafted round report's board broadcast

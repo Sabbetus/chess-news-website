@@ -15,6 +15,7 @@ from collections import defaultdict
 # USD per million tokens: input, output, cache write (5 min), cache read.
 PRICES = {
     "claude-sonnet-5-5": (2.00, 10.00, 2.50, 0.10),
+    "claude-haiku-5-5": (0.10, 0.50, 0.125, 0.01),
 }
 DEFAULT_PRICE = PRICES["claude-sonnet-5-5"]
 

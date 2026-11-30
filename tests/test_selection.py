@@ -90,3 +90,13 @@ def test_reused_url_with_new_title_is_new():
     assert ingest.is_new(report, seen)
     assert not ingest.is_new(report, {url})
     assert ingest.is_new({"sourceUrl": "https://x/new", "title": "t"}, seen)
+
+
+def test_lichess_name_match_and_round_hint():
+    import lichess_game as L, draft
+    assert L._plays("Gukesh Dommaraju", L._tag_tokens("Gukesh D"))
+    assert L._plays("Javokhir Sindarov", L._tag_tokens("Sindarov,Javokhir"))
+    assert not L._plays("Levon Aronian", L._tag_tokens("Adams, Michael"))
+    assert draft.article_round_hint("Sindarov Wins Game 5 in Geneva", "") == 5
+    assert draft.article_round_hint("Aronian Leads", "He won in round 3 on Friday.") == 3
+    assert draft.article_round_hint("Profile", "No numbers here.") is None

@@ -83,9 +83,10 @@ KNOWN_BROADCAST_TOURNAMENTS: dict[str, list[str]] = {
 # above, so it needs enough room for a realistic multi-step search
 # (tournament, then round, then a confirming query) without hitting the
 # same wall.
-WEB_SEARCH_TOOL = {"type": "web_search_20260209", "name": "web_search", "max_uses": 6}
+# Basic web search: the dynamic-filtering variant is not documented for Haiku.
+WEB_SEARCH_TOOL = {"type": "web_search_20250305", "name": "web_search", "max_uses": 4}
 
-FINDER_MODEL = "claude-sonnet-5-5"
+FINDER_MODEL = "claude-haiku-5-5"
 
 FINDER_SYSTEM_PROMPT = """You find the Lichess broadcast round covering one specific chess game.
 
@@ -113,6 +114,19 @@ BROADCAST_URL_RE = re.compile(r"lichess\.org/broadcast/([^/\s]+)/([^/\s]+)/(\w{8
 
 def _surname(full_name: str) -> str:
     return full_name.strip().split()[-1].lower() if full_name.strip() else ""
+
+
+def _name_tokens(full_name: str) -> set[str]:
+    """A player's name parts of 3+ letters, any order ("Gukesh Dommaraju"
+    -> {gukesh, dommaraju}). Matching on any of them (2026-11-30: Lichess
+    lists him as "Gukesh D", so matching on the last word, "dommaraju",
+    rejected the right round three days running)."""
+    return {t for t in _tag_tokens(full_name) if len(t) >= 3}
+
+
+def _plays(name: str, tag_tokens: set[str]) -> bool:
+    toks = _name_tokens(name)
+    return bool(toks) and bool(toks & tag_tokens)
 
 
 def _tag_tokens(tag_value: str) -> set[str]:
@@ -285,8 +299,9 @@ def find_game_in_round(round_id: str, player1: str, player2: str) -> str | None:
     more than one candidate, which means the match isn't confident enough
     to trust)."""
     url = f"https://lichess.org/api/broadcast/round/{round_id}.pgn"
+    cached = _ROUND_CACHE.get(round_id)
     try:
-        response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
+        response = cached or requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
         # Lichess answers bursts of requests with 429 and asks for a minute's
         # pause; one retry after it (caught 2026-11-15: round 7 hit a 429, so
         # only round 8 was seen and "Giri beat Mishra" got the drawn return
@@ -296,6 +311,7 @@ def find_game_in_round(round_id: str, player1: str, player2: str) -> str | None:
             time.sleep(_RATE_LIMIT_WAIT)
             response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
         response.raise_for_status()
+        _ROUND_CACHE[round_id] = response
     except requests.RequestException as exc:
         print(f"    lichess lookup: round PGN fetch failed for round {round_id!r}: {exc}", file=sys.stderr)
         return None
@@ -318,8 +334,8 @@ def find_game_in_round(round_id: str, player1: str, player2: str) -> str | None:
             continue
         games_seen += 1
         white_tokens, black_tokens = _tag_tokens(white.group(1)), _tag_tokens(black.group(1))
-        matched = (surname1 in white_tokens and surname2 in black_tokens) or (
-            surname2 in white_tokens and surname1 in black_tokens
+        matched = (_plays(player1, white_tokens) and _plays(player2, black_tokens)) or (
+            _plays(player2, white_tokens) and _plays(player1, black_tokens)
         )
         if matched:
             matches.append((game_url.group(1), game_pgn))
@@ -355,6 +371,86 @@ def find_game_in_round(round_id: str, player1: str, player2: str) -> str | None:
 _RECENT_ROUNDS_TO_CHECK = 3
 
 
+# Round PGNs and whole-broadcast exports fetched this run (one request each,
+# reused by every later lookup: 2026-11-30, the round-by-round crawl kept
+# hitting Lichess's rate limit and its 60-second waits).
+_ROUND_CACHE: dict = {}
+_EXPORT_CACHE: dict[str, str | None] = {}
+_EXPORT_MAX_BYTES = 8_000_000
+
+# The game or round the article is about ("Game 5", "round 3"), set by
+# find_game_embed: among several games between one pair, that one is the
+# board.
+_round_hint: int | None = None
+
+
+def _tour_export(tour_id: str) -> str | None:
+    """Every game of a broadcast in one request (Lichess's tournament
+    export), or None on failure or when too large to scan."""
+    if tour_id in _EXPORT_CACHE:
+        return _EXPORT_CACHE[tour_id]
+    text = None
+    url = f"https://lichess.org/api/broadcast/{tour_id}.pgn"
+    for attempt in (1, 2):
+        try:
+            response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=30, stream=True)
+            if response.status_code == 429 and attempt == 1:
+                print(f"    lichess lookup: rate-limited on export {tour_id!r}, waiting {_RATE_LIMIT_WAIT}s", file=sys.stderr)
+                time.sleep(_RATE_LIMIT_WAIT)
+                continue
+            response.raise_for_status()
+            chunks, size = [], 0
+            for chunk in response.iter_content(65536):
+                size += len(chunk)
+                if size > _EXPORT_MAX_BYTES:
+                    print(f"    lichess lookup: export of {tour_id!r} too large, using rounds", file=sys.stderr)
+                    chunks = None
+                    break
+                chunks.append(chunk)
+            if chunks is not None:
+                text = b"".join(chunks).decode("utf-8", "replace")
+        except requests.RequestException as exc:
+            print(f"    lichess lookup: export fetch failed for {tour_id!r}: {exc}", file=sys.stderr)
+        break
+    _EXPORT_CACHE[tour_id] = text
+    return text
+
+
+def _game_round_number(game_pgn: str) -> int | None:
+    m = re.search(r'\[Round\s+"(\d+)', game_pgn)
+    return int(m.group(1)) if m else None
+
+
+def find_game_in_export(tour_id: str, player1: str, player2: str) -> str | None | bool:
+    """The pair's game in a broadcast, from its one-request export: the
+    game of the article's round when known, else the usual pair choice
+    (decisive first, then quoted moves, then the latest). False when the
+    export couldn't be read (the caller falls back to round fetches)."""
+    text = _tour_export(tour_id)
+    if text is None:
+        return False
+    matches = []
+    for game_pgn in re.split(r"\n\n\n+", text.strip()):
+        white = re.search(r'\[White\s+"([^"]+)"\]', game_pgn)
+        black = re.search(r'\[Black\s+"([^"]+)"\]', game_pgn)
+        game_url = re.search(r'\[GameURL\s+"([^"]+)"\]', game_pgn)
+        if not (white and black and game_url):
+            continue
+        w, b = _tag_tokens(white.group(1)), _tag_tokens(black.group(1))
+        if (_plays(player1, w) and _plays(player2, b)) or (_plays(player2, w) and _plays(player1, b)):
+            matches.append((game_url.group(1), game_pgn))
+    if not matches:
+        return None
+    if _round_hint is not None:
+        hinted = [m for m in matches if _game_round_number(m[1]) == _round_hint]
+        if hinted:
+            matches = hinted
+    if len(matches) == 1:
+        print(f"    lichess lookup: export of {tour_id!r} matched 1 game", file=sys.stderr)
+        return matches[0][0]
+    return _choose_pair_game(matches)
+
+
 def find_round_via_known_tournament(event: str, player1: str, player2: str) -> str | None:
     """Fast path for KNOWN_BROADCAST_TOURNAMENTS: returns a matched game's
     GameURL, or None if the event doesn't match a known entry (not an
@@ -370,6 +466,16 @@ def find_round_via_known_tournament(event: str, player1: str, player2: str) -> s
     # column can single out a game from round 1 or 3 -- caught live
     # 2026-10-05: Speelman's Samarkand miniatures column (Rapport-Demchenko,
     # round 3) got no embed because only the last 3 rounds were ever checked.
+    exports_read = 0
+    for tour_id in tour_ids:
+        found = find_game_in_export(tour_id, player1, player2)
+        if found:
+            print(f"    lichess lookup: known-tournament export matched {tour_id!r}", file=sys.stderr)
+            return found
+        exports_read += found is None
+    if exports_read == len(tour_ids):
+        return None
+
     rounds_by_tour: dict[str, list[dict]] = {}
     for tour_id in tour_ids:
         try:
@@ -439,8 +545,13 @@ def _tour_matches_date(tour: dict, around: datetime) -> bool:
 
 
 def _tour_has_players(tour_id: str, player1: str, player2: str) -> int:
-    """How many of the two players' surnames appear in the broadcast's two
-    latest played rounds (0-2). Cheap: two PGN fetches per broadcast."""
+    """How many of the two players' names appear in the broadcast (0-2):
+    from its cached one-request export when readable, else its two latest
+    played rounds."""
+    export = _tour_export(tour_id)
+    if export is not None:
+        tokens = _tag_tokens(" ".join(re.findall(r'\[(?:White|Black)\s+"([^"]+)"\]', export)))
+        return sum(1 for name in (player1, player2) if name and _plays(name, tokens))
     try:
         response = requests.get(
             f"https://lichess.org/api/broadcast/{tour_id}",
@@ -523,6 +634,12 @@ def find_round_via_search(event: str, player1: str, player2: str, around: dateti
         tours.sort(key=lambda t: -_tour_has_players(t["id"], player1, player2))
 
     for tour in tours[:_MAX_SEARCH_TOURS]:
+        found = find_game_in_export(tour["id"], player1, player2)
+        if found:
+            print(f"    lichess lookup: broadcast search matched {tour.get('slug')!r} (export)", file=sys.stderr)
+            return found
+        if found is None:
+            continue
         try:
             response = requests.get(
                 f"https://lichess.org/api/broadcast/{tour['id']}",
@@ -556,7 +673,7 @@ def embed_url_from_game_url(game_url: str) -> str:
     return game_url.replace("lichess.org/broadcast/", "lichess.org/embed/broadcast/", 1)
 
 
-def find_game_embed(client, event: str, player1: str, player2: str, body: str = "") -> dict | None:
+def find_game_embed(client, event: str, player1: str, player2: str, body: str = "", round_hint: int | None = None) -> dict | None:
     """Top-level entry point: returns {"url": <embed url>} or None. Never
     raises for a "just didn't find it" outcome -- only network/programming
     errors propagate, since a missing embed is an expected, normal result
@@ -573,9 +690,10 @@ def find_game_embed(client, event: str, player1: str, player2: str, body: str = 
     Tries the free, deterministic KNOWN_BROADCAST_TOURNAMENTS path first --
     see its own docstring for why the web-search finder alone isn't
     reliable enough on its own for events this pipeline tracks regularly."""
-    global _article_body
+    global _article_body, _round_hint
     _article_body = body
-    print(f"    lichess lookup: event={event!r} player1={player1!r} player2={player2!r}", file=sys.stderr)
+    _round_hint = round_hint
+    print(f"    lichess lookup: event={event!r} player1={player1!r} player2={player2!r} round_hint={round_hint}", file=sys.stderr)
 
     game_url = find_round_via_known_tournament(event, player1, player2)
     if game_url:
@@ -584,7 +702,20 @@ def find_game_embed(client, event: str, player1: str, player2: str, body: str = 
     game_url = find_round_via_search(event, player1, player2)
     if game_url:
         return {"url": embed_url_from_game_url(game_url)}
+    # The web-search finder is not tried here: the source's own game file on
+    # our board comes first (user's call, 2026-11-30 -- the finder was the
+    # costliest step and guessed wrong rounds); draft.py calls
+    # find_game_embed_last_resort only when there is neither.
+    return None
 
+
+def find_game_embed_last_resort(client, event: str, player1: str, player2: str, body: str = "", round_hint: int | None = None) -> dict | None:
+    """The web-search finder (a model call with web search): only when the
+    free Lichess lookups and the source's own game file all found nothing.
+    The game it points to must still match both players."""
+    global _article_body, _round_hint
+    _article_body = body
+    _round_hint = round_hint
     round_ref = find_broadcast_round(client, event, player1, player2)
     if round_ref is None:
         return None

@@ -52,6 +52,7 @@ from lichess_game import (
     add_embed_scroll_link,
     embed_game_pgn,
     find_game_embed,
+    find_game_embed_last_resort,
     find_player_game,
     recheck_game_lookup,
 )
@@ -2122,6 +2123,20 @@ def extend_with_later_rounds(client: anthropic.Anthropic, fields: dict, later_te
     return out
 
 
+_ROUND_HINT_RE = re.compile(r"\b(?:game|round)\s+(\d{1,2})\b", re.IGNORECASE)
+
+
+def article_round_hint(title: str, body: str) -> int | None:
+    """The game or round a piece is about: the number its headline names,
+    else the first one in its opening lines (for picking the right game
+    when one pair met several times, as in a title match)."""
+    for text in (title, (body or "")[:400]):
+        m = _ROUND_HINT_RE.search(text or "")
+        if m:
+            return int(m.group(1))
+    return None
+
+
 def _set_fm(fm_lines: list[str], key: str, value: str) -> None:
     line = f"{key}: {json.dumps(value, ensure_ascii=False)}"
     for i, old in enumerate(fm_lines):
@@ -2336,7 +2351,8 @@ def draft_one(
             # whole draft over a lookup that didn't pan out.
             try:
                 embed = find_game_embed(
-                    client, game_lookup["event"], game_lookup["player1"], game_lookup["player2"], body_for_recheck
+                    client, game_lookup["event"], game_lookup["player1"], game_lookup["player2"], body_for_recheck,
+                    round_hint=article_round_hint(parsed.get("title") or "", body_for_recheck),
                 )
             except Exception as exc:
                 print(f"  Game embed lookup failed for '{item['title']}': {exc}", file=sys.stderr)
@@ -2546,6 +2562,23 @@ def draft_one(
                 fm_lines.insert(len(fm_lines) - 1, f'gamePgn: "{out_path.stem}.pgn"')
                 fm_lines.insert(len(fm_lines) - 1, f"gameCaption: {json.dumps(caption)}")
                 print(f"  game board: player game from the broadcast ({caption}) for '{item['title']}'", file=sys.stderr)
+
+    # Last resort, when neither a free Lichess lookup nor the source's own
+    # game file gave a board: the web-search finder (user's call,
+    # 2026-11-30: cheapest order, and its guesses never replace a known game).
+    if (not is_aggregate and not embed and game_lookup
+            and not (GAMES_DIR / f"{out_path.stem}.pgn").exists()):
+        try:
+            last = find_game_embed_last_resort(
+                client, game_lookup["event"], game_lookup["player1"], game_lookup["player2"], body_markdown,
+                round_hint=article_round_hint(parsed.get("title") or "", body_markdown),
+            )
+        except Exception as exc:  # noqa: BLE001
+            print(f"  Last-resort game lookup failed for '{item['title']}': {exc}", file=sys.stderr)
+            last = None
+        if last:
+            fm_lines[len(fm_lines) - 1:len(fm_lines) - 1] = ["gameEmbed:", f'  url: "{last["url"]}"']
+            print(f"  game lookup: last-resort embed attached for '{item['title']}'", file=sys.stderr)
 
     for note in check_time_words(
         "\n".join([parsed.get("title") or "", parsed.get("socialCopy") or "", body_markdown]),
