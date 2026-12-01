@@ -53,6 +53,17 @@ REQUEST_TIMEOUT = 20
 USER_AGENT = "chess-herald-ingest/0.1 (+https://github.com/Sabbetus/chess-news-website)"
 
 
+
+# Russia rule (CLAUDE.md): events held in Russia or run by Russian
+# federations are Russian events and never appear in a calendar piece
+# (2026-12-01: two St. Petersburg youth sections run by the Russian
+# Federation got their own section in Europe's November piece). They still
+# count in the month's totals, which are neutral statistics.
+def is_russian_event(t: dict) -> bool:
+    if (t.get("countryCode") or "").upper() == "RU":
+        return True
+    return bool(re.search(r"\bRussian\b", t.get("organizer") or ""))
+
 def load_seen() -> set[str]:
     if SEEN_PATH.exists():
         return set(json.loads(SEEN_PATH.read_text()))
@@ -339,6 +350,7 @@ def _build_biggest(code: str, today: date) -> dict | None:
     pool = [
         t for t in concluded
         if continent_code_for(t.get("countryCode")) == code and in_range(t, last_month_start, last_month_end)
+        and not is_russian_event(t)
     ]
     ranked = _rank_notable(pool)
     if not ranked:
@@ -380,6 +392,7 @@ def _build_comingup(code: str, today: date) -> dict | None:
     pool = [
         t for t in upcoming
         if continent_code_for(t.get("countryCode")) == code and in_range(t, next_month_start, next_month_end)
+        and not is_russian_event(t)
     ]
     if not pool:
         return None

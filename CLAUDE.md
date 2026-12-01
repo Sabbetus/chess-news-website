@@ -276,8 +276,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 4.**
-- 2026-11-30: pending (morning batch below).
+- **Current review-acceptance streak: 5.**
+- 2026-12-01: pending (morning batch below).
+- 2026-11-30: accepted (silence, 4 -> 5); the cadet piece, the FIDE
+  fix and the meta-description work were new requests.
 - 2026-11-29: accepted (3 -> 4); the London rounds 3-4 report and the
   late-source feature were new requests.
 - 2026-11-28: accepted ("All good", 2 -> 3). New request the same day:
@@ -447,6 +449,34 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-01: drafts/2026-12-01 reset (streak stays at 0). Run started
+  by the morning check (07:51). Four drafts: FIDE's Game 6 report merged
+  with Daniel King and Chess.com (130), Chess.com's London rounds 2-5
+  (129), ChessBase's Game 6 report (110), Europe's November calendar.
+  Resets: two Game 6 pieces -- ChessBase's "World Championship Game 6"
+  wasn't recognised as the title match FIDE's "Salesforce FIDE World
+  Championship Match 2026, Game 6" named, so the same-game merge missed
+  it (dropped; its Kasparov post, Carlsen's "Neither", Leko, Nakamura's
+  verdict, the 2013 parallel and the four-Whites arithmetic folded into
+  the FIDE piece, ChessBase added as a source); the London piece's
+  Aronian photo was from the same Tata 2023 shoot as Saturday's London
+  piece, still on the front page (now Abdusattorov in 2025; the headline
+  names him); and the calendar piece gave two St. Petersburg sections run
+  by the Russian Chess Federation their own section (Russia rule; cut).
+  Minor: London "Only Ivanchuk has also stopped Aronian" (McShane drew
+  him too), Samunenkov's round-two draw left out of "then beat ... in
+  consecutive rounds", "mated seven moves later", Jones "short of time"
+  (under pressure on the clock and board), board caption added; Game 6
+  "15.Qe2 was then a mistake" given as ours (FIDE's), 19...Na5 reasoning
+  now Sindarov's own quote; calendar's Cap Negret (65+) and Heringsdorf
+  shown as ordinary opens. Checked: every Game 6 claim against FIDE,
+  ChessBase and Chess.com (moves, clocks, quotes, history), every London
+  result and score against the Lichess broadcast (rounds 1-5), all
+  calendar entries against the data, all photos, the built pages'
+  automatic links. Fixed at the source: "World Championship Game N" /
+  "World Chess Championship" headlines name the title match (not the
+  women's); calendar pieces skip events held in Russia or run by Russian
+  federations.
 - 2026-11-30: drafts/2026-11-30 reset (streak stays at 0). Run started
   by the morning check (07:53). Reset: two Game 5 pieces drafted from
   ChessBase -- its Game 5 report (110) and Daniel King's video page

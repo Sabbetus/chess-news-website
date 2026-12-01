@@ -6,9 +6,9 @@ sourceUrl: "https://chesstournamentcalendar.com/continent/europe/"
 lens: "tournament-db"
 continent: "europe"
 selectionScore: 0
-reviewStatus: "draft"
-socialCopy: "Europe's chess tournaments in November: Benidorm's Gran Hotel Bali Group B drew 275 players, the biggest field on our list. Also Guernsey's 50th festival, a €13,000 Funchal open and the XTX London Classic."
-metaDescription: "November's notable European tournaments: the Gran Hotel Bali in Benidorm drew 275 players, with the XTX London Classic, Funchal Open and Guernsey's 50th festival."
+reviewStatus: "published"
+socialCopy: "Europe's chess tournaments in November: Benidorm's Gran Hotel Bali Group B drew 275 players, the biggest field on our list. Also Guernsey's 50th festival, a €13,000 Funchal open and the London Chess Classic Swiss."
+metaDescription: "November's notable European tournaments: the Gran Hotel Bali in Benidorm drew 275 players, with the London Chess Classic Swiss, Funchal Open and Guernsey's 50th festival."
 aggregateKind: "calendar-biggest"
 continentName: "Europe"
 monthLabel: "November 2026"
@@ -31,13 +31,9 @@ The [Funchal Chess Open](https://chesstournamentcalendar.com/tournament/funchal-
 
 **Mid-month Spanish and Czech opens**
 
-Earlier in the month, the [IV Internacional Chess Open Hotel Cap Negret](https://chesstournamentcalendar.com/tournament/iv-internacional-chess-open-hotel-cap-negret-65may-1383655/) in Altea ran 7 to 14 November with 127 players. The same week, the [Hradec Kralove Open 2026](https://chesstournamentcalendar.com/tournament/hradec-kralove-open-2026-a-fide-open16th-interna-1446780/) in the Czech Republic ran eight days at the Cernigov hotel and drew 83.
+Earlier in the month, the [IV Internacional Chess Open Hotel Cap Negret](https://chesstournamentcalendar.com/tournament/iv-internacional-chess-open-hotel-cap-negret-65may-1383655/) in Altea, a senior open for players aged 65 and over, ran 7 to 14 November with 127 players. The same week, the [Hradec Kralove Open 2026](https://chesstournamentcalendar.com/tournament/hradec-kralove-open-2026-a-fide-open16th-interna-1446780/) in the Czech Republic ran eight days at the Cernigov hotel and drew 83.
 
-In Germany, the [26. offene Senioreneinzelmeisterschaft](https://chesstournamentcalendar.com/tournament/26-off-senioreneinzelmeisterschaft-mecklenburg-v-1317720/) of Mecklenburg-Vorpommern ran nine days in Ostseebad Heringsdorf on Usedom, from 25 November. It registered 196 players.
-
-**Nine days in St. Petersburg**
-
-Two sections of the [Championship of the SZFO 2026, B13](https://chesstournamentcalendar.com/tournament/championship-of-the-szfo-2026-b13-1543430/) and [B15](https://chesstournamentcalendar.com/tournament/championship-of-the-szfo-2026-b15-1543422/) also ran nine days from 23 November in St. Petersburg. Each had 66 players.
+In Germany, the [26. offene Senioreneinzelmeisterschaft](https://chesstournamentcalendar.com/tournament/26-off-senioreneinzelmeisterschaft-mecklenburg-v-1317720/) of Mecklenburg-Vorpommern, a senior championship, ran nine days in Ostseebad Heringsdorf on Usedom, from 25 November. It registered 196 players.
 
 **Guernsey turns 50**
 

@@ -6,14 +6,15 @@ sourceUrl: "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5
 lens: "results"
 continent: "europe"
 selectionScore: 129
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Aronian has beaten Royal, Adams and Jones to sit top of the London Chess Classic on 4/5. Next up is Black against defending champion Abdusattorov. In the Challengers, Carissa Yip is out front and chasing a GM norm."
 metaDescription: "Levon Aronian leads the 2026 London Chess Classic on 4/5 after round five and faces Abdusattorov next, while Carissa Yip leads the Challengers."
 image:
-  src: "./_images/Levon_Aronian_in_2023.webp"
+  src: "./_images/Nodirbek_Abdusattorov_in_2025.webp"
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File%3ALevon_Aronian_in_2023.jpg"
-  caption: "Levon Aronian"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANodirbek_Abdusattorov_in_2025.jpg"
+  caption: "Nodirbek Abdusattorov in 2025"
+gameCaption: "Round 3: Aronian - Adams, 1-0"
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/london-chess-classic-2026-masters/round-3/EuUwFT5O/KDVEQSTV"
 ---
@@ -32,7 +33,7 @@ Against Royal, he won an equal heavy-piece endgame after Royal blundered while 5
 
 Adams added that Aronian "seems to be really in a rhythm, because he doesn't really seem to need to think at all." That is a striking line from the player who has competed in the top event more often than anyone, and who has won the Classic before.
 
-Jones was short of time and under pressure all game against Aronian in round five. He missed a chance to escape. Only Vasyl Ivanchuk has also stopped Aronian so far, according to the Chess.com report.
+Jones was under pressure on the clock and the board all game against Aronian in round five, and missed a chance to escape. Only Luke McShane and Vasyl Ivanchuk have held Aronian to draws so far.
 
 **Abdusattorov and Samunenkov**
 
@@ -40,13 +41,13 @@ Abdusattorov is half a point back and unbeaten, though not entirely comfortable.
 
 In round four he beat Jones in 84 moves. Jones could have taken over early and nearly escaped near the end before a brilliancy appeared on the board.
 
-Level with him on 3.5/5 is 17-year-old Ihor Samunenkov. He lost in round one, then beat Royal, Adams and Ivanchuk in consecutive rounds.
+Level with him on 3.5/5 is 17-year-old Ihor Samunenkov. He lost to Woodward in round one and drew with McShane, then beat Royal, Adams and Ivanchuk in consecutive rounds.
 
 He won a board gold at the recent Olympiad and then gold at the European Club Cup, saying "Somehow team events are quite good for me." He is now working with Ukrainian number-two Igor Kovalenko.
 
 The win over Royal was a lucky one: Samunenkov had a worse endgame and was an hour down on the clock. The Adams game was closer to his taste, "a strategic game with some small calculations." Against Ivanchuk he was 30 minutes behind on the clock but landed a big blow, though only a later pawn move decided it.
 
-Nihal and Woodward sit on 50 percent. Nihal made five draws, one lasting seven moves. Luke McShane had a worse day against Royal, offering a draw that was declined, missing a win and getting mated seven moves later.
+Nihal and Woodward sit on 50 percent. Nihal made five draws, one lasting seven moves. Luke McShane had a worse day against Royal, offering a draw that was declined, missing a win and getting mated soon after.
 
 **Challengers: Yip eyes a norm**
 

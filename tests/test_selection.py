@@ -112,3 +112,19 @@ def test_fide_ticket_footer_is_not_a_notice_and_cadets_score():
     assert selection.is_promotional(notice)
     cadets = {"sourceName": "FIDE", "title": "Winners crowned at FIDE World Cadet Chess Championship 2026", "summary": "Batumi crowned its champions."}
     assert selection.score_item(cadets)[0] >= selection.MIN_PUBLISH_SCORE
+
+
+def test_world_championship_game_headline_names_the_title_match():
+    import selection as s
+    fide = {"title": "Salesforce FIDE World Championship Match 2026, Game 6: Sindarov strikes again", "summary": ""}
+    cb = {"title": "World Championship Game 6: Echoes of Kasparov as Sindarov wins brilliantly", "summary": ""}
+    assert s._same_game_number(cb, fide)
+    assert s._lead_event({"title": "Women's World Championship Game 3", "summary": ""}) is None
+
+
+def test_calendar_skips_russian_events():
+    import ingest
+    is_russian_event = ingest.is_russian_event
+    assert is_russian_event({"countryCode": "RU"})
+    assert is_russian_event({"countryCode": "XX", "organizer": '"Russian Federation of Chess"'})
+    assert not is_russian_event({"countryCode": "ES", "organizer": "Club Deportivo Tossal de la Cala"})

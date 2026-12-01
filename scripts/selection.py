@@ -1282,9 +1282,18 @@ def confirm_same_story(client, a: dict, b: dict) -> bool:
     return verdict
 
 
+_TITLE_MATCH_RE = re.compile(r"(?<!women's )(?<!women\u2019s )\bworld (?:chess )?championship(?: \d{4})?,? (?:game|match)\b")
+
+
 def _lead_event(item: dict) -> str | None:
     lead = f"{item.get('title', '')} {(item.get('summary') or '').strip()[:MAJOR_EVENT_LEAD_CHARS]}".lower()
     event = next((kw for kw in MAJOR_TOURNAMENT_KEYWORDS if kw in lead), None)
+    # "World Championship Game 6" and "World Chess Championship" name the
+    # title match too (2026-12-01: ChessBase's "World Championship Game 6"
+    # report wasn't matched to FIDE's "Salesforce FIDE World Championship
+    # Match 2026, Game 6", so both were drafted).
+    if event is None and _TITLE_MATCH_RE.search(lead):
+        event = "world championship match"
     # "European Chess Club Cup" and "European Club Cup" are one event.
     return re.sub(r"\bchess\s+", "", event.replace("u.s.", "us")) if event else None
 
