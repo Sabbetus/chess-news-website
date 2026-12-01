@@ -77,6 +77,16 @@
   The PR report lists each extended piece; reviews check every added
   result and the standings against the broadcast.
 
+- **We write the FIDE rating-list piece when the sources don't** (user's
+  call, 2026-12-01, after no outlet covered the December list). On the
+  1st-3rd of a month, once data/fide-top100.json holds the new list and
+  no article of ours covers it (`ratingListPeriod`, or a rating-list
+  headline dated this month), scripts/rating_list_piece.py drafts one
+  from the data alone (open top 10, biggest movers and new entries in the
+  top 100, women's, junior, girls, rapid and blitz leaders; photo of the
+  headline's player from our player pages). Reviews check every rating,
+  change and rank against the data file.
+
 - **A game named in the headline is the board** (user's call,
   2026-11-08: the Bullet Grandpa piece showed one of Dubov's 99 wins, not
   game 28, Smith's only win, which Chess.com's report gave only as a video

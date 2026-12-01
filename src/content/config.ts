@@ -55,6 +55,8 @@ const articles = defineCollection({
     // the AI at drafting time, falling back to "global" when no single
     // continent fits (e.g. a FIDE policy story with no regional angle).
     continent: z.enum(['europe', 'asia', 'north-america', 'south-america', 'africa', 'oceania', 'global']),
+    // The FIDE list a rating-list piece covers (scripts/rating_list_piece.py).
+    ratingListPeriod: z.string().regex(/^\d{4}-\d{2}$/).optional(),
     selectionScore: z.number(),
     reviewStatus: z.enum(['draft', 'approved', 'published']),
     socialCopy: z.string().optional(),

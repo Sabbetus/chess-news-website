@@ -128,3 +128,11 @@ def test_calendar_skips_russian_events():
     assert is_russian_event({"countryCode": "RU"})
     assert is_russian_event({"countryCode": "XX", "organizer": '"Russian Federation of Chess"'})
     assert not is_russian_event({"countryCode": "ES", "organizer": "Club Deportivo Tossal de la Cala"})
+
+
+def test_rating_list_piece_skips_a_covered_month_and_hides_rus():
+    import rating_list_piece as r
+    assert r.already_covered("2026-12")  # the December piece is published
+    row = r._row({"rank": 16, "name": "X", "federation": "RUS", "birthYear": 1990, "rating": 2725, "change": 6, "previousRank": 22})
+    assert "RUS" not in row
+    assert r.RATING_STORY_RE.search("Sindarov Leads Gukesh by 72 Points on the November FIDE List")

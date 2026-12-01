@@ -119,7 +119,13 @@ def previous_period(period: str) -> str:
 
 def ranked(current: list[dict], previous: list[dict], top_n: int) -> list[dict]:
     prev_rating = {p["fideId"]: p["rating"] for p in previous}
-    prev_rank = {p["fideId"]: i for i, p in enumerate(previous[:top_n], start=1)}
+    # Last month's ranks share ties too (2026-12-01: Wei Yi, joint 8th on
+    # 2761 in November, was listed as previously 9th).
+    prev_rank, r, last = {}, 0, None
+    for i, p in enumerate(previous[:top_n], start=1):
+        if p["rating"] != last:
+            r, last = i, p["rating"]
+        prev_rank[p["fideId"]] = r
     rows, rank, last_rating = [], 0, None
     for i, p in enumerate(current[:top_n], start=1):
         # Tied ratings share a rank, the way FIDE's own list shows them.

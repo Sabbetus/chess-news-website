@@ -105,6 +105,14 @@ jobs:
       - name: Release one queued explainer
         run: python scripts/release_explainer.py
 
+      # On the 1st-3rd, the FIDE rating-list piece from our own data when
+      # no source has covered the new list (user's call, 2026-12-01).
+      - name: Rating-list piece from our own data
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/rating_list_piece.py
+
       - name: Open review PR
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
