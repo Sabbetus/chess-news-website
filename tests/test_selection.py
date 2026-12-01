@@ -136,3 +136,13 @@ def test_rating_list_piece_skips_a_covered_month_and_hides_rus():
     row = r._row({"rank": 16, "name": "X", "federation": "RUS", "birthYear": 1990, "rating": 2725, "change": 6, "previousRank": 22})
     assert "RUS" not in row
     assert r.RATING_STORY_RE.search("Sindarov Leads Gukesh by 72 Points on the November FIDE List")
+
+
+def test_late_rating_list_source_dropped_when_we_covered_the_month():
+    import selection
+    late = {"sourceName": "ChessBase", "title": "FIDE rating list December: Caruana joins Nakamura", "summary": "", "publishedAt": "2026-12-02T09:00:00Z"}
+    other = {"sourceName": "ChessBase", "title": "World Championship Game 7", "summary": "", "publishedAt": "2026-12-02T09:00:00Z"}
+    next_month = dict(late, publishedAt="2027-01-01T09:00:00Z")
+    kept = selection.drop_covered_rating_lists([late, other, next_month], covered={"2026-12"})
+    assert kept == [other, next_month]
+    assert "2026-12" in selection.covered_rating_list_periods()

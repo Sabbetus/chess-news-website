@@ -85,7 +85,9 @@
   from the data alone (open top 10, biggest movers and new entries in the
   top 100, women's, junior, girls, rapid and blitz leaders; photo of the
   headline's player from our player pages). Reviews check every rating,
-  change and rank against the data file.
+  change and rank against the data file. A source's rating-list story
+  for a month we already covered is dropped as stale in selection
+  (drop_covered_rating_lists).
 
 - **A game named in the headline is the board** (user's call,
   2026-11-08: the Bullet Grandpa piece showed one of Dubov's 99 wins, not

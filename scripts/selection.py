@@ -94,6 +94,33 @@ def is_rating_list_story(item: dict) -> bool:
     text = f"{item.get('title', '')} {(item.get('summary') or '')[:200]}"
     return bool(RATING_LIST_PATTERN.search(text))
 
+
+def covered_rating_list_periods() -> set[str]:
+    """Months whose FIDE list we already have a piece on (any status),
+    marked `ratingListPeriod` -- the piece scripts/rating_list_piece.py
+    writes when no source covers the list on the 1st (2026-12-01)."""
+    periods = set()
+    for path in ARTICLES_DIR.glob("*.md"):
+        m = re.search(r'^ratingListPeriod: "(\d{4}-\d{2})"', path.read_text(encoding="utf-8")[:3000], re.M)
+        if m:
+            periods.add(m.group(1))
+    return periods
+
+
+def drop_covered_rating_lists(items: list[dict], covered: set[str] | None = None) -> list[dict]:
+    """A late source on a month's list we already wrote up is stale: dropped
+    before drafting, not left to the model's duplicate check (user's call,
+    2026-12-01)."""
+    covered = covered_rating_list_periods() if covered is None else covered
+    kept = []
+    for item in items:
+        month = str(item.get("publishedAt") or "")[:7] or datetime.now(timezone.utc).strftime("%Y-%m")
+        if is_rating_list_story(item) and month in covered:
+            print(f"  Rating list already covered ({month}): {item['sourceName']}: {item['title']}")
+            continue
+        kept.append(item)
+    return kept
+
 # Chess.com's RSS feed mixes real news with site-feature/product promotion
 # posts ("Play In The Special Edition Of The Gambit Cup", "Get Coached By
 # The Almighty Mittens"). These read as calls-to-action addressed straight
@@ -1567,6 +1594,7 @@ def main() -> None:
     external_items = [item for item in external_items if item["selectionScore"] >= MIN_PUBLISH_SCORE]
 
     external_items = drop_promotions(client, external_items, MAX_EXTERNAL_ARTICLES + MAX_RATING_LIST_ARTICLES_PER_DAY)
+    external_items = drop_covered_rating_lists(external_items)
 
     rating_list_items = [item for item in external_items if is_rating_list_story(item)][:MAX_RATING_LIST_ARTICLES_PER_DAY]
     remaining_external = [item for item in external_items if item not in rating_list_items]
