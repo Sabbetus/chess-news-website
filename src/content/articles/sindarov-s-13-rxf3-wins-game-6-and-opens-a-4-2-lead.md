@@ -1,6 +1,7 @@
 ---
 title: "Sindarov's 13...Rxf3 Wins Game 6 and Opens a 4-2 Lead"
 publishDate: "2026-12-01"
+publishedAt: "2026-12-01T08:09:18Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-6-sindarov-strikes-again-with-a-spectacular-victory/"
 lens: "results"

@@ -1,6 +1,7 @@
 ---
 title: "Aronian Leads London on 4/5 With Abdusattorov Next Up"
 publishDate: "2026-12-01"
+publishedAt: "2026-12-01T08:09:18Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5"
 lens: "results"

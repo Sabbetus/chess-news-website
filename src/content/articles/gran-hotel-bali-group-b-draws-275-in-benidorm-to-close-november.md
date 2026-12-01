@@ -1,6 +1,7 @@
 ---
 title: "Gran Hotel Bali Group B Draws 275 in Benidorm to Close November"
 publishDate: "2026-12-01"
+publishedAt: "2026-12-01T08:09:18Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/europe/"
 lens: "tournament-db"
