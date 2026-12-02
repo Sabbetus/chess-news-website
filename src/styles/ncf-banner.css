@@ -7,14 +7,34 @@
 @font-face { font-family: 'Gilda Display Fallback'; src: local(Georgia); size-adjust: 88.5%; ascent-override: 90.7%; descent-override: 29%; line-gap-override: 0%; }
 @font-face { font-family: 'DM Sans Fallback'; src: local(Arial); size-adjust: 102%; ascent-override: 94%; descent-override: 25%; line-gap-override: 0%; }
 
+/* Colours: a light version on the light theme (user's call, 2026-12-02:
+   the package's dark banner sat heavily on the paper background), the
+   package's own dark version on the dark theme. */
+.ncf-wrap {
+  --ncf-white: #1c1b18; --ncf-ice: #1f6f8f; --ncf-muted: #5a5a57;
+  --ncf-border: #c7c2b4; --ncf-face-bg: #dcdad2; --ncf-face-shade: rgba(28,27,24,.12);
+  --ncf-bg: radial-gradient(120% 160% at 0% 0%, #f7f6f1 0%, #e9e8e1 60%);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) .ncf-wrap {
+    --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #b0b0b0;
+    --ncf-border: rgba(255,255,255,.09); --ncf-face-bg: #111; --ncf-face-shade: rgba(10,10,10,.35);
+    --ncf-bg: radial-gradient(120% 160% at 0% 0%, #15181b 0%, #0a0a0a 60%);
+  }
+}
+:root[data-theme='dark'] .ncf-wrap {
+  --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #b0b0b0;
+  --ncf-border: rgba(255,255,255,.09); --ncf-face-bg: #111; --ncf-face-shade: rgba(10,10,10,.35);
+  --ncf-bg: radial-gradient(120% 160% at 0% 0%, #15181b 0%, #0a0a0a 60%);
+}
+
 /* ── Nordic Chess Festival banner (partner) ──
    The whole banner is one link that behaves like a picture: no underline, no text hover effects. */
 .ncf-wrap { position: relative; margin: 16px 0 2px; }
 .ncf-banner {
-  --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #b0b0b0;
   display: flex; align-items: stretch; justify-content: space-between; gap: 24px; min-height: 120px;
-  border: 1px solid rgba(255,255,255,.09); border-radius: 4px; overflow: hidden;
-  background: radial-gradient(120% 160% at 0% 0%, #15181b 0%, #0a0a0a 60%);
+  border: 1px solid var(--ncf-border); border-radius: 4px; overflow: hidden;
+  background: var(--ncf-bg);
   color: var(--ncf-white);
   font-family: 'DM Sans', 'DM Sans Fallback', system-ui, sans-serif;
   -webkit-tap-highlight-color: transparent;
@@ -31,9 +51,9 @@
 .ncf-tag em { font-style: normal; color: var(--ncf-ice); }
 .ncf-cta { margin-top: 9px; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .12em; text-transform: uppercase; color: var(--ncf-ice); }
 .ncf-faces { display: flex; gap: 2px; flex: none; }
-.ncf-face { position: relative; width: 120px; overflow: hidden; background: #111; }
+.ncf-face { position: relative; width: 120px; overflow: hidden; background: var(--ncf-face-bg); }
 .ncf-face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; }
-.ncf-face::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(10,10,10,.35)); }
+.ncf-face::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, var(--ncf-face-shade)); }
 
 .ncf-close { position: absolute; top: 6px; right: 6px; z-index: 2; display: grid; place-items: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: rgba(10,10,10,.65); color: #b0b0b0; cursor: pointer; }
 .ncf-close svg { display: block; width: 8px; height: 8px; }
