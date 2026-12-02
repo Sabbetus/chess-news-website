@@ -56,7 +56,7 @@ const ogImage = d.image
 
 const rankText = ranking ? `, ${ranking.phrase} ${ranking.entry.rank} on ${ranking.entry.rating}` : '';
 const latestTitle = titles[0];
-const description = fitDescription(`${d.name}: ${d.title} from ${federationName(d.federation)}${rankText}.`, [
+const description = fitDescription(`${d.name}: ${d.title ? `${d.title} from` : 'Player from'} ${federationName(d.federation)}${rankText}.`, [
   latestTitle && `${latestTitle.name} winner ${latestTitle.years[latestTitle.years.length - 1]}.`,
   d.peakRating && `Peak rating ${d.peakRating.rating} (${d.peakRating.month}).`,
   d.born && `Born ${d.born.getUTCFullYear()}.`,
@@ -123,8 +123,8 @@ const jsonLd = [
           </>
         )}
         {d.peakRating && (<><dt>Peak rating</dt><dd>{d.peakRating.rating} ({d.peakRating.month})</dd></>)}
-        <dt>Title</dt>
-        <dd>{d.title === 'GM' ? 'Grandmaster' : d.title}{d.titleYear ? ` (${d.titleYear})` : ''}</dd>
+        {d.title && (<><dt>Title</dt>
+        <dd>{d.title === 'GM' ? 'Grandmaster' : d.title}{d.titleYear ? ` (${d.titleYear})` : ''}</dd></>)}
         <dt>Federation</dt>
         <dd>{federationName(d.federation)}</dd>
         {d.born && (<><dt>Born</dt><dd>{longDate(d.born)}{d.birthplace ? `, ${d.birthplace}` : ''} (age {ageOn(d.born)})</dd></>)}

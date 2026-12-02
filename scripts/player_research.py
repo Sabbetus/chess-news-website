@@ -8,7 +8,7 @@ the player's FIDE ID, or the page is rejected (names collide; FIDE IDs don't).
 Photos go through images.py's licence check and localize_image, so they land
 in the same committed master store as article photos.
 
-    python scripts/player_research.py 1-20 research.jsonl [--women]
+    python scripts/player_research.py 1-20 research.jsonl [--women | --list <key>]
 """
 
 import json
@@ -200,7 +200,12 @@ def main() -> None:
             done = {json.loads(line)["fideId"] for line in f if line.strip()}
     except FileNotFoundError:
         pass
-    ranking = TOP100["women" if "--women" in sys.argv else "players"]
+    # --list <key> picks any ranking list in fide-top100.json (rapid,
+    # blitzGirls...; user's call 2026-12-02: every list gets player pages).
+    key = "women" if "--women" in sys.argv else "players"
+    if "--list" in sys.argv:
+        key = sys.argv[sys.argv.index("--list") + 1]
+    ranking = TOP100[key]
     players = [p for i, p in enumerate(ranking, start=1) if lo <= i <= hi and p["fideId"] not in done]
     for p in players:
         result = research(p)
