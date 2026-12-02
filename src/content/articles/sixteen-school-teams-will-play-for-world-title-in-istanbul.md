@@ -1,6 +1,7 @@
 ---
 title: "Sixteen School Teams Will Play for World Title in Istanbul"
 publishDate: "2026-12-02"
+publishedAt: "2026-12-02T08:03:53Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/wstc-2026-grand-final-heads-to-istanbul/"
 lens: "results"

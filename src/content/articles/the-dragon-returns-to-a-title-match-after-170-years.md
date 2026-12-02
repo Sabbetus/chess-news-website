@@ -1,6 +1,7 @@
 ---
 title: "From Wyvill in 1851 to Sindarov in Geneva: A Short History of the Dragon"
 publishDate: "2026-12-02"
+publishedAt: "2026-12-02T08:03:53Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/brief-history-sicilian-dragon"
 lens: "historical-parallel"
