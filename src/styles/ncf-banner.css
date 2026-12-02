@@ -70,5 +70,6 @@
   .ncf-tag { display: none; }
   .ncf-cta { margin-top: 9px; }
   .ncf-faces { width: 100%; }
-  .ncf-face { flex: 1; width: auto; height: 76px; }
+  .ncf-face { flex: 1; width: auto; height: 150px; }
+  .ncf-face:nth-child(n+3) { display: none; } /* phones: just the first two photos, bigger */
 }
