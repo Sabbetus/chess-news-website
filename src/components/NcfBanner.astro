@@ -1,0 +1,19 @@
+---
+// Nordic Chess Festival partner banner (user's call, 2026-12-02), from the
+// festival's banner package: the English block, styles in
+// src/styles/ncf-banner.css, photos in public/ncf-banner/, fonts in
+// public/fonts/. The x hides it site-wide for 7 days (localStorage key
+// ncf-banner-hidden-until; the head script in BaseLayout keeps a hidden
+// banner from flashing back in).
+---
+<div class="ncf-wrap"><a class="ncf-banner" href="https://nordicchess.fi/?utm_source=chessherald.com&amp;utm_medium=banner&amp;utm_campaign=festival-2027" lang="en" target="_blank" rel="noopener"><div class="ncf-body"><p class="ncf-title">Nordic <em>Chess</em> Festival</p><div class="ncf-meta">9-round open in Finland · June 2027</div><p class="ncf-tag">Grandmasters, content creators <em>and you, across the board</em></p><span class="ncf-cta">Learn more &amp; register →</span></div><div class="ncf-faces"><span class="ncf-face"><img src="/ncf-banner/nigel-short.webp" width="320" height="291" alt="Nigel Short" loading="lazy"></span><span class="ncf-face"><img src="/ncf-banner/eric-rosen.webp" width="320" height="291" alt="Eric Rosen" loading="lazy"></span><span class="ncf-face"><img src="/ncf-banner/bodhana-sivanandan.webp" width="320" height="291" alt="Bodhana Sivanandan" loading="lazy"></span><span class="ncf-face"><img src="/ncf-banner/alexandra-prado.webp" width="320" height="291" alt="Alexandra Prado" loading="lazy"></span></div></a><button type="button" class="ncf-close" aria-label="Hide for a week"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg></button></div>
+<script is:inline>
+  (function () {
+    var KEY = 'ncf-banner-hidden-until';
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest || !e.target.closest('.ncf-close')) return;
+      try { localStorage.setItem(KEY, String(Date.now() + 7 * 24 * 60 * 60 * 1000)); } catch (err) {}
+      document.documentElement.classList.add('ncf-hidden');
+    });
+  })();
+</script>

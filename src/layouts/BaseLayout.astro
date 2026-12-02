@@ -1,6 +1,8 @@
 ---
 import '../styles/fonts.css';
 import '../styles/global.css';
+import '../styles/ncf-banner.css';
+import NcfBanner from '../components/NcfBanner.astro';
 import ThemeSwitch from '../components/ThemeSwitch.astro';
 import SearchBox from '../components/SearchBox.astro';
 import { LENS_SLUGS, type Lens } from '../lib/lens';
@@ -104,6 +106,12 @@ const currentLabel =
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- A Nordic Chess Festival banner the reader hid stays hidden, without a flash. -->
+    <script is:inline>
+      try {
+        if (Number(localStorage.getItem('ncf-banner-hidden-until')) > Date.now()) document.documentElement.classList.add('ncf-hidden');
+      } catch (e) {}
+    </script>
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="max-image-preview:large" />}
@@ -262,6 +270,7 @@ const currentLabel =
       });
     </script>
     <div class="wrap">
+      <NcfBanner />
       <div class="masthead-top">
         <a href="/" class="eyebrow">
           <span class="eyebrow-full">Chess news from around the world</span>

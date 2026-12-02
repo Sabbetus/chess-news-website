@@ -1,0 +1,53 @@
+/* Nordic Chess Festival banner. Fonts first (paths assume /fonts/; adjust to your site), then the banner. */
+/* The festival banner is set in the Nordic Chess Festival site's own fonts (Gilda Display, DM Sans),
+   with the same metric-matched fallbacks, so its logo matches theirs. Only fetched when the banner shows. */
+@font-face { font-family: 'Gilda Display'; font-style: normal; font-weight: 400; font-display: swap; size-adjust: 90%; src: url('/fonts/gilda-display-latin.woff2') format('woff2'); }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/dm-sans-v17-latin-regular.woff2') format('woff2'); }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/dm-sans-v17-latin-500.woff2') format('woff2'); }
+@font-face { font-family: 'Gilda Display Fallback'; src: local(Georgia); size-adjust: 88.5%; ascent-override: 90.7%; descent-override: 29%; line-gap-override: 0%; }
+@font-face { font-family: 'DM Sans Fallback'; src: local(Arial); size-adjust: 102%; ascent-override: 94%; descent-override: 25%; line-gap-override: 0%; }
+
+/* ── Nordic Chess Festival banner (partner) ──
+   The whole banner is one link that behaves like a picture: no underline, no text hover effects. */
+.ncf-wrap { position: relative; margin: 16px 0 2px; }
+.ncf-banner {
+  --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #b0b0b0;
+  display: flex; align-items: stretch; justify-content: space-between; gap: 24px; min-height: 120px;
+  border: 1px solid rgba(255,255,255,.09); border-radius: 4px; overflow: hidden;
+  background: radial-gradient(120% 160% at 0% 0%, #15181b 0%, #0a0a0a 60%);
+  color: var(--ncf-white);
+  font-family: 'DM Sans', 'DM Sans Fallback', system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+.ncf-banner, .ncf-banner:hover, .ncf-banner * { text-decoration: none; box-sizing: border-box; }
+/* One left edge for every line of text. */
+.ncf-body { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 16px 0 17px 28px; min-width: 0; }
+.ncf-body > * { margin: 0; }
+.ncf-title { font-family: 'Gilda Display', 'Gilda Display Fallback', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1; letter-spacing: -.01em; color: var(--ncf-white); }
+.ncf-title { margin-left: -.5px; } /* the serif's left side bearing, so its edge lines up with the lines below */
+.ncf-title em { font-style: normal; color: var(--ncf-ice); }
+.ncf-meta { margin-top: 5px; white-space: nowrap; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .16em; text-transform: uppercase; color: var(--ncf-muted); }
+.ncf-tag { margin-top: 6.8px; font-size: 15px; line-height: 21px; color: var(--ncf-muted); }
+.ncf-tag em { font-style: normal; color: var(--ncf-ice); }
+.ncf-cta { margin-top: 9px; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .12em; text-transform: uppercase; color: var(--ncf-ice); }
+.ncf-faces { display: flex; gap: 2px; flex: none; }
+.ncf-face { position: relative; width: 120px; overflow: hidden; background: #111; }
+.ncf-face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; }
+.ncf-face::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(10,10,10,.35)); }
+
+.ncf-close { position: absolute; top: 6px; right: 6px; z-index: 2; display: grid; place-items: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: rgba(10,10,10,.65); color: #b0b0b0; cursor: pointer; }
+.ncf-close svg { display: block; width: 8px; height: 8px; }
+.ncf-close:hover { color: #f0ede8; background: rgba(10,10,10,.9); }
+.ncf-hidden .ncf-wrap { display: none; }
+
+@media (max-width: 760px) {
+  .ncf-wrap { margin: 12px 0 0; }
+  .ncf-banner { flex-direction: column-reverse; gap: 0; min-height: 0; }
+  .ncf-body { padding: 14px 16px 13px; }
+  .ncf-title { font-size: 26px; }
+  .ncf-meta { margin-top: 6px; font-size: clamp(8px, 2.75vw, 11px); letter-spacing: .1em; }
+  .ncf-tag { display: none; }
+  .ncf-cta { margin-top: 9px; }
+  .ncf-faces { width: 100%; }
+  .ncf-face { flex: 1; width: auto; height: 76px; }
+}
