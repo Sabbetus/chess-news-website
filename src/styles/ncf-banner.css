@@ -7,13 +7,14 @@
 @font-face { font-family: 'Gilda Display Fallback'; src: local(Georgia); size-adjust: 88.5%; ascent-override: 90.7%; descent-override: 29%; line-gap-override: 0%; }
 @font-face { font-family: 'DM Sans Fallback'; src: local(Arial); size-adjust: 102%; ascent-override: 94%; descent-override: 25%; line-gap-override: 0%; }
 
-/* Colours: a light version on the light theme (user's call, 2026-12-02:
-   the package's dark banner sat heavily on the paper background), the
-   package's own dark version on the dark theme. */
+/* Colours: on the light theme the package's dark banner with a lighter
+   slate gradient behind the text, so it sits less heavily on the paper
+   background (user's call, 2026-12-02); the package's own colours on the
+   dark theme. */
 .ncf-wrap {
-  --ncf-white: #1c1b18; --ncf-ice: #1f6f8f; --ncf-muted: #5a5a57;
-  --ncf-border: #c7c2b4; --ncf-face-bg: #dcdad2; --ncf-face-shade: rgba(28,27,24,.12);
-  --ncf-bg: radial-gradient(120% 160% at 0% 0%, #f7f6f1 0%, #e9e8e1 60%);
+  --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #c3c6c8;
+  --ncf-border: rgba(28,27,24,.25); --ncf-face-bg: #111; --ncf-face-shade: rgba(10,10,10,.3);
+  --ncf-bg: linear-gradient(105deg, #3d4c57 0%, #2c3841 45%, #1f272d 100%);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) .ncf-wrap {
