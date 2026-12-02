@@ -8,13 +8,13 @@
 @font-face { font-family: 'DM Sans Fallback'; src: local(Arial); size-adjust: 102%; ascent-override: 94%; descent-override: 25%; line-gap-override: 0%; }
 
 /* Colours: on the light theme the package's dark banner with a lighter
-   slate gradient behind the text, so it sits less heavily on the paper
+   grey gradient behind the text, so it sits less heavily on the paper
    background (user's call, 2026-12-02); the package's own colours on the
    dark theme. */
 .ncf-wrap {
   --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #c3c6c8;
   --ncf-border: rgba(28,27,24,.25); --ncf-face-bg: #111; --ncf-face-shade: rgba(10,10,10,.3);
-  --ncf-bg: linear-gradient(105deg, #3d4c57 0%, #2c3841 45%, #1f272d 100%);
+  --ncf-bg: linear-gradient(105deg, #4a4a48 0%, #333332 45%, #1e1e1d 100%);
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) .ncf-wrap {
