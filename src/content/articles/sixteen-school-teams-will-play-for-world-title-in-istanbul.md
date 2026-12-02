@@ -6,7 +6,7 @@ sourceUrl: "https://www.fide.com/wstc-2026-grand-final-heads-to-istanbul/"
 lens: "results"
 continent: "europe"
 selectionScore: 23
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Sixteen school teams, four from each continental stage, meet in Istanbul from 25 to 30 December for the first WSTC Grand Final, alongside the World Rapid and Blitz Championships."
 metaDescription: "The FIDE ISCF World Schools Team Championship Grand Final brings 16 teams to Istanbul from 25 to 30 December, with groups, knockouts and a final match."
 image:
@@ -50,4 +50,4 @@ Games are played at 45 minutes plus a 10-second increment per move from move one
 
 The format has one thing to watch. A knockout over four boards, with a blitz and Armageddon safety net, means one strong board or one bad afternoon can swing a match. The group stage's three-match guarantee gives teams a way to recover before that starts.
 
-Official details are on worldschoolteam2026.fide.com. FIDE's own closing line sums up the calendar: the season started on four continents, and on 29 December in Istanbul it ends with one champion.
+Official details are on worldschoolteam2026.fide.com. The season started on four continents, and on 29 December in Istanbul it ends with one champion.

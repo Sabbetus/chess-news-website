@@ -288,8 +288,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 5.**
-- 2026-12-01: pending (morning batch below).
+- **Current review-acceptance streak: 6.**
+- 2026-12-02: pending (morning batch below).
+- 2026-12-01: accepted (silence, 5 -> 6); the rating-list piece and the
+  late-list drop were new requests.
 - 2026-11-30: accepted (silence, 4 -> 5); the cadet piece, the FIDE
   fix and the meta-description work were new requests.
 - 2026-11-29: accepted (3 -> 4); the London rounds 3-4 report and the
@@ -460,7 +462,24 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 0 consecutive clean batches.**
+- **Current streak: 1 consecutive clean batch.**
+- 2026-12-02: drafts/2026-12-02 clean (streak 0 -> 1). Run started by
+  the morning check (07:52). Two pieces: ChessBase's Sicilian Dragon
+  history (80) and FIDE's World Schools Team Championship Grand Final
+  (23). FIDE's December rating-list story was dropped as already covered
+  (coverage check); the rating-list step saw December covered. Minor:
+  Dragon headline "Sindarov Takes a 4-2 Lead With the Hyperaccelerated
+  Dragon" read as a day-old result (now "From Wyvill in 1851 to Sindarov
+  in Geneva: A Short History of the Dragon"), social copy and two lines
+  talked about the source, Maroczy "faced it with Black in 1904" (one of
+  the first to), "his second full point" (second win in a row);
+  Sindarov's "one game or two" quote added; WSTC "FIDE's own closing
+  line" reworded. Checked: every Dragon claim against ChessBase (Wyvill,
+  Dus-Chotimirsky, Paulsens, Pillsbury, Korchnoi-Karpov 1974, Larsen,
+  Maroczy, Miles, Jones, Kasparov 1995, Carlsen, Rossolimo), every WSTC
+  claim against FIDE (venue, dates, stages, format, time control,
+  schedule), the board (Game 6, 2...g6), both photos, the built pages'
+  automatic links.
 - 2026-12-01: drafts/2026-12-01 reset (streak stays at 0). Run started
   by the morning check (07:51). Four drafts: FIDE's Game 6 report merged
   with Daniel King and Chess.com (130), Chess.com's London rounds 2-5
