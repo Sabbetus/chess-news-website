@@ -1,6 +1,7 @@
 ---
 title: "Gukesh Holds Black Against Sindarov in Game 7, Trails 4.5-2.5"
 publishDate: "2026-12-03"
+publishedAt: "2026-12-03T08:04:52Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/"
 lens: "results"
