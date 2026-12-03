@@ -3,6 +3,7 @@ import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Portrait from '../../components/Portrait.astro';
 import CoverageList from '../../components/CoverageList.astro';
+import NcfBanner from '../../components/NcfBanner.astro';
 import '../../styles/hubs.css';
 import { fitDescription } from '../../lib/meta';
 import { eventPages, playerPages, articlesMentioning, dateRange, longDate, shortDate } from '../../lib/hubs';
@@ -82,6 +83,7 @@ const jsonLd = [
   title={`${d.name}: History, Winners and ${next?.start ? next.start.getUTCFullYear() + ' Dates' : 'Next Edition'} | The Chess Herald`}
   description={description}
   activeSection="events"
+  ncfBanner="own"
   image={ogImage}
   jsonLd={jsonLd}
 >
@@ -119,8 +121,6 @@ const jsonLd = [
       <h2 class="body-h2">History</h2>
       <Content />
     </div>
-
-    <CoverageList name={d.name} articles={coverage} />
 
     {d.winners.length > 0 && (
       <section class="hub-section">
@@ -170,6 +170,13 @@ const jsonLd = [
         {d.winnersSource && (
           <p class="note">Source: <a href={d.winnersSource.url} target="_blank" rel="noopener">{d.winnersSource.label}</a>.</p>
         )}
+
+    {/* Nordic Chess Festival banner, between the reference content and our
+        coverage (user's call, 2026-12-03). */}
+    <div class="ncf-hub"><NcfBanner /></div>
+
+    <CoverageList name={d.name} articles={coverage} />
+
       </section>
     )}
 

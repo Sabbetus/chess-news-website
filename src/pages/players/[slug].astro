@@ -3,6 +3,7 @@ import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Portrait from '../../components/Portrait.astro';
 import CoverageList from '../../components/CoverageList.astro';
+import NcfBanner from '../../components/NcfBanner.astro';
 import { fitDescription } from '../../lib/meta';
 import '../../styles/hubs.css';
 import {
@@ -101,6 +102,7 @@ const jsonLd = [
   title={`${d.name}: Profile, Rating and News | The Chess Herald`}
   description={description}
   activeSection="players"
+  ncfBanner="own"
   image={ogImage}
   jsonLd={jsonLd}
 >
@@ -154,6 +156,10 @@ const jsonLd = [
         </ul>
       </section>
     )}
+
+    {/* Nordic Chess Festival banner, after the career sections and before
+        our coverage (user's call, 2026-12-03). */}
+    <div class="ncf-hub"><NcfBanner /></div>
 
     <CoverageList name={d.name} articles={coverage} />
 

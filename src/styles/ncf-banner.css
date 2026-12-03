@@ -87,3 +87,8 @@
      brings its own top space -- even gaps on both sides. */
   .ncf-home .ncf-wrap { margin: 34px 0 0; }
 }
+
+/* Player and event pages: in the content column, before our coverage. */
+.ncf-hub { max-width: var(--content-width); margin: 0 auto; }
+.ncf-hub .ncf-wrap { margin: 28px 0 0; }
+:is(#main-content, body) .ncf-hub .ncf-face:nth-child(n+3) { display: none; }
