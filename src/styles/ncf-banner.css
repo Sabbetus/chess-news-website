@@ -32,7 +32,7 @@
 /* ── Nordic Chess Festival banner (partner) ──
    The whole banner is one link that behaves like a picture: no underline, no text hover effects. */
 .ncf-wrap { position: relative; margin: 16px 0 2px; }
-.ncf-banner {
+:is(#main-content, body) .ncf-banner {
   display: flex; align-items: stretch; justify-content: space-between; gap: 24px; min-height: 120px;
   border: 1px solid var(--ncf-border); border-radius: 4px; overflow: hidden;
   background: var(--ncf-bg);
@@ -40,36 +40,45 @@
   font-family: 'DM Sans', 'DM Sans Fallback', system-ui, sans-serif;
   -webkit-tap-highlight-color: transparent;
 }
-.ncf-banner, .ncf-banner:hover, .ncf-banner * { text-decoration: none; box-sizing: border-box; }
+:is(#main-content, body) .ncf-banner, :is(#main-content, body) .ncf-banner:hover, :is(#main-content, body) .ncf-banner * { text-decoration: none; box-sizing: border-box; }
 /* One left edge for every line of text. */
-.ncf-body { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 16px 0 17px 28px; min-width: 0; }
-.ncf-body > * { margin: 0; }
-.ncf-title { font-family: 'Gilda Display', 'Gilda Display Fallback', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1; letter-spacing: -.01em; color: var(--ncf-white); }
-.ncf-title { margin-left: -.5px; } /* the serif's left side bearing, so its edge lines up with the lines below */
-.ncf-title em { font-style: normal; color: var(--ncf-ice); }
-.ncf-meta { margin-top: 5px; white-space: nowrap; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .16em; text-transform: uppercase; color: var(--ncf-muted); }
-.ncf-tag { margin-top: 6.8px; font-size: 15px; line-height: 21px; color: var(--ncf-muted); }
-.ncf-tag em { font-style: normal; color: var(--ncf-ice); }
-.ncf-cta { margin-top: 9px; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .12em; text-transform: uppercase; color: var(--ncf-ice); }
-.ncf-faces { display: flex; gap: 2px; flex: none; }
-.ncf-face { position: relative; width: 120px; overflow: hidden; background: var(--ncf-face-bg); }
-.ncf-face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; }
-.ncf-face::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, var(--ncf-face-shade)); }
+:is(#main-content, body) .ncf-body { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 16px 0 17px 28px; min-width: 0; }
+:is(#main-content, body) .ncf-body > * { margin: 0; }
+:is(#main-content, body) .ncf-title { font-family: 'Gilda Display', 'Gilda Display Fallback', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1; letter-spacing: -.01em; color: var(--ncf-white); }
+:is(#main-content, body) .ncf-title { margin-left: -.5px; } /* the serif's left side bearing, so its edge lines up with the lines below */
+:is(#main-content, body) .ncf-title em { font-style: normal; color: var(--ncf-ice); }
+:is(#main-content, body) .ncf-meta { margin-top: 5px; white-space: nowrap; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .16em; text-transform: uppercase; color: var(--ncf-muted); }
+:is(#main-content, body) .ncf-tag { margin-top: 6.8px; font-size: 15px; line-height: 21px; color: var(--ncf-muted); }
+:is(#main-content, body) .ncf-tag em { font-style: normal; color: var(--ncf-ice); }
+:is(#main-content, body) .ncf-cta { margin-top: 9px; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .12em; text-transform: uppercase; color: var(--ncf-ice); }
+:is(#main-content, body) .ncf-faces { display: flex; gap: 2px; flex: none; }
+:is(#main-content, body) .ncf-face { position: relative; width: 120px; overflow: hidden; background: var(--ncf-face-bg); }
+:is(#main-content, body) .ncf-face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; }
+:is(#main-content, body) .ncf-face::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, var(--ncf-face-shade)); }
 
-.ncf-close { position: absolute; top: 6px; right: 6px; z-index: 2; display: grid; place-items: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: rgba(10,10,10,.65); color: #b0b0b0; cursor: pointer; }
-.ncf-close svg { display: block; width: 8px; height: 8px; }
-.ncf-close:hover { color: #f0ede8; background: rgba(10,10,10,.9); }
+:is(#main-content, body) .ncf-close { position: absolute; top: 6px; right: 6px; z-index: 2; display: grid; place-items: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: rgba(10,10,10,.65); color: #b0b0b0; cursor: pointer; }
+:is(#main-content, body) .ncf-close svg { display: block; width: 8px; height: 8px; }
+:is(#main-content, body) .ncf-close:hover { color: #f0ede8; background: rgba(10,10,10,.9); }
 .ncf-hidden .ncf-wrap { display: none; }
 
 @media (max-width: 760px) {
   .ncf-wrap { margin: 12px 0 0; }
-  .ncf-banner { flex-direction: column-reverse; gap: 0; min-height: 0; }
-  .ncf-body { padding: 14px 16px 13px; }
-  .ncf-title { font-size: 26px; }
-  .ncf-meta { margin-top: 6px; font-size: clamp(8px, 2.75vw, 11px); letter-spacing: .1em; }
-  .ncf-tag { display: none; }
-  .ncf-cta { margin-top: 9px; }
-  .ncf-faces { width: 100%; }
-  .ncf-face { flex: 1; width: auto; height: 150px; }
-  .ncf-face:nth-child(n+3) { display: none; } /* phones: just the first two photos, bigger */
+  :is(#main-content, body) .ncf-banner { flex-direction: column-reverse; gap: 0; min-height: 0; }
+  :is(#main-content, body) .ncf-body { padding: 14px 16px 13px; }
+  :is(#main-content, body) .ncf-title { font-size: 26px; }
+  :is(#main-content, body) .ncf-meta { margin-top: 6px; font-size: clamp(8px, 2.75vw, 11px); letter-spacing: .1em; }
+  :is(#main-content, body) .ncf-tag { display: none; }
+  :is(#main-content, body) .ncf-cta { margin-top: 9px; }
+  :is(#main-content, body) .ncf-faces { width: 100%; }
+  :is(#main-content, body) .ncf-face { flex: 1; width: auto; height: 150px; }
+  :is(#main-content, body) .ncf-face:nth-child(n+3) { display: none; } /* phones: just the first two photos, bigger */
 }
+
+/* Placement (user's call, 2026-12-03): front page after the lead row,
+   inside articles at a section break, at the top elsewhere. */
+.ncf-home .ncf-wrap { margin: 8px 0 24px; }
+.ncf-article .ncf-wrap { margin: 28px 0; }
+.story-body .ncf-slot:empty { display: none; }
+/* The article column is too narrow for four photos beside the text: two
+   there, as on phones. */
+:is(#main-content, body) .ncf-article .ncf-face:nth-child(n+3) { display: none; }

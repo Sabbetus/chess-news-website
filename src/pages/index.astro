@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import NcfBanner from '../components/NcfBanner.astro';
 import ArticleThumb from '../components/ArticleThumb.astro';
 import TagRow from '../components/TagRow.astro';
 import { estimateReadMinutes } from '../lib/reading';
@@ -76,6 +77,7 @@ const jsonLd = [
   ogTitle="The Chess Herald: Daily Chess News, World Rankings &amp; Where to Play"
   activeSection="front-page"
   jsonLd={jsonLd}
+  ncfBanner="own"
 >
   {
     !lead && (
@@ -126,6 +128,9 @@ const jsonLd = [
       </section>
     )
   }
+
+  {/* Nordic Chess Festival banner: after the lead story, before the rest (user's call, 2026-12-03). */}
+  <div class="ncf-home"><NcfBanner /></div>
 
   {
     secondaryFirstHalf.length > 0 && (

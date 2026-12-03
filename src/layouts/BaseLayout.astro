@@ -10,6 +10,9 @@ import { SOCIAL, ICON_PATHS } from '../lib/social';
 
 interface Props {
   title: string;
+  // Where the Nordic Chess Festival banner goes: the top of the page, or
+  // nowhere here because the page places it itself (front page, articles).
+  ncfBanner?: 'top' | 'own';
   // The <title> tag has a hard practical length limit (search engines
   // truncate/ignore past ~70 characters) that the on-page headline
   // shouldn't be bent to fit -- see lib/seoTitle.ts. Social cards don't
@@ -45,6 +48,7 @@ const {
   jsonLd = [],
   image,
   noindex = false,
+  ncfBanner = 'top',
 } = Astro.props;
 
 // Every page needs exactly one <h1>. The front page has no other page-level
@@ -270,7 +274,7 @@ const currentLabel =
       });
     </script>
     <div class="wrap">
-      <NcfBanner />
+      {ncfBanner === 'top' && <NcfBanner />}
       <div class="masthead-top">
         <a href="/" class="eyebrow">
           <span class="eyebrow-full">Chess news from around the world</span>

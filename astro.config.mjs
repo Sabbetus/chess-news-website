@@ -5,6 +5,7 @@ import { visit } from 'unist-util-visit';
 import generateSocialImages from './scripts/generate-social-images.mjs';
 import linkHubs from './scripts/link-hubs.mjs';
 import inlineTweets from './scripts/inline-tweets.mjs';
+import ncfSlot from './scripts/ncf-slot.mjs';
 
 // Every link in an article body (whether hand-written or AI-drafted) points
 // off-site -- a source article, a tournament page, a Wikimedia Commons file.
@@ -94,6 +95,6 @@ export default defineConfig({
     },
   ],
   markdown: {
-    rehypePlugins: [linkHubs, inlineTweets, externalLinksNewTab],
+    rehypePlugins: [linkHubs, inlineTweets, ncfSlot, externalLinksNewTab],
   },
 });

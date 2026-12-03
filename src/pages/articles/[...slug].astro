@@ -2,6 +2,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import NcfBanner from '../../components/NcfBanner.astro';
 import ArticleThumb from '../../components/ArticleThumb.astro';
 import TagRow from '../../components/TagRow.astro';
 // @ts-ignore -- plain .mjs shared with the markdown plugin
@@ -196,6 +197,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
   ogTitle={`${article.data.title} | The Chess Herald`}
   description={description}
   activeSection={activeSection}
+  ncfBanner="own"
   articleMeta={{
     publishedTime: publishedAt(article).toISOString(),
     source: article.data.sourceName,
@@ -231,6 +233,17 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
     <div class="story-body">
       <Content />
     </div>
+    {/* Nordic Chess Festival banner: moved into the slot scripts/ncf-slot.mjs
+        marks in the body, before the page paints; stays here (after the body)
+        if there is no slot or no script. */}
+    <div class="ncf-article" id="ncfHolder"><NcfBanner /></div>
+    <script is:inline>
+      (function () {
+        var holder = document.getElementById('ncfHolder');
+        var slot = document.querySelector('.story-body .ncf-slot');
+        if (holder && slot) slot.appendChild(holder);
+      })();
+    </script>
 
     {article.data.gamePgn && GAMES[article.data.gamePgn] ? (
       <GameViewer pgn={GAMES[article.data.gamePgn]} caption={article.data.gameCaption} />
