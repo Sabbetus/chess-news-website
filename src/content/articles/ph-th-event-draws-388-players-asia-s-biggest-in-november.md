@@ -6,7 +6,7 @@ sourceUrl: "https://chesstournamentcalendar.com/continent/asia/"
 lens: "tournament-db"
 continent: "asia"
 selectionScore: 0
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Asia's chess tournaments in November: a 388-player classical event in Vietnam's Phú Thọ was the biggest, while Tashkent's President Cup began a nine-day run and Indian opens drew 200-plus each."
 metaDescription: "November's notable Asian tournaments: 388 players in Phú Thọ, Vietnam, a nine-day President Cup in Tashkent, and a string of 200-plus opens across India."
 aggregateKind: "calendar-biggest"
@@ -19,13 +19,11 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AOpening_chess_position_from_black_side.jpg"
 ---
 
-The largest field among November's notable Asian tournaments was in Vietnam. The [HKPĐ Tỉnh Phú Thọ Lần I Năm 2026, Cụm Vĩnh Yên](https://chesstournamentcalendar.com/tournament/hkpđ-tỉnh-phú-thọ-lần-i-năm-2026-cụm-vĩnh-yêntổng-1523087/) ran eight days from November 10 to 17 at the Vĩnh Phúc specialised high school, with 388 players. The organizer was the Phú Thọ provincial education department.
+The largest field among November's notable Asian tournaments was in Vietnam. The [HKPĐ Tỉnh Phú Thọ Lần I Năm 2026, Cụm Vĩnh Yên](https://chesstournamentcalendar.com/tournament/hkpđ-tỉnh-phú-thọ-lần-i-năm-2026-cụm-vĩnh-yêntổng-1523087/) ran eight days from November 10 to 17 at the Vĩnh Phúc specialised high school, with 388 players. It is a schools event, organised by the Phú Thọ provincial education department.
 
 **Tashkent's long President Cup**
 
 The longest event began on November 28. The [5th International President Cup, Open-B](https://chesstournamentcalendar.com/tournament/5th-international-president-cup-open-b-1530391/) is a nine-day classical event in Tashkent's Olympic City, running to December 6. It had 293 players registered.
-
-A second chess-results listing under the same name was held at the International Chess Academy in Tashkent, [also over nine days](https://chesstournamentcalendar.com/tournament/5th-international-president-cup-open-b-1521760/). It is a separate listing.
 
 **India's open circuit**
 
@@ -49,4 +47,4 @@ The [Sri Lanka National Youth Chess Championship 2026](https://chesstournamentca
 
 Turkmenistan held two five-day Grand Prix opens: [GRAN-PRI TKF - Mary](https://chesstournamentcalendar.com/tournament/gran-pri-tkf-mary-open-1533091/) with 125 players and [GRAN-PRI TKF - Lebap](https://chesstournamentcalendar.com/tournament/gran-pri-tkf-lebap-open-1522754/) with 122.
 
-At Ozamiz City in Misamis Occidental, the [Misamis Occidental Philippines International](https://chesstournamentcalendar.com/tournament/misamis-occidental-philippines-international-chess-1514595/) had 69 players and the [7th ASEAN Plus Individual Open](https://chesstournamentcalendar.com/tournament/7th-asean-plus-individual-open-chess-championshipg-1508813/) had 39. The Kardzhali listing, the [International Chess Festival](https://chesstournamentcalendar.com/tournament/international-chess-festival-kardzhali-2026-1496456/), had 126 players over November 6 to 8.
+At Ozamiz City in Misamis Occidental, the [Misamis Occidental Philippines International](https://chesstournamentcalendar.com/tournament/misamis-occidental-philippines-international-chess-1514595/) had 69 players and the [7th ASEAN Plus Individual Open](https://chesstournamentcalendar.com/tournament/7th-asean-plus-individual-open-chess-championshipg-1508813/) had 39.

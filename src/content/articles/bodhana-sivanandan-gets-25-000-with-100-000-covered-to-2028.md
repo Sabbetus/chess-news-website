@@ -6,7 +6,7 @@ sourceUrl: "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess"
 lens: "money-angle"
 continent: "europe"
 selectionScore: 24
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Rachel Reeves becomes CSC Ambassador for Girls' Chess, and 11-year-old Bodhana Sivanandan gets £25,000 of DCMS money. Her training and travel are now covered through 2028."
 metaDescription: "Rachel Reeves becomes Ambassador for Girls' Chess, and 11-year-old Bodhana Sivanandan receives £25,000 in DCMS funding for her training and travel."
 image:
@@ -31,7 +31,7 @@ tweetEmbeds:
 
 At the 2026 XTX Markets London Chess Classic, Rachel Reeves was named Ambassador for Girls' Chess with the charity Chess in Schools and Communities (CSC). [The same visit brought a funding announcement](https://en.chessbase.com/post/rachel-reeves-champions-girls-chess): £25,000 from next year's Department for Culture, Media and Sport (DCMS) elite chess funding goes to 11-year-old Bodhana Sivanandan.
 
-Reeves, the Labour MP for Leeds West and Pudsey and a former Chancellor, was at a girls-only tournament held at the London Novotel West in Hammersmith. Children from schools in CSC's national programme are playing there, some of them backed by Department for Education funding.
+Reeves, the Labour MP for Leeds West and Pudsey, who has served as Chancellor of the Exchequer, was at a girls-only tournament held at the London Novotel West in Hammersmith. Children from schools in CSC's national programme are playing there, some of them backed by Department for Education funding.
 
 **Where the money comes from**
 
@@ -49,7 +49,7 @@ ChessBase calls the package a significant investment in a sport that has traditi
 
 It is also a notable choice to put the first slice of a public fund behind one child. Sivanandan has already broken records and played experienced international opponents while still at primary-school age.
 
-One reading is that the fund is backing a proven prospect rather than spreading small sums widely. The source does not say how the rest of the money will be divided.
+One reading is that the fund is backing a proven prospect rather than spreading small sums widely.
 
 **The ambassador**
 
@@ -65,4 +65,4 @@ Her role will focus on getting more girls to take up the game and giving them ch
 
 International Master Malcolm Pein, CSC's CEO and organiser of the London Chess Classic, called Reeves "the perfect role model to inspire young girls to achieve, having been a champion chess player and held one of the great offices of state." He thanked her for her support and advocacy.
 
-The announcements come during the 16th London Chess Classic, which pairs elite grandmasters with events for all ages. Magnus Carlsen, the world number one, plays in next weekend's Super Rapid. For the open event, see [Aronian's lead after five rounds](/articles/aronian-leads-london-on-4-5-with-abdusattorov-next-up/).
+The announcements come during the 16th London Chess Classic, which pairs elite grandmasters with events for all ages. Magnus Carlsen, the world number one, plays in next weekend's Super Rapid. Our latest report from the Masters is [here](/articles/aronian-leads-london-on-4-5-with-abdusattorov-next-up/).

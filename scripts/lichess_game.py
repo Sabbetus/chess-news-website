@@ -512,6 +512,7 @@ def find_round_via_known_tournament(event: str, player1: str, player2: str) -> s
 _SEARCH_STOPWORDS = {
     "the", "of", "and", "chess", "tournament", "tournaments", "round", "rounds",
     "section", "group", "event", "festival", "championship", "championships",
+    "match",
 }
 _ORDINAL_RE = re.compile(r"^\d+(st|nd|rd|th)$|^[ivxlc]+$", re.IGNORECASE)
 _MAX_SEARCH_TOURS = 3
@@ -532,6 +533,12 @@ def _search_queries(event: str) -> list[str]:
     names = [w for w in words if not re.fullmatch(r"\d+", w)]
     if year and names:
         queries.insert(1, f"{names[0]} {year}")
+    queries = queries[:5]
+    # Last, without a leading sponsor word (2026-12-03: "Salesforce FIDE
+    # World Championship Match 2026" found nothing; the broadcast is "FIDE
+    # World Chess Championship 2026").
+    if len(words) > 2 and " ".join(words[1:]) not in queries:
+        queries.append(" ".join(words[1:]))
     return queries[:6]
 
 

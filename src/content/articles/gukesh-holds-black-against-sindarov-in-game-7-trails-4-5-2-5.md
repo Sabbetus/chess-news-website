@@ -6,7 +6,7 @@ sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-g
 lens: "results"
 continent: "europe"
 selectionScore: 130
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Gukesh pressed with Black in the French and Sindarov survived by giving up a bishop. Game 7 was drawn in 48 moves, and the challenger still leads 4.5-2.5 at the halfway mark."
 metaDescription: "Gukesh drew Game 7 against Sindarov with Black in an Exchange French after two losses. Sindarov keeps a two-point lead, 4.5-2.5, at the halfway mark."
 additionalSources:
@@ -20,12 +20,13 @@ image:
   src: "./_images/NZ9_0632_t_02.webp"
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANZ9_0632_t_02.jpg"
+  caption: "Gukesh Dommaraju"
 gamePgn: "gukesh-holds-black-against-sindarov-in-game-7-trails-4-5-2-5.pgn"
 ---
 
 Gukesh Dommaraju stopped the slide in Game 7 of the Salesforce FIDE World Championship Match 2026 in Geneva. [He held Javokhir Sindarov to a 48-move draw](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-7-gukesh-recovers-with-a-confident-draw/) with the black pieces, ending a run of two straight losses. The match score is 4.5-2.5 in the challenger's favour at the halfway point of the 14-game match.
 
-The result changes little on the scoreboard, but it matters for the champion's morale. Peter Leko, on the FIDE broadcast, called it the first time observers had seen some weakness in Sindarov's behavior, and said it showed there is something to play for.
+The result changes little on the scoreboard, but it matters for the champion's morale. Peter Leko, commentating on the FIDE broadcast, called it the first time observers had seen some weakness in Sindarov's behavior, and said it showed there is something to play for.
 
 **An opening that signalled intent**
 
@@ -53,8 +54,8 @@ Sindarov said he had been ready for a big fight. Asked whether he would now aim 
 
 **What the second half looks like**
 
-Gukesh has White in four of the seven remaining games, starting with Game 8 on Thursday, 3 December, at 3 p.m. at the Fondation Martin Bodmer in Cologny. A two-point gap is real, but the winner needs 7.5 points, so Gukesh must still outscore Sindarov by two over the remaining games.
+Gukesh has White in four of the seven remaining games, starting with Game 8 on Thursday, 3 December, at 3 p.m. at the Fondation Martin Bodmer in Cologny. The winner needs 7.5 points, so Gukesh must outscore Sindarov by two points over the last seven games just to force tiebreaks.
 
-Sindarov has handled a lead before. ChessBase notes that at the Candidates he led Fabiano Caruana by 1.5 points after seven of fourteen rounds and won with a round to spare. Asked about the comparison to his defence against Caruana, he said that draw was far more unpleasant and that this time he just found good tactical moves.
+Sindarov has handled a lead before. ChessBase notes that at the Candidates he led Fabiano Caruana by 1.5 points after seven of fourteen rounds and won with a round to spare. Asked about the comparison with his defence against Caruana there, he told Chess.com: "Against Fabi, that was a super unpleasant position. I mean, that draw was really a very hard draw, in my opinion. Today, I just managed to find good tactical moves."
 
 Off the board, Salesforce, the match's title partner, sent a delegation to the venue. Senior Vice President Adam Forrest played the ceremonial first move for Sindarov, [1.e4](#ply-1), which colleagues had picked as the favourite. In the Fan Zone, Alexandra Kosteniuk took on 20 fans at blitz and did not drop half a point.

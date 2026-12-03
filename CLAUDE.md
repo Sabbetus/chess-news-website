@@ -288,8 +288,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 6.**
-- 2026-12-02: pending (morning batch below).
+- **Current review-acceptance streak: 7.**
+- 2026-12-03: pending (morning batch below).
+- 2026-12-02: accepted (silence, 6 -> 7); the all-lists player pages
+  and the festival banner were new requests.
 - 2026-12-01: accepted (silence, 5 -> 6); the rating-list piece and the
   late-list drop were new requests.
 - 2026-11-30: accepted (silence, 4 -> 5); the cadet piece, the FIDE
@@ -462,7 +464,35 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 1 consecutive clean batch.**
+- **Current streak: 2 consecutive clean batches.**
+- 2026-12-03: drafts/2026-12-03 clean (streak 1 -> 2; borderline, user
+  to rule). Run started by the morning check (07:52). Three pieces:
+  FIDE's Game 7 report merged with ChessBase's report, Daniel King and
+  Chess.com (130), ChessBase's Rachel Reeves / Bodhana funding piece (24),
+  Asia's November calendar. ChessBase's "Remembering Vlastimil Hort"
+  (the second Hort Memorial rapid; Hort died in May 2025) was skipped as
+  a press release, correctly. Borderline: Game 7 "Gukesh must still
+  outscore Sindarov by two over the remaining games" (that only forces
+  tiebreaks; now says so). Minor: Sindarov's Caruana comparison given as
+  a paraphrase ("far more unpleasant") -- now his Chess.com quote;
+  Gukesh photo uncaptioned; Reeves "a former Chancellor" (ChessBase says
+  both "Former Chancellor" and "Chancellor"; now "who has served as
+  Chancellor of the Exchequer"), a line about the source, the London link
+  text "Aronian's lead after five rounds" (round 6 has been played);
+  calendar: a Kardzhali (Bulgaria) event in the Asia list -- the calendar
+  data gives its country as Turkiye -- cut, a 0-player duplicate
+  President Cup listing cut, the Phu Tho schools event described as one.
+  Added under the X rule (pipeline): CSC's and Reeves's own posts.
+  Checked: every Game 7 claim against FIDE, ChessBase and Chess.com
+  (48 moves, 7.a3 after 20 minutes, 6...Ng6 after 12, 18.f4, 27.dxc5 vs
+  27.c3, 27...Rd5, 19 of 33 minutes, 28.e6 Re5 29.Nc3 30.Ka2, 17 vs 10
+  minutes, 35.Rg8+ Bf8 36.Rg2, 38.Nd7, 41...f2, quotes, Game 8 time and
+  venue, Forrest, Kosteniuk's 20 games), every Reeves claim against
+  ChessBase, all calendar entries against the data, the photos, the built
+  pages' automatic links. Fixed at the source: the Lichess broadcast
+  search also tries the event name without a leading sponsor word
+  ("Salesforce FIDE World Championship Match 2026" found nothing, so
+  Game 7 got our own board, not the Lichess one).
 - 2026-12-02: drafts/2026-12-02 clean (streak 0 -> 1). Run started by
   the morning check (07:52). Two pieces: ChessBase's Sicilian Dragon
   history (80) and FIDE's World Schools Team Championship Grand Final

@@ -146,3 +146,9 @@ def test_late_rating_list_source_dropped_when_we_covered_the_month():
     kept = selection.drop_covered_rating_lists([late, other, next_month], covered={"2026-12"})
     assert kept == [other, next_month]
     assert "2026-12" in selection.covered_rating_list_periods()
+
+
+def test_lichess_search_drops_a_leading_sponsor():
+    import lichess_game
+    qs = lichess_game._search_queries("Salesforce FIDE World Championship Match 2026")
+    assert "FIDE World 2026" in qs
