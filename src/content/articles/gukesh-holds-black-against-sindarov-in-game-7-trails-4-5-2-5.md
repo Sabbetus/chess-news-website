@@ -56,6 +56,8 @@ Sindarov said he had been ready for a big fight. Asked whether he would now aim 
 
 Gukesh has White in four of the seven remaining games, starting with Game 8 on Thursday, 3 December, at 3 p.m. at the Fondation Martin Bodmer in Cologny. The winner needs 7.5 points, so Gukesh must outscore Sindarov by two points over the last seven games just to force tiebreaks.
 
-Sindarov has handled a lead before. ChessBase notes that at the Candidates he led Fabiano Caruana by 1.5 points after seven of fourteen rounds and won with a round to spare. Asked about the comparison with his defence against Caruana there, he told Chess.com: "Against Fabi, that was a super unpleasant position. I mean, that draw was really a very hard draw, in my opinion. Today, I just managed to find good tactical moves."
+Sindarov has handled a lead before. ChessBase notes that at the Candidates he led Fabiano Caruana by 1.5 points after seven of fourteen rounds and won with a round to spare.
+
+Asked about the comparison with his defence against Caruana there, he told Chess.com: "Against Fabi, that was a super unpleasant position. I mean, that draw was really a very hard draw, in my opinion. Today, I just managed to find good tactical moves."
 
 Off the board, Salesforce, the match's title partner, sent a delegation to the venue. Senior Vice President Adam Forrest played the ceremonial first move for Sindarov, [1.e4](#ply-1), which colleagues had picked as the favourite. In the Fan Zone, Alexandra Kosteniuk took on 20 fans at blitz and did not drop half a point.
