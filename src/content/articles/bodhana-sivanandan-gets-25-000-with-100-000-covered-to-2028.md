@@ -1,6 +1,7 @@
 ---
 title: "Bodhana Sivanandan Gets £25,000, With £100,000 Covered to 2028"
 publishDate: "2026-12-03"
+publishedAt: "2026-12-03T08:04:52Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess"
 lens: "money-angle"

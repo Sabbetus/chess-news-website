@@ -1,6 +1,7 @@
 ---
 title: "Phú Thọ Event Draws 388 Players, Asia's Biggest in November"
 publishDate: "2026-12-03"
+publishedAt: "2026-12-03T08:04:52Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/asia/"
 lens: "tournament-db"
