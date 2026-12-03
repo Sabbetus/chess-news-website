@@ -82,3 +82,8 @@
 /* The article column is too narrow for four photos beside the text: two
    there, as on phones. */
 :is(#main-content, body) .ncf-article .ncf-face:nth-child(n+3) { display: none; }
+@media (max-width: 760px) {
+  /* Phones: the lead row has no bottom padding there, and the grid below
+     brings its own top space -- even gaps on both sides. */
+  .ncf-home .ncf-wrap { margin: 34px 0 0; }
+}
