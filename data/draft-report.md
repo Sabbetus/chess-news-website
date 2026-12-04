@@ -1,13 +1,6 @@
-Drafted 3 of 3 selected item(s).
-
-**Quoted moves not in the game's main line** (side lines are expected; anything else is a typo to check):
-
-- gukesh-holds-black-against-sindarov-in-game-7-trails-4-5-2-5 — 1...e5, 27.c3
+Drafted 1 of 1 selected item(s).
 
 **Reactions from followed X accounts** (ADDED: check each sentence against its post and that the author is a party to the story; leads and opinions were not added -- add one by hand if it deserves it):
 
-- Gukesh Holds Black Against Sindarov in Game 7, Trails 4.5-2.5 — opinion, not added @anishgiri: Anish Giri (top name, not a party) gives an informed verdict on the game: after a very accurate sequence Sindarov reached a risk-free position, and 36.Rg2 was particularly precise. -- https://x.com/anishgiri/status/2128188470653022464
-- Gukesh Holds Black Against Sindarov in Game 7, Trails 4.5-2.5 — opinion, not added @viditchess: Vidit Gujrathi (top name, not a party) argues that Sindarov was too eager to liquidate by trading queens and recalls the classic Gurevich-Short game as a lesson. -- https://x.com/viditchess/status/2128146038175474047
-- Bodhana Sivanandan Gets £25,000, With £100,000 Covered to 2028 — ADDED @schoolschess: CSC is the charity and organiser the article is about; the post confirms in its own words the ambassador role and the £100,000 total, which includes the £25,000 of government money. -- https://x.com/schoolschess/status/2127715867597140046
-- Bodhana Sivanandan Gets £25,000, With £100,000 Covered to 2028 — ADDED @RachelReevesMP: Reeves is the central party of the story; the post is her own announcement of the ambassador role, though it adds little beyond the existing quote. -- https://x.com/RachelReevesMP/status/2128169854213742676
-- Bodhana Sivanandan Gets £25,000, With £100,000 Covered to 2028 — lead, not quoted @ChessBase: ChessBase reports a development in the open: Abdusattorov and Samunenkov share the lead after round six, which is newer than the article's reference to Aronian's lead after five rounds. -- https://x.com/ChessBase/status/2128158716901863441
+- Gukesh Dommaraju Passes Up a Safe Draw in Game 8, Trails by Two — opinion, not added @anishgiri: Anish Giri (top player, not a party) says Gukesh seems to have forgotten his preparation, though the position is interesting. It is a short quip rather than a considered verdict, so it is not added. -- https://x.com/anishgiri/status/2128558701812621753
+- Gukesh Dommaraju Passes Up a Safe Draw in Game 8, Trails by Two — opinion, not added @PHChess: Peter Heine Nielsen argues that 1.c4 c5 2.b3 shows the case for Freestyle chess, since players avoid good opening moves just to dodge computer analysis. He is not a party and not a top-50 player, so it goes to the editor only. -- https://x.com/PHChess/status/2128499623262298441
