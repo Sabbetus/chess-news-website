@@ -288,8 +288,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 7.**
-- 2026-12-03: pending (morning batch below).
+- **Current review-acceptance streak: 8.**
+- 2026-12-04: pending (morning batch below).
+- 2026-12-03: accepted (silence, 7 -> 8); the banner placements were new
+  requests.
 - 2026-12-02: accepted (silence, 6 -> 7); the all-lists player pages
   and the festival banner were new requests.
 - 2026-12-01: accepted (silence, 5 -> 6); the rating-list piece and the
@@ -464,7 +466,28 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 2 consecutive clean batches.**
+- **Current streak: 0 consecutive clean batches.**
+- 2026-12-04: drafts/2026-12-04 reset (streak 2 -> 0). The 01:52 cron
+  run failed: Chess.com's RSS answered 403 and the ingest stopped (fixed
+  and pushed before the batch: each news feed may fail alone; Chess.com
+  was still 403 on the morning run). Run started by the morning check
+  (07:52). One piece: Game 8, Daniel King's video page (a stub) merged
+  with FIDE's full report (130); the board came from the Lichess
+  broadcast (the sponsor-word search fix worked). Reset: the draft said
+  Gukesh was "by his own account afterwards, close to a safe draw, and he
+  stepped away from it", and the headline "Passes Up a Safe Draw" -- FIDE
+  says 20.Rxd8+ was an easy draw he missed (both players overlooked
+  20...Bd2!); no source has him saying he stepped away. Now "Gukesh
+  Misses 20.Rxd8+ but Holds Game 8 and Stays Two Points Down". Minor:
+  social copy "20.Bf3 gave Sindarov the initiative" (could have), the
+  Tata photo captioned solo (now "(left) against Arjun Erigaisi in
+  2023"), FIDE's report now the lead source (the King page has no game
+  detail). Checked: every claim against FIDE (41 moves, 1.c4 c5 2.b3,
+  5...Bxf3, Na3-c2/d4, 12...d5, 14.0-0-0, 15...Qa8, the Game 3 parallel,
+  20.Rxd8+ / 20.Bf3 / 20...Bd2! / 20...e6, the pawn sacrifice, Game 9 time,
+  Valovaya and Stoettinger, the Fan Zone), the board, the photo, the
+  built page's automatic links. Fixed at the source: a merged story is
+  led by its fullest report when the lead's text is short.
 - 2026-12-03: drafts/2026-12-03 clean (streak 1 -> 2; borderline, user
   to rule). Run started by the morning check (07:52). Three pieces:
   FIDE's Game 7 report merged with ChessBase's report, Daniel King and

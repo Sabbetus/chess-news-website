@@ -173,3 +173,11 @@ def test_one_failing_feed_does_not_stop_ingest(monkeypatch, tmp_path):
     except Exception as exc:  # later steps may need real files; the feeds are what matter
         assert "403" not in str(exc)
     assert calls == ["Chess.com", "FIDE", "ChessBase"]
+
+
+def test_merged_story_is_led_by_its_fullest_report():
+    import selection
+    item = {"sourceName": "ChessBase", "sourceUrl": "cb", "title": "King video", "summary": "x" * 300,
+            "additionalSources": [{"sourceName": "FIDE", "sourceUrl": "fide", "title": "Game 8 report", "summary": "y" * 3000}]}
+    selection._lead_with_fullest([item])
+    assert item["sourceName"] == "FIDE" and item["additionalSources"][0]["sourceName"] == "ChessBase"

@@ -1,29 +1,29 @@
 ---
-title: "Gukesh Dommaraju Passes Up a Safe Draw in Game 8, Trails by Two"
+title: "Gukesh Misses 20.Rxd8+ but Holds Game 8 and Stays Two Points Down"
 publishDate: "2026-12-04"
-sourceName: "ChessBase"
-sourceUrl: "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4"
+sourceName: "FIDE"
+sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/"
 lens: "results"
 continent: "europe"
 selectionScore: 130
-reviewStatus: "draft"
-socialCopy: "Game 8 in Geneva was drawn in 41 moves. Gukesh's 20.Bf3 gave Sindarov the initiative, and the match is now 5-3 with six games left. Gukesh has Black in Game 9 today."
+reviewStatus: "published"
+socialCopy: "Game 8 in Geneva was drawn in 41 moves after Gukesh missed an easy draw with 20.Rxd8+ and had to defend. Sindarov leads 5-3 with six games left, and Gukesh has Black in Game 9 today."
 metaDescription: "Gukesh and Sindarov drew Game 8 of the World Championship in 41 moves. Sindarov leads 5-3 with six games to go, and Gukesh has Black in Game 9."
 additionalSources:
-  - sourceName: "FIDE"
-    sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/"
+  - sourceName: "ChessBase"
+    sourceUrl: "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4"
 image:
   src: "./_images/Dommaraju_Gukesh_v_Arjun_Erigaisi_Tata_2023_-_13.webp"
   credit: "Frans Peeters Photography, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ADommaraju_Gukesh_v_Arjun_Erigaisi_Tata_2023_-_13.jpg"
-  caption: "Gukesh Dommaraju"
+  caption: "Gukesh Dommaraju (left) against Arjun Erigaisi in 2023"
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/fide-world-chess-championship-2026/game-8/K9grUNXr/mnKMvPYn"
 ---
 
 Game 8 of the 2026 World Championship match in Geneva ended in a draw yesterday, and [Sindarov's solid hold with Black](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/) kept his lead at 5-3. Defending champion Gukesh Dommaraju had White and needed something, but 41 moves later he had only a half point. Daniel King's [video analysis for ChessBase](https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4) walks through the key moments.
 
-The result matters less than the way it arrived. Gukesh was, by his own account afterwards, close to a safe draw, and he stepped away from it.
+The result matters less than the way it arrived. Gukesh had an easy draw on move 20, missed it, and then had to defend.
 
 **An English with a twist**
 

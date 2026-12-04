@@ -1492,7 +1492,26 @@ def merge_duplicate_stories(scored: list[dict], client=None) -> list[dict]:
                 "summary": item.get("summary", ""),
             }
         )
+    _lead_with_fullest(result)
     return result
+
+def _lead_with_fullest(result: list[dict]) -> None:
+    # The fullest report leads a merged story (2026-12-04: Daniel King's
+    # Game 8 video page, a stub, led and FIDE's full report was the extra
+    # source). A merged source whose text is three times longer than a short
+    # primary's swaps places with it; the score stays the group's.
+    for item in result:
+        extras = item.get("additionalSources") or []
+        if not extras:
+            continue
+        own = len(item.get("summary") or "")
+        best = max(extras, key=lambda x: len(x.get("summary") or ""))
+        if own < 1500 and len(best.get("summary") or "") >= 3 * max(own, 1):
+            swapped = {k: item.get(k, "") for k in ("sourceName", "sourceUrl", "title", "summary")}
+            for k in ("sourceName", "sourceUrl", "title", "summary"):
+                item[k] = best.get(k, "")
+            extras[extras.index(best)] = swapped
+
 
 
 PROMO_CHECK_MODEL = "claude-sonnet-5-5"
