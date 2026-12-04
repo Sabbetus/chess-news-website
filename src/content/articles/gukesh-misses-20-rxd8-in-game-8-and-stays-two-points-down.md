@@ -1,6 +1,7 @@
 ---
 title: "Gukesh Misses 20.Rxd8+ but Holds Game 8 and Stays Two Points Down"
 publishDate: "2026-12-04"
+publishedAt: "2026-12-04T08:09:05Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-8-sindarov-holds-his-ground-with-a-solid-draw/"
 lens: "results"
