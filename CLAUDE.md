@@ -184,7 +184,10 @@
   stance with a reason, or an informed verdict on a game (its quality, a
   critical moment, a risk for one side), not a jab or one-liner -- by top
   names, meaning the current FIDE top 50 or a world champion past or
-  present (decided in code, x_watch.is_top_name). The PR report lists other notable opinions,
+  present (decided in code, x_watch.is_top_name). The first such opinion needs only be somewhat useful to a
+  reader -- a pointed one-liner or jab counts (Giri's "forgotten his
+  prep" on Game 8); a second one needs the considered-opinion bar above
+  (user's call, 2026-12-04). The PR report lists other notable opinions,
   and a relay's paraphrase, for the review to add by hand. New reactions to the last two days'
   controversy pieces are listed for the morning review, which suggests a
   separate follow-up piece when one is due -- the published piece is not

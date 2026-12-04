@@ -184,7 +184,9 @@ def key_terms(title: str, body: str) -> set[str]:
 # comment on it ... it might still be interesting"): the current FIDE top 20
 # plus world champions, past and present. Decided here, not by the model.
 # Widened 2026-11-25 (user's call: "the rule is too strict ... 1-2 would
-# improve the article"): FIDE top 50, up to two opinions per article, and an
+# improve the article"): FIDE top 50, up to two opinions per article (2026-12-04:
+# the first one needs only be somewhat useful, a jab included; a second the
+# old considered-opinion bar), and an
 # informed verdict on a game counts.
 TOP_RANK = 50
 WORLD_CHAMPIONS = [
@@ -254,11 +256,14 @@ or someone the article says was accused or criticised;
 - it is substantive: it answers an accusation, gives that party's own side or \
 explanation, or announces a decision or a new fact the article lacks.
 One exception: you may also add up to TWO opinions by posts marked TOP NAME \
-(a world champion or a current top-50 player) who are not parties, when they \
-add value: a considered position on this story -- an argument, a proposal, a \
-clear stance with a reason, or an informed verdict on a game (its quality, a \
-critical moment, a risk for one side). A jab, a one-liner, sarcasm or a vague \
-reaction does not count. Its sentence must present it as that person's view.
+(a world champion or a current top-50 player) who are not parties. The FIRST \
+needs only to be somewhat useful to a reader: any real take on this story or \
+game, a pointed one-liner or jab included (e.g. that a player seemed to have \
+forgotten his preparation). A SECOND needs a higher bar: a considered position \
+-- an argument, a proposal, a clear stance with a reason, or an informed \
+verdict on a game (its quality, a critical moment, a risk for one side). Pure \
+emoji, "wow", congratulations or live move-by-move commentary never count. \
+Its sentence must present it as that person's view.
 Never add an opinion by anyone else, however well known; never add \
 congratulations, promotion or live commentary. Add at most {max_adds} in all. \
 Adding nothing is the normal answer.
