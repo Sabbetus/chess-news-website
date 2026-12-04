@@ -463,14 +463,23 @@ def main() -> None:
     seen = load_seen()
 
     raw_items: list[dict] = []
-    raw_items += fetch_rss(CHESS_COM_RSS, "Chess.com", "drama")
-    raw_items += fetch_rss(FIDE_RSS, "FIDE", "serious")
-    # The newest source is the only one allowed to fail without stopping the
-    # run: losing a day of ChessBase is fine, losing the whole day is not.
-    try:
-        raw_items += fetch_rss(CHESSBASE_RSS, "ChessBase", "features", max_age_days=CHESSBASE_MAX_AGE_DAYS)
-    except requests.RequestException as exc:
-        print(f"ChessBase feed unavailable ({type(exc).__name__}: {exc}) -- continuing without it.")
+    # Every news feed may fail on its own without stopping the run (2026-12-04:
+    # Chess.com's feed answered 403 and the whole run died). Only when all of
+    # them fail is it a broken run rather than a thin day.
+    feeds = [
+        (CHESS_COM_RSS, "Chess.com", "drama", None),
+        (FIDE_RSS, "FIDE", "serious", None),
+        (CHESSBASE_RSS, "ChessBase", "features", CHESSBASE_MAX_AGE_DAYS),
+    ]
+    failed = []
+    for url, name, tier, max_age in feeds:
+        try:
+            raw_items += fetch_rss(url, name, tier, max_age_days=max_age)
+        except requests.RequestException as exc:
+            failed.append(name)
+            print(f"::warning::{name} feed unavailable ({type(exc).__name__}: {exc}) -- continuing without it.")
+    if len(failed) == len(feeds):
+        raise SystemExit("Every news feed failed -- nothing to draft from.")
     raw_items += fetch_calendar_aggregates()
 
     new_items = [item for item in raw_items if is_new(item, seen)]

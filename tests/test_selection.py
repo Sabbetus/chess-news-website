@@ -152,3 +152,24 @@ def test_lichess_search_drops_a_leading_sponsor():
     import lichess_game
     qs = lichess_game._search_queries("Salesforce FIDE World Championship Match 2026")
     assert "FIDE World 2026" in qs
+
+
+def test_one_failing_feed_does_not_stop_ingest(monkeypatch, tmp_path):
+    import ingest, requests
+    calls = []
+    def fake(url, name, tier, max_age_days=None):
+        calls.append(name)
+        if name == "Chess.com":
+            raise requests.HTTPError("403")
+        return []
+    monkeypatch.setattr(ingest, "fetch_rss", fake)
+    monkeypatch.setattr(ingest, "fetch_calendar_aggregates", lambda: [])
+    monkeypatch.setattr(ingest, "restore_full_text", lambda items: (items, [], []))
+    monkeypatch.setattr(ingest, "save_seen", lambda seen: None)
+    monkeypatch.setattr(ingest, "load_seen", lambda: set())
+    monkeypatch.setattr(ingest, "CANDIDATES_PATH", tmp_path / "candidates.json")
+    try:
+        ingest.main()
+    except Exception as exc:  # later steps may need real files; the feeds are what matter
+        assert "403" not in str(exc)
+    assert calls == ["Chess.com", "FIDE", "ChessBase"]
