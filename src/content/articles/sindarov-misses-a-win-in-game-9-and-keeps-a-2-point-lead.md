@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Misses a Win in Game 9 and Keeps a 2-Point Lead"
 publishDate: "2026-12-05"
+publishedAt: "2026-12-05T08:16:02Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-9-roller-coaster-game-ends-in-a-draw/"
 lens: "results"

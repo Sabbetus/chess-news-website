@@ -1,6 +1,7 @@
 ---
 title: "Nakamura Wins Two of Three 3+0 Thursday Events, Carlsen One"
 publishDate: "2026-12-05"
+publishedAt: "2026-12-05T08:16:02Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/carlsen-nakamura-3-0-thursday-12-03-2026"
 lens: "results"
