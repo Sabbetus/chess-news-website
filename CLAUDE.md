@@ -224,7 +224,10 @@
   for the morning batch only; any other push still needs the user's
   go-ahead. Hold back (leave as draft) only an article that needs a
   judgment call no rule covers (a new reason to drop or keep, allegations
-  or legal-sensitive claims, an unclear Russia-rule case). Pipeline fixes
+  or legal-sensitive claims, an unclear Russia-rule case). Reporting a
+  filed official case (regulator, court, prosecutor), with the accused's
+  side, is news and is published (user's call, 2026-12-05: the SEC charges
+  against Turlov). Pipeline fixes
   for the problems found: small to medium work is done right away, only
   very large work is left for the user. Tests and the site build must
   pass before the push. The recap opens with a "please double-check" list
@@ -291,8 +294,14 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 9.**
-- 2026-12-05: pending (morning batch below).
+- **Current review-acceptance streak: 0.**
+- 2026-12-05: user overruled the hold (9 -> 0): I held the SEC/Turlov
+  piece as "allegations"; it is factual, highly relevant news of a
+  regulator's filed charges, reported with both sides -- publish it. The
+  allegations hold is for claims we or a source make without an official
+  filing behind them, not for reporting a filed case. Published after a
+  full check (Mastrokoukos's post and his "FIDE Council member" label cut:
+  no such role, so not a party).
 - 2026-12-04: accepted (silence, 8 -> 9); the X-opinion threshold change
   (first top-name opinion lower bar) was a new request.
 - 2026-12-03: accepted (silence, 7 -> 8); the banner placements were new
@@ -479,8 +488,8 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   Chess.com and Daniel King (130), Chess.com's London Classic final
   (124), Chess.com's 3+0 Thursday (75), Chess.com's SEC charges against
   Turlov and Freedom Holding, North America's November calendar. Held
-  (allegations, legal-sensitive): the SEC/Turlov piece stays a draft for
-  the user. Borderline: Game 9 "8.h4 and 9.g4 (7.h4 and 8.g4 in
+  (allegations), then published on the user's call (see the acceptance
+  streak). Borderline: Game 9 "8.h4 and 9.g4 (7.h4 and 8.g4 in
   Chess.com's numbering)" -- FIDE's slip; the game has 7.h4 and 8.g4
   (fixed, the bracket about the source cut). Minor: London "four points
   up in the field after five" (Chess.com's garbled "led ... by four

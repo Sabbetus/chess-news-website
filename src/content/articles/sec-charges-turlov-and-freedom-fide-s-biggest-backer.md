@@ -6,7 +6,7 @@ sourceUrl: "https://www.chess.com/news/view/sec-charges-fide-president-timur-tur
 lens: "money-angle"
 continent: "global"
 selectionScore: 65
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "The SEC has charged FIDE president Timur Turlov and Freedom Holding with fraud, which they deny. What it could mean for the money behind FIDE events, from the World Championship match to Istanbul."
 metaDescription: "The SEC has charged FIDE president Timur Turlov and Freedom Holding with fraud. Both deny it. A look at how much of FIDE's funding runs through the company."
 image:
@@ -24,12 +24,6 @@ tweetEmbeds:
     author: "Wadim Rosenstein"
     handle: "WadimRosenstein"
     text: "Today, the U.S. Securities and Exchange Commission filed a civil fraud lawsuit against Freedom Holding Corp. and its CEO, Timur Turlov. The merits of those allegations are for the court to decide. I ask the FIDE Council to answer one question publicly: Does @FIDE_chess rely on…"
-    date: "2026-12-04"
-  - url: "https://x.com/GMastrokoukos/status/2128874214879068632"
-    author: "George Mastrokoukos"
-    handle: "GMastrokoukos"
-    after: "FIDE Council member George Mastrokoukos wrote on"
-    text: "These are quite serious allegations by the US authorities.\n\nUntil his case with the SEC is resolved, Timur Turlov has to step down from the FIDE presidency and suspend any relations with our organisation.\n\nThere is no need for #chess and #FIDE to be associated with such allegations. Especially after the previous reputational damage inflicted by Kirsan Ilyumzhinov and Arkady Dvorkovich."
     date: "2026-12-04"
 ---
 
@@ -59,7 +53,7 @@ His argument is about accounting. When a client takes a short position, he said,
 
 Freedom has been FIDE's biggest financial backer since 2023. It has sponsored the Candidates Tournament in 2024 and 2026 and the 2024 World Rapid & Blitz Championships in New York. It is also main sponsor of the ongoing Salesforce FIDE World Championship Match 2026.
 
-Next on the calendar is the World Rapid & Blitz Championships in Istanbul, December 26-30, which FIDE advertised on Friday with a prize fund above €1 million.
+Freedom is also the main sponsor of the next big event, the World Rapid & Blitz Championships in Istanbul, December 26-30, which FIDE advertised on Friday with a prize fund above €1 million.
 
 FIDE said in September that Freedom had put about $30 million into Kazakh chess development over three years and supported more than 20 major FIDE tournaments. Turlov has claimed $75 million invested in chess overall, and his company bought ChessBase earlier this year.
 
@@ -67,14 +61,12 @@ That concentration is why Rosenstein's reaction matters. He wrote that the merit
 
 **An issue already raised in the campaign**
 
-None of this is new to FIDE voters. Freedom disclosed SEC subpoenas going back to 2021, and both the company and Turlov received a Wells Notice on March 11, 2026, a sign of a preliminary staff decision to recommend enforcement, not a charge.
+The case did not come out of nowhere. Freedom disclosed SEC subpoenas going back to 2021, and both the company and Turlov received a Wells Notice on March 11, 2026, a sign of a preliminary staff decision to recommend enforcement, not a charge.
 
 Rosenstein cited it in an eligibility challenge, and the Electoral Commission ruled that the issues did not bar Turlov from standing.
 
 Turlov's campaign had argued the notice was addressed to the company, not to him personally, though Freedom's own filing said both received one.
 
 FIDE declined to comment and referred questions to Freedom. Turlov said he had informed the Council and promised that all commitments to FIDE would be "fully and unconditionally honored," including a development budget he hopes the General Assembly will soon approve. He also thanked Council members for a statement of support.
-
-FIDE Council member George Mastrokoukos wrote on X that Turlov has to step down from the FIDE presidency and suspend any relations with the organisation until his case with the SEC is resolved, adding that chess and FIDE do not need to be associated with such allegations.
 
 The first real test of that pledge comes soon: the Istanbul prize fund, and the General Assembly vote on the budget.
