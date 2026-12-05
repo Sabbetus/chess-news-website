@@ -12,6 +12,7 @@ winnersSource:
   label: "Wikipedia"
   url: "https://en.wikipedia.org/wiki/London_Chess_Classic"
 winners:
+  - { year: 2026, names: ["Nodirbek Abdusattorov"] }
   - { year: 2025, names: ["Nodirbek Abdusattorov"] }
   - { year: 2024, names: ["Gawain Jones"] }
   - { year: 2023, names: ["Michael Adams"] }
@@ -32,7 +33,7 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ALondon_Chess_Classic_2016_12_09-10_%2831502949546%29.jpg"
   caption: "The open event at the 2016 Classic"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-05"
 ---
 
 The London Chess Classic began in 2009 and was one of the three events in the first Grand Chess Tour in 2015, alongside Norway Chess and the Sinquefield Cup. Magnus Carlsen won four of the first seven editions.
