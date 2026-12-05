@@ -1,6 +1,7 @@
 ---
 title: "SEC Charges Turlov and Freedom, FIDE's Biggest Backer"
 publishDate: "2026-12-05"
+publishedAt: "2026-12-05T08:32:54Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud"
 lens: "drama"
