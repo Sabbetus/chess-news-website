@@ -1,6 +1,7 @@
 ---
 title: "Abdusattorov Wins London Again, Yip Misses Outright Challengers Win"
 publishDate: "2026-12-05"
+publishedAt: "2026-12-05T08:16:02Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/london-chess-classic-abdusattorov-yip-svane"
 lens: "results"
