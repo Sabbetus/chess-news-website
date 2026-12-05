@@ -208,14 +208,21 @@ LENS_OPTIONS = {
         "or costly the result itself was, or about the standings it "
         "reshuffled) or historical-parallel (if there's a genuine echo of the "
         "past) territory instead. Don't reach for this lens just because a "
-        "result was surprising."
+        "result was surprising. "
+        "Charges, lawsuits, investigations or sanctions against a player, "
+        "official or sponsor are drama too, even when money is at the heart "
+        "of them (user's call, 2026-12-05: the SEC fraud charges against "
+        "FIDE's president went out as money-angle) -- but in a legal case, "
+        "speculate about the stakes and fallout only, never about guilt or "
+        "motives."
     ),
     "money-angle": (
         "Money angle: analyze the story through prize funds, sponsorship, "
         "appearance fees, or the broader economics of the event/players "
         "involved -- what it costs, who's paying, what it signals about where "
         "money is moving in chess. Only pick this lens when there's a real "
-        "financial angle to dig into."
+        "financial angle to dig into. A scandal, legal case or dispute that "
+        "involves money is drama, not this lens."
     ),
     "results": (
         "Results: for a story that's fundamentally about what happened in "
