@@ -1,5 +1,5 @@
 ---
-title: "Abdusattorov Wins London Again, Yip Misses Outright Challengers Win"
+title: "Carissa Yip Clinches Her Final GM Norm as Abdusattorov Retains London Title"
 publishDate: "2026-12-05"
 publishedAt: "2026-12-05T08:16:02Z"
 sourceName: "Chess.com"
@@ -8,13 +8,13 @@ lens: "results"
 continent: "europe"
 selectionScore: 124
 reviewStatus: "published"
-socialCopy: "Abdusattorov won the London Chess Classic Masters again on 7/9, unbeaten. In Challengers, Carissa Yip had her third GM norm but lost the last round to Rasmus Svane and shared first on 6.5/9."
-metaDescription: "Nodirbek Abdusattorov won the London Chess Classic Masters with 7/9, while Carissa Yip earned a GM norm but lost to Rasmus Svane in the last round."
+socialCopy: "Carissa Yip has all three GM norms after the London Chess Classic Challengers and is about 20 rating points from the title. Nodirbek Abdusattorov won the Masters again, unbeaten on 7/9."
+metaDescription: "Carissa Yip clinched her third and final GM norm at the London Chess Classic, 20 points from the title. Abdusattorov won the Masters again on 7/9."
 image:
-  src: "./_images/Nodirbek_Abdusattorov_smile.webp"
-  credit: "TheBoburshokh, CC BY 4.0, via Wikimedia Commons"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANodirbek_Abdusattorov_smile.jpg"
-  caption: "Nodirbek Abdusattorov"
+  src: "./_images/CarissaYip2026.webp"
+  credit: "Vysotsky, CC BY-SA 4.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File%3ACarissaYip2026.jpg"
+  caption: "Carissa Yip in 2026"
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/london-chess-classic-2026-challengers/round-9/uBoOB3Zz/hddY73M2"
 tweetEmbeds:
@@ -27,7 +27,21 @@ gameCaption: "Challengers, round 9: Svane - Yip, 1-0"
 eventResult: { event: "london-chess-classic", year: 2026, winners: ["Nodirbek Abdusattorov"] }
 ---
 
-GM Nodirbek Abdusattorov [won the Masters section of the London Chess Classic for the second straight year](https://www.chess.com/news/view/london-chess-classic-abdusattorov-yip-svane), finishing on 7/9 without a loss. In the Challengers section, IM Carissa Yip secured her third GM norm but lost her final game and had to share first place.
+IM Carissa Yip [clinched her third and final grandmaster norm](https://www.chess.com/news/view/london-chess-classic-abdusattorov-yip-svane) at the London Chess Classic, a round early in the Challengers section. With a live rating of 2480, she is now about 20 points from the 2500 the GM title requires.
+
+If she gets there, she would be the 45th woman to earn the title. She would also become only the second woman, after GM Irina Krush, to receive the $100,000 Cairns Chess Queens Award, set up to encourage American women to earn the GM title.
+
+In the Masters, GM Nodirbek Abdusattorov won for the second straight year, unbeaten on 7/9 and a full point clear.
+
+**Challengers: Yip's norm and a last-round miss**
+
+The Challengers field had eight GMs, yet Yip, one of the IMs, led throughout. She won her first two games, against IM Supratit Banerjee and GM Rinat Jumabayev, and stayed unbeaten. She clinched at least a tie for first, and her third [GM norm](/articles/chess-titles/), a round early with a smooth win over GM Mateusz Bartel.
+
+The Saint Louis Chess Club noted that she earned her second norm at the 2025 Cairns Cup. It also said the Challengers winner receives an invitation to next year's Masters.
+
+Yip had Black against GM Rasmus Svane in the last round, and Svane, who could still catch her on 6.5, did exactly that. He [won a well-played game](#game-embed). Both finished on 6.5/9, after Yip had led by a full point going into the round.
+
+The loss cost her a clean win in the section, but not the norm. There is some uncertainty about whether one of her earlier norms will count toward her title application. The event used a time control of 90 minutes for 40 moves, then 30 minutes for the rest, with a 30-second increment from move one.
 
 **Masters: a clear win, a full point ahead**
 
@@ -40,17 +54,3 @@ That win put Abdusattorov level at the top with GM Ihor Samunenkov. Samunenkov h
 Samunenkov started with just half a point from his first two games, then won four in a row to reach the lead. His game against the veteran GM Vasyl Ivanchuk, who had a difficult event, was particularly impressive.
 
 Abdusattorov took sole first by beating Woodward in round eight. In the final round he punished an opening mistake by McShane to stay clear first, a full point ahead of the field.
-
-**Challengers: Yip's norm and a last-round miss**
-
-The Challengers field had eight GMs, yet Yip, one of the IMs, led throughout. She won her first two games, against IM Supratit Banerjee and GM Rinat Jumabayev, and stayed unbeaten. She clinched at least a tie for first, and her third [GM norm](/articles/chess-titles/), a round early with a smooth win over GM Mateusz Bartel.
-
-The Saint Louis Chess Club noted that she earned her second norm at the 2025 Cairns Cup. It also said the Challengers winner receives an invitation to next year's Masters. The club added that she is one step closer to the $100,000 Cairns Chess Queens Award, which so far only GM Irina Krush has received.
-
-Yip had Black against GM Rasmus Svane in the last round, and Svane, who could still catch her on 6.5, did exactly that. He [won what the report calls a well-played game](#game-embed). Both finished on 6.5/9, after Yip had led by a full point going into the round.
-
-**What remains for the title**
-
-Her live rating at the end of the event is 2480, which would leave her 20 points short of the 2500 needed for the GM title. That would make her the 45th woman to earn it. There is some uncertainty about whether one of her earlier norms will count toward her application.
-
-The loss cost her a clean win in the section, but not the norm. The event used a time control of 90 minutes for 40 moves, then 30 minutes for the rest, with a 30-second increment from move one.
