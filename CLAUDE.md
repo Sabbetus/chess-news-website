@@ -291,8 +291,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 8.**
-- 2026-12-04: pending (morning batch below).
+- **Current review-acceptance streak: 9.**
+- 2026-12-05: pending (morning batch below).
+- 2026-12-04: accepted (silence, 8 -> 9); the X-opinion threshold change
+  (first top-name opinion lower bar) was a new request.
 - 2026-12-03: accepted (silence, 7 -> 8); the banner placements were new
   requests.
 - 2026-12-02: accepted (silence, 6 -> 7); the all-lists player pages
@@ -469,7 +471,36 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 0 consecutive clean batches.**
+- **Current streak: 1 consecutive clean batch.**
+- 2026-12-05: drafts/2026-12-05 clean (streak 0 -> 1; borderline, user
+  to rule). Run started by the morning check (07:51; drafting took about
+  15 minutes). Chess.com's feed answered again; r/chess now 403s (no
+  fan-buzz bonus). Five drafts: FIDE's Game 9 report merged with
+  Chess.com and Daniel King (130), Chess.com's London Classic final
+  (124), Chess.com's 3+0 Thursday (75), Chess.com's SEC charges against
+  Turlov and Freedom Holding, North America's November calendar. Held
+  (allegations, legal-sensitive): the SEC/Turlov piece stays a draft for
+  the user. Borderline: Game 9 "8.h4 and 9.g4 (7.h4 and 8.g4 in
+  Chess.com's numbering)" -- FIDE's slip; the game has 7.h4 and 8.g4
+  (fixed, the bracket about the source cut). Minor: London "four points
+  up in the field after five" (Chess.com's garbled "led ... by four
+  points"; now "led after five rounds"), an unnamed "He started with half
+  a point" (Samunenkov), an analysis paragraph ("no tiebreak to lean on")
+  and "a point the report does not settle" cut, the organiser's Super
+  Rapid promo post removed, board caption added (Challengers round 9,
+  Svane-Yip 1-0); 3+0 "the Russian" for Nepomniachtchi (Russia rule),
+  Nakamura photo captioned, board caption added (second event round 8,
+  Carlsen-Nakamura 1-0); calendar "main Fallsview Open" (the Challengers
+  section), "several six-day events" in Cuba (two). Added under the new
+  X rule by hand: Giri's Sindarov "scouting report" jab on Game 9 (the
+  model listed it instead of adding it; prompt tightened). Checked: every
+  Game 9 claim against FIDE and Chess.com's saved text (all moves against
+  the Lichess game), every London and 3+0 claim against Chess.com's saved
+  text, the London board and event/player page edits, all 20 calendar
+  entries, the photos (the Game 6 piece's Sindarov photo is only in the
+  front page's text-only popular box), the built pages' automatic links.
+  Chess.com still refuses our fetch tool, so its articles were checked
+  against the text the pipeline ingested.
 - 2026-12-04: drafts/2026-12-04 reset (streak 2 -> 0). The 01:52 cron
   run failed: Chess.com's RSS answered 403 and the ingest stopped (fixed
   and pushed before the batch: each news feed may fail alone; Chess.com

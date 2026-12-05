@@ -6,7 +6,7 @@ sourceUrl: "https://www.chess.com/news/view/london-chess-classic-abdusattorov-yi
 lens: "results"
 continent: "europe"
 selectionScore: 124
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Abdusattorov won the London Chess Classic Masters again on 7/9, unbeaten. In Challengers, Carissa Yip had her third GM norm but lost the last round to Rasmus Svane and shared first on 6.5/9."
 metaDescription: "Nodirbek Abdusattorov won the London Chess Classic Masters with 7/9, while Carissa Yip earned a GM norm but lost to Rasmus Svane in the last round."
 image:
@@ -22,11 +22,7 @@ tweetEmbeds:
     handle: "STLChessClub"
     text: "Congratulations, Carissa Yip! 🇺🇸🎉 Carissa has officially secured her final GM norm at the London Chess Classic, regardless of the result in the final round! After eight rounds of impressive play, she is sitting at a live rating of 2483 and holds a one-point lead heading into…"
     date: "2026-12-04"
-  - url: "https://x.com/london_chess/status/2128940352782651659"
-    author: "London Chess Classic"
-    handle: "london_chess"
-    text: "800 players in one section. The biggest section in the history of British chess! @MagnusCarlsen , @Vachier_Lagrave, @anishgiri, @HansMokeNiemann, @LevAronian, Nodirbek Abdusattorov and @DavidHowellGM headline the XTX Markets London Chess Classic Super Rapid on 5–6 December."
-    date: "2026-12-04"
+gameCaption: "Challengers, round 9: Svane - Yip, 1-0"
 eventResult: { event: "london-chess-classic", year: 2026, winners: ["Nodirbek Abdusattorov"] }
 ---
 
@@ -36,17 +32,13 @@ GM Nodirbek Abdusattorov [won the Masters section of the London Chess Classic fo
 
 Abdusattorov's wins came against GMs Shreyas Royal, Gawain Jones, Levon Aronian, Andy Woodward and Luke McShane. The Aronian game was the turning point.
 
-Aronian had a strong start and was four points up in the field after five. In round six he ended up in a difficult rook endgame against the defending champion, and lost it.
+Aronian had a strong start and led after five rounds. In round six he ended up in a difficult rook endgame against the defending champion, and lost it.
 
 That win put Abdusattorov level at the top with GM Ihor Samunenkov. Samunenkov had won a gold medal on board four at the Olympiad.
 
-He started with just half a point from his first two games, then won four in a row to reach the lead. His game against the veteran GM Vasyl Ivanchuk was singled out as particularly impressive.
-
-Ivanchuk, by contrast, had a difficult event.
+Samunenkov started with just half a point from his first two games, then won four in a row to reach the lead. His game against the veteran GM Vasyl Ivanchuk, who had a difficult event, was particularly impressive.
 
 Abdusattorov took sole first by beating Woodward in round eight. In the final round he punished an opening mistake by McShane to stay clear first, a full point ahead of the field.
-
-Repeating as champion in a single round-robin of nine rounds is hard to do. There is no tiebreak to lean on and no room for a slow start. An unbeaten score with five wins, two of them over players as established as Aronian and Jones, is the kind of result that suggests his form is holding up.
 
 **Challengers: Yip's norm and a last-round miss**
 
@@ -60,4 +52,4 @@ Yip had Black against GM Rasmus Svane in the last round, and Svane, who could st
 
 Her live rating at the end of the event is 2480, which would leave her 20 points short of the 2500 needed for the GM title. That would make her the 45th woman to earn it. There is some uncertainty about whether one of her earlier norms will count toward her application.
 
-The loss cost her a clean win in the section, but not the norm. Whether it cost her the Masters invitation depends on how the tie for first is handled, a point the report does not settle. The event used a time control of 90 minutes for 40 moves, then 30 minutes for the rest, with a 30-second increment from move one.
+The loss cost her a clean win in the section, but not the norm. The event used a time control of 90 minutes for 40 moves, then 30 minutes for the rest, with a 30-second increment from move one.

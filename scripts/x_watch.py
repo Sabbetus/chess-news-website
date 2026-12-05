@@ -266,7 +266,9 @@ emoji, "wow", congratulations or live move-by-move commentary never count. \
 Its sentence must present it as that person's view.
 Never add an opinion by anyone else, however well known; never add \
 congratulations, promotion or live commentary. Add at most {max_adds} in all. \
-Adding nothing is the normal answer.
+Adding nothing is the normal answer for party posts, but when a TOP NAME post \
+is about this very story or game and meets the FIRST-opinion bar, add it: \
+listing it under OPINIONS instead is wrong.
 
 For each addition write ONE sentence for the article, in its style, that \
 attributes the post to its author ("X answered on X that ...") and says only what \

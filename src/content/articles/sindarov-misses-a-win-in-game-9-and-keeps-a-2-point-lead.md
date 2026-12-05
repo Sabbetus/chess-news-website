@@ -6,7 +6,7 @@ sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-g
 lens: "results"
 continent: "europe"
 selectionScore: 130
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Gukesh risked 1...g6 and nearly lost, while Sindarov missed a win in time trouble. Game 9 ended in a draw on move 41 in Geneva. Sindarov leads 5.5-3.5 with five games to play."
 metaDescription: "Gukesh met 1.e4 with the Modern Defence in Game 9 in Geneva. Sindarov missed winning chances and drew on move 41, leading 5.5-3.5."
 additionalSources:
@@ -19,6 +19,13 @@ image:
   credit: "Husniddin Ato, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov_chess_player.jpg"
   caption: "Javokhir Sindarov"
+tweetEmbeds:
+  - url: "https://x.com/anishgiri/status/2128902941822353417"
+    author: "Anish Giri"
+    handle: "anishgiri"
+    text: "Sindarov, Javokhir. ✅Strengths: opening, middlegame, endgame. ✅Attack, defense. ❌Weaknesses: sometimes does not play Stockfish's best move."
+    date: "2026-12-04"
+    after: "Anish Giri summed up"
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/fide-world-chess-championship-2026/game-9/gBI5kKDi/ACwXN5MX"
 ---
@@ -29,7 +36,7 @@ Game 9 of the Salesforce FIDE World Championship Match 2026 in Geneva was [drawn
 
 Trailing by two, Gukesh answered 1.e4 with 1...g6. Chess.com reports that nobody had done that in a world championship match before. He chose the "Tiger Modern" setup with ...a6 and ...b5, named after Swedish GM Tiger Hillarp Persson.
 
-Sindarov, known for his aggressive style, replied with 8.h4 and 9.g4 (7.h4 and 8.g4 in Chess.com's numbering). Gukesh then spent 26 minutes on his knight move to f6. After Sindarov castled long on move 13, Gukesh began his queenside attack with b4 and a5.
+Sindarov, true to his style, grabbed space on the kingside with 7.h4 and 8.g4. Gukesh then spent 26 minutes on his knight move to f6 on move 10. After Sindarov castled long on move 13, Gukesh began his queenside attack with b4 and a5.
 
 **The first turning points**
 
@@ -55,6 +62,8 @@ Gukesh played 33...Qe6, accepting the queen trade he had avoided for 20 moves. S
 
 Sindarov's mood was mixed. "I'm not happy I didn't find the winning move," he said, "but still, the game was very hard, I'm happy that I didn't lose!" Gukesh called it "a lot of fun" and said he was "burning a lot of bridges."
 
-A win for Sindarov would have made it a three-point lead. Gukesh, by contrast, survived a game that Chess.com says would have almost ended his chances. Chess.com also points out that Sindarov's blunders so far have been missed wins rather than losing mistakes.
+Anish Giri summed up the challenger on X with a scouting report: strengths in the opening, middlegame, endgame, attack and defence, and one weakness, that he "sometimes does not play Stockfish's best move."
+
+A win for Sindarov would have made it a three-point lead. Gukesh, by contrast, escaped a loss that would almost have ended his chances. Sindarov's blunders so far have been missed wins rather than losing mistakes.
 
 Gukesh gets White in Game 10 on Sunday, December 6, after today's rest day. He will hope for more than he got from the English Opening in [Game 8](/articles/gukesh-misses-20-rxd8-in-game-8-and-stays-two-points-down/). If the match is tied 7-7, a playoff starts with four 15+10 rapid games.

@@ -6,17 +6,19 @@ sourceUrl: "https://www.chess.com/news/view/carlsen-nakamura-3-0-thursday-12-03-
 lens: "results"
 continent: "global"
 selectionScore: 75
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Nakamura took two of the three 3+0 Thursday events on 9.5/11 each, with his only loss to Carlsen, who won the first. Nakamura now has 10 titles in the series."
 metaDescription: "Hikaru Nakamura won two 3+0 Thursday tournaments on December 3, each on 9.5/11, while Magnus Carlsen took the first event with nine wins in 11 games."
 image:
   src: "./_images/Hikaru_Nakamura_Waits_at_the_2026_Naroditsky_Memorial_Rapid_and_Blitz.webp"
   credit: "ChessKelly, CC BY 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AHikaru_Nakamura_Waits_at_the_2026_Naroditsky_Memorial_Rapid_and_Blitz.jpg"
+  caption: "Hikaru Nakamura in 2026"
+gameCaption: "Second event, round 8: Carlsen - Nakamura, 1-0"
 gamePgn: "nakamura-wins-two-of-three-3-0-thursday-events-carlsen-one.pgn"
 ---
 
-The world's two highest-rated players split the three tournaments of the weekly 3+0 Thursday series on December 3. [Hikaru Nakamura won two of them, and Magnus Carlsen took the first](https://www.chess.com/news/view/carlsen-nakamura-3-0-thursday-12-03-2026), each winner finishing on 9.5/11 or better in his own event.
+The world's two highest-rated players split the three tournaments of the weekly 3+0 Thursday series on December 3. [Hikaru Nakamura won two of them, and Magnus Carlsen took the first](https://www.chess.com/news/view/carlsen-nakamura-3-0-thursday-12-03-2026), each event won on 9.5/11.
 
 For Nakamura it was a first double win. It lifts him from sixth to fourth on the all-time list of 3+0 Thursday winners, with 10 titles, one more than Denis Lazavik and Jan-Krzysztof Duda.
 
@@ -38,7 +40,7 @@ Nakamura skipped the first event, then won the second on 9.5/11. The field inclu
 
 His one defeat came in round eight against Carlsen, in a Queen's Gambit. Nakamura launched a daring kingside pawn storm, but Carlsen found counterplay and then attacked himself, even with only one minute left on the clock. In the seesaw finish Nakamura had roughly 30 seconds to handle a wild position, and it proved too much.
 
-His most notable win came against Nepomniachtchi. After the Russian attacked his king, Nakamura needed only three seconds to find the winning tactic following 38...g5??.
+His most notable win came against Nepomniachtchi. After Nepomniachtchi attacked his king, Nakamura needed only three seconds to find the winning tactic following 38...g5??.
 
 Four players finished on 8.5/11. Martinez took second on tiebreaks, with Zhigalko third.
 

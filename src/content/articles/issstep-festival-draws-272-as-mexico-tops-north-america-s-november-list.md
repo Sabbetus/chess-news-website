@@ -6,7 +6,7 @@ sourceUrl: "https://chesstournamentcalendar.com/continent/north-america/"
 lens: "tournament-db"
 continent: "north-america"
 selectionScore: 0
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "North America's chess tournaments in November: a 272-player festival in Puebla, the North American Youth Championship in Mexico City, the SPICE Cup in Bellevue and the American Open in Garden Grove."
 metaDescription: "November's notable North American tournaments: Puebla's 272-player ISSSTEP festival, the Youth Championship in Mexico City, the SPICE Cup and the American Open."
 aggregateKind: "calendar-biggest"
@@ -31,7 +31,7 @@ The same hotel hosted two listings of the [XIV Torneo Internacional y Nacional d
 
 **Canada and the United States**
 
-In Niagara Falls, the [Fallsview International Chess Open Masters](https://chesstournamentcalendar.com/tournament/fallsview-international-chess-open-2026-masters-1479107/) ran November 11 to 15 with 49 players. The [main Fallsview Open](https://chesstournamentcalendar.com/tournament/fallsview-international-chess-open-2026-open-1479110/) ran November 13 to 15 and has 35.
+In Niagara Falls, the [Fallsview International Chess Open Masters](https://chesstournamentcalendar.com/tournament/fallsview-international-chess-open-2026-masters-1479107/) ran November 11 to 15 with 49 players. The [Fallsview Challengers section](https://chesstournamentcalendar.com/tournament/fallsview-international-chess-open-2026-open-1479110/) ran November 13 to 15 and has 35.
 
 Bellevue, Washington, hosted the SPICE Cup from November 4 to 9. The [20th Annual SPICE Cup Open](https://chesstournamentcalendar.com/tournament/20th-annual-spice-cup-open-1530643/) lists 45 players, and [another listing of the 2026 SPICE Cup Open](https://chesstournamentcalendar.com/tournament/2026-spice-cup-open-1509499/) at the Hilton Bellevue lists 40. A [third listing](https://chesstournamentcalendar.com/tournament/2026-spice-cup-open-fide-484086/) comes from the Washington Chess Federation.
 
@@ -41,7 +41,7 @@ The [61st American Open Chess Championship](https://chesstournamentcalendar.com/
 
 **Cuba and Central America**
 
-Cuba had several six-day events. The [Tierras Calientes 2026 Open](https://chesstournamentcalendar.com/tournament/tierras-calientes-2026-open-1543161/) in Santiago de Cuba ran November 19 to 24 with 20 players.
+Cuba had two six-day events. The [Tierras Calientes 2026 Open](https://chesstournamentcalendar.com/tournament/tierras-calientes-2026-open-1543161/) in Santiago de Cuba ran November 19 to 24 with 20 players.
 
 In Camaguey, the [Migoya in Memoriam Open](https://chesstournamentcalendar.com/tournament/migoya-in-memoriam-2026-open-1547637/) started November 26 with 45 players, and the [Premier section](https://chesstournamentcalendar.com/tournament/migoya-in-memoriam-2026-premier-1547635/) has 11. Both run to December 1.
 
