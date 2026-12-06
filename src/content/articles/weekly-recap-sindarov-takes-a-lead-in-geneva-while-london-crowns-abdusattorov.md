@@ -2,6 +2,7 @@
 title: "Weekly Recap: Sindarov Takes a Lead in Geneva While London Crowns Abdusattorov"
 type: "recap"
 publishDate: "2026-12-06"
+publishedAt: "2026-12-06T08:01:35Z"
 continent: "global"
 selectionScore: 0
 reviewStatus: "published"
