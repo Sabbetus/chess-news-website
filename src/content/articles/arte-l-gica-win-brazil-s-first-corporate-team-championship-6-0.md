@@ -1,6 +1,7 @@
 ---
 title: "Acosta's Arte & Lógica Sweep Brazil's First Corporate Team Championship"
 publishDate: "2026-12-06"
+publishedAt: "2026-12-06T07:59:11Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch"
 lens: "results"
