@@ -1,19 +1,19 @@
 ---
-title: "Arte CEO Pablo Acosta Wins First Title as a Player at Team Event"
+title: "Acosta's Arte & Lógica Sweep Brazil's First Corporate Team Championship"
 publishDate: "2026-12-06"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch"
 lens: "results"
 continent: "south-america"
 selectionScore: 28
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Arte & Lógica Educativa won all six matches at the first Brazilian Corporate Team Chess Championship in João Pessoa, two points clear of top seeds Divina Browneria. Two young masters scored 10 of the team's 19 game points."
 metaDescription: "Arte & Lógica Educativa won the first Brazilian Corporate Team Chess Championship in João Pessoa with six wins from six, two points ahead of Divina Browneria."
 image:
   src: "./_images/Pablo_Alejandro_Acosta.webp"
   credit: "Agustina Elizabeth Ruiz, CC0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3APablo_Alejandro_Acosta.jpg"
-  caption: "Pablo Alejandro Acosta"
+  caption: "Pablo Alejandro Acosta in 2024"
 ---
 
 The inaugural Brazilian Corporate Team Chess Championship ran from 20 to 22 November at the Littoral Hotel in João Pessoa, capital of Paraíba. [Arte & Lógica Educativa won all six of its matches](https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch) in a field of 23 teams representing companies and institutions.
@@ -28,9 +28,7 @@ Top seeds Divina Browneria went unbeaten, with four wins and two draws, but fini
 
 Xadrez Potiguar – Arte Aplicada A took third on nine points, ahead of Escola Crescer (8), Senhorita Doces (8) and The Poke Restaurante (8) on tiebreaks.
 
-Under the [Swiss system](/articles/swiss-system-tiebreaks/), a perfect record leaves little to argue about, but the margin over the seeded favourites was real.
-
-**A lineup of grandmaster and teenagers**
+**A grandmaster, a coach and two young masters**
 
 Argentine grandmaster Alejandro Hoffman played top board. The regulations allowed foreign players, which also let the company's CEO, Pablo Alejandro Acosta, play on board two. Acosta is a national master, Arena Grandmaster and FIDE Trainer.
 

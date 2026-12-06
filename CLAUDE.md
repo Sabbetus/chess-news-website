@@ -295,13 +295,17 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 0.**
+- 2026-12-06: pending (morning batch below).
 - 2026-12-05: user overruled the hold (9 -> 0): I held the SEC/Turlov
   piece as "allegations"; it is factual, highly relevant news of a
   regulator's filed charges, reported with both sides -- publish it. The
   allegations hold is for claims we or a source make without an official
   filing behind them, not for reporting a filed case. Published after a
   full check (Mastrokoukos's post and his "FIDE Council member" label cut:
-  no such role, so not a party).
+  no such role, so not a party). The same day the user also corrected
+  two more of my calls: the SEC piece belonged in the controversy lens
+  (legal cases are drama now), and the London piece under-played Yip's
+  final GM norm (rewritten to lead with it, Yip photo).
 - 2026-12-04: accepted (silence, 8 -> 9); the X-opinion threshold change
   (first top-name opinion lower bar) was a new request.
 - 2026-12-03: accepted (silence, 7 -> 8); the banner placements were new
@@ -480,7 +484,21 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 1 consecutive clean batch.**
+- **Current streak: 2 consecutive clean batches.**
+- 2026-12-06: drafts/2026-12-06 clean (streak 1 -> 2). Run started by
+  the morning check (07:51). One piece: ChessBase's Brazilian Corporate
+  Team Championship (28). Dropped as already covered: ChessBase's Game 9
+  and London final reports. Skipped: the Game 10 viewing notice, two
+  ChessBase product items. Not considered (scored 0, weekly online
+  series): Nakamura's eighth straight Titled Tuesday win. Minor: the
+  photo retitle "Arte CEO Pablo Acosta Wins First Title as a Player at
+  Team Event" (the checker had rejected it; now "Acosta's Arte & Lógica
+  Sweep Brazil's First Corporate Team Championship"), photo caption year,
+  a filler Swiss-system line cut, a sub-heading. Checked: every claim
+  against ChessBase (dates, 23 teams, standings and tiebreaks, lineup,
+  5½ and 4½, titles, Mecking 1977, the Kids team, the women's title),
+  the photo (Commons "Xadrez 2024", used in a pt.wikipedia draft on
+  Acosta), the built page's automatic links.
 - 2026-12-05: drafts/2026-12-05 clean (streak 0 -> 1; borderline, user
   to rule). Run started by the morning check (07:51; drafting took about
   15 minutes). Chess.com's feed answered again; r/chess now 403s (no
