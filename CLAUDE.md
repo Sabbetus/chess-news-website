@@ -485,6 +485,16 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 2 consecutive clean batches.**
+- 2026-12-06: weekly recap clean (streak stays at 2). Started by hand
+  right after the morning push. Minor: "a legal story landed on FIDE's
+  doorstep on Saturday" (the SEC filed on Friday), a line about Daniel
+  King's video (a line about a source), Abdusattorov's 7/9 added.
+  Checked: all 19 links resolve to published pieces and every claim
+  against its linked article (47 moves with White, move 31, 25 moves
+  with Black, 48-move draw, 41 moves twice, 5.5-3.5, 3/4 and 4/5 in
+  London, Yip's 2480, Reeves and £25,000/£100,000, 2804 and 12 points,
+  the cadet titles, WSTC dates and venue, 275/388/272 fields, 23 teams);
+  the photo (Sindarov, 2024 Olympiad); the 14-day phrase check.
 - 2026-12-06: drafts/2026-12-06 clean (streak 1 -> 2). Run started by
   the morning check (07:51). One piece: ChessBase's Brazilian Corporate
   Team Championship (28). Dropped as already covered: ChessBase's Game 9

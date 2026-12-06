@@ -4,7 +4,7 @@ type: "recap"
 publishDate: "2026-12-06"
 continent: "global"
 selectionScore: 0
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Sindarov leads Gukesh 5.5-3.5 in Geneva, Abdusattorov retains London, Carissa Yip gets her final GM norm, and the SEC charges FIDE's president. Our weekly recap has all 19 stories."
 image:
   src: "./_images/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad__1___v2.webp"
@@ -12,7 +12,7 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg"
 ---
 
-The World Championship match in Geneva ran through the week, with Javokhir Sindarov building a lead over Gukesh Dommaraju. The London Chess Classic produced its own winners, and a legal story landed on FIDE's doorstep on Saturday. Around those, we logged big weekend fields, youth titles and a new rating list.
+The World Championship match in Geneva ran through the week, with Javokhir Sindarov building a lead over Gukesh Dommaraju. The London Chess Classic produced its own winners, and a legal case landed on FIDE's doorstep on Friday. Around those, we logged big weekend fields, youth titles and a new rating list.
 
 **The match in Geneva**
 
@@ -22,7 +22,7 @@ Game 6 followed. Sindarov [won with Black in 25 moves and opened a 4-2 lead](/ar
 
 Gukesh answered in Game 7. He [held Sindarov to a 48-move draw with Black](/articles/gukesh-holds-black-against-sindarov-in-game-7-trails-4-5-2-5/) and ended a run of two straight losses, leaving the score at 4.5-2.5 at the halfway point.
 
-Game 8 was drawn after 41 moves. Gukesh had White and needed more, but he [missed 20.Rxd8+ and stayed two points down](/articles/gukesh-misses-20-rxd8-in-game-8-and-stays-two-points-down/) at 5-3. Daniel King's video analysis for ChessBase covers the key moments.
+Game 8 was drawn after 41 moves. Gukesh had White and needed more, but he [missed 20.Rxd8+ and stayed two points down](/articles/gukesh-misses-20-rxd8-in-game-8-and-stays-two-points-down/) at 5-3.
 
 Game 9 was wilder. Both players missed chances before it was [drawn on move 41](/articles/sindarov-misses-a-win-in-game-9-and-keeps-a-2-point-lead/), and Sindarov leads 5.5-3.5. Five games remain, and the first to 7.5 points wins.
 
@@ -32,7 +32,7 @@ Nodirbek Abdusattorov and Levon Aronian [shared the Masters lead on 3/4 after ro
 
 After round five, Aronian [led on 4/5](/articles/aronian-leads-london-on-4-5-with-abdusattorov-next-up/) with wins over Shreyas Royal, Michael Adams and Jones. Abdusattorov was his next opponent.
 
-By the end, Abdusattorov had retained the title. In the Challengers section, IM Carissa Yip [clinched her third and final GM norm](/articles/abdusattorov-wins-london-again-yip-misses-outright-challengers-win/) a round early. Her live rating of 2480 leaves her about 20 points short of the 2500 the title requires.
+By the end, Abdusattorov had retained the Masters title, unbeaten on 7/9. In the Challengers section, IM Carissa Yip [clinched her third and final GM norm](/articles/abdusattorov-wins-london-again-yip-misses-outright-challengers-win/) a round early. Her live rating of 2480 leaves her about 20 points short of the 2500 the title requires.
 
 At the same event, Rachel Reeves was named Ambassador for Girls Chess with Chess in Schools and Communities. The visit also brought news that [11-year-old Bodhana Sivanandan gets £25,000](/articles/bodhana-sivanandan-gets-25-000-with-100-000-covered-to-2028/) from next year's DCMS elite chess funding, with £100,000 covered to 2028.
 
