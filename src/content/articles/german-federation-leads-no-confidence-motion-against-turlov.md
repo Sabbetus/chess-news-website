@@ -1,6 +1,7 @@
 ---
 title: "German Federation Leads No-Confidence Motion Against FIDE President Turlov"
 publishDate: "2026-12-07"
+publishedAt: "2026-12-07T10:01:22Z"
 sourceName: "Der Spiegel"
 sourceUrl: "https://www.spiegel.de/sport/schach/schach-wm-fide-praesident-timur-turlov-wird-milliardenschwerer-anlagebetrug-vorgeworfen-der-ueberblick-a-930d5393-05a6-4147-9eb0-52626d793b01"
 lens: "drama"
