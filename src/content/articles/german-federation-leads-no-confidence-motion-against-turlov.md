@@ -63,6 +63,8 @@ Wadim Rosenstein, who lost the presidential election to Turlov 110-85 in Septemb
 
 Freedom has been FIDE's biggest financial backer since 2023. It is the main sponsor of the World Championship match now being played in Geneva, where Javokhir Sindarov leads Gukesh Dommaraju 6-4, and of the World Rapid & Blitz Championships in Istanbul from 26 to 30 December.
 
-Finnish Chess Federation president Aleksi Olander pointed to the budget. He wrote on X that FIDE's proposed 81% budget increase by 2028 relies on funding from companies linked to Turlov, and that Freedom is also the proposed main partner of the 2030 Chess Olympiad. Given the SEC lawsuit, he said, this poses a potential existential risk to FIDE without independent legal review.
+Finnish Chess Federation president Aleksi Olander pointed to the budget. He wrote on X that FIDE's proposed 81% budget increase by 2028 relies on funding from companies linked to Turlov, and that Freedom is also the proposed main partner of the 2030 Chess Olympiad.
+
+Given the SEC lawsuit, he said, this poses a potential existential risk to FIDE without independent legal review.
 
 The 40-federation threshold is a real hurdle. Whether the motion gets there will show how far the federations share Germany's view, or the Council's.
