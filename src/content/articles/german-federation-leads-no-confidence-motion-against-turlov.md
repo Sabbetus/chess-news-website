@@ -27,6 +27,12 @@ tweetEmbeds:
     after: "Luis Esquivel Golcher posted"
     text: "La Federación Panameña de Ajedrez apoya formalmente la moción de no confianza contra el Presidente de la FIDE, Timur Turlov, conforme al Art. 17.2(g) de los Estatutos de la FIDE. La FIDE merece transparencia, rendición de cuentas y trato igual para todas las federaciones. ♟️🇵🇦"
     date: "2026-12-06"
+  - url: "https://x.com/OlanderAleksi/status/2129586014947512468"
+    author: "Aleksi Olander"
+    handle: "OlanderAleksi"
+    after: "Finnish Chess Federation president Aleksi Olander"
+    text: "FIDE's proposed 81% budget increase by 2028 relies on funding from companies linked to Turlov. Freedom Holding is also the proposed main partner of the 2030 Chess Olympiad. Given the SEC lawsuit, this poses a potential existential risk to FIDE without independent legal review."
+    date: "2026-12-06"
 ---
 
 The German Chess Federation has [demanded the resignation of FIDE president Timur Turlov](https://www.spiegel.de/sport/schach/schach-wm-fide-praesident-timur-turlov-wird-milliardenschwerer-anlagebetrug-vorgeworfen-der-ueberblick-a-930d5393-05a6-4147-9eb0-52626d793b01), Der Spiegel reported on Saturday, a day after the U.S. Securities and Exchange Commission [filed a civil fraud complaint against him and his company, Freedom Holding](/articles/sec-charges-turlov-and-freedom-fide-s-biggest-backer/). Turlov and Freedom deny the allegations, which have not been tested in court.
@@ -56,5 +62,7 @@ Wadim Rosenstein, who lost the presidential election to Turlov 110-85 in Septemb
 **What is at stake**
 
 Freedom has been FIDE's biggest financial backer since 2023. It is the main sponsor of the World Championship match now being played in Geneva, where Javokhir Sindarov leads Gukesh Dommaraju 6-4, and of the World Rapid & Blitz Championships in Istanbul from 26 to 30 December.
+
+Finnish Chess Federation president Aleksi Olander pointed to the budget. He wrote on X that FIDE's proposed 81% budget increase by 2028 relies on funding from companies linked to Turlov, and that Freedom is also the proposed main partner of the 2030 Chess Olympiad. Given the SEC lawsuit, he said, this poses a potential existential risk to FIDE without independent legal review.
 
 The 40-federation threshold is a real hurdle. Whether the motion gets there will show how far the federations share Germany's view, or the Council's.
