@@ -1,12 +1,12 @@
 ---
-title: "Mar de Ajo Open Draws 95 as November's Biggest Classical Field in South America"
+title: "Mar de Ajo Open Draws 95 to Top South America's November List"
 publishDate: "2026-12-07"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/south-america/"
 lens: "tournament-db"
 continent: "south-america"
 selectionScore: 0
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "South America's chess tournaments in November: the VIII Abierto Internacional Mar de Ajo drew 95 players, the Brazilian Women's Championship ran six days in Florianópolis, and Rio Negrinho hosted the 1st Aberto do Brasil."
 metaDescription: "November's notable South American classical events: Mar de Ajo drew 95 players, the Brazilian Women's Championship ran six days, and Rio Negrinho held an open."
 aggregateKind: "calendar-biggest"

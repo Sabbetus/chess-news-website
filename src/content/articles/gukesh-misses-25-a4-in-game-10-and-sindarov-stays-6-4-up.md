@@ -6,7 +6,7 @@ sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-g
 lens: "results"
 continent: "europe"
 selectionScore: 130
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Gukesh sacrificed the exchange with 17.Ng5 and got his best position of the match in Game 10, then missed 25.a4. Sindarov held the draw and leads 6-4 with four games left."
 metaDescription: "Gukesh built a strong attack in Game 10 against Sindarov's Petroff, missed 25.a4 and had to scramble for a 43-move draw. Sindarov leads 6-4."
 additionalSources:
@@ -18,6 +18,7 @@ image:
   src: "./_images/NZ9_0632_t_02.webp"
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANZ9_0632_t_02.jpg"
+  caption: "Gukesh Dommaraju"
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/fide-world-chess-championship-2026/game-10/NhfhTSep/nC4lSdLF"
 tweetEmbeds:
@@ -35,7 +36,7 @@ It was Gukesh's second straight game with real winning chances. He had to surviv
 
 **A novelty in the Petroff**
 
-After the failed 1.c4 in Game 9, Gukesh went back to 1.e4. Sindarov had held the Petroff Defence in [Game 4](/articles/game-4-is-a-34-move-petroff-draw-and-the-match-stays-level/), and Gukesh's team clearly used the rest day to look for a way through it.
+After the unsuccessful 1.c4 in Game 8, his previous game with White, Gukesh went back to 1.e4. Sindarov had held the Petroff Defence in [Game 4](/articles/game-4-is-a-34-move-petroff-draw-and-the-match-stays-level/), and Gukesh's team clearly used the rest day to look for a way through it.
 
 The answer was 8.Qe2, a rarity in the line. Most games reaching the position had seen 8.Qd2, with 8.Bd3 also tried. ChessBase explained the idea: discourage Black from castling queenside, since a queen transfer from e2 to b5 would be particularly effective.
 
@@ -55,7 +56,7 @@ The decisive moment came at move 25. The strongest move was 25.a4, which in some
 
 Gukesh spent 15 minutes and chose [25.f4](#game-embed). A later 27.a4?! came too late, since 27.Bxc6 was needed to keep the initiative.
 
-His grip loosened from there. Moves such as 30.Bc4, 33.Rh7 and 34.Ka2 looked hesitant, and he was left with about two minutes against Sindarov's ten.
+His grip loosened from there. 30.Bc4 looked hesitant, 33.Rh7 and 34.Ka2 were inaccurate, and he was left with about two minutes against Sindarov's ten.
 
 **The time scramble**
 

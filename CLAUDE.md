@@ -294,8 +294,9 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 0.**
-- 2026-12-06: pending (morning batch below).
+- **Current review-acceptance streak: 1.**
+- 2026-12-07: pending (morning batch below).
+- 2026-12-06: accepted (silence, 0 -> 1).
 - 2026-12-05: user overruled the hold (9 -> 0): I held the SEC/Turlov
   piece as "allegations"; it is factual, highly relevant news of a
   regulator's filed charges, reported with both sides -- publish it. The
@@ -484,7 +485,27 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 2 consecutive clean batches.**
+- **Current streak: 3 consecutive clean batches.**
+- 2026-12-07: drafts/2026-12-07 clean (streak 2 -> 3; borderline, user
+  to rule). Run started by the morning check (07:51). Chess.com's RSS
+  answered 403 again (the other feeds carried the run); r/chess 403.
+  Two pieces: FIDE's Game 10 report merged with ChessBase's report and
+  Daniel King (130), South America's November calendar. Borderline: Game
+  10 "After the failed 1.c4 in Game 9" -- Gukesh had Black in Game 9;
+  the 1.c4 was Game 8 (fixed). Minor: "30.Bc4, 33.Rh7 and 34.Ka2 looked
+  hesitant" (FIDE: 30.Bc4 hesitant; ChessBase: the others inaccurate),
+  Gukesh photo uncaptioned; calendar headline "November's Biggest
+  Classical Field in South America" (the list is notable events only;
+  now "Mar de Ajo Open Draws 95 to Top South America's November List").
+  Added under the X rule (pipeline, first top-name opinion): Giri's
+  "can't fault Gukesh" post. Checked: every Game 10 claim against FIDE
+  and ChessBase (43 moves, 8.Qe2 and the 8.Qd2/8.Bd3 alternatives,
+  9...Rb8, 15.Qh2, 16...Bf6, 18 minutes and 17.Ng5!, 18.Rxd1, "a billion
+  choices", 18...Rfe8, 23...g5!/23...Qe5, 24.Be4, 25.a4 vs 25.f4 after
+  15 minutes, 27.a4?!/27.Bxc6, 2 vs 10 minutes, 39.f6! in 30 seconds,
+  38...Re5, the light-square checks, quotes, Game 11 time), the board,
+  the photo (Gukesh; not on the front page), all 20 calendar entries
+  against the data, the built pages' automatic links.
 - 2026-12-06: weekly recap clean (streak stays at 2). Started by hand
   right after the morning push. Minor: "a legal story landed on FIDE's
   doorstep on Saturday" (the SEC filed on Friday), a line about Daniel
