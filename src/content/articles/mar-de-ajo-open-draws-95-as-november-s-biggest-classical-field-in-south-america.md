@@ -1,6 +1,7 @@
 ---
 title: "Mar de Ajo Open Draws 95 to Top South America's November List"
 publishDate: "2026-12-07"
+publishedAt: "2026-12-07T08:08:02Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/south-america/"
 lens: "tournament-db"

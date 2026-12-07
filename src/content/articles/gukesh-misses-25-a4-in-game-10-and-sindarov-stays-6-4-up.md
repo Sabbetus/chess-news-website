@@ -1,6 +1,7 @@
 ---
 title: "Gukesh Misses 25.a4 in Game 10, and Sindarov Stays 6-4 Up"
 publishDate: "2026-12-07"
+publishedAt: "2026-12-07T08:08:02Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-10-gukesh-misses-a-chance-to-strike-back/"
 lens: "results"
