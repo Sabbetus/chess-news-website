@@ -106,8 +106,7 @@ export default function linkHubs() {
     })(tree);
 
     const used = new Set(own ? [`/${own[1]}/${own[2]}/`] : []);
-    // Player pages link events, not other players (user's call, 2026-12-08).
-    const counts = { player: own?.[1] === 'players' ? Infinity : 0, event: 0 };
+    const counts = { player: 0, event: 0 };
     // Links the article already has to our own pages count as used.
     (function collect(node) {
       if (node.tagName === 'a' && typeof node.properties?.href === 'string') used.add(node.properties.href);
