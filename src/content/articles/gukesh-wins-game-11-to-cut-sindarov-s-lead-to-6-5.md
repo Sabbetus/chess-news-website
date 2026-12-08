@@ -1,12 +1,12 @@
 ---
-title: "Gukesh Dommaraju Grinds Out First Win to Make It 6-5 in Geneva"
+title: "Gukesh Dommaraju Grinds Out His First Win and Cuts Sindarov's Lead to 6-5"
 publishDate: "2026-12-08"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/"
 lens: "results"
 continent: "europe"
 selectionScore: 130
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Gukesh won his first game of the Geneva match, beating Sindarov after the challenger missed a draw at move 42 and slipped at 54.Rc4. It's 6-5 with three games left."
 metaDescription: "Gukesh won Game 11 of the World Championship match in Geneva after Sindarov missed a draw, cutting the challenger's lead to 6-5 with three games left."
 additionalSources:
@@ -16,7 +16,7 @@ image:
   src: "./_images/Dommaraju_Gukesh_v_Arjun_Erigaisi_Tata_2023_-_13.webp"
   credit: "Frans Peeters Photography, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ADommaraju_Gukesh_v_Arjun_Erigaisi_Tata_2023_-_13.jpg"
-  caption: "Gukesh Dommaraju"
+  caption: "Gukesh Dommaraju (left) against Arjun Erigaisi in 2023"
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/fide-world-chess-championship-2026/game-11/bAU22Apj/JCsNRDzc"
 tweetEmbeds:
@@ -28,7 +28,7 @@ tweetEmbeds:
     date: "2026-12-07"
 ---
 
-Defending champion Gukesh Dommaraju has his first win of the Salesforce FIDE World Championship Match 2026. In Game 11 in Geneva, [he ground down Javokhir Sindarov](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/), cutting the challenger's lead to 6-5 with three games to play.
+Defending champion Gukesh Dommaraju has his first win of the Salesforce FIDE World Championship Match 2026. In Game 11 in Geneva, [he ground down Javokhir Sindarov in 68 moves](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/), cutting the challenger's lead to 6-5 with three games to play.
 
 Sindarov, who had led by two points after [Game 10](/articles/gukesh-misses-25-a4-in-game-10-and-sindarov-stays-6-4-up/), had the white pieces and avoided 1.e4, which he had played in four of his five earlier White games.
 
@@ -64,7 +64,7 @@ With queens off, Gukesh believed he had excellent winning chances thanks to his 
 
 Sindarov's lead is down to a single point, and the match is open again. He admitted he had mishandled key moments and must manage the final phase better. The loss came from time pressure and one slip in an ending he had assessed correctly, which is a worry for a challenger who had looked sharper for most of the match.
 
-Gukesh looked visibly relieved. He said he was happy to score his first-ever win against Sindarov at such an important moment. Having suffered through [Game 10](/articles/gukesh-misses-25-a4-in-game-10-and-sindarov-stays-6-4-up/), he now has White in Game 12 on Tuesday, with a rest day to follow.
+Gukesh looked visibly relieved. He said he was happy to score his first-ever win against Sindarov at such an important moment. Having suffered through [Game 10](/articles/gukesh-misses-25-a4-in-game-10-and-sindarov-stays-6-4-up/), he has White in Game 12, which starts at 3 p.m. today, Tuesday 8 December.
 
 **Security behind the scenes**
 

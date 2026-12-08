@@ -294,8 +294,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 1.**
-- 2026-12-07: pending (morning batch below).
+- **Current review-acceptance streak: 2.**
+- 2026-12-08: pending (morning batch below).
+- 2026-12-07: accepted (1 -> 2); the Turlov follow-up and Olander's view
+  were new requests.
 - 2026-12-06: accepted (silence, 0 -> 1).
 - 2026-12-05: user overruled the hold (9 -> 0): I held the SEC/Turlov
   piece as "allegations"; it is factual, highly relevant news of a
@@ -485,7 +487,23 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 3 consecutive clean batches.**
+- **Current streak: 4 consecutive clean batches.**
+- 2026-12-08: drafts/2026-12-08 clean (streak 3 -> 4). Run started by
+  the morning check (07:51). Chess.com 403 again; r/chess 403. Two
+  pieces: FIDE's Game 11 report merged with Daniel King (130), FIDE's
+  Freestyle Worlds postponement (15). Minor: Game 11 photo retitle "Make
+  It 6-5 in Geneva" (read as a Gukesh lead; the checker had rejected it;
+  now "Gukesh Dommaraju Grinds Out His First Win and Cuts Sindarov's Lead
+  to 6-5"), "Game 12 on Tuesday, with a rest day to follow" (no rest day
+  in FIDE's report; Game 12 is today), Tata photo captioned solo, 68
+  moves added; Freestyle headline "Event Co-Launched by Carlsen" reworded,
+  speculative lines and a line about the company's own figure cut,
+  Carlsen photo year. Added under the X rule (pipeline): Giri's
+  engine-commentary jab. Checked: every Game 11 claim against FIDE (1.Nf3,
+  Ramseier and Euler 1759, 11.b3/11...g5 and 15 minutes, the doubled
+  pawns, d6, 39.g4, 41.Rh2/41.Qe4, 41...Qb7, 42.Qe6 line, 54.Rc4 vs
+  54.Ke2, quotes, Howie's seminar), every Freestyle claim against FIDE's
+  statement, both photos, the built pages' automatic links.
 - 2026-12-07: drafts/2026-12-07 clean (streak 2 -> 3; borderline, user
   to rule). Run started by the morning check (07:51). Chess.com's RSS
   answered 403 again (the other feeds carried the run); r/chess 403.
