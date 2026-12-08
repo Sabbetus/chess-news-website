@@ -1320,13 +1320,37 @@ def test_board_round_type_must_match_the_linked_sentence():
     assert check_embed_sentence(body, pgn, "https://lichess.org/embed/broadcast/t/game-7-fast-classic/glKGdlBO/xU7HNTir")[1] is None
 
 
-def test_keywords_count_once_and_skip_world_title_for_age_groups():
-    # 2026-11-20: "hosting a world championship" in the World Junior opening
-    # report scored "world championship" and "world champion" (30 points).
+def test_keywords_count_once_whole_words_in_the_opening():
+    # 2026-12-08 (user's call): the world-title keywords are gone (they hit
+    # 66 of 92 candidates); keywords are whole words in the opening only.
     import selection
-    assert selection.score_keywords("hosting a world championship") == selection.KEYWORD_WEIGHTS["world championship"]
-    assert selection.score_keywords("hosting a world championship", "World Junior U20 Chess Championship begins") == 0
-    assert selection.score_keywords("the world champion lost", "Carlsen loses") == selection.KEYWORD_WEIGHTS["world champion"]
+    assert "world championship" not in selection.KEYWORD_WEIGHTS
+    assert selection.score_keywords("hosting a world championship") == 0
+    assert selection.score_keywords("Nakamura recorded a recap") == 0
+    assert selection.score_keywords("A new record") == selection.KEYWORD_WEIGHTS["record"]
+    assert selection.score_keywords("x" * 600 + " scandal") == 0
+
+
+def test_generic_world_title_story_falls_below_floor():
+    # 2026-12-08: the Freestyle Worlds postponement scored 15 on
+    # "world championship" alone and was published.
+    import selection as S
+    item = {"title": "Freestyle Chess targets November/December 2027 for Open and Women's World Championships",
+            "summary": "The 2027 FIDE Freestyle Chess World Championships will not take place in February. "
+                       "The decision was taken in coordination with FIDE.", "sourceName": "FIDE"}
+    assert S.score_item(item)[0] < S.MIN_PUBLISH_SCORE
+
+
+def test_top_player_feat_and_young_player_signals():
+    import selection as S
+    bullet = {"title": "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins",
+              "summary": "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history, "
+                         "winning by a record 15-point margin ahead of 195 titled players.", "sourceName": "Chess.com"}
+    assert S.score_item(bullet)[0] >= S.MIN_PUBLISH_SCORE
+    bodhana = {"title": "Rachel Reeves champions girls' chess",
+               "summary": "x" * 640 + " support the 11-year-old chess prodigy Bodhana Sivanandan.", "sourceName": "ChessBase"}
+    assert S.score_item(bodhana)[1].get("youngOrRecord") == S.YOUNG_OR_RECORD_BONUS
+    assert S.TITLE_NORM_RE.search("Yip Scores 3rd GM Norm In Challengers")
 
 
 def test_dash_profile_headline_is_feature_and_media_teaser_gets_no_elite_bonus():

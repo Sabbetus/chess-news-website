@@ -117,6 +117,22 @@
   better story): press and media round-ups get no follow-up, event-page,
   live-event, elite or major-event bonus (selection.PRESS_ROUNDUP_RE; the
   press review rescored 110 -> 30).
+  2026-12-08 (user's call, after a Freestyle Worlds postponement scored
+  15 on "world championship" alone and was published, then removed):
+  generic keywords are gone (world champion/championship, grandmaster,
+  prize, interview, opens up -- "world champion" hit 66 of 92 candidates);
+  keywords count as whole words in the headline and the opening 400
+  characters only. Specific signals replace them: a top-20 player in the
+  headline +15, a notable feat by them in the opening +10 ("8th
+  straight", "back-to-back", "unbeaten", "record"...), a young player or
+  record in the opening 700 characters +15, a title or norm in the
+  headline +15. The weekly-online penalty is -10 (was -15): a top
+  player's notable weekly win scores 15, so it fills a slot only on a
+  slow day (slots 3-4 need 20). Replayed on all 92 candidates in git
+  history: out -- Freestyle postponement, two ChessBase products, the
+  press review, the Brazilian corporate championship; in -- Nakamura's
+  Bullet Brawl skip, his Titled Tuesday streaks (slow days only), the
+  Bodhana funding piece (15), Lazavik's European Rapid title (15).
 
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular

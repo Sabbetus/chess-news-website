@@ -53,14 +53,18 @@ SOURCE_TIER_SCORE = {
 KEYWORD_WEIGHTS = {
     # High-interest storylines readers actually click on.
     "scandal": 20, "cheat": 20, "cheating": 20, "controversy": 15, "banned": 15,
-    "world champion": 15, "world championship": 15,
-    "record": 10, "youngest": 10, "grandmaster": 8, "gm title": 8,
-    "prize": 6, "upset": 8, "protest": 10, "investigation": 12,
+    # Generic words that fire on nearly every report were removed
+    # (user's call, 2026-12-08: a Freestyle Worlds postponement scored 15 on
+    # "world championship" alone; "world champion" hit 66 of 92 candidates,
+    # "grandmaster" 39, "prize" 27). The title match keeps its major-event
+    # bonus.
+    "record": 10, "youngest": 10, "gm title": 8,
+    "upset": 8, "protest": 10, "investigation": 12,
     "rating list": 18, "fide rating": 14,
     # People-centered stories (ChessBase's interviews and portraits, and
     # the occasional one from the other two sources). Small weights: a round
     # report mentions a "post-game interview" in passing.
-    "interview": 8, "opens up": 10, "childhood": 6, "grew up": 6, "in his own words": 8,
+    "childhood": 6, "grew up": 6, "in his own words": 8,
     "in her own words": 8, "his story": 6, "her story": 6, "retire": 6,
 }
 MAX_KEYWORD_SCORE = 30
@@ -507,14 +511,20 @@ AGE_GROUP_WORLDS_RE = re.compile(
 )
 
 
+# Keywords count only in the headline and the story's opening, as whole
+# words (2026-12-08: "recorded" counted as "record", a product page as
+# "cheat", and a passing mention deep in a report as the story's subject).
+KEYWORD_OPENING_CHARS = 400
+
+
 def score_keywords(text: str, title: str = "") -> int:
     """Each keyword once; one contained in a longer keyword that matched at
     the same place doesn't count again ("world champion" inside "world
     championship" -- caught 2026-11-20, 15 points twice from one phrase)."""
-    text_lower = text.lower()
+    text_lower = text[: len(title or "") + 1 + KEYWORD_OPENING_CHARS].lower()
     spans = []
     for kw in KEYWORD_WEIGHTS:
-        for m in re.finditer(re.escape(kw), text_lower):
+        for m in re.finditer(r"\b" + re.escape(kw) + r"\b", text_lower):
             spans.append((m.start(), m.end(), kw))
     age_group = bool(_AGE_GROUP_RE.search(title or ""))
     counted = set()
@@ -840,7 +850,7 @@ def score_event_page(lead: str) -> int:
 # and none of the follow-up or elite-field bonuses (each week is a new,
 # small event, and the same elite names play every week).
 LIVE_EVENT_BONUS = 30
-WEEKLY_ONLINE_PENALTY = -15
+WEEKLY_ONLINE_PENALTY = -10  # -15 until 2026-12-08 (user's call: a top player's notable weekly win may fill a slow day)
 WEEKLY_ONLINE_RE = re.compile(
     r"\b(titled tuesday|freestyle friday|bullet brawl|titled arena|blitz brawl|bullet chess championship qualifier)\b",
     re.IGNORECASE,
@@ -885,6 +895,28 @@ def score_elite_field(item: dict) -> int:
     words = set(re.findall(r"[a-z][\w'-]+", lead))
     count = sum(1 for tokens in _elite_name_tokens() if tokens & words)
     return ELITE_FIELD_BONUS[min(count, 3)] if count >= 2 else 0
+
+
+TOP_PLAYER_BONUS = 15
+NOTABLE_FEAT_BONUS = 10
+YOUNG_OR_RECORD_BONUS = 15
+TITLE_NORM_BONUS = 15
+YOUNG_OPENING_CHARS = 700  # 400 (and 600) missed Bodhana's "11-year-old" (ChessBase's coy lede)
+NOTABLE_FEAT_RE = re.compile(
+    r"\b(\d+(st|nd|rd|th) straight|back-to-back|unbeaten|perfect score|record|in a row|streak)\b", re.IGNORECASE)
+YOUNG_OR_RECORD_RE = re.compile(r"\b(\d{1,2}-year-old|youngest|record)\b", re.IGNORECASE)
+TITLE_NORM_RE = re.compile(
+    r"\b(gm norm|im norm|wgm norm|wim norm|grandmaster norm|becomes? (a |\w+'s )?(grandmaster|gm)"
+    r"|\d+(st|nd|rd|th) (gm|grandmaster))\b", re.IGNORECASE)
+
+
+def lead_opening(item: dict, chars: int) -> str:
+    return f"{item.get('title', '')} {(item.get('summary') or '').strip()[:chars]}"
+
+
+def _top_player_in(title: str) -> bool:
+    words = set(re.findall(r"[a-z][\w'-]+", title.lower()))
+    return any(tokens & words for tokens in _elite_name_tokens())
 
 
 def score_item(item: dict, trend_titles: list[str] | None = None) -> tuple[int, dict]:
@@ -948,6 +980,23 @@ def score_item(item: dict, trend_titles: list[str] | None = None) -> tuple[int, 
     if PRESS_ROUNDUP_RE.search(item.get("title") or ""):
         for key in ("followUp", "eventPage", "liveEvent", "eliteField", "majorTournament"):
             breakdown[key] = 0
+
+    # Specific signals that replace the generic keywords (user's call,
+    # 2026-12-08). A top-20 player in the headline (+15; two or more already
+    # get the elite-field bonus), a notable feat by them in the opening
+    # (+10: "8th straight", "back-to-back", "unbeaten", "record"...), a young
+    # player or record in the opening (+15), a title or norm in the
+    # headline (+15).
+    if not (feature or governance):
+        title = item.get("title") or ""
+        if breakdown["eliteField"] == 0 and _top_player_in(title):
+            breakdown["topPlayer"] = TOP_PLAYER_BONUS
+            if NOTABLE_FEAT_RE.search(lead_opening(item, KEYWORD_OPENING_CHARS)):
+                breakdown["notableFeat"] = NOTABLE_FEAT_BONUS
+        if YOUNG_OR_RECORD_RE.search(lead_opening(item, YOUNG_OPENING_CHARS)):
+            breakdown["youngOrRecord"] = YOUNG_OR_RECORD_BONUS
+        if TITLE_NORM_RE.search(title):
+            breakdown["titleNorm"] = TITLE_NORM_BONUS
 
     # A world age-group championship result (cadets, youth, juniors) lost
     # the world-title keyword in the 2026-11-20 rescale and could score 0
