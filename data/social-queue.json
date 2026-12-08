@@ -2697,7 +2697,8 @@
     "publishDate": "2026-12-08",
     "selectionScore": 15,
     "postedFacebookAt": null,
-    "postedThreadsAt": null
+    "postedThreadsAt": null,
+    "withdrawn": true
   },
   {
     "slug": "gukesh-wins-game-11-to-cut-sindarov-s-lead-to-6-5",
