@@ -514,7 +514,7 @@ AGE_GROUP_WORLDS_RE = re.compile(
 # Keywords count only in the headline and the story's opening, as whole
 # words (2026-12-08: "recorded" counted as "record", a product page as
 # "cheat", and a passing mention deep in a report as the story's subject).
-KEYWORD_OPENING_CHARS = 400
+KEYWORD_OPENING_CHARS = 700  # one window for every opening signal (400 missed Bodhana's "11-year-old" at 643; 700 for all changed one of 92 past scores)
 
 
 def score_keywords(text: str, title: str = "") -> int:
@@ -901,7 +901,6 @@ TOP_PLAYER_BONUS = 15
 NOTABLE_FEAT_BONUS = 10
 YOUNG_OR_RECORD_BONUS = 15
 TITLE_NORM_BONUS = 15
-YOUNG_OPENING_CHARS = 700  # 400 (and 600) missed Bodhana's "11-year-old" (ChessBase's coy lede)
 NOTABLE_FEAT_RE = re.compile(
     r"\b(\d+(st|nd|rd|th) straight|back-to-back|unbeaten|perfect score|record|in a row|streak)\b", re.IGNORECASE)
 YOUNG_OR_RECORD_RE = re.compile(r"\b(\d{1,2}-year-old|youngest|record)\b", re.IGNORECASE)
@@ -993,7 +992,7 @@ def score_item(item: dict, trend_titles: list[str] | None = None) -> tuple[int, 
             breakdown["topPlayer"] = TOP_PLAYER_BONUS
             if NOTABLE_FEAT_RE.search(lead_opening(item, KEYWORD_OPENING_CHARS)):
                 breakdown["notableFeat"] = NOTABLE_FEAT_BONUS
-        if YOUNG_OR_RECORD_RE.search(lead_opening(item, YOUNG_OPENING_CHARS)):
+        if YOUNG_OR_RECORD_RE.search(lead_opening(item, KEYWORD_OPENING_CHARS)):
             breakdown["youngOrRecord"] = YOUNG_OR_RECORD_BONUS
         if TITLE_NORM_RE.search(title):
             breakdown["titleNorm"] = TITLE_NORM_BONUS

@@ -1328,7 +1328,7 @@ def test_keywords_count_once_whole_words_in_the_opening():
     assert selection.score_keywords("hosting a world championship") == 0
     assert selection.score_keywords("Nakamura recorded a recap") == 0
     assert selection.score_keywords("A new record") == selection.KEYWORD_WEIGHTS["record"]
-    assert selection.score_keywords("x" * 600 + " scandal") == 0
+    assert selection.score_keywords("x" * 900 + " scandal") == 0
 
 
 def test_generic_world_title_story_falls_below_floor():

@@ -121,11 +121,11 @@
   15 on "world championship" alone and was published, then removed):
   generic keywords are gone (world champion/championship, grandmaster,
   prize, interview, opens up -- "world champion" hit 66 of 92 candidates);
-  keywords count as whole words in the headline and the opening 400
-  characters only. Specific signals replace them: a top-20 player in the
+  keywords count as whole words in the headline and the opening 700
+  characters only (one window for every signal). Specific signals replace them: a top-20 player in the
   headline +15, a notable feat by them in the opening +10 ("8th
   straight", "back-to-back", "unbeaten", "record"...), a young player or
-  record in the opening 700 characters +15, a title or norm in the
+  record in the opening +15, a title or norm in the
   headline +15. The weekly-online penalty is -10 (was -15): a top
   player's notable weekly win scores 15, so it fills a slot only on a
   slow day (slots 3-4 need 20). Replayed on all 92 candidates in git
