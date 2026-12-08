@@ -31,4 +31,4 @@ The Nordic Chess Festival is a new open tournament in Kangasala, next to Tampere
 
 The main event is a nine-round Swiss in a single open group, so grandmasters, chess content creators and club players all play in the same field. The time control is 90 minutes for 40 moves plus 30 minutes, with 30 seconds added per move from move one. Games are FIDE and Finnish rated, and GM, IM, WGM and WIM norms are possible.
 
-The confirmed guests include GM Nigel Short, the 1993 world championship challenger, IM Eric Rosen and WCM Alexandra Prado, both known for their chess content, and WGM [Bodhana Sivanandan](/players/bodhana-sivanandan/). Nordic grandmasters Tomi Nybäck, Hannes Hlífar Stefánsson, Allan Stig Rasmussen and Boris Chatalbashev, and Lithuania's Šarūnas Šulskis, are also on the list.
+The confirmed guests include GM Nigel Short, the 1993 world championship challenger, IM Eric Rosen and WCM Alexandra Prado, both known for their chess content, and WGM Bodhana Sivanandan. Nordic grandmasters Tomi Nybäck, Hannes Hlífar Stefánsson, Allan Stig Rasmussen and Boris Chatalbashev, and Lithuania's Šarūnas Šulskis, are also on the list.

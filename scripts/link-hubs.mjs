@@ -6,8 +6,8 @@
 // Rules: full names and listed aliases only (a bare surname collides --
 // Javokhir vs Komil Sindarov); each player or event linked at most once;
 // never inside headings, quotes, code or an existing link; only published
-// player/event pages; article files only (profiles don't link to
-// themselves).
+// player/event pages; articles and player/event page bodies (a page never
+// links to itself).
 import { readdirSync, readFileSync } from 'node:fs';
 
 // Every profiled player gets one link (user's call, 2026-10-23).
@@ -79,7 +79,11 @@ export default function linkHubs() {
 
   return (tree, file) => {
     const path = file?.path ?? file?.history?.[0] ?? '';
-    if (!path.includes('/content/articles/')) return;
+    // Articles, and the bodies of player and event pages (user's call,
+    // 2026-12-08: the Nordic Chess Festival page named Bodhana Sivanandan
+    // without linking her page). A page never links to itself.
+    const own = path.match(/\/content\/(players|events)\/([^/]+)\.md$/);
+    if (!path.includes('/content/articles/') && !own) return;
     // A link to the article's own source, wrapped around text that names a
     // player or event we have a page for, gives way to the internal link:
     // the sources are already listed under the article (user's call,
@@ -101,7 +105,7 @@ export default function linkHubs() {
       });
     })(tree);
 
-    const used = new Set();
+    const used = new Set(own ? [`/${own[1]}/${own[2]}/`] : []);
     const counts = { player: 0, event: 0 };
     // Links the article already has to our own pages count as used.
     (function collect(node) {
