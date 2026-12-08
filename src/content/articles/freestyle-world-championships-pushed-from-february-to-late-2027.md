@@ -1,6 +1,7 @@
 ---
 title: "Freestyle Chess Worlds, Co-Founded by Carlsen, Move From February to Late 2027"
 publishDate: "2026-12-08"
+publishedAt: "2026-12-08T08:04:34Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/freestyle-chess-targets-november-december-2027-for-open-and-womens-world-championships/"
 lens: "results"

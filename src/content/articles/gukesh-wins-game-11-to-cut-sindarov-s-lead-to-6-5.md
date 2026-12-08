@@ -1,6 +1,7 @@
 ---
 title: "Gukesh Dommaraju Grinds Out His First Win and Cuts Sindarov's Lead to 6-5"
 publishDate: "2026-12-08"
+publishedAt: "2026-12-08T08:04:34Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-11-gukesh-grinds-out-his-first-win-in-the-match/"
 lens: "results"
