@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Beats Gukesh in 33 Moves and Needs Half a Point"
 publishDate: "2026-12-09"
+publishedAt: "2026-12-09T08:04:20Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/"
 lens: "results"

@@ -1,6 +1,7 @@
 ---
 title: "Karen Open Draws 396 to Top Africa's November Tournaments"
 publishDate: "2026-12-09"
+publishedAt: "2026-12-09T08:04:20Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/africa/"
 lens: "tournament-db"
