@@ -6,7 +6,7 @@ sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-g
 lens: "results"
 continent: "europe"
 selectionScore: 115
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "On his 21st birthday, Sindarov beat Gukesh with a queen sacrifice on e2 to lead 7-5 in Geneva. He needs half a point from two games to become World Champion."
 metaDescription: "Javokhir Sindarov beat Gukesh Dommaraju in 33 moves in Game 12 in Geneva, leading 7-5 and needing half a point from two games to win the title."
 additionalSources:
@@ -18,7 +18,7 @@ image:
   src: "./_images/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad__2.webp"
   credit: "TheBoburshokh, CC BY 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%282%29.jpg"
-  caption: "Javokhir Sindarov"
+  caption: "Javokhir Sindarov at the 2024 Olympiad"
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/fide-world-chess-championship-2026/game-12/vRbnvNEi/AiVxfFne"
 ---
@@ -37,9 +37,9 @@ Sindarov took his time over the slightly mysterious 10...a6 and castled long on 
 
 **Where it went wrong**
 
-Gukesh spent 20 minutes on one move and found no way to pressure Black. By move 23 he had about 35 minutes to Sindarov's nearly 70, and the commentators were leaning toward a draw.
+Gukesh spent 20 minutes on one move and found no way to pressure Black. By move 23 he had about 35 minutes to Sindarov's nearly 70, and the commentators were leaning toward a draw. Gukesh later admitted he had lost his sense of danger with 18.f3, an attempt at kingside activity that let Black regroup.
 
-Then came 23.Reg1, giving up the e-file. FIDE says 23.g5 would have kept the balance, though ChessBase points out the engines still saw the position as roughly equal after the rook move itself. Gukesh later admitted he lost his sense of danger with 18.f3 and let his wish to win affect his judgment.
+Then came 23.Reg1, giving up the e-file. FIDE, which felt Gukesh's wish to win was affecting his objectivity, says 23.g5 would have kept the balance, though ChessBase points out the engines still saw the position as roughly equal after the rook move itself.
 
 The real damage was two king moves, 25.Kc1?! and 26.Kd2?, the second of which ChessBase calls the losing move. With queens and many pieces still on the board, a king in the centre was too exposed. Gukesh understood the danger after 26...Be5, but it was too late.
 
@@ -55,7 +55,7 @@ FIDE recalled that birthdays have gone both ways in title matches. Magnus Carlse
 
 Asked how he recovered from Monday's loss, Sindarov credited his coaches and family. They reminded him how happy he would have been before the match to lead by a point with three games left. Monday's defeat, covered in our report on [Gukesh's first win in game 11](/articles/gukesh-wins-game-11-to-cut-sindarov-s-lead-to-6-5/), had briefly made it 6-5.
 
-Gukesh promised to keep fighting and stressed the match is not mathematically over. He has Black in game 13 on Thursday 10 December at 3 p.m., after Wednesday's rest day. Peter Leko said two straight wins to force tiebreaks would rank among the greatest miracles in sport, and Peter Svidler noted Gukesh now has to go all-in.
+Gukesh stressed the match is not mathematically over: "I'll come back again and keep trying." He has Black in game 13 on Thursday 10 December at 3 p.m., after today's rest day. Peter Leko said two straight wins to force tiebreaks would rank among the greatest miracles in sport, and Peter Svidler noted Gukesh now has to go all-in.
 
 One statistic offers him a sliver of hope: three of the four decisive games so far were won by Black. ChessBase lists only three earlier completed title matches with more Black wins than White: Alekhine v Bogoljubow in 1934, Botvinnik v Bronstein in 1951 and Anand v Carlsen in 2013.
 

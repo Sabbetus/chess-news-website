@@ -6,7 +6,7 @@ sourceUrl: "https://chesstournamentcalendar.com/continent/africa/"
 lens: "tournament-db"
 continent: "africa"
 selectionScore: 0
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Africa's chess tournaments in November: the Karen Open in Kenya drew 396 players, and the USSA Championships in Kimberley ran five days with 308. Nigerian zonals and a Botswana open also made the list."
 metaDescription: "The Karen Open in Kenya drew 396 players in November, the biggest field on Africa's list. The USSA Championships in Kimberley ran five days with 308."
 aggregateKind: "calendar-biggest"
@@ -25,9 +25,9 @@ A second listing under the same name, [also from Karen Chess Club](https://chess
 
 **The longest event**
 
-The longest event on the list was the [USSA Chess Championships 2026](https://chesstournamentcalendar.com/tournament/ussa-chess-championships-2026-1549804/) in Kimberley, South Africa. It started on 30 November and runs to 4 December, five days of classical chess. University Sport South Africa (USSA) Chess is the organizer, and 308 players are registered.
+The longest event on the list was the [USSA Chess Championships 2026](https://chesstournamentcalendar.com/tournament/ussa-chess-championships-2026-1549804/) in Kimberley, South Africa. It started on 30 November and ran to 4 December, five days of classical chess. University Sport South Africa (USSA) Chess organized it, with 308 players registered.
 
-Since the event finishes in December, its result belongs to next month's reporting. For what is on the schedule now, see [a first look at what's coming up this month](/articles/uganda-opens-africa-s-december-with-rwabushenyi-memorial/).
+For what is on the schedule now, see [a first look at what's coming up this month](/articles/uganda-opens-africa-s-december-with-rwabushenyi-memorial/).
 
 **Kenya's weekend circuit**
 
@@ -43,7 +43,7 @@ Nigeria held two regional championships. The [North West Zonal Chess Championshi
 
 In Benin City, the [Edo Chess Classic](https://chesstournamentcalendar.com/tournament/edo-chess-classic-1522928/) drew 64 players on 7 November.
 
-In Botswana, the [2026 Botash Chess Championship-Open Section](https://chesstournamentcalendar.com/tournament/2026-botash-chess-championship-open-section-1539006/) was a three-day classical event in Sowa from 27 to 29 November. The Botswana Chess Federation organized it, and 29 players are registered.
+In Botswana, the [2026 Botash Chess Championship-Open Section](https://chesstournamentcalendar.com/tournament/2026-botash-chess-championship-open-section-1539006/) was a three-day classical event in Sowa from 27 to 29 November. The Botswana Chess Federation organized it, with 29 players.
 
 **South Africa and the rapid events**
 

@@ -310,8 +310,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 2.**
-- 2026-12-08: pending (morning batch below).
+- **Current review-acceptance streak: 3.**
+- 2026-12-09: pending (morning batch below).
+- 2026-12-08: accepted (silence, 2 -> 3); the scoring rework, the
+  Nordic Chess Festival page and the player-page links were new requests.
 - 2026-12-07: accepted (1 -> 2); the Turlov follow-up and Olander's view
   were new requests.
 - 2026-12-06: accepted (silence, 0 -> 1).
@@ -503,7 +505,26 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 4 consecutive clean batches.**
+- **Current streak: 5 consecutive clean batches.**
+- 2026-12-09: drafts/2026-12-09 clean (streak 4 -> 5; borderline, user
+  to rule). Run started by the morning check (07:51). Chess.com 403
+  again; r/chess 403. Two pieces: FIDE's Game 12 report merged with
+  ChessBase's report and Daniel King (115), Africa's November calendar.
+  ChessBase's Game 11 report dropped as covered; FIDE's Staunton-pieces
+  item skipped as a promotion. Borderline: "Gukesh later admitted he lost
+  his sense of danger with 18.f3 and let his wish to win affect his
+  judgment" -- he admitted the first; the second is FIDE's reading (now
+  attributed to FIDE). Minor: photo caption year, Gukesh's "I'll come
+  back again and keep trying" added, "after Wednesday's rest day"
+  (today); calendar tense for the finished USSA and Botash events.
+  Checked: every Game 12 claim against FIDE and ChessBase (Petrov in
+  games 4/10/12, 5.Nc3, 6...Nc6, 7...Bf5, 8.Qd5 novelty, 10...a6, 20
+  minutes, 13...O-O-O, 14 knight exchange, 18.f3, 23.Reg1/23.g5, 35 vs
+  ~70 minutes, 25.Kc1?! 26.Kd2?, 26...Be5, 31...Bd7, 33...Qe2+, birthday
+  history, the three Black-wins matches, Leko, Svidler, Game 13 time),
+  every move against the Lichess game, all calendar entries against the
+  data, the photo, the built pages' automatic links. No X post added
+  (no party post; the opinions were not top names or were dated).
 - 2026-12-08: drafts/2026-12-08 clean (streak 3 -> 4). Run started by
   the morning check (07:51). Chess.com 403 again; r/chess 403. Two
   pieces: FIDE's Game 11 report merged with Daniel King (130), FIDE's
