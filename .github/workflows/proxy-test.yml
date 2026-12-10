@@ -15,9 +15,6 @@ jobs:
           urls=(
             "https://www.chess.com/rss/news"
             "https://www.chess.com/news"
-            "https://www.reddit.com/r/chess/top/.rss?t=day"
-            "https://www.reddit.com/r/chess/top.json?t=day&limit=25"
-            "https://old.reddit.com/r/chess/top.json?t=day&limit=25"
           )
           for u in "${urls[@]}"; do
             echo "== $u"

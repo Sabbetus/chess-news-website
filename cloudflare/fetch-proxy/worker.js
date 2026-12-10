@@ -1,12 +1,8 @@
 // Fetch proxy for the news pipeline (GitHub's runners get 403 from
-// Chess.com and Reddit). GET /?url=<encoded URL> with the header
+// Chess.com). GET /?url=<encoded URL> with the header
 // "X-Proxy-Key: <PROXY_KEY secret>". Only the hosts below are allowed, so
 // the Worker can't be used as an open proxy.
-const ALLOWED_HOSTS = new Set([
-  "www.chess.com",
-  "www.reddit.com",
-  "old.reddit.com",
-]);
+const ALLOWED_HOSTS = new Set(["www.chess.com"]);
 
 const USER_AGENT =
   "Mozilla/5.0 (compatible; ChessHeraldBot/1.0; +https://chessherald.com/contact/)";

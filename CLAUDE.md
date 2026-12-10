@@ -273,6 +273,13 @@
   top list without a page gets one, fact-checked, with a photo, published
   and pushed. Checking and updating the existing pages stays quarterly.
 
+- **No r/chess fan-buzz bonus** (user's call, 2026-12-10). Reddit
+  blocks GitHub's and Cloudflare's addresses and no longer lets us create
+  an API app, so scripts/trends.py and the fanBuzz score were removed.
+  Chess.com's feed and pages go through our Cloudflare Worker
+  (cloudflare/fetch-proxy, scripts/fetch_proxy.py; secrets FETCH_PROXY_URL
+  and FETCH_PROXY_KEY); "Fetch proxy test" is a manual workflow to check it.
+
 - **Fixes for clearly broken things may be pushed without asking**
   (user's rule, 2026-11-22, after failing "Pipeline tests" emails waited
   on a push go-ahead). A failing test or build, a failing workflow, a

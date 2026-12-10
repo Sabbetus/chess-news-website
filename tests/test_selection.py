@@ -8,7 +8,6 @@ def test_calendar_item_survives_zero_score(tmp_path, monkeypatch):
     monkeypatch.setattr(selection, "CANDIDATES_PATH", p)
     out = tmp_path / "s.json"
     monkeypatch.setattr(selection, "SELECTED_PATH", out, raising=False)
-    monkeypatch.setattr(selection, "load_trend_titles", lambda: [])
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     selection.main()
     assert "Africa" in out.read_text()
@@ -33,7 +32,7 @@ def test_press_roundup_gets_no_event_bonuses():
     item = {"title": "World Chess Championship: A look at the international press", "summary": "Gukesh Sindarov Geneva",
             "sourceName": "ChessBase", "kind": "rss", "url": "https://x/p"}
     game = dict(item, title="World Championship Game 1: A draw in the Berlin, not without tension")
-    assert selection.score_item(item, [])[0] < selection.score_item(game, [])[0]
+    assert selection.score_item(item)[0] < selection.score_item(game)[0]
 
 
 def test_same_game_number_merges_and_how_to_watch_skipped():

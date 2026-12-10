@@ -80,12 +80,6 @@ actually about this story and is a person you're comfortable quoting; delete
 anything else. The text is reproduced verbatim from X's public oEmbed, so a
 reader can click through to verify it.
 
-**Fan buzz.** `scoreBreakdown.fanBuzz` in `data/selected.json` (0, 5 or 10) is
-a small scoring nudge for candidates whose headline names someone that
-r/chess's top posts of the day are also about (scripts/trends.py). It only
-nudges ranking -- nothing from Reddit is published -- and is 0 whenever the
-Reddit fetch failed or `data/trends.json` is older than 36 hours.
-
 `reviewStatus` is deliberately kept as article-level data, not something
 implied only by "which PR is open" -- this is what lets an admin UI be
 added later without a rework: it would just read/write this same field
