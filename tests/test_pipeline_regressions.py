@@ -1460,3 +1460,15 @@ def test_board_check_catches_game_number_and_unplayed_games():
     forfeit = '[White "Artemiev, Vladislav"]\n[Black "Carlsen, Magnus"]\n[Result "1-0"]\n[Termination "Unplayed"]\n\n1. d4 { [%clk 0:03:02] } 1-0'
     assert is_unplayed(forfeit) and not is_unplayed(played)
     assert "unplayed" in check_embed_sentence("Carlsen [won the fast classic](#game-embed).", forfeit, "")[1]
+
+
+def test_titled_players_obituary_scores_a_slot():
+    import selection
+    item = {"title": "Igor Novikov (1962-2026)", "source": "ChessBase",
+            "summary": "Ukrainian-born grandmaster Igor Novikov died last Sunday while travelling in Thailand. "
+                       "He won silver at the 1996 Olympiad with Ukraine."}
+    score, breakdown = selection.score_item(item)
+    assert breakdown.get("obituary") == selection.OBITUARY_BONUS
+    assert score >= selection.SCORE_THRESHOLD_FOR_EXTRA
+    plain = {"title": "Remembering a great club evening", "source": "ChessBase", "summary": "A grandmaster visited."}
+    assert not selection.score_item(plain)[1].get("obituary")

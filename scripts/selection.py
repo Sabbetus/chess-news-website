@@ -901,6 +901,14 @@ TOP_PLAYER_BONUS = 15
 NOTABLE_FEAT_BONUS = 10
 YOUNG_OR_RECORD_BONUS = 15
 TITLE_NORM_BONUS = 15
+OBITUARY_BONUS = 20
+# A titled player's obituary (2026-12-10: ChessBase's "Igor Novikov
+# (1962-2026)" scored 0 once the generic "grandmaster" keyword was gone;
+# obituaries had scored 43-52 before and were published).
+OBITUARY_TITLE_RE = re.compile(
+    r"\(\d{4}\s*[-\u2013]\s*\d{4}\)|\b(dies|died|passes away|passed away|in memoriam|obituary)\b", re.IGNORECASE)
+OBITUARY_TITLED_RE = re.compile(
+    r"\b(grandmaster|GM|international master|IM|WGM|WIM|world champion|olympiad|champion)\b")
 NOTABLE_FEAT_RE = re.compile(
     r"\b(\d+(st|nd|rd|th) straight|back-to-back|unbeaten|perfect score|record|in a row|streak)\b", re.IGNORECASE)
 YOUNG_OR_RECORD_RE = re.compile(r"\b(\d{1,2}-year-old|youngest|record)\b", re.IGNORECASE)
@@ -996,6 +1004,9 @@ def score_item(item: dict, trend_titles: list[str] | None = None) -> tuple[int, 
             breakdown["youngOrRecord"] = YOUNG_OR_RECORD_BONUS
         if TITLE_NORM_RE.search(title):
             breakdown["titleNorm"] = TITLE_NORM_BONUS
+    if OBITUARY_TITLE_RE.search(item.get("title") or "") and OBITUARY_TITLED_RE.search(
+            lead_opening(item, KEYWORD_OPENING_CHARS)):
+        breakdown["obituary"] = OBITUARY_BONUS
 
     # A world age-group championship result (cadets, youth, juniors) lost
     # the world-title keyword in the 2026-11-20 rescale and could score 0

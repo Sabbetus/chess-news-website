@@ -310,8 +310,9 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 3.**
-- 2026-12-09: pending (morning batch below).
+- **Current review-acceptance streak: 4.**
+- 2026-12-10: pending (morning batch below).
+- 2026-12-09: accepted (silence, 3 -> 4).
 - 2026-12-08: accepted (silence, 2 -> 3); the scoring rework, the
   Nordic Chess Festival page and the player-page links were new requests.
 - 2026-12-07: accepted (1 -> 2); the Turlov follow-up and Olander's view
@@ -505,7 +506,24 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 5 consecutive clean batches.**
+- **Current streak: 6 consecutive clean batches.**
+- 2026-12-10: no drafts; clean (streak 5 -> 6; borderline, user to
+  rule). Run started by the morning check (07:51); Chess.com 403, r/chess
+  403; a rest day in Geneva. Three candidates, all scored 0: FIDE EDU's
+  year review, ChessBase's "Chess for an Unknown Mind (2)" and its
+  obituary of GM Igor Novikov (1962-2026) -- the obituary lost the
+  generic "grandmaster" keyword in the 2026-12-08 rework (obituaries had
+  scored 43-52 and were published). Borderline: a missed story (cf. the
+  2026-10-29 Clutch day two miss). Written by hand from ChessBase ("Igor
+  Novikov, Who Coached Lenderman and Krush, Dies at 64"); every fact
+  checked against ChessBase and Wikipedia (dates, Kharkiv, Thailand,
+  titles, Soviet and Ukrainian results, Olympiads, US opens, 2614 in July
+  1999, top 100 2000-2003, students, senior golds 2023-2026 and the 2026
+  team). Photo: Commons has only a 113px photo of Novikov (and namesakes),
+  so Lenderman's 2011 photo from our store (a student named in the
+  headline; captioned with its year). Fixed at the source: a titled
+  player's obituary (a "(YYYY-YYYY)", "dies", "in memoriam" headline with
+  a title in the opening) gets +20.
 - 2026-12-09: drafts/2026-12-09 clean (streak 4 -> 5; borderline, user
   to rule). Run started by the morning check (07:51). Chess.com 403
   again; r/chess 403. Two pieces: FIDE's Game 12 report merged with
