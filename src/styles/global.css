@@ -332,14 +332,8 @@ button:focus-visible {
   width: 100%;
   margin-bottom: 16px;
 }
-/* Desktop only -- a small matching shrink so grid-card photos scale
-   down a touch along with the narrower .wrap, rather than reading
-   slightly oversized against it. Card titles/text stay full-width. */
-@media (min-width: 641px) {
-  .thumb--card {
-    width: 96%;
-  }
-}
+/* Grid-card photos fill their column, so the grid lines up with the
+   lead row and the festival banner (user's call, 2026-12-10). */
 .thumb--card .piece {
   font-size: 64px;
 }
