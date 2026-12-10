@@ -901,7 +901,7 @@ TOP_PLAYER_BONUS = 15
 NOTABLE_FEAT_BONUS = 10
 YOUNG_OR_RECORD_BONUS = 15
 TITLE_NORM_BONUS = 15
-OBITUARY_BONUS = 20
+OBITUARY_BONUS = 15
 # A titled player's obituary (2026-12-10: ChessBase's "Igor Novikov
 # (1962-2026)" scored 0 once the generic "grandmaster" keyword was gone;
 # obituaries had scored 43-52 before and were published).

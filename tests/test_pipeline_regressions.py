@@ -1469,6 +1469,6 @@ def test_titled_players_obituary_scores_a_slot():
                        "He won silver at the 1996 Olympiad with Ukraine."}
     score, breakdown = selection.score_item(item)
     assert breakdown.get("obituary") == selection.OBITUARY_BONUS
-    assert score >= selection.SCORE_THRESHOLD_FOR_EXTRA
+    assert score >= selection.MIN_PUBLISH_SCORE
     plain = {"title": "Remembering a great club evening", "source": "ChessBase", "summary": "A grandmaster visited."}
     assert not selection.score_item(plain)[1].get("obituary")

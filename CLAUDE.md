@@ -523,7 +523,8 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   so Lenderman's 2011 photo from our store (a student named in the
   headline; captioned with its year). Fixed at the source: a titled
   player's obituary (a "(YYYY-YYYY)", "dies", "in memoriam" headline with
-  a title in the opening) gets +20.
+  a title in the opening) gets +20; then +15 (user's call: slow days
+  only, slots 3-4 need 20 unless other signals add up).
 - 2026-12-09: drafts/2026-12-09 clean (streak 4 -> 5; borderline, user
   to rule). Run started by the morning check (07:51). Chess.com 403
   again; r/chess 403. Two pieces: FIDE's Game 12 report merged with
