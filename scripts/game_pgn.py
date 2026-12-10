@@ -25,6 +25,8 @@ import urllib.parse
 
 import requests
 
+import fetch_proxy
+
 USER_AGENT = "Chess-Herald-Pipeline/1.0 (https://chessherald.com)"
 TIMEOUT = 30
 KEEP_HEADERS = ("Event", "Site", "Date", "Round", "White", "Black", "Result", "Variant", "SetUp", "FEN")
@@ -38,7 +40,7 @@ EMBED_RE = re.compile(r"lichess\.org/embed/broadcast/[^/]+/[^/]+/(\w{8})/(\w{8})
 
 def _get(url: str) -> str | None:
     try:
-        response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
+        response = fetch_proxy.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
         response.raise_for_status()
         response.encoding = response.encoding or "utf-8"
         return response.text
@@ -158,7 +160,7 @@ def _chesscom_diagram_pgns(page: str) -> str | None:
     games = []
     for diagram_id in dict.fromkeys(CHESSCOM_DIAGRAM_RE.findall(page)):
         try:
-            response = requests.get(f"https://www.chess.com/callback/diagram/{diagram_id}",
+            response = fetch_proxy.get(f"https://www.chess.com/callback/diagram/{diagram_id}",
                                     headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
             response.raise_for_status()
             data = response.json()

@@ -1472,3 +1472,21 @@ def test_titled_players_obituary_scores_a_slot():
     assert score >= selection.MIN_PUBLISH_SCORE
     plain = {"title": "Remembering a great club evening", "source": "ChessBase", "summary": "A grandmaster visited."}
     assert not selection.score_item(plain)[1].get("obituary")
+
+
+def test_chesscom_goes_through_the_fetch_proxy_only_when_configured(monkeypatch):
+    import fetch_proxy
+    calls = []
+    monkeypatch.setattr(fetch_proxy.requests, "get", lambda url, **kw: calls.append((url, kw)) or "ok")
+    monkeypatch.delenv("FETCH_PROXY_URL", raising=False)
+    monkeypatch.delenv("FETCH_PROXY_KEY", raising=False)
+    fetch_proxy.get("https://www.chess.com/rss/news", headers={"User-Agent": "ua"})
+    assert calls[-1][0] == "https://www.chess.com/rss/news"
+    monkeypatch.setenv("FETCH_PROXY_URL", "https://proxy.example")
+    monkeypatch.setenv("FETCH_PROXY_KEY", "k")
+    fetch_proxy.get("https://www.chess.com/rss/news", headers={"User-Agent": "ua"})
+    url, kw = calls[-1]
+    assert url == "https://proxy.example" and kw["params"] == {"url": "https://www.chess.com/rss/news"}
+    assert kw["headers"]["X-Proxy-Key"] == "k" and kw["headers"]["X-Upstream-User-Agent"] == "ua"
+    fetch_proxy.get("https://en.chessbase.com/feed", headers={"User-Agent": "ua"})
+    assert calls[-1][0] == "https://en.chessbase.com/feed"

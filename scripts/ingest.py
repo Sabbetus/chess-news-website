@@ -28,6 +28,8 @@ from pathlib import Path
 import feedparser
 import requests
 
+import fetch_proxy
+
 from article_text import PRESS_RELEASE, fetch_full_article_text
 from continents import CONTINENT_CODES, CONTINENT_NAMES, continent_code_for, continent_url
 
@@ -76,7 +78,7 @@ def save_seen(seen: set[str]) -> None:
 
 
 def fetch_rss(url: str, source_name: str, source_tier: str, max_age_days: int | None = None) -> list[dict]:
-    resp = requests.get(url, timeout=REQUEST_TIMEOUT, headers={"User-Agent": USER_AGENT})
+    resp = fetch_proxy.get(url, timeout=REQUEST_TIMEOUT, headers={"User-Agent": USER_AGENT})
     resp.raise_for_status()
     parsed = feedparser.parse(resp.content)
 

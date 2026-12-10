@@ -18,6 +18,8 @@ from urllib.parse import urlparse
 
 import requests
 
+import fetch_proxy
+
 REQUEST_TIMEOUT = 20
 USER_AGENT = "chess-herald-ingest/0.1 (+https://github.com/Sabbetus/chess-news-website)"
 MAX_ARTICLE_TEXT_CHARS = 12000
@@ -178,7 +180,7 @@ def fetch_full_article_text(url: str) -> str | None:
         print(f"  No full-text extractor for {host}")
         return None
     try:
-        resp = requests.get(url, timeout=REQUEST_TIMEOUT, headers={"User-Agent": USER_AGENT})
+        resp = fetch_proxy.get(url, timeout=REQUEST_TIMEOUT, headers={"User-Agent": USER_AGENT})
         resp.raise_for_status()
     except requests.RequestException as exc:
         print(f"  Could not fetch full text for {url}: {exc}")

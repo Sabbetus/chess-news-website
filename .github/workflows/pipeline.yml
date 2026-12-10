@@ -71,6 +71,9 @@ jobs:
     env:
       # Per-run token log for the PR description (scripts/api_usage.py).
       API_USAGE_LOG: /tmp/api-usage.jsonl
+      # Chess.com through our Cloudflare Worker (scripts/fetch_proxy.py).
+      FETCH_PROXY_URL: ${{ secrets.FETCH_PROXY_URL }}
+      FETCH_PROXY_KEY: ${{ secrets.FETCH_PROXY_KEY }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4.2.2
