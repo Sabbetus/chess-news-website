@@ -1,0 +1,29 @@
+# Manual test of the Cloudflare fetch proxy (cloudflare/fetch-proxy) from a
+# GitHub runner, the same network the pipeline runs on. Prints each URL's
+# status direct and through the proxy, and the body size and start.
+name: Fetch proxy test
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Direct vs proxy
+        env:
+          PROXY_URL: ${{ secrets.FETCH_PROXY_URL }}
+          PROXY_KEY: ${{ secrets.FETCH_PROXY_KEY }}
+        run: |
+          urls=(
+            "https://www.chess.com/rss/news"
+            "https://www.chess.com/news"
+            "https://www.reddit.com/r/chess/top/.rss?t=day"
+            "https://www.reddit.com/r/chess/top.json?t=day&limit=25"
+            "https://old.reddit.com/r/chess/top.json?t=day&limit=25"
+          )
+          for u in "${urls[@]}"; do
+            echo "== $u"
+            d=$(curl -s -o /tmp/d -w '%{http_code}' -A 'chess-herald/1.0 (+https://chessherald.com/contact/)' "$u")
+            echo "direct: $d ($(wc -c </tmp/d) bytes)"
+            p=$(curl -s -o /tmp/p -w '%{http_code}' -H "X-Proxy-Key: $PROXY_KEY" --get --data-urlencode "url=$u" "$PROXY_URL")
+            echo "proxy:  $p ($(wc -c </tmp/p) bytes)"
+            head -c 200 /tmp/p | tr '\n' ' '; echo
+          done
