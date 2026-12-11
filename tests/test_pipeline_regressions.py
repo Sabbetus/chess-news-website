@@ -449,7 +449,7 @@ def test_fact_check_gets_who_is_who_rule_and_title_holders():
     assert "Who each description belongs to" in draft._CLAIM_VERIFICATION_PROMPT
     note = draft.title_holders_note()
     assert "U.S. Chess Championship: Wesley So won the 2026 edition" in note
-    assert "World Chess Championship: Gukesh Dommaraju" in note
+    assert "World Chess Championship: Javokhir Sindarov won the 2026 edition" in note
 
     sent = {}
 
@@ -1490,3 +1490,24 @@ def test_chesscom_goes_through_the_fetch_proxy_only_when_configured(monkeypatch)
     assert kw["headers"]["X-Proxy-Key"] == "k" and kw["headers"]["X-Upstream-User-Agent"] == "ua"
     fetch_proxy.get("https://en.chessbase.com/feed", headers={"User-Agent": "ua"})
     assert calls[-1][0] == "https://en.chessbase.com/feed"
+
+
+def test_same_game_merge_reads_merged_sources_and_spelled_numbers():
+    # 2026-12-11: King's "final game" analysis was drafted beside FIDE's
+    # title report, whose merged ChessBase source said "game thirteen".
+    import selection
+    fide = {"title": "Javokhir Sindarov is the new World Champion", "sourceName": "FIDE",
+            "summary": "Javokhir Sindarov has been crowned the 19th World Champion at the Salesforce FIDE World Championship Match 2026 after the penultimate game.",
+            "additionalSources": [{"title": "Javokhir Sindarov becomes the 19th undisputed world chess champion!", "sourceName": "ChessBase",
+                                   "summary": "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match."}]}
+    king = {"title": "Daniel King analyses the final game of the 2026 World Championship in Geneva", "sourceName": "ChessBase",
+            "summary": "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin."}
+    assert 13 in selection._story_game_numbers(fide)
+    assert selection._same_game_number(king, fide)
+
+
+def test_fetch_proxy_url_without_scheme_gets_https(monkeypatch):
+    import fetch_proxy
+    monkeypatch.setenv("FETCH_PROXY_URL", "fetch-proxy.example.workers.dev")
+    monkeypatch.setenv("FETCH_PROXY_KEY", "k")
+    assert fetch_proxy._proxy() == ("https://fetch-proxy.example.workers.dev", "k")

@@ -1356,13 +1356,27 @@ def _same_game_number(a: dict, b: dict) -> bool:
     story even from one outlet (2026-11-26: ChessBase's "World Championship
     Game 2" report and its Daniel King analysis "London System in Game 2"
     were both drafted -- the merge skipped same-source pairs)."""
-    na, nb = _game_numbers(a), _game_numbers(b)
+    na, nb = _story_game_numbers(a), _story_game_numbers(b)
     return bool(na & nb) and _same_major_event(a, b)
+
+
+def _story_game_numbers(item: dict) -> set[int]:
+    """Game numbers of an item and of the sources already merged into it
+    (2026-12-11: FIDE's "Javokhir Sindarov is the new World Champion" names
+    no game number, ChessBase's merged report says "game thirteen", and
+    Daniel King's "final game" analysis was drafted beside them)."""
+    nums = _game_numbers(item)
+    for extra in item.get("additionalSources", []):
+        nums |= _game_numbers(extra)
+    return nums
 
 
 _GAME_ORDINALS = {w: i for i, w in enumerate(
     "first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth".split(), 1)}
 _GAME_ORD_RE = re.compile(r"\b(" + "|".join(_GAME_ORDINALS) + r")\s+game\b", re.IGNORECASE)
+_GAME_CARDINALS = {w: i for i, w in enumerate(
+    "one two three four five six seven eight nine ten eleven twelve thirteen fourteen".split(), 1)}
+_GAME_CARD_RE = re.compile(r"\bgame\s+(" + "|".join(_GAME_CARDINALS) + r")\b", re.IGNORECASE)
 
 
 def _game_numbers(item: dict) -> set[int]:
@@ -1376,6 +1390,7 @@ def _game_numbers(item: dict) -> set[int]:
     lede = (item.get("summary") or item.get("body") or "")[:300]
     nums = {int(n) for n in _GAME_NO_RE.findall(lede)}
     nums |= {_GAME_ORDINALS[w.lower()] for w in _GAME_ORD_RE.findall(lede)}
+    nums |= {_GAME_CARDINALS[w.lower()] for w in _GAME_CARD_RE.findall(lede)}
     return nums
 
 

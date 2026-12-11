@@ -6,7 +6,7 @@ sourceUrl: "https://chesstournamentcalendar.com/continent/oceania/"
 lens: "tournament-db"
 continent: "oceania"
 selectionScore: 0
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Oceania's chess tournaments in November: the three-day Vikings Open in Canberra, the Geelong Open, and eight-day club championships in Sydney, Melbourne and Adelaide."
 metaDescription: "A look back at Oceania's notable November 2026 tournaments: the Vikings Open in Canberra, the Geelong Open, and multi-day club events across Australia."
 aggregateKind: "calendar-biggest"

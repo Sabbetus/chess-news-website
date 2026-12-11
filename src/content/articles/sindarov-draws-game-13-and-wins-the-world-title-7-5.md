@@ -6,16 +6,18 @@ sourceUrl: "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
 lens: "results"
 continent: "asia"
 selectionScore: 30
-reviewStatus: "draft"
-socialCopy: "Javokhir Sindarov held Gukesh to a 69-move draw in game 13 and is world champion, 7½-5½ with a game to spare. Gukesh came close to winning, and a pawn grab on move 55 let him off."
+reviewStatus: "published"
+socialCopy: "Javokhir Sindarov held Gukesh to a 69-move draw in game 13 and is world champion, 7½-5½ with a game to spare. Gukesh came close to winning but missed 56...Bf8!, which the engines say would have won."
 metaDescription: "Javokhir Sindarov drew game 13 against Gukesh in Geneva to win the World Championship match 7½-5½, one game early, at age 21."
 additionalSources:
   - sourceName: "ChessBase"
     sourceUrl: "https://en.chessbase.com/post/world-championship-2026-13"
+  - sourceName: "ChessBase"
+    sourceUrl: "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11"
 image:
-  src: "./_images/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad__1___v2.webp"
-  credit: "TheBoburshokh, CC BY 4.0, via Wikimedia Commons"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg"
+  src: "./_images/Javokhir_Sindarov.webp"
+  credit: "MiroJP, CC BY-SA 4.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov.jpg"
   caption: "Javokhir Sindarov"
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/fide-world-chess-championship-2026/game-13/S4C6oJ1k/KZhwFyVX"
@@ -49,7 +51,7 @@ FIDE's account suggests 28...a5, aiming for a queen trade after 29.g5 Qa6 and a 
 
 Long thinks had cost Gukesh the thread before in this match. After a few hesitant moves he allowed the exchange of rooks, and White's queen and knight took control of the centre.
 
-On move 42 Sindarov retreated his queen to e2, letting Black's queen reach c3 and hit e5. Gukesh pulled himself together and found the only way to stay in the game, with resources such as 45.Qd7 and 48.Nd8.
+On move 42 Sindarov retreated his queen to e2, letting Black's queen reach c3 and hit e5. Sindarov pulled himself together and found the only way to stay in the game, with resources such as 45.Qd7 and 48.Nd8.
 
 **The pawn grab on move 55**
 

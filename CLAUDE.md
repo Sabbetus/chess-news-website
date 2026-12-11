@@ -317,8 +317,11 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 4.**
-- 2026-12-10: pending (morning batch below).
+- **Current review-acceptance streak: 5.**
+- 2026-12-11: pending (morning batch below).
+- 2026-12-10: accepted (4 -> 5); the obituary bonus moved from +20 to
+  +15 (user's suggestion, minor), the Worker, Reddit removal and grid
+  width were new requests.
 - 2026-12-09: accepted (silence, 3 -> 4).
 - 2026-12-08: accepted (silence, 2 -> 3); the scoring rework, the
   Nordic Chess Festival page and the player-page links were new requests.
@@ -513,7 +516,34 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 6 consecutive clean batches.**
+- **Current streak: 0 consecutive clean batches.**
+- 2026-12-11: drafts/2026-12-11 reset (streak 6 -> 0). Run started by
+  the morning check (07:51). Chess.com failed: the FETCH_PROXY_URL secret
+  has no scheme (fixed in code: https:// is added). Three drafts: FIDE's
+  title report merged with ChessBase (30), Daniel King's Game 13 video
+  (100), Oceania's November calendar. Resets: two Game 13 pieces (King's
+  "final game" analysis wasn't merged: FIDE's report names no game
+  number, its merged ChessBase source says "game thirteen"; King piece
+  dropped, its link added as a source); "Gukesh pulled himself together
+  ... 45.Qd7 and 48.Nd8" (FIDE's "the challenger", Sindarov; White's
+  moves); the photo was from the same 2024 Olympiad shoot as the Game 12
+  piece still on the front page (now Sindarov's MiroJP portrait). Minor:
+  social copy "a pawn grab on move 55 let him off" (now Gukesh missed
+  56...Bf8!). Event page: 2026 note "beat Gukesh Dommaraju 7½–5½", "Only
+  19 players", the body's 2026 line and photo (Sindarov, champion 2026)
+  updated by hand; player page edit checked. Added under the X rule
+  (pipeline): Carlsen's congratulation. Checked: every claim against
+  FIDE and ChessBase (69 moves, five hours, Kosteniuk and Fernandez,
+  Alapin, move 9, 18.Qe2?!, 24...c5, 25-minute edge, 28.g4 and 40
+  minutes, 28...a5/28...Bc1, 42.Qe2, 55.Qxd1 line, eleven minutes,
+  56...Bf8!, 59.h4, 66.f4, Müller, 2021 Dubai, Singapore 2024, ages,
+  quotes, seconds, grandfather, closing ceremony), the board (Game 13),
+  all calendar entries against the data, both photos, the built pages'
+  automatic links. Not drafted, scored 0: FIDE's Indian National
+  Championship (Gupta, Rakshitta Ravi), the WFCC Grand Prix final and
+  the World U7-17 Rapid & Blitz start. Fixed at the source: the same-game
+  merge reads game numbers of already-merged sources and spelled numbers
+  ("game thirteen").
 - 2026-12-10: no drafts; clean (streak 5 -> 6; borderline, user to
   rule). Run started by the morning check (07:51); Chess.com 403, r/chess
   403; a rest day in Geneva. Three candidates, all scored 0: FIDE EDU's

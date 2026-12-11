@@ -18,6 +18,10 @@ PROXIED_HOSTS = {"www.chess.com"}
 def _proxy() -> tuple[str, str] | None:
     url = os.environ.get("FETCH_PROXY_URL", "").strip()
     key = os.environ.get("FETCH_PROXY_KEY", "").strip()
+    # The Worker's address is often copied without its scheme
+    # ("fetch-proxy.x.workers.dev"; 2026-12-11: requests refused it).
+    if url and "://" not in url:
+        url = "https://" + url
     return (url, key) if url and key else None
 
 
