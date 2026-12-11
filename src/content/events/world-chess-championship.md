@@ -6,14 +6,6 @@ frequency: "Usually every two years"
 founded: 1886
 location: "Varies"
 format: "A match between the champion and the Candidates winner: 14 classical games, then rapid and blitz tiebreaks if level"
-nextEdition:
-  label: "2026 match: Gukesh Dommaraju vs Javokhir Sindarov"
-  players: ["Gukesh Dommaraju", "Javokhir Sindarov"]
-  start: "2026-11-24"
-  end: "2026-12-12"
-  location: "Cologny, Switzerland"
-  sourceUrl: "https://en.wikipedia.org/wiki/World_Chess_Championship_2026"
-  checked: "2026-09-29"
 organizer: { name: "FIDE", url: "https://www.fide.com/" }
 aliases:
   - "World Chess Championship"
@@ -24,6 +16,7 @@ winnersSource:
   label: "Wikipedia"
   url: "https://en.wikipedia.org/wiki/List_of_World_Chess_Championships"
 winners:
+  - { year: 2026, names: ["Javokhir Sindarov"] }
   - { year: 2024, names: ["Gukesh Dommaraju"], note: "beat Ding Liren 7½–6½" }
   - { year: 2023, names: ["Ding Liren"], note: "beat Ian Nepomniachtchi in rapid tiebreaks" }
   - { year: 2021, names: ["Magnus Carlsen"], note: "beat Ian Nepomniachtchi 7½–3½" }
@@ -87,7 +80,7 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AD_Gukesh_at_2025_Tata_Steel_CT.jpg"
   caption: "Gukesh Dommaraju, champion 2024"
 reviewStatus: "published"
-updatedDate: "2026-10-03"
+updatedDate: "2026-12-11"
 ---
 
 The world title has been decided since 1886, when Wilhelm Steinitz beat Johannes Zukertort in the first official match. FIDE took charge after Alexander Alekhine died as champion in 1946, and has run the championship ever since, apart from a split between 1993 and 2006 when Garry Kasparov and his successors played outside FIDE.
