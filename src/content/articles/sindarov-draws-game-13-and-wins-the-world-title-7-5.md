@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Draws Game 13 and Wins the World Title 7½-5½"
 publishDate: "2026-12-11"
+publishedAt: "2026-12-11T08:12:39Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
 lens: "results"

@@ -1,6 +1,7 @@
 ---
 title: "Vikings Open in Canberra Tops Oceania's November Events"
 publishDate: "2026-12-11"
+publishedAt: "2026-12-11T08:12:39Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/oceania/"
 lens: "tournament-db"
