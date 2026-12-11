@@ -133,6 +133,10 @@
   press review, the Brazilian corporate championship; in -- Nakamura's
   Bullet Brawl skip, his Titled Tuesday streaks (slow days only), the
   Bodhana funding piece (15), Lazavik's European Rapid title (15).
+  2026-12-10/11 (user's calls): a titled player's obituary gets +15 and a
+  national championship result +15 (age-group events excluded), so each
+  fills a slot on a slow day; only the Indian Championship of 109 recent
+  candidates matched the national signal.
 
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular
@@ -318,7 +322,11 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 5.**
-- 2026-12-11: pending (morning batch below).
+- 2026-12-11: pending (morning batch below); the user then asked for
+  the Indian Championship piece and the national-title signal (new
+  requests). Written by hand from FIDE, every result checked against
+  the Lichess broadcasts; Gupta 2018 photo (Rakshitta Ravi's only
+  usable one is 454px, under the 500px minimum).
 - 2026-12-10: accepted (4 -> 5); the obituary bonus moved from +20 to
   +15 (user's suggestion, minor), the Worker, Reddit removal and grid
   width were new requests.

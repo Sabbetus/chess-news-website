@@ -822,6 +822,13 @@ NOTABLE_FEAT_BONUS = 10
 YOUNG_OR_RECORD_BONUS = 15
 TITLE_NORM_BONUS = 15
 OBITUARY_BONUS = 15
+NATIONAL_TITLE_BONUS = 15
+# A national championship's result (2026-12-11, user's call: FIDE's
+# "Indian National Championship 2026: Abhijeet Gupta and Rakshitta Ravi win
+# titles" scored 0 once the generic "championship" keyword was gone).
+# Slow days only on its own, like obituaries; age-group events excluded.
+NATIONAL_TITLE_RE = re.compile(r"\bnational\s+(?:\w+\s+){0,2}?championships?\b|\bnational\s+champions?\b", re.IGNORECASE)
+NATIONAL_RESULT_RE = re.compile(r"\b(wins?|won|winners?|champions?|crowned|titles?|clinch(?:es|ed)?)\b", re.IGNORECASE)
 # A titled player's obituary (2026-12-10: ChessBase's "Igor Novikov
 # (1962-2026)" scored 0 once the generic "grandmaster" keyword was gone;
 # obituaries had scored 43-52 before and were published).
@@ -923,6 +930,11 @@ def score_item(item: dict) -> tuple[int, dict]:
             breakdown["youngOrRecord"] = YOUNG_OR_RECORD_BONUS
         if TITLE_NORM_RE.search(title):
             breakdown["titleNorm"] = TITLE_NORM_BONUS
+    _title = item.get("title") or ""
+    _opening = lead_opening(item, KEYWORD_OPENING_CHARS)
+    if (not (feature or governance) and NATIONAL_TITLE_RE.search(_opening)
+            and NATIONAL_RESULT_RE.search(_title) and not _AGE_GROUP_RE.search(_title)):
+        breakdown["nationalTitle"] = NATIONAL_TITLE_BONUS
     if OBITUARY_TITLE_RE.search(item.get("title") or "") and OBITUARY_TITLED_RE.search(
             lead_opening(item, KEYWORD_OPENING_CHARS)):
         breakdown["obituary"] = OBITUARY_BONUS

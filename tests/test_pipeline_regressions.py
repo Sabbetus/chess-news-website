@@ -1511,3 +1511,14 @@ def test_fetch_proxy_url_without_scheme_gets_https(monkeypatch):
     monkeypatch.setenv("FETCH_PROXY_URL", "fetch-proxy.example.workers.dev")
     monkeypatch.setenv("FETCH_PROXY_KEY", "k")
     assert fetch_proxy._proxy() == ("https://fetch-proxy.example.workers.dev", "k")
+
+
+def test_national_championship_result_scores_a_slow_day_slot():
+    import selection
+    item = {"title": "Indian National Championship 2026: Abhijeet Gupta and Rakshitta Ravi win titles", "source": "FIDE",
+            "summary": "GM Abhijeet Gupta and WGM Rakshitta Ravi are the newly crowned Indian chess champions. "
+                       "The 63rd Indian National Championship and the 52nd Indian National Women's Championship ran almost concurrently."}
+    score, b = selection.score_item(item)
+    assert b.get("nationalTitle") == selection.NATIONAL_TITLE_BONUS and score >= selection.MIN_PUBLISH_SCORE
+    junior = {"title": "National Junior Championship: Kumar wins title", "source": "FIDE", "summary": "The national junior championship ended."}
+    assert not selection.score_item(junior)[1].get("nationalTitle")
