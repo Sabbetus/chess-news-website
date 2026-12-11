@@ -1,6 +1,7 @@
 ---
 title: "Abhijeet Gupta and Rakshitta Ravi Win India's National Titles"
 publishDate: "2026-12-11"
+publishedAt: "2026-12-11T10:07:58Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/indian-national-championship-2026-abhijeet-gupta-and-rakshitta-ravi-win-titles/"
 lens: "results"
