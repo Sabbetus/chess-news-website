@@ -6,14 +6,14 @@ sourceUrl: "https://www.chess.com/news/view/vachier-lagrave-carlsen-nihal-win-20
 lens: "results"
 continent: "europe"
 selectionScore: 95
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Three unbeaten players, 9/10 each, and no game between them. Carlsen, Vachier-Lagrave and Nihal Sarin shared first at the London Super Rapid, where Carlsen beat Niemann in a king and pawn finale."
 metaDescription: "Magnus Carlsen, Maxime Vachier-Lagrave and Nihal Sarin all scored an unbeaten 9/10 to share first at the 2026 London Chess Classic Super Rapid."
 image:
   src: "./_images/Magnus_Carlsen_at_Rapid___Blitz_2025.webp"
   credit: "Miroslav.vajdic, CC BY 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AMagnus_Carlsen_at_Rapid_%24_Blitz_2025.jpg"
-  caption: "Magnus Carlsen"
+  caption: "Magnus Carlsen in 2025"
 gamePgn: "carlsen-vachier-lagrave-and-nihal-share-london-super-rapid.pgn"
 ---
 

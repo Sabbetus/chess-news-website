@@ -134,11 +134,15 @@ def _build_prompt(candidates: list[dict], published: list[dict]) -> str:
 
 
 def _parse_covered(text: str, count: int) -> dict[int, dict]:
-    start, end = text.find("{"), text.rfind("}")
-    if start == -1 or end <= start:
+    start = text.find("{")
+    if start == -1:
         raise ValueError("no JSON object in response")
+    # Read the first object only: a reply with a note or a second object
+    # after it failed to parse (2026-12-12: "Extra data", and the whole
+    # cross-day check was skipped on the day Chess.com's backlog came in).
+    data, _ = json.JSONDecoder().raw_decode(text[start:])
     covered = {}
-    for entry in json.loads(text[start : end + 1]).get("already_covered", []):
+    for entry in data.get("already_covered", []):
         number = entry.get("candidate")
         if isinstance(number, int) and 1 <= number <= count:
             covered[number - 1] = entry

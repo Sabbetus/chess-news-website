@@ -321,8 +321,9 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 5.**
-- 2026-12-11: pending (morning batch below); the user then asked for
+- **Current review-acceptance streak: 6.**
+- 2026-12-12: pending (morning batch below).
+- 2026-12-11: accepted (silence on the review, 5 -> 6); the user then asked for
   the Indian Championship piece and the national-title signal (new
   requests). Written by hand from FIDE, every result checked against
   the Lichess broadcasts; Gupta 2018 photo (Rakshitta Ravi's only
@@ -525,6 +526,40 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-12: drafts/2026-12-12 reset (streak stays at 0). Run started
+  by the morning check (07:51). Chess.com is back through the Worker (24
+  candidates, a week's backlog); X watch 24/27. The cross-day duplicate
+  check crashed ("Extra data": the model wrote more after its JSON) and
+  kept everything; the old Game 10-12 and title reports were outscored,
+  so no duplicate was drafted. Four drafts: Praggnanandhaa's 12-11
+  comeback against So (Speed Chess R16), FIDE's Sindarov interview, two
+  3+0 Thursday wins for Nakamura, the London Super Rapid. Resets: the
+  interview was "extended" with Games 7-13 from the broadcast (it named
+  Game 6) and given the 11 December headline "Sindarov Draws Game 13 and
+  Wins the World Title" (rewritten back as the interview, "Sindarov on
+  His Team, His Rook and the Game He Gave Back", match section and
+  eventResult cut); a missed story: Chess.com's "3 0 Thursday" (no plus)
+  dodged the weekly-online penalty and took event-page and live-event
+  points from a passing World Championship mention (100; really 15), so
+  Faustino Oro's youngest-ever Argentine title (50) missed slot 4. The
+  Nakamura piece was dropped and Oro's written by hand from FIDE and
+  Chess.com (every result against the Lichess broadcast; board round 4,
+  Peralta-Oro 0-1; player page highlight added). Minor: Pragg piece
+  "one step from the live Semifinals" (the winner reaches them), "So
+  later missed with 20...g6??", Tata photo uncaptioned; Shevchenko's
+  2024 cheating ban (GM title stripped, three years, one suspended) added
+  to the interview from Chess.com's team piece; London Super Rapid photo
+  year. Flagged: the Super Rapid (5-6 December) is six days old, late
+  because Chess.com was blocked. Checked: every claim against Chess.com
+  and FIDE (section scores, $6,182.07/$1,942.93, 31.Nf7+??, 20...g6??,
+  12.Ng5!!, 94 moves, 30.h4?, 29...Kh8??, 24 seconds, Norway/GCT, CCT
+  eighth, Lazavik; the interview's quotes, team and roles; 786 players,
+  15+10, £35,000, every round named, 25.Rd3? at ply 49 of the
+  Niemann-Carlsen game, 2702), all photos, the built pages' automatic
+  links. Fixed at the source: the duplicate check reads the first JSON
+  object only; later rounds are added to results/drama pieces only;
+  "3 0 Thursday" is a weekly online series, weekly series get no
+  event-page points, and the Speed Chess Championship counts as online.
 - 2026-12-11: drafts/2026-12-11 reset (streak 6 -> 0). Run started by
   the morning check (07:51). Chess.com failed: the FETCH_PROXY_URL secret
   has no scheme (fixed in code: https:// is added). Three drafts: FIDE's

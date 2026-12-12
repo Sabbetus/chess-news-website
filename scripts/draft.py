@@ -2106,6 +2106,9 @@ Rewrite it as a report covering every round through the latest finished one:
 Return JSON only: {"title": "...", "socialCopy": "...", "metaDescription": "...", "bodyMarkdown": "..."}"""
 
 
+ROUND_REPORT_LENSES = {"results", "drama"}
+
+
 def extend_with_later_rounds(client: anthropic.Anthropic, fields: dict, later_text: str) -> dict | None:
     """The article rewritten to cover the rounds finished after its source's
     round (user's call, 2026-11-29), or None when the call or its JSON fails."""
@@ -2599,7 +2602,11 @@ def draft_one(
     if pgn_file.exists():
         board_ref += "\n" + pgn_file.read_text()
     covered = lichess_game.reported_round(board_ref, body_markdown)
-    later = lichess_game.finished_rounds_after(board_ref, covered)
+    # Only round reports are extended (2026-12-12: FIDE's interview with
+    # the new champion mentioned Game 6, and the piece was rewritten as a
+    # Games 7-13 match report under the previous day's headline).
+    lens = next((json.loads(l.split(":", 1)[1]) for l in fm_lines if l.startswith("lens:")), "")
+    later = lichess_game.finished_rounds_after(board_ref, covered) if lens in ROUND_REPORT_LENSES else []
     if later:
         # The source is late: add the newer rounds' official results ourselves
         # (user's call, 2026-11-29) rather than publish an overtaken report.

@@ -6,13 +6,14 @@ sourceUrl: "https://www.chess.com/news/view/2026-speed-chess-championship-r16-so
 lens: "results"
 continent: "global"
 selectionScore: 125
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "No one had won a Speed Chess match from five points down. Praggnanandhaa trailed Wesley So 8.5-3.5 in the 3+1 section, then won 12-11 and meets Denis Lazavik in the quarterfinals."
 metaDescription: "Praggnanandhaa came back from 8.5-3.5 down to beat Wesley So 12-11 in the Speed Chess Championship Round of 16 and now faces Denis Lazavik."
 image:
   src: "./_images/NZ9_0066_t.webp"
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANZ9_0066_t.jpg"
+  caption: "Praggnanandhaa Rameshbabu at Tata Steel Chess"
 ---
 
 In the Round of 16 of the 2026 Speed Chess Championship, GM Praggnanandhaa Rameshbabu [beat GM Wesley So 12-11](https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa) after trailing by five points, 8.5-3.5, in the 3+1 section. Chess.com says no one had previously won a Speed Chess match from that far behind.
@@ -29,7 +30,7 @@ GM Aman Hambleton, on the broadcast, said of So's form: "When Wesley's playing l
 
 **The swing**
 
-The 3+1 section did not turn at once. Praggnanandhaa grabbed a pawn on f4 to start it, then blundered with 31.Nf7+??, losing a piece to the double attack 31...Ke8. So later missed with 20...g6??, which dropped a pawn and the game, and went five up after Praggnanandhaa failed to find 12.Ng5!!.
+The 3+1 section did not turn at once. Praggnanandhaa grabbed a pawn on f4 to start it, then blundered with 31.Nf7+??, losing a piece to the double attack 31...Ke8. So later blundered with 20...g6??, which dropped a pawn and the game, but he went five up after Praggnanandhaa failed to find 12.Ng5!!.
 
 Then Praggnanandhaa won the last two 3+1 games. The second was a 94-move grind with White, in which he gave up a piece to keep playing for his pawns. That cut the gap to three.
 
@@ -49,6 +50,6 @@ Praggnanandhaa admitted he had never won a Speed Chess match. He lost four in Ju
 
 So has had his own big year, with the Sinquefield Cup and the 2026 U.S. Championship, both won in tiebreaks. The Speed Chess Championship also feeds the Champions Chess Tour leaderboard that decides 12 qualifiers for the 2027 Esports World Cup. So was eighth entering the match and Praggnanandhaa was not on it, so every round helps him.
 
-Next is GM Denis Lazavik, third in the last Speed Chess Championship and runner-up at the Esports World Cup. Praggnanandhaa noted he "plays quite well in these shorter formats." The winner is one step from the live Semifinals in London in February, with the finals on February 7, 2027.
+Next is GM Denis Lazavik, third in the last Speed Chess Championship and runner-up at the Esports World Cup. Praggnanandhaa noted he "plays quite well in these shorter formats." The winner reaches the live semifinals in London in February, with the final on February 7, 2027.
 
 The remaining Round of 16 match, Nihal Sarin vs. Hans Niemann, is on Monday, December 14.

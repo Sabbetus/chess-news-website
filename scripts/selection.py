@@ -772,10 +772,10 @@ def score_event_page(lead: str) -> int:
 LIVE_EVENT_BONUS = 30
 WEEKLY_ONLINE_PENALTY = -10  # -15 until 2026-12-08 (user's call: a top player's notable weekly win may fill a slow day)
 WEEKLY_ONLINE_RE = re.compile(
-    r"\b(titled tuesday|freestyle friday|bullet brawl|titled arena|blitz brawl|bullet chess championship qualifier)\b",
+    r"\b(titled tuesday|freestyle friday|bullet brawl|titled arena|blitz brawl|bullet chess championship qualifier|3\s*\+?\s*0 thursdays?)\b",
     re.IGNORECASE,
 )
-_ONLINE_RE = re.compile(r"\b(online|e-?sports|chess\.com|lichess)\b", re.IGNORECASE)
+_ONLINE_RE = re.compile(r"\b(online|e-?sports|chess\.com|lichess|speed chess championship)\b", re.IGNORECASE)
 
 
 def is_weekly_online(lead: str) -> bool:
@@ -903,6 +903,9 @@ def score_item(item: dict) -> tuple[int, dict]:
     if weekly:
         breakdown["followUp"] = 0
         breakdown["eliteField"] = 0
+        # A passing mention of another event (2026-12-12: "covered the last
+        # game of the World Chess Championship") is not this event's page.
+        breakdown["eventPage"] = 0
         breakdown["weeklyOnline"] = WEEKLY_ONLINE_PENALTY
     live = (
         not (feature or governance or weekly)

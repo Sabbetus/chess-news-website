@@ -1522,3 +1522,14 @@ def test_national_championship_result_scores_a_slow_day_slot():
     assert b.get("nationalTitle") == selection.NATIONAL_TITLE_BONUS and score >= selection.MIN_PUBLISH_SCORE
     junior = {"title": "National Junior Championship: Kumar wins title", "source": "FIDE", "summary": "The national junior championship ended."}
     assert not selection.score_item(junior)[1].get("nationalTitle")
+
+
+def test_cross_day_check_reads_first_json_object_only():
+    import coverage
+    text = '{"already_covered": [{"candidate": 2, "reason": "x"}]}\n\n{"note": "extra"}'
+    assert list(coverage._parse_covered(text, 3)) == [1]
+
+
+def test_only_round_reports_get_later_rounds():
+    # 2026-12-12: an interview naming Game 6 was rewritten as a Games 7-13 report.
+    assert "people" not in draft.ROUND_REPORT_LENSES and "results" in draft.ROUND_REPORT_LENSES
