@@ -5,7 +5,7 @@ sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa"
 lens: "results"
 continent: "global"
-selectionScore: 125
+selectionScore: 95
 reviewStatus: "published"
 socialCopy: "No one had won a Speed Chess match from five points down. Praggnanandhaa trailed Wesley So 8.5-3.5 in the 3+1 section, then won 12-11 and meets Denis Lazavik in the quarterfinals."
 metaDescription: "Praggnanandhaa came back from 8.5-3.5 down to beat Wesley So 12-11 in the Speed Chess Championship Round of 16 and now faces Denis Lazavik."

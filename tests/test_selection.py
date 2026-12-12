@@ -180,3 +180,17 @@ def test_merged_story_is_led_by_its_fullest_report():
             "additionalSources": [{"sourceName": "FIDE", "sourceUrl": "fide", "title": "Game 8 report", "summary": "y" * 3000}]}
     selection._lead_with_fullest([item])
     assert item["sourceName"] == "FIDE" and item["additionalSources"][0]["sourceName"] == "ChessBase"
+
+
+def test_prodigy_feat_gets_bonus():
+    from selection import is_prodigy_story, score_item, PRODIGY_BONUS
+    oro = {"title": "Faustino Oro Becomes Youngest-Ever Argentinian Champion At 13",
+           "summary": "GM Faustino Oro continues to reach new heights. On Friday, the 13-year-old won."}
+    assert is_prodigy_story(oro)
+    assert score_item(oro)[1].get("prodigy") == PRODIGY_BONUS
+    # Clock times, a verb "champions" and adults don't count.
+    assert not is_prodigy_story({"title": "Praggnanandhaa Pulls Off Record Comeback",
+                                 "summary": "The match started at 9 a.m."})
+    assert not is_prodigy_story({"title": "Rachel Reeves champions girls' chess",
+                                 "summary": "girls aged 11 to 16 took part"})
+    assert not is_prodigy_story({"title": "Sindarov Wins At 21", "summary": ""})

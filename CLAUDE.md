@@ -137,6 +137,13 @@
   national championship result +15 (age-group events excluded), so each
   fills a slot on a slow day; only the Indian Championship of 109 recent
   candidates matched the national signal.
+  2026-12-12 (user's call: Faustino Oro's youngest-ever Argentine title at
+  13 scored 50 and sat last on the front page): a prodigy's feat gets +50
+  -- a player aged 15 or under in the headline or opening ("13-year-old",
+  "at just 13", "aged 11"; a bare "At 13" or ", 13," in the headline
+  only) with a win, title, norm or record in the headline (Oro 50 -> 100;
+  of 138 candidates since mid-September only Oro, Bodhana's IM record,
+  Aarit Kapil's IM norm and Vaz's World Junior title matched).
 
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular

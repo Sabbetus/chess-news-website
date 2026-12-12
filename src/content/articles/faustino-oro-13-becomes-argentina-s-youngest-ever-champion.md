@@ -5,7 +5,7 @@ sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/faustino-oro-becomes-the-youngest-argentine-chess-champion-in-history/"
 lens: "results"
 continent: "south-america"
-selectionScore: 50
+selectionScore: 100
 reviewStatus: "published"
 socialCopy: "Faustino Oro won the 101st Argentine Championship at 13, unbeaten on 9½/11 with a round to spare, and became the youngest national champion in Argentina's history."
 metaDescription: "GM Faustino Oro, 13, won the 101st Argentine Championship in La Plata with an unbeaten 9½/11, the youngest Argentine champion ever."

@@ -823,6 +823,35 @@ YOUNG_OR_RECORD_BONUS = 15
 TITLE_NORM_BONUS = 15
 OBITUARY_BONUS = 15
 NATIONAL_TITLE_BONUS = 15
+# A prodigy's feat (2026-12-12, user's call: Faustino Oro becoming
+# Argentina's youngest-ever champion at 13 scored 50 and sat last on the
+# front page, under a Speed Chess match). A player aged 15 or under in the
+# headline or opening, with a win, title, norm or record in the headline.
+PRODIGY_BONUS = 50
+PRODIGY_MAX_AGE = 15
+# Ages read anywhere in the opening ("13-year-old", "13 years old", "aged
+# 13", "age of 13", "at just 13"); a bare "at 13" or ", 13," only in the
+# headline -- in a body they are clock times, dates and scores ("at 9").
+_PRODIGY_AGE_RE = re.compile(
+    r"\b(\d{1,2})-year-old\b|\b(\d{1,2})\s+years?\s+old\b|\b(?:aged|age of)\s+(\d{1,2})\b"
+    r"|\bat\s+(?:just|only)\s+(\d{1,2})\b", re.IGNORECASE)
+_PRODIGY_TITLE_AGE_RE = re.compile(r"\bat\s+(\d{1,2})\s*$|\bat\s+(\d{1,2})\b(?!\s*[:.%/-])|,\s+(\d{1,2}),", re.IGNORECASE)
+PRODIGY_FEAT_RE = re.compile(
+    r"\b(youngest|record|champion|wins?|won|titles?|norms?|grandmaster|GM|IM|beats?|stuns?)\b",
+    re.IGNORECASE)
+
+
+def is_prodigy_story(item: dict) -> bool:
+    title = item.get("title") or ""
+    if not PRODIGY_FEAT_RE.search(title):
+        return False
+    matches = [*_PRODIGY_TITLE_AGE_RE.finditer(title),
+               *_PRODIGY_AGE_RE.finditer(lead_opening(item, KEYWORD_OPENING_CHARS))]
+    for m in matches:
+        age = int(next(g for g in m.groups() if g))
+        if 5 <= age <= PRODIGY_MAX_AGE:
+            return True
+    return False
 # A national championship's result (2026-12-11, user's call: FIDE's
 # "Indian National Championship 2026: Abhijeet Gupta and Rakshitta Ravi win
 # titles" scored 0 once the generic "championship" keyword was gone).
@@ -933,6 +962,8 @@ def score_item(item: dict) -> tuple[int, dict]:
             breakdown["youngOrRecord"] = YOUNG_OR_RECORD_BONUS
         if TITLE_NORM_RE.search(title):
             breakdown["titleNorm"] = TITLE_NORM_BONUS
+        if is_prodigy_story(item):
+            breakdown["prodigy"] = PRODIGY_BONUS
     _title = item.get("title") or ""
     _opening = lead_opening(item, KEYWORD_OPENING_CHARS)
     if (not (feature or governance) and NATIONAL_TITLE_RE.search(_opening)
