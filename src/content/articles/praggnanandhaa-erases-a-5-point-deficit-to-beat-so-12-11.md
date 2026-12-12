@@ -14,6 +14,8 @@ image:
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANZ9_0066_t.jpg"
   caption: "Praggnanandhaa Rameshbabu at Tata Steel Chess"
+gamePgn: "praggnanandhaa-erases-a-5-point-deficit-to-beat-so-12-11.pgn"
+gameCaption: "Final game (bullet game 9): Wesley So - Praggnanandhaa Rameshbabu, 0-1"
 ---
 
 In the Round of 16 of the 2026 Speed Chess Championship, GM Praggnanandhaa Rameshbabu [beat GM Wesley So 12-11](https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa) after trailing by five points, 8.5-3.5, in the 3+1 section. Chess.com says no one had previously won a Speed Chess match from that far behind.
@@ -40,7 +42,7 @@ Praggnanandhaa won the first two bullet games to reach within a point. He called
 
 So's 30.h4? looked like a risky pre-move, and Praggnanandhaa levelled the match. Then So played 29...Kh8?? into a mate in two, and Praggnanandhaa led for the first time.
 
-So pulled level with a technical win, with 24 seconds left on the match clock, when Praggnanandhaa resigned. Praggnanandhaa then took the final game, in which he blundered a rook before So blundered it back. "I think we both were not thinking," he said.
+So pulled level with a technical win, with 24 seconds left on the match clock, when Praggnanandhaa resigned. Praggnanandhaa then [took the final game](#game-embed), in which he blundered a rook before So blundered it back. "I think we both were not thinking," he said.
 
 So took it with humour, tweeting that he is "just not as fast or accurate in bullet chess as I used to be."
 

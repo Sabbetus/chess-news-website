@@ -396,4 +396,79 @@ def chesscom_player_game(event_text: str, players: list[str], around: datetime_d
         caption = f"{event}: {white} - {black}, {(result.group(1) if result else '').replace('1/2-1/2', 'draw')}"
         print(f"    chess.com game: {handle} {caption}")
         return clean_game(pgn), caption.rstrip(", ")
+    return chesscom_match_game(players, around, handles)
+
+
+def _archive(handle: str, around: datetime_date, days: int) -> list[dict]:
+    from datetime import timedelta
+
+    games = []
+    for month in sorted({(around - timedelta(days=d)).strftime("%Y/%m") for d in (0, days)}):
+        try:
+            response = requests.get(f"https://api.chess.com/pub/player/{handle.lower()}/games/{month}",
+                                    headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
+            if response.ok:
+                games += response.json().get("games", [])
+        except (requests.RequestException, ValueError):
+            continue
+    return games
+
+
+def chesscom_match_game(players: list[str], around: datetime_date, handles: dict[str, str] | None = None,
+                        days: int = 5) -> tuple[str, str] | None:
+    """A game from a head-to-head match between two players the article
+    names, played as private challenges with no tournament tag (caught
+    2026-12-12: the Speed Chess Championship's Praggnanandhaa-So match, 23
+    games in both archives, got no board). The match is the pair's games on
+    one day (at least four); the first-named player's latest win, else the
+    last decisive game, captioned "Game N" in finishing order."""
+    from datetime import datetime, timedelta, timezone
+
+    handles = handles if handles is not None else {k.lower(): v for k, v in _handles().items()}
+
+    def handle_of(player: str) -> str | None:
+        found = handles.get(player.lower())
+        if not found:
+            surname = player.split()[-1].lower()
+            found = next((h for n, h in handles.items() if n.split()[-1] == surname), None)
+        return found.lower() if found else None
+
+    named = [(p, handle_of(p)) for p in players]
+    named = [(p, h) for p, h in named if h]
+    for i, (_, handle) in enumerate(named):
+        for _, other in named[i + 1:]:
+            if other == handle:
+                continue
+            days_games: dict[str, list[dict]] = {}
+            for game in _archive(handle, around, days):
+                day = datetime.fromtimestamp(game.get("end_time", 0), timezone.utc).date()
+                if not (around - timedelta(days=days) <= day <= around):
+                    continue
+                pair = {game["white"]["username"].lower(), game["black"]["username"].lower()}
+                if pair == {handle, other}:
+                    days_games.setdefault(day.isoformat(), []).append(game)
+            if not days_games:
+                continue
+            match = max(days_games.values(), key=len)
+            if len(match) < 4:
+                continue
+            match.sort(key=lambda g: g["end_time"])
+
+            def won(g: dict) -> bool:
+                side = "white" if g["white"]["username"].lower() == handle else "black"
+                return g[side].get("result") == "win"
+
+            decisive = [g for g in match if g["white"].get("result") == "win" or g["black"].get("result") == "win"]
+            game = ([g for g in match if won(g)] or decisive or match)[-1]
+            number = match.index(game) + 1
+            pgn = game.get("pgn") or ""
+            white = _real_name(game["white"]["username"])
+            black = _real_name(game["black"]["username"])
+            pgn = re.sub(r'^\[White "[^"]*"\]', f'[White "{white}"]', pgn, flags=re.M)
+            pgn = re.sub(r'^\[Black "[^"]*"\]', f'[Black "{black}"]', pgn, flags=re.M)
+            pgn = re.sub(r'^\[Round "[^"]*"\]', f'[Round "{number}"]', pgn, flags=re.M)
+            result = re.search(r'^\[Result "([^"]+)"\]', pgn, re.M)
+            caption = f"Game {number}: {white} - {black}, {(result.group(1) if result else '').replace('1/2-1/2', 'draw')}"
+            print(f"    chess.com match game: {handle} v {other}, {caption}")
+            return clean_game(pgn), caption.rstrip(", ")
     return None
