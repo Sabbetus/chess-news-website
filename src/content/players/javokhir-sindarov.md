@@ -27,7 +27,7 @@ image:
   credit: "Husniddin Ato, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov_chess_player.jpg"
 reviewStatus: "published"
-updatedDate: "2026-12-11"
+updatedDate: "2026-12-12"
 ---
 
 The Uzbek grandmaster who won the 2026 World Championship, defeating Gukesh Dommaraju 7½-5½ to become the 19th World Champion. He won the 2025 World Cup and then the 2026 Candidates with 10/14, the highest score in the event's current format, clinching it with a round to spare.
