@@ -1,6 +1,7 @@
 ---
 title: "Carlsen, Vachier-Lagrave and Nihal Share London Super Rapid"
 publishDate: "2026-12-12"
+publishedAt: "2026-12-12T08:05:32Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/vachier-lagrave-carlsen-nihal-win-2026-london-chess-classic-super-rapid"
 lens: "results"
