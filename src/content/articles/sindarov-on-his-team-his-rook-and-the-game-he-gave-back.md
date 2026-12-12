@@ -1,6 +1,7 @@
 ---
 title: "Sindarov on His Team, His Rook and the Game He Gave Back"
 publishDate: "2026-12-12"
+publishedAt: "2026-12-12T08:05:32Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/javokhir-sindarov-i-just-want-to-play-chess-and-love-the-game/"
 lens: "people"

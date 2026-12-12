@@ -1,6 +1,7 @@
 ---
 title: "Faustino Oro, 13, Becomes Argentina's Youngest-Ever Champion"
 publishDate: "2026-12-12"
+publishedAt: "2026-12-12T08:05:32Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/faustino-oro-becomes-the-youngest-argentine-chess-champion-in-history/"
 lens: "results"
