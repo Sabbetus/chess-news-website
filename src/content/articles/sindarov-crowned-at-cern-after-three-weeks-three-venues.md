@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Crowned at CERN After Three Weeks, Three Venues"
 publishDate: "2026-12-13"
+publishedAt: "2026-12-13T08:08:49Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforce-fide-world-championship-match-2026-a-new-chapter-in-chess-history-closes-under-the-sign-of-science/"
 lens: "people"
