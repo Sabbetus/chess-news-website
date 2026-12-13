@@ -1,6 +1,7 @@
 ---
 title: "Nakamura Wins Bullet Brawl by a Record 103 Points"
 publishDate: "2026-12-13"
+publishedAt: "2026-12-13T08:08:49Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-12-2026"
 lens: "results"

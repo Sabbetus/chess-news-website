@@ -1,6 +1,7 @@
 ---
 title: "Vidonyak on Coaching Sindarov: Cards, Sleep and Few Words"
 publishDate: "2026-12-13"
+publishedAt: "2026-12-13T08:08:49Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026"
 lens: "people"
