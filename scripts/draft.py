@@ -2607,6 +2607,14 @@ def draft_one(
     # Games 7-13 match report under the previous day's headline).
     lens = next((json.loads(l.split(":", 1)[1]) for l in fm_lines if l.startswith("lens:")), "")
     later = lichess_game.finished_rounds_after(board_ref, covered) if lens in ROUND_REPORT_LENSES else []
+    covered_by = lichess_game.published_round_cover(board_ref, later, ARTICLES_DIR) if later else None
+    if covered_by:
+        # We have already published the newest round: extending would only
+        # make a second report of it. Dropped, not written.
+        STALE_ROUND_NOTES.append((out_path.stem, f"DROPPED: reports round {covered}, and our published {covered_by} already covers {later[-1]}"))
+        print(f"  dropped: {', '.join(later)} already covered by {covered_by} for '{item['title']}'", file=sys.stderr)
+        pgn_file.unlink(missing_ok=True)
+        return None, [], []
     if later:
         # The source is late: add the newer rounds' official results ourselves
         # (user's call, 2026-11-29) rather than publish an overtaken report.
@@ -2807,6 +2815,8 @@ def main() -> None:
     for item in selected:
         try:
             path, offenders, bad_links = draft_one(client, item)
+            if path is None:
+                continue
             written.append(path)
             print(f"Drafted: {path.relative_to(ROOT)}")
             if offenders:

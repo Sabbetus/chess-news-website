@@ -328,8 +328,14 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 6.**
-- 2026-12-12: pending (morning batch below).
+- **Current review-acceptance streak: 0.**
+- 2026-12-13: pending (morning batch below).
+- 2026-12-12: user found a missed problem (6 -> 0): the Pragg-So piece
+  went out with no board (a results piece; the Speed Chess match games
+  are untagged challenges our Chess.com lookup skipped). Board added
+  (the final game, So-Praggnanandhaa 0-1) and a head-to-head fallback
+  added. The prodigy signal (Oro last on the front page) was a new
+  request.
 - 2026-12-11: accepted (silence on the review, 5 -> 6); the user then asked for
   the Indian Championship piece and the national-title signal (new
   requests). Written by hand from FIDE, every result checked against
@@ -533,6 +539,36 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-13: drafts/2026-12-13 reset (streak stays at 0). Run started
+  by the morning check (07:52; no cron yet). Four drafts: ChessBase's
+  Vidonyak interview (80), Chess.com's "11 Conclusions" (55), FIDE's CERN
+  closing ceremony (50), Nakamura's Bullet Brawl record (40). Resets:
+  "11 Conclusions" (it named Game 11) was extended with Games 12-13 from
+  the broadcast and headlined "Sindarov Draws Game 13 and Wins the World
+  Championship", a second title report two days after ours (dropped);
+  the Vidonyak piece linked "In the game he lost" (Game 11) to the Game
+  12 board (link moved to the Game 12 queen-sacrifice win, captioned).
+  Minor: CERN piece "a pleasing coincidence" (the two books are the
+  players' countries), "Opening preparation decided a good deal of the
+  13 games" (Vidonyak: none was decided by it), a line about the source
+  on Turlov and the SEC, eventResult on a ceremony piece, caption years,
+  board caption; Vidonyak "to be decided on 11 December" (past);
+  Nakamura social copy "Chesscom", an unsourced "reputation for squeezing
+  flags", photo and board captions. Checked: every claim against
+  ChessBase, FIDE and Chess.com (eight or nine moves, Rc1 vs Nh4, h4,
+  three camps of five hours, four seconds, Vitiugov, Madaminov,
+  Assaubayeva, the Prime Minister's call; Globe, Palais des Nations,
+  Bodmer, Berchtold, Faycal, Bodmer of Cologny, Turlov, anthem, dates;
+  260/157/155/153, 19 and 31 streaks, 68 wins and four losses, Terry 38
+  moves, 17.hxg6!! in 26 moves, 0.1 seconds, 78/29/32/17/15, prizes,
+  Bolat, Oberoi, 19 December), all three photos (Sindarov twice, two
+  different shoots; Nakamura 2026), the boards (Game 12 Gukesh-Sindarov
+  0-1; Nakamura-Maghsoodloo 1-0), the built pages' automatic links.
+  Fixed at the source: a round report whose newer rounds we have
+  already published (a board from the same broadcast at or past the last
+  finished round) is dropped, not extended. Not fixed: a "#game-embed"
+  link on a sentence naming no game number or player ("the game he
+  lost") isn't checked against the board.
 - 2026-12-12: drafts/2026-12-12 reset (streak stays at 0). Run started
   by the morning check (07:51). Chess.com is back through the Worker (24
   candidates, a week's backlog); X watch 24/27. The cross-day duplicate

@@ -999,6 +999,28 @@ def reported_round(text_with_board_url: str, body: str) -> int:
     return latest_round_named(body)
 
 
+def published_round_cover(text_with_board_url: str, rounds: list[str], articles_dir) -> str | None:
+    """The slug of a published article whose board is from the same
+    broadcast at or past the last of `rounds` (2026-12-13: Chess.com's
+    "11 Conclusions" named Game 11 and was extended with Games 12-13 into a
+    second title report, two days after ours). None when no such piece."""
+    m = _BROADCAST_RE.search(text_with_board_url or "")
+    numbers = [int(n) for r in rounds for n in re.findall(r"(\d+)", r)[:1]]
+    if not m or not numbers:
+        return None
+    last = max(numbers)
+    from pathlib import Path
+    for path in sorted(Path(articles_dir).glob("*.md")):
+        text = path.read_text(errors="ignore")
+        if 'reviewStatus: "published"' not in text:
+            continue
+        for b in _BROADCAST_RE.finditer(text):
+            n = re.search(r"(\d+)", b.group(2))
+            if b.group(1) == m.group(1) and n and int(n.group(1)) >= last:
+                return path.stem
+    return None
+
+
 def finished_rounds_after(text_with_board_url: str, named_round: int) -> list[str]:
     """Names of finished rounds of the board's broadcast numbered above
     `named_round` (2026-11-25: FIDE's "after round 6" World Junior report
