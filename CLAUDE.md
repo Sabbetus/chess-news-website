@@ -539,6 +539,18 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-13: weekly recap clean (streak stays at 0). Started by hand
+  right after the morning push. Minor: the opening listed last week's SEC
+  complaint as this week's news (now "the fallout from"), the headline's
+  "FIDE Faces a Leadership Crisis" (now "as Germany Moves Against
+  Turlov"), the no-confidence vote added to the German line, social copy
+  "Our weekly recap covers" (a 14-day phrase repeat). Checked: all 17
+  links resolve to this week's published pieces and every claim against
+  its linked article (43 and 68 and 33 and 69 moves, 6-4/6-5/7-5/7½-5½,
+  Van Zyl, the Fan Zone, Spiegel and the SEC timing, Novikov on 6
+  December in Thailand, 63rd/52nd, Varanasi/Hyderabad, 9/10 with no game
+  between them, 12-11 from 8.5-3.5, 260/103, 95, 396 over two days,
+  Vikings 20-22 November); the photo (Sindarov, 2024 Olympiad).
 - 2026-12-13: drafts/2026-12-13 reset (streak stays at 0). Run started
   by the morning check (07:52; no cron yet). Four drafts: ChessBase's
   Vidonyak interview (80), Chess.com's "11 Conclusions" (55), FIDE's CERN
