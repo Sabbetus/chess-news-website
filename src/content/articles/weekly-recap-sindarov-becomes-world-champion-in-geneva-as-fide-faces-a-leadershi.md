@@ -2,6 +2,7 @@
 title: "Weekly Recap: Sindarov Becomes World Champion as Germany Moves Against Turlov"
 type: "recap"
 publishDate: "2026-12-13"
+publishedAt: "2026-12-13T08:13:36Z"
 continent: "global"
 selectionScore: 0
 reviewStatus: "published"
