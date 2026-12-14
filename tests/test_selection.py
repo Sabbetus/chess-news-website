@@ -194,3 +194,13 @@ def test_prodigy_feat_gets_bonus():
     assert not is_prodigy_story({"title": "Rachel Reeves champions girls' chess",
                                  "summary": "girls aged 11 to 16 took part"})
     assert not is_prodigy_story({"title": "Sindarov Wins At 21", "summary": ""})
+
+
+def test_italian_title_and_u7_17_rapid_score():
+    from selection import score_item
+    it = {"title": "Lorenzo Lodici and Olga Zimina claim 2026 Italian Chess Championship titles",
+          "summary": "GM Lorenzo Lodici and IM Olga Zimina won. Lodici claimed his second national title."}
+    assert score_item(it)[1].get("nationalTitle") == 15
+    u = {"title": "Uzbekistan and Kazakhstan dominate FIDE World U7-17 Rapid Championship",
+         "summary": "Young players claimed two-thirds of all medals."}
+    assert score_item(u)[0] >= 30

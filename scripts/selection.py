@@ -504,8 +504,8 @@ _AGE_GROUP_RE = re.compile(r"\b(junior|youth|cadet|senior|u-?\d{2}|under[- ]\d{2
 _WORLD_TITLE_KEYWORDS = {"world champion", "world championship"}
 AGE_GROUP_WORLDS_BONUS = 30
 AGE_GROUP_WORLDS_RE = re.compile(
-    r"\bworld\b[^.]*\b(cadets?|youth|juniors?|u-?\d{1,2}|under[- ]\d{1,2})\b[^.]*\b(winners?|champions?|crowned|wins?|won|titles?|gold)\b"
-    r"|\b(winners?|champions?|crowned)\b[^.]*\bworld\b[^.]*\b(cadets?|youth|juniors?)\b",
+    r"\bworld\b[^.]*\b(cadets?|youth|juniors?|u-?\d{1,2}|under[- ]\d{1,2})\b[^.]*\b(winners?|champions?|crowned|wins?|won|titles?|gold|medals?|dominates?)\b"
+    r"|\b(winners?|champions?|crowned|dominates?)\b[^.]*\bworld\b[^.]*\b(cadets?|youth|juniors?|u-?\d{1,2}|under[- ]\d{1,2})\b",
     re.IGNORECASE,
 )
 
@@ -856,7 +856,7 @@ def is_prodigy_story(item: dict) -> bool:
 # "Indian National Championship 2026: Abhijeet Gupta and Rakshitta Ravi win
 # titles" scored 0 once the generic "championship" keyword was gone).
 # Slow days only on its own, like obituaries; age-group events excluded.
-NATIONAL_TITLE_RE = re.compile(r"\bnational\s+(?:\w+\s+){0,2}?championships?\b|\bnational\s+champions?\b", re.IGNORECASE)
+NATIONAL_TITLE_RE = re.compile(r"\bnational\s+(?:\w+\s+){0,2}?championships?\b|\bnational\s+(?:champions?|titles?|crowns?)\b", re.IGNORECASE)
 NATIONAL_RESULT_RE = re.compile(r"\b(wins?|won|winners?|champions?|crowned|titles?|clinch(?:es|ed)?)\b", re.IGNORECASE)
 # A titled player's obituary (2026-12-10: ChessBase's "Igor Novikov
 # (1962-2026)" scored 0 once the generic "grandmaster" keyword was gone;
