@@ -5,7 +5,7 @@ sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/uzbekistan-and-kazakhstan-dominate-fide-world-u7-17-rapid-championship/"
 lens: "results"
 continent: "africa"
-selectionScore: 30
+selectionScore: 15
 reviewStatus: "published"
 socialCopy: "Uzbekistan won 15 medals and Kazakhstan 9 at the FIDE World U7-17 Rapid in Cairo. Slovenia, Russia, Syria, Egypt and Iran each took one gold."
 metaDescription: "Uzbekistan collected 15 medals and Kazakhstan 9 at the FIDE World U7-17 Rapid Championship in Cairo, held December 9 to 11 with 29 countries."

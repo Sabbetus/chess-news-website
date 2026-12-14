@@ -503,6 +503,10 @@ def tournament_has_round_context(text_lower: str, tournament_key: str) -> bool:
 _AGE_GROUP_RE = re.compile(r"\b(junior|youth|cadet|senior|u-?\d{2}|under[- ]\d{2}|school|amateur|girls)\b", re.IGNORECASE)
 _WORLD_TITLE_KEYWORDS = {"world champion", "world championship"}
 AGE_GROUP_WORLDS_BONUS = 30
+# Rapid or blitz age-group worlds count like a national title (2026-12-14,
+# user's call: the World U7-17 Rapid got 30, above the Italian Championship).
+AGE_GROUP_FAST_WORLDS_BONUS = 15
+_FAST_RE = re.compile(r"\b(rapid|blitz|bullet)\b", re.IGNORECASE)
 AGE_GROUP_WORLDS_RE = re.compile(
     r"\bworld\b[^.]*\b(cadets?|youth|juniors?|u-?\d{1,2}|under[- ]\d{1,2})\b[^.]*\b(winners?|champions?|crowned|wins?|won|titles?|gold|medals?|dominates?)\b"
     r"|\b(winners?|champions?|crowned|dominates?)\b[^.]*\bworld\b[^.]*\b(cadets?|youth|juniors?|u-?\d{1,2}|under[- ]\d{1,2})\b",
@@ -977,8 +981,10 @@ def score_item(item: dict) -> tuple[int, dict]:
     # the world-title keyword in the 2026-11-20 rescale and could score 0
     # (2026-11-30, user's call: FIDE's World Cadet champions were dropped
     # unseen). Its winners get back what the keyword gave.
-    if not feature and AGE_GROUP_WORLDS_RE.search(item.get("title") or "") and breakdown["keywords"] < AGE_GROUP_WORLDS_BONUS:
-        breakdown["ageGroupWorlds"] = AGE_GROUP_WORLDS_BONUS
+    if not feature and AGE_GROUP_WORLDS_RE.search(item.get("title") or ""):
+        bonus = AGE_GROUP_FAST_WORLDS_BONUS if _FAST_RE.search(item.get("title") or "") else AGE_GROUP_WORLDS_BONUS
+        if breakdown["keywords"] < bonus:
+            breakdown["ageGroupWorlds"] = bonus
 
     raw_total = sum(breakdown.values())
     total = raw_total if anniversary else _apply_priority_band(raw_total, breakdown, governance)

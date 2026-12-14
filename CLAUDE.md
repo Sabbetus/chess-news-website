@@ -144,6 +144,16 @@
   only) with a win, title, norm or record in the headline (Oro 50 -> 100;
   of 138 candidates since mid-September only Oro, Bodhana's IM record,
   Aarit Kapil's IM norm and Vaz's World Junior title matched).
+  2026-12-14 (user's calls, after FIDE's Italian Championship and the
+  World U7-17 Rapid both scored 0 and were dropped unseen): the national
+  signal also reads "national title(s)" and "national crown(s)" in the
+  opening (Italian 0 -> 15); the age-group worlds headline rule also
+  takes "medal(s)" and "dominate(s)" as result words, and U-numbers
+  ("U7-17", "under 12") when the result word comes first. World
+  age-group results in rapid, blitz or bullet get 15, like a national
+  title (U7-17 Rapid 0 -> 15); classical cadet, youth and junior worlds
+  keep 30. Replayed on all candidates since 15 November: no other score
+  changed.
 
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular
@@ -547,7 +557,8 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   national title" didn't match the national signal, and the age-group
   worlds rule wanted a winner word after "World U7-17", FIDE wrote
   "dominate" before it). Fixed and pushed, the first PR closed and the
-  pipeline rerun (Italian 15, U7-17 30). Also a reset: the Italian piece
+  pipeline rerun (Italian 15, U7-17 30; then 15, user's call: rapid
+  age-group worlds count like a national title). Also a reset: the Italian piece
   said Zimina, with Black in the Armageddon, "had to win outright"
   because Black has draw odds (a draw was enough; fixed). Minor: a
   speculative closing line on Viti and one on Lodici's nerve cut, photo
