@@ -2590,6 +2590,12 @@ def draft_one(
             fm_lines[len(fm_lines) - 1:len(fm_lines) - 1] = ["gameEmbed:", f'  url: "{last["url"]}"']
             print(f"  game lookup: last-resort embed attached for '{item['title']}'", file=sys.stderr)
 
+    lens_now = next((json.loads(l.split(":", 1)[1]) for l in fm_lines if l.startswith("lens:")), "")
+    if (lens_now in ROUND_REPORT_LENSES and not is_aggregate
+            and not any(l.startswith(("gameEmbed:", "gamePgn:")) for l in fm_lines)):
+        NO_BOARD_NOTES.append(out_path.stem)
+        print(f"  no board found for '{item['title']}'", file=sys.stderr)
+
     for note in check_time_words(
         "\n".join([parsed.get("title") or "", parsed.get("socialCopy") or "", body_markdown]),
         datetime.strptime(day, "%Y-%m-%d").date(),
@@ -2686,6 +2692,9 @@ X_FOLLOWUP_NOTES: list[str] = []
 # result), and date/time words that don't fit the publication date.
 BOARD_MISMATCH_NOTES: list[tuple[str, str]] = []
 TIME_WORD_NOTES: list[tuple[str, str]] = []
+# Results pieces that end with no board (2026-12-14: the World U7-17 Rapid
+# had none and nothing said so; its games weren't online anywhere).
+NO_BOARD_NOTES: list[str] = []
 STALE_ROUND_NOTES: list[tuple[str, str]] = []
 
 _WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
@@ -2780,6 +2789,9 @@ def write_run_report(
     if STALE_ROUND_NOTES:
         lines += ["", "**Round reports overtaken by later rounds** (extended from the broadcast -- check every added result -- or, where that failed, update or drop as stale):", ""]
         lines += [f"- {slug} — {note}" for slug, note in STALE_ROUND_NOTES]
+    if NO_BOARD_NOTES:
+        lines += ["", "**Results pieces with no board** (no Lichess broadcast, source game file or Chess.com game found -- look for one by hand):", ""]
+        lines += [f"- {slug}" for slug in NO_BOARD_NOTES]
     if TIME_WORD_NOTES:
         lines += ["", "**Date or time words that don't fit the publication date** (check each):", ""]
         lines += [f"- {slug} — {note}" for slug, note in TIME_WORD_NOTES]
