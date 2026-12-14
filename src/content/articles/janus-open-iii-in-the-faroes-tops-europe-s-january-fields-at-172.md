@@ -1,6 +1,7 @@
 ---
 title: "Janus Open III in the Faroes Tops Europe's January Fields at 172"
 publishDate: "2026-12-14"
+publishedAt: "2026-12-14T08:09:05Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/europe/"
 lens: "tournament-db"
