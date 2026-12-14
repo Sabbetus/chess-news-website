@@ -328,8 +328,9 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 0.**
-- 2026-12-13: pending (morning batch below).
+- **Current review-acceptance streak: 1.**
+- 2026-12-14: pending (morning batch below).
+- 2026-12-13: accepted (silence, 0 -> 1).
 - 2026-12-12: user found a missed problem (6 -> 0): the Pragg-So piece
   went out with no board (a results piece; the Speed Chess match games
   are untagged challenges our Chess.com lookup skipped). Board added
@@ -539,6 +540,26 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-14: drafts/2026-12-14 reset (streak stays at 0). Run started
+  by the morning check (07:52). First run drafted only Europe's January
+  calendar: FIDE's Italian Championship result and the World U7-17
+  Rapid both scored 0 and were dropped unseen (missed stories: "second
+  national title" didn't match the national signal, and the age-group
+  worlds rule wanted a winner word after "World U7-17", FIDE wrote
+  "dominate" before it). Fixed and pushed, the first PR closed and the
+  pipeline rerun (Italian 15, U7-17 30). Also a reset: the Italian piece
+  said Zimina, with Black in the Armageddon, "had to win outright"
+  because Black has draw odds (a draw was enough; fixed). Minor: a
+  speculative closing line on Viti and one on Lodici's nerve cut, photo
+  and board captions (final rapid game 2, Moroni-Lodici, drawn in 200
+  moves); youth piece's website line cut; calendar Bošnjaci "starts the
+  month" (four events start on the 2nd), the White Tower line, Nuorten
+  SM named as Finland's youth championship. Checked: every claim against
+  FIDE (Spilimbergo, 2-12 December, 16-player knockout, every match and
+  tiebreak, 200 moves, 7/9, Sedina; all 36 medals, the table, every
+  podium score) and all 20 calendar entries against the data; the board,
+  the Lodici photo (2026 Olympiad), the built pages' automatic links.
+  Russia kept in the youth piece's complete medal table (complete list).
 - 2026-12-13: weekly recap clean (streak stays at 0). Started by hand
   right after the morning push. Minor: the opening listed last week's SEC
   complaint as this week's news (now "the fallout from"), the headline's
