@@ -1,6 +1,7 @@
 ---
 title: "Uzbekistan Takes 15 of 36 Medals at Cairo Youth Rapid"
 publishDate: "2026-12-14"
+publishedAt: "2026-12-14T08:09:05Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/uzbekistan-and-kazakhstan-dominate-fide-world-u7-17-rapid-championship/"
 lens: "results"
