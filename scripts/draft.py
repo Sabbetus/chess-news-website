@@ -2107,6 +2107,17 @@ Return JSON only: {"title": "...", "socialCopy": "...", "metaDescription": "..."
 
 
 ROUND_REPORT_LENSES = {"results", "drama"}
+ROUND_HEADLINE_RE = re.compile(
+    r"\b(round|rd|game|day|stage|leg|matchday)s?\s*\d+|\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|final)\s+(round|game|day)\b",
+    re.IGNORECASE)
+
+
+def fm_get_title(fm_lines: list[str]) -> str:
+    line = next((l for l in fm_lines if l.startswith("title:")), "")
+    try:
+        return json.loads(line.split(":", 1)[1]) if line else ""
+    except ValueError:
+        return ""
 
 
 def extend_with_later_rounds(client: anthropic.Anthropic, fields: dict, later_text: str) -> dict | None:
@@ -2612,7 +2623,13 @@ def draft_one(
     # the new champion mentioned Game 6, and the piece was rewritten as a
     # Games 7-13 match report under the previous day's headline).
     lens = next((json.loads(l.split(":", 1)[1]) for l in fm_lines if l.startswith("lens:")), "")
-    later = lichess_game.finished_rounds_after(board_ref, covered) if lens in ROUND_REPORT_LENSES else []
+    # And only when the headline names a round, game, day or stage
+    # (2026-12-15: ChessBase's "Who is the best chess player in the world?",
+    # a ratings analysis with a match board, was dropped as an overtaken
+    # Game 11 report).
+    round_headline = bool(ROUND_HEADLINE_RE.search(item.get("title") or "") or ROUND_HEADLINE_RE.search(fm_get_title(fm_lines)))
+    later = (lichess_game.finished_rounds_after(board_ref, covered)
+             if lens in ROUND_REPORT_LENSES and round_headline else [])
     covered_by = lichess_game.published_round_cover(board_ref, later, ARTICLES_DIR) if later else None
     if covered_by:
         # We have already published the newest round: extending would only

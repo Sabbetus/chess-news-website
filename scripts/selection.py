@@ -861,6 +861,13 @@ def is_prodigy_story(item: dict) -> bool:
 # titles" scored 0 once the generic "championship" keyword was gone).
 # Slow days only on its own, like obituaries; age-group events excluded.
 NATIONAL_TITLE_RE = re.compile(r"\bnational\s+(?:\w+\s+){0,2}?championships?\b|\bnational\s+(?:champions?|titles?|crowns?)\b", re.IGNORECASE)
+# "Turkish Championship", "Italian Chess Championship" in the headline
+# (2026-12-15: FIDE's "Adar Tarhan wins 2026 Turkish Championship" never
+# says "national"). Continental and multi-nation events are not national.
+NATIONAL_HEADLINE_RE = re.compile(
+    r"\b(?!(?:European|Asian|African|American|Pan-American|Ibero-American|Arab|Nordic|Balkan|Mediterranean|"
+    r"Commonwealth|Continental|Oceanian|Oceania|Zonal|Central American|Baltic|Caribbean|Russian|Clutch|Global|Speed)\b)"
+    r"[A-Z][a-z]+(?:ian|ish|ese|an|ic|ch|i)\s+(?:Chess\s+)?Championships?\b")
 NATIONAL_RESULT_RE = re.compile(r"\b(wins?|won|winners?|champions?|crowned|titles?|clinch(?:es|ed)?)\b", re.IGNORECASE)
 # A titled player's obituary (2026-12-10: ChessBase's "Igor Novikov
 # (1962-2026)" scored 0 once the generic "grandmaster" keyword was gone;
@@ -970,7 +977,7 @@ def score_item(item: dict) -> tuple[int, dict]:
             breakdown["prodigy"] = PRODIGY_BONUS
     _title = item.get("title") or ""
     _opening = lead_opening(item, KEYWORD_OPENING_CHARS)
-    if (not (feature or governance) and NATIONAL_TITLE_RE.search(_opening)
+    if (not (feature or governance) and (NATIONAL_TITLE_RE.search(_opening) or NATIONAL_HEADLINE_RE.search(_title))
             and NATIONAL_RESULT_RE.search(_title) and not _AGE_GROUP_RE.search(_title)):
         breakdown["nationalTitle"] = NATIONAL_TITLE_BONUS
     if OBITUARY_TITLE_RE.search(item.get("title") or "") and OBITUARY_TITLED_RE.search(

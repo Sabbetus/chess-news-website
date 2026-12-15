@@ -206,3 +206,11 @@ def test_italian_title_and_u7_17_rapid_score():
     assert score_item(u)[1].get("ageGroupWorlds") == 15
     c = {"title": "Winners crowned at FIDE World Cadet Chess Championship 2026", "summary": ""}
     assert score_item(c)[1].get("ageGroupWorlds") == 30
+
+
+def test_national_headline_but_not_continental():
+    from selection import score_item
+    t = {"title": "Adar Tarhan wins 2026 Turkish Championship", "summary": "GM Adar Tarhan won the title."}
+    assert score_item(t)[1].get("nationalTitle") == 15
+    e = {"title": "Lazavik wins European Rapid Chess Championship", "summary": "Lazavik won gold."}
+    assert not score_item(e)[1].get("nationalTitle")

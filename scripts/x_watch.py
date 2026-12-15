@@ -295,8 +295,15 @@ def _ask(client, model: str, system: str, user: str) -> dict:
         messages=[{"role": "user", "content": user}],
     )
     text = "".join(b.text for b in response.content if b.type == "text").strip()
-    match = re.search(r"\{.*\}", text, re.S)
-    return json.loads(match.group(0)) if match else {}
+    # The first JSON object only: the model sometimes writes a second one or
+    # a note after it (2026-12-15: "Extra data: line 3 column 1").
+    start = text.find("{")
+    if start < 0:
+        return {}
+    try:
+        return json.JSONDecoder().raw_decode(text[start:])[0]
+    except ValueError:
+        return {}
 
 
 def _post_lines(posts: list[dict]) -> str:
