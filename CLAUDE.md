@@ -154,6 +154,10 @@
   title (U7-17 Rapid 0 -> 15); classical cadet, youth and junior worlds
   keep 30. Replayed on all candidates since 15 November: no other score
   changed.
+  2026-12-15 (pipeline fix after FIDE's "Adar Tarhan wins 2026 Turkish
+  Championship" scored 0): a "<Nationality> (Chess) Championship"
+  headline counts for the national signal too; continental and
+  multi-nation names (European, Asian, Pan-American, Nordic...) don't.
 
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular
@@ -338,8 +342,12 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 1.**
-- 2026-12-14: pending (morning batch below).
+- **Current review-acceptance streak: 2.**
+- 2026-12-15: pending (morning batch below).
+- 2026-12-14: accepted (1 -> 2). The user's calls were new scoring
+  requests, not corrections of the review: rapid and blitz age-group
+  worlds get 15 (the inherited 30 was "a bit sus"), and the no-board PR
+  report line (the youth rapid games were nowhere online).
 - 2026-12-13: accepted (silence, 0 -> 1).
 - 2026-12-12: user found a missed problem (6 -> 0): the Pragg-So piece
   went out with no board (a results piece; the Speed Chess match games
@@ -550,6 +558,36 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-15: drafts/2026-12-15 reset (streak stays at 0). Run started
+  by the morning check (07:52). First run: ChessBase's "Who is the best
+  chess player in the world?" (a ratings analysis, 25) was dropped by
+  the 12-13 rule as an overtaken Game 11 report, and the X watch crashed
+  on the Nihal piece ("Extra data"). Both fixed and pushed, the first PR
+  closed and the pipeline rerun. Resets: the wrongly dropped story (a
+  pipeline bug); two missed stories, scored 0 -- FIDE's Turkish
+  Championship (no "national" in the text; now 15, still under today's
+  slot-3 bar of 20) and ChessBase's European Rapid, Blitz and Fischer
+  Random titles (Lazavik, Kollars, Navara; no signal covers continental
+  championships -- put to the user); the Istanbul headline "Carlsen
+  Defends Two Titles as World Rapid and Blitz Opens in Istanbul" (it
+  starts on 26 December; now "Carlsen Will Defend Both Fast-Chess Titles
+  in Istanbul From December 26", slug renamed before publishing). Minor:
+  Istanbul piece's rating-gaps aside cut, Sindarov "may skip Istanbul"
+  added from Chess.com, photo caption year; Nihal piece "our Game of the
+  Day" (Chess.com's), board caption (5+1 game 6, Niemann-Nihal 0-1),
+  photo year (2019); ratings piece's line about ChessBase and an
+  unhedged Carlsen guess. Checked: every claim against FIDE, Chess.com
+  and ChessBase (dates, €1 million, formats, every name in both fields,
+  Doha titles, Assaubayeva 2021/2022/2025, Erdogmus 156th to 15th and
+  17th, commentators; every Nihal segment score, game and quote, prizes,
+  CCT, schedule; the ratings history, 2882, Altucher's figures, 2700chess,
+  Sindarov fourth on the December list), Ibarra Jerez's and So's posts,
+  all three photos, the built pages' automatic links. Fixed at the
+  source: X watch reads the first JSON object; extending or dropping a
+  round report needs a headline naming a round, game, day or stage; the
+  national signal reads "<Nationality> (Chess) Championship" headlines
+  (continental names excluded; of 151 past candidates only the Italian
+  Championship matched).
 - 2026-12-14: drafts/2026-12-14 reset (streak stays at 0). Run started
   by the morning check (07:52). First run drafted only Europe's January
   calendar: FIDE's Italian Championship result and the World U7-17
