@@ -1,6 +1,7 @@
 ---
 title: "Carlsen Will Defend Both Fast-Chess Titles in Istanbul From December 26"
 publishDate: "2026-12-15"
+publishedAt: "2026-12-15T08:13:10Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/istanbul-prepares-for-a-spectacular-end-to-the-chess-year/"
 lens: "results"
