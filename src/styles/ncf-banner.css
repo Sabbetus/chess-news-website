@@ -10,20 +10,21 @@
 /* Colours: on the light theme the package's dark banner with a lighter
    grey gradient behind the text, so it sits less heavily on the paper
    background (user's call, 2026-12-02); the package's own colours on the
-   dark theme. */
-.ncf-wrap {
+   dark theme. The placeholder (.ncf-rotator before the script fills it)
+   uses them too. */
+.ncf-rotator, .ncf-wrap {
   --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #c3c6c8;
   --ncf-border: rgba(28,27,24,.25); --ncf-face-bg: #111; --ncf-face-shade: rgba(10,10,10,.3);
   --ncf-bg: linear-gradient(105deg, #4a4a48 0%, #333332 45%, #1e1e1d 100%);
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .ncf-wrap {
+  :root:not([data-theme='light']) .ncf-rotator, :root:not([data-theme='light']) .ncf-wrap {
     --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #b0b0b0;
     --ncf-border: rgba(255,255,255,.09); --ncf-face-bg: #111; --ncf-face-shade: rgba(10,10,10,.35);
     --ncf-bg: radial-gradient(120% 160% at 0% 0%, #15181b 0%, #0a0a0a 60%);
   }
 }
-:root[data-theme='dark'] .ncf-wrap {
+:root[data-theme='dark'] .ncf-rotator, :root[data-theme='dark'] .ncf-wrap {
   --ncf-white: #f0ede8; --ncf-ice: #7ec8e3; --ncf-muted: #b0b0b0;
   --ncf-border: rgba(255,255,255,.09); --ncf-face-bg: #111; --ncf-face-shade: rgba(10,10,10,.35);
   --ncf-bg: radial-gradient(120% 160% at 0% 0%, #15181b 0%, #0a0a0a 60%);
@@ -33,7 +34,7 @@
    The whole banner is one link that behaves like a picture: no underline, no text hover effects. */
 .ncf-wrap { position: relative; margin: 16px 0 2px; }
 :is(#main-content, body) .ncf-banner {
-  display: flex; align-items: stretch; justify-content: space-between; gap: 24px; min-height: 120px;
+  display: flex; align-items: stretch; justify-content: space-between; gap: 24px; min-height: 141px; /* the same height whatever text is shown */
   border: 1px solid var(--ncf-border); border-radius: 4px; overflow: hidden;
   background: var(--ncf-bg);
   color: var(--ncf-white);
@@ -59,10 +60,33 @@
 :is(#main-content, body) .ncf-close { position: absolute; top: 6px; right: 6px; z-index: 2; display: grid; place-items: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: rgba(10,10,10,.65); color: #b0b0b0; cursor: pointer; }
 :is(#main-content, body) .ncf-close svg { display: block; width: 8px; height: 8px; }
 :is(#main-content, body) .ncf-close:hover { color: #f0ede8; background: rgba(10,10,10,.9); }
-.ncf-hidden .ncf-wrap { display: none; }
+.ncf-hidden .ncf-wrap, .ncf-hidden .ncf-rotator { display: none; }
+
+/* Rotation (2026-12-16): the script fills .ncf-rotator after load. Until
+   then a quiet placeholder the banner's size, in its place, holds the
+   space so nothing jumps, and the banner fades in. */
+.ncf-rotator { display: flow-root; }
+.ncf-rotator:not(.ncf-filled)::before { content: ""; display: block; height: 141px; margin: 16px 0 2px; border: 1px solid var(--ncf-border); border-radius: 4px; background: var(--ncf-bg); }
+.ncf-filled .ncf-wrap { animation: ncf-in .25s ease-out; }
+@keyframes ncf-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .ncf-filled .ncf-wrap { animation: none; } }
+
+/* Tablets and small laptops: fewer photos so the text keeps its room. */
+@media (min-width: 761px) and (max-width: 1130px) {
+  :is(#main-content, body) .ncf-face:nth-child(n+3) { display: none; }
+}
+@media (min-width: 761px) and (max-width: 900px) {
+  :is(#main-content, body) .ncf-tag { display: none; }
+  :is(#main-content, body) .ncf-meta { font-size: 11px; letter-spacing: .1em; }
+}
+/* The narrowest phones: the link stays on one line. */
+@media (max-width: 360px) {
+  :is(#main-content, body) .ncf-cta { font-size: 11px; letter-spacing: .06em; }
+}
 
 @media (max-width: 760px) {
   .ncf-wrap { margin: 12px 0 0; }
+  .ncf-rotator:not(.ncf-filled)::before { height: 252px; margin: 12px 0 0; }
   :is(#main-content, body) .ncf-banner { flex-direction: column-reverse; gap: 0; min-height: 0; }
   :is(#main-content, body) .ncf-body { padding: 14px 16px 13px; }
   :is(#main-content, body) .ncf-title { font-size: 26px; }
@@ -76,8 +100,8 @@
 
 /* Placement (user's call, 2026-12-03): front page after the lead row,
    inside articles at a section break, at the top elsewhere. */
-.ncf-home .ncf-wrap { margin: 8px 0 24px; }
-.ncf-article .ncf-wrap { margin: 28px 0; }
+.ncf-home .ncf-wrap, .ncf-home .ncf-rotator:not(.ncf-filled)::before { margin: 8px 0 24px; }
+.ncf-article .ncf-wrap, .ncf-article .ncf-rotator:not(.ncf-filled)::before { margin: 28px 0; }
 .story-body .ncf-slot:empty { display: none; }
 /* The article column is too narrow for four photos beside the text: two
    there, as on phones. */
@@ -85,10 +109,10 @@
 @media (max-width: 760px) {
   /* Phones: the lead row has no bottom padding there, and the grid below
      brings its own top space -- even gaps on both sides. */
-  .ncf-home .ncf-wrap { margin: 34px 0 0; }
+  .ncf-home .ncf-wrap, .ncf-home .ncf-rotator:not(.ncf-filled)::before { margin: 34px 0 0; }
 }
 
 /* Player and event pages: in the content column, before our coverage. */
 .ncf-hub { max-width: var(--content-width); margin: 0 auto; }
-.ncf-hub .ncf-wrap { margin: 28px 0 0; }
+.ncf-hub .ncf-wrap, .ncf-hub .ncf-rotator:not(.ncf-filled)::before { margin: 28px 0 0; }
 :is(#main-content, body) .ncf-hub .ncf-face:nth-child(n+3) { display: none; }
