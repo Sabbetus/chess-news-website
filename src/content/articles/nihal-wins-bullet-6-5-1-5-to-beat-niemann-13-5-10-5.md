@@ -1,6 +1,7 @@
 ---
 title: "Nihal Sarin Rallies From 4 Down to Beat Niemann 13.5-10.5"
 publishDate: "2026-12-15"
+publishedAt: "2026-12-15T08:13:10Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann"
 lens: "results"

@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Wants No. 1, and a 12-Month Ranking Already Has Him There"
 publishDate: "2026-12-15"
+publishedAt: "2026-12-15T08:13:10Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/who-is-the-best-chess-player-in-the-world"
 lens: "historical-parallel"
