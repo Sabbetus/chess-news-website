@@ -1,6 +1,7 @@
 ---
 title: "Anand's Verdict on Sindarov and Gukesh in Geneva"
 publishDate: "2026-12-16"
+publishedAt: "2026-12-16T08:10:16Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/vishy-s-verdict"
 lens: "people"

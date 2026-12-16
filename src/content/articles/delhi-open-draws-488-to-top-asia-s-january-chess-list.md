@@ -1,6 +1,7 @@
 ---
 title: "Delhi Open Draws 488 to Top Asia's January Chess List"
 publishDate: "2026-12-16"
+publishedAt: "2026-12-16T08:10:16Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/asia/"
 lens: "tournament-db"

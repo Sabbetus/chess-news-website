@@ -1,6 +1,7 @@
 ---
 title: "Begmuratov Wins Rapid and Blitz as Uzbekistan Takes Five Cairo Blitz Golds"
 publishDate: "2026-12-16"
+publishedAt: "2026-12-16T08:10:16Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/winners-crowned-at-fide-world-u7-17-rapid-and-blitz-championships/"
 lens: "results"
