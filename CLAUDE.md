@@ -342,8 +342,11 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 2.**
-- 2026-12-15: pending (morning batch below).
+- **Current review-acceptance streak: 3.**
+- 2026-12-16: pending (morning batch below).
+- 2026-12-15: accepted (2 -> 3). The continental-championship signal was
+  put to the user, who left it for later; the rotating festival banner
+  was a new request.
 - 2026-12-14: accepted (1 -> 2). The user's calls were new scoring
   requests, not corrections of the review: rapid and blitz age-group
   worlds get 15 (the inherited 30 was "a bit sus"), and the no-board PR
@@ -558,6 +561,28 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-16: drafts/2026-12-16 reset (streak stays at 0). Run started
+  by the morning check (07:52; it took about 13 minutes). Three drafts:
+  ChessBase's Anand video review (45), FIDE's Cairo U7-17 blitz results
+  (40), Asia's January calendar. Chess.com's Istanbul piece was dropped as
+  covered by yesterday's preview; the Vitiugov interview (15) missed slot
+  3 (needs 20). Reset: the Anand piece's Game 6 board was linked from the
+  Game 5 sentence ("played Qd2, missed Ra5 and lost on the spot"; link
+  moved to Game 6's "fell two points behind", board captioned). Russia
+  rule: the Cairo piece had a "Kazakhstan, Russia and the rest" heading,
+  "Russia's three golds were ...", a "(RUS)" label and Russia in the
+  social copy (cut; the complete list of gold-winning countries kept).
+  Minor: Cairo photo a FIDE logo next to Monday's FIDE logo (now
+  Begmuratov, a double winner, from our store; headline names him);
+  Anand photo year, a hedged closing line; calendar FOBISIA named as a
+  schools championship, a line of advice on the two Delhi events cut.
+  Checked: every claim against ChessBase's video summary (each game,
+  Qd2/Ra5, Qe2, Rxd3, Qe6, Chennai Masters, 2013, the Candidates path),
+  every Cairo podium against FIDE's table (36 places, the three doubles),
+  all 20 calendar entries against the data, all three photos, the built
+  pages' automatic links. Fixed at the source: a "#game-embed" link whose
+  sentence names piece moves, none of them in the board's game, is
+  removed and listed in the PR report.
 - 2026-12-15: drafts/2026-12-15 reset (streak stays at 0). Run started
   by the morning check (07:52). First run: ChessBase's "Who is the best
   chess player in the world?" (a ratings analysis, 25) was dropped by

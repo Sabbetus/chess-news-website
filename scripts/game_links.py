@@ -239,6 +239,19 @@ def check_embed_sentence(body: str, pgn: str, url: str = "") -> tuple[str, str |
     end_candidates = [i for i in (body.find(". ", m.end()), body.find("\n", m.end())) if i != -1]
     end = min(end_candidates) if end_candidates else len(body)
     sentence = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", body[start:end]).lower()
+    # Piece moves the sentence names must be the board's (2026-12-16: "played
+    # Qd2, missed Ra5 and lost on the spot" -- Game 5 -- linked to the Game 6
+    # board; the sentence names no player or game number). When none of
+    # them is in the game, the link comes off.
+    named = {t for t in re.findall(r"\b([KQRBN][a-h1-8]?x?[a-h][1-8])\b", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", body[start:end]))}
+    if named:
+        try:
+            game_moves = {_bare(x) for x in mainline_sans(pgn)}
+        except Exception:  # noqa: BLE001
+            game_moves = set()
+        if game_moves and not any(_bare(t) in game_moves for t in named):
+            unlinked = body[: m.start()] + m.group(1) + body[m.end():]
+            return unlinked, f"board link removed: the linked sentence names {', '.join(sorted(named))}, none of them a move of the board's game ({white.group(1)} - {black.group(1)})"
     # The game type the sentence names must be the board's round's type
     # (2026-11-20: "The fast classic ... was the Game of the Day" linked to
     # the rapid game; the sentence names no player, so nothing else caught it).
