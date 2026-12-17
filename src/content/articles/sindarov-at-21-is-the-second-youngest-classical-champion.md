@@ -1,6 +1,7 @@
 ---
 title: "Sindarov at 21 Is the Second-Youngest Classical Champion"
 publishDate: "2026-12-17"
+publishedAt: "2026-12-17T07:56:47Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play"
 lens: "historical-parallel"

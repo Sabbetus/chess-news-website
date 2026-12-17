@@ -1,6 +1,7 @@
 ---
 title: "Speelman on Teaching, a London Clearance Sacrifice and His 1988 Win"
 publishDate: "2026-12-17"
+publishedAt: "2026-12-17T07:56:47Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/speelman-agony-246"
 lens: "people"
