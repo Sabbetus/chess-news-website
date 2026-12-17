@@ -342,8 +342,9 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 3.**
-- 2026-12-16: pending (morning batch below).
+- **Current review-acceptance streak: 4.**
+- 2026-12-17: pending (morning batch below).
+- 2026-12-16: accepted (silence, 3 -> 4).
 - 2026-12-15: accepted (2 -> 3). The continental-championship signal was
   put to the user, who left it for later; the rotating festival banner
   was a new request.
@@ -561,6 +562,24 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-17: drafts/2026-12-17 reset (streak stays at 0). Cron run
+  at 06:59. Three drafts: Speelman's column (80), ChessBase's essay on
+  Sindarov's age among champions (25), Chess.com's Sindarov-Caruana Speed
+  Chess R16 with Lazavik-Praggnanandhaa (20). Chess.com's Anand verdict
+  dropped as covered. Resets: the Speelman piece's photo was Yahli
+  Sokolovsky about 2017 (over the 8-year rule while Speelman's own photo
+  exists; now JonSpeelman24); the essay's board and "7½-5½" link were
+  unrelated (removed); the Speed Chess piece placed "Lazavik led by five"
+  after a 6.5-0.5 section (he led by seven) and tied 31.Red1?? to Game 12
+  of the title match (it is Caruana's move in the board game). Minor:
+  Speelman video line, board caption (Sokolovsky-Domin, London round 6);
+  Speed Chess: three Giri X posts cut (rule: two opinions; one was his own
+  video plug), a muddled prediction clause, board and photo captions.
+  Checked: every claim against ChessBase and Chess.com (prizes, section
+  scores, 7/8, Naroditsky Memorial, Evans Gambit, f7 knight, six pawns,
+  Game of the Day, 24...e5!!, 22.Nxb7?, 60-move wins, CCT 5th/13th,
+  London in February, schedule), every age against ChessBase's tables,
+  boards, photos, the built pages' automatic links.
 - 2026-12-16: drafts/2026-12-16 reset (streak stays at 0). Run started
   by the morning check (07:52; it took about 13 minutes). Three drafts:
   ChessBase's Anand video review (45), FIDE's Cairo U7-17 blitz results
