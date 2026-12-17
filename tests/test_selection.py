@@ -216,11 +216,8 @@ def test_national_headline_but_not_continental():
     assert not score_item(e)[1].get("nationalTitle")
 
 
-def test_column_scores_as_column_only():
+def test_feature_gets_no_band():
     import selection
-    item = {"sourceName": "ChessBase", "title": "Jon Speelman: Learning through teaching",
-            "summary": "In his latest column, Jon Speelman reflects on teaching before examining a game from the London Chess Classic Open.",
-            "sourceUrl": "https://en.chessbase.com/post/speelman-agony-246"}
-    score, breakdown = selection.score_item(item)
-    assert not selection.is_feature_story(item)
-    assert score == selection.COLUMN_BONUS
+    col = {"sourceName": "ChessBase", "title": "Jon Speelman: Learning through teaching",
+           "summary": "In his latest column, Jon Speelman reflects on teaching before a game from the London Chess Classic Open."}
+    assert selection.score_item(col)[0] == selection.FEATURE_BONUS

@@ -241,12 +241,17 @@ GOVERNANCE_TITLE_RE = re.compile(
 # earn the results bonus, outscoring the actual round reports -- caught in
 # testing: the Olympic winners' interview scored 127 against round reports'
 # 112-121).
-FEATURE_BONUS = 40
+FEATURE_BONUS = 15
+# (2026-12-17, user's call: features had +40 and a guaranteed 80-89 band,
+# so Speelman's teaching column led the front page at 80 over the world
+# champion's Speed Chess win at 20. The band is gone and the bonus is 15,
+# like the other specific signals: a profile or column fills a slot on a
+# slow day, and a top-20 player in its headline adds +15 as for any story.)
 # Birthday and anniversary pieces get a smaller bonus and skip the feature
 # band (user's call, 2026-11-05: ChessBase's Torre 75th-birthday portrait
 # scored 86 and outranked a live Bavarian Championship report, 67). They can
 # run any day; an event's news can't.
-FEATURE_ANNIVERSARY_BONUS = 20
+FEATURE_ANNIVERSARY_BONUS = 10
 _ANNIVERSARY_RE = re.compile(
     r"\bturns \d{2,3}\b|\bbirthday\b|\banniversary\b|\b\d{2,3} years ago\b|\bwould have (?:been|turned) \d{2,3}\b"
     r"|\bborn (?:on )?\d{1,2} \w+ \d{4}\b",
@@ -299,24 +304,8 @@ _EVENT_WORD_RE = re.compile(
 )
 
 
-# A columnist's regular column ("Jon Speelman: Learning through teaching",
-# "In his latest column, ...") has the profile headline shape but is not a
-# profile of the columnist (user's call, 2026-12-17: Speelman's teaching
-# column led the front page at 80 over the world champion's Speed Chess
-# win). It gets COLUMN_BONUS instead: a slow-day piece, like an obituary.
-COLUMN_RE = re.compile(r"\b(?:his|her|their|the) (?:latest |new |monthly |regular |weekly )?column\b", re.IGNORECASE)
-COLUMN_BONUS = 15
-
-
-def is_column_story(item: dict) -> bool:
-    return item.get("sourceName") == "ChessBase" and bool(
-        COLUMN_RE.search((item.get("summary") or "")[:300]))
-
-
 def is_feature_story(item: dict) -> bool:
     if item.get("sourceName") != "ChessBase":
-        return False
-    if is_column_story(item):
         return False
     title = item.get("title") or ""
     if FEATURE_EXCLUDE_TITLE_RE.search(title):
@@ -631,11 +620,6 @@ FEATURE_RAW_HIGH = 105
 
 
 def _apply_priority_band(total: int, breakdown: dict, governance: bool) -> int:
-    if breakdown.get("feature"):
-        # Spread over the band by raw score rather than clamping, so a
-        # stronger feature still outranks a weaker one.
-        spread = FEATURE_SCORE_CEILING - FEATURE_SCORE_FLOOR
-        return FEATURE_SCORE_FLOOR + min(spread, max(0, (total - FEATURE_RAW_LOW) * spread // (FEATURE_RAW_HIGH - FEATURE_RAW_LOW)))
     if breakdown.get("majorTournament") == MAJOR_TOURNAMENT_BONUS:
         return max(total, RESULTS_SCORE_FLOOR)
     if governance:
@@ -979,8 +963,8 @@ def score_item(item: dict) -> tuple[int, dict]:
     # (+10: "8th straight", "back-to-back", "unbeaten", "record"...), a young
     # player or record in the opening (+15), a title or norm in the
     # headline (+15).
-    if not feature and is_column_story(item):
-        breakdown["column"] = COLUMN_BONUS
+    if feature and _top_player_in(item.get("title") or ""):
+        breakdown["topPlayer"] = TOP_PLAYER_BONUS
     if not (feature or governance):
         title = item.get("title") or ""
         if breakdown["eliteField"] == 0 and _top_player_in(title):
@@ -1011,10 +995,6 @@ def score_item(item: dict) -> tuple[int, dict]:
         if breakdown["keywords"] < bonus:
             breakdown["ageGroupWorlds"] = bonus
 
-    if breakdown.get("column"):
-        # A column's passing mentions of events (a game from the London
-        # Classic) earn no event bonuses: it scores as a column only.
-        breakdown = {k: (v if k == "column" else 0) for k, v in breakdown.items()}
     raw_total = sum(breakdown.values())
     total = raw_total if anniversary else _apply_priority_band(raw_total, breakdown, governance)
     if total != raw_total:
