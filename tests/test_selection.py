@@ -214,3 +214,13 @@ def test_national_headline_but_not_continental():
     assert score_item(t)[1].get("nationalTitle") == 15
     e = {"title": "Lazavik wins European Rapid Chess Championship", "summary": "Lazavik won gold."}
     assert not score_item(e)[1].get("nationalTitle")
+
+
+def test_column_scores_as_column_only():
+    import selection
+    item = {"sourceName": "ChessBase", "title": "Jon Speelman: Learning through teaching",
+            "summary": "In his latest column, Jon Speelman reflects on teaching before examining a game from the London Chess Classic Open.",
+            "sourceUrl": "https://en.chessbase.com/post/speelman-agony-246"}
+    score, breakdown = selection.score_item(item)
+    assert not selection.is_feature_story(item)
+    assert score == selection.COLUMN_BONUS

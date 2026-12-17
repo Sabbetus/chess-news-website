@@ -299,8 +299,24 @@ _EVENT_WORD_RE = re.compile(
 )
 
 
+# A columnist's regular column ("Jon Speelman: Learning through teaching",
+# "In his latest column, ...") has the profile headline shape but is not a
+# profile of the columnist (user's call, 2026-12-17: Speelman's teaching
+# column led the front page at 80 over the world champion's Speed Chess
+# win). It gets COLUMN_BONUS instead: a slow-day piece, like an obituary.
+COLUMN_RE = re.compile(r"\b(?:his|her|their|the) (?:latest |new |monthly |regular |weekly )?column\b", re.IGNORECASE)
+COLUMN_BONUS = 15
+
+
+def is_column_story(item: dict) -> bool:
+    return item.get("sourceName") == "ChessBase" and bool(
+        COLUMN_RE.search((item.get("summary") or "")[:300]))
+
+
 def is_feature_story(item: dict) -> bool:
     if item.get("sourceName") != "ChessBase":
+        return False
+    if is_column_story(item):
         return False
     title = item.get("title") or ""
     if FEATURE_EXCLUDE_TITLE_RE.search(title):
@@ -963,6 +979,8 @@ def score_item(item: dict) -> tuple[int, dict]:
     # (+10: "8th straight", "back-to-back", "unbeaten", "record"...), a young
     # player or record in the opening (+15), a title or norm in the
     # headline (+15).
+    if not feature and is_column_story(item):
+        breakdown["column"] = COLUMN_BONUS
     if not (feature or governance):
         title = item.get("title") or ""
         if breakdown["eliteField"] == 0 and _top_player_in(title):
@@ -993,6 +1011,10 @@ def score_item(item: dict) -> tuple[int, dict]:
         if breakdown["keywords"] < bonus:
             breakdown["ageGroupWorlds"] = bonus
 
+    if breakdown.get("column"):
+        # A column's passing mentions of events (a game from the London
+        # Classic) earn no event bonuses: it scores as a column only.
+        breakdown = {k: (v if k == "column" else 0) for k, v in breakdown.items()}
     raw_total = sum(breakdown.values())
     total = raw_total if anniversary else _apply_priority_band(raw_total, breakdown, governance)
     if total != raw_total:

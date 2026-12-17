@@ -5,7 +5,7 @@ sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/speelman-agony-246"
 lens: "people"
 continent: "europe"
-selectionScore: 80
+selectionScore: 15
 reviewStatus: "published"
 socialCopy: "Jon Speelman says teaching is \"an absolute joy\", then uses a pupil's tip, a London Classic game by Yahli Sokolovsky, and his own 1988 win over Seirawan to explain clearance sacrifices."
 metaDescription: "In his ChessBase column, Jon Speelman explains clearance sacrifices through Sokolovsky's win over Domin in London and his 1988 game against Seirawan."

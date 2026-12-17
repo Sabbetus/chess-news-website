@@ -154,6 +154,11 @@
   title (U7-17 Rapid 0 -> 15); classical cadet, youth and junior worlds
   keep 30. Replayed on all candidates since 15 November: no other score
   changed.
+  2026-12-17 (user's call: Speelman's teaching column led the front page
+  at 80, over Sindarov-Caruana at 20): a ChessBase columnist's regular
+  column ("In his latest column" in the summary) is not a profile -- no
+  feature band, and no event bonuses from games it cites; it scores 15
+  (selection.COLUMN_BONUS), a slow-day piece (Speelman 80 -> 15).
   2026-12-15 (pipeline fix after FIDE's "Adar Tarhan wins 2026 Turkish
   Championship" scored 0): a "<Nationality> (Chess) Championship"
   headline counts for the national signal too; continental and
