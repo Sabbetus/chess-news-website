@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Beats Caruana 13.5-8.5 in Speed Chess Debut as Champion"
 publishDate: "2026-12-17"
+publishedAt: "2026-12-17T07:56:47Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa"
 lens: "results"
