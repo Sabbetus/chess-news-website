@@ -161,6 +161,13 @@
   day like an obituary; a top-20 player in a feature's headline adds +15.
   Replayed: Speelman 80 -> 15, Vidonyak interview 80 -> 15, Dragon
   history 80 -> 15, Sindarov profile (21 November) 80 -> 30.
+  2026-12-18 (user's call: a cheating issue is automatically a
+  high-scoring controversy): a cheating word in the headline or opening
+  (cheat/cheating, fair-play breach, a hidden or concealed phone, engine
+  use, banned or suspended for, a title revoked; not "anti-cheating")
+  gets +60 (selection.CHEATING_BONUS), features included. Replayed on
+  183 candidates since mid-September: Shevchenko's apology 0 -> 60, the
+  Sindarov team piece (already published) 35 -> 95; nothing else matched.
   2026-12-15 (pipeline fix after FIDE's "Adar Tarhan wins 2026 Turkish
   Championship" scored 0): a "<Nationality> (Chess) Championship"
   headline counts for the national signal too; continental and
@@ -349,8 +356,12 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 5.**
-- 2026-12-18: pending (morning batch below).
+- **Current review-acceptance streak: 6.**
+- 2026-12-18: accepted (5 -> 6). The Shevchenko apology, flagged as
+  borderline, was ruled a missed story (user's call): the cheating signal
+  was added and the piece written by hand from ChessBase and published
+  ("Shevchenko, Sindarov's Banned Second, Apologises for Hiding a Phone";
+  2022 Ekstraliga photo).
 - 2026-12-17: accepted (4 -> 5). Speelman's column leading the front page
   was put as a scoring request (like the 12-12 Oro order): the feature
   band was removed, 80 -> 15.

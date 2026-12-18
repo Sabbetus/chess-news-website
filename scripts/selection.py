@@ -832,6 +832,25 @@ NATIONAL_TITLE_BONUS = 15
 # front page, under a Speed Chess match). A player aged 15 or under in the
 # headline or opening, with a win, title, norm or record in the headline.
 PRODIGY_BONUS = 50
+# A cheating case is a controversy and scores high on its own (user's call,
+# 2026-12-18: ChessBase's "Kirill Shevchenko apologises" -- Sindarov's
+# second, banned for hiding a phone in 2024 -- scored 0 and was not
+# drafted). A cheating word in the headline or opening: an accusation,
+# ban, fair-play breach, hidden phone or engine use. Anti-cheating
+# explainers and tools don't count.
+CHEATING_BONUS = 60
+CHEATING_RE = re.compile(
+    r"(?<!anti-)(?<!anti )\bcheat(?:s|ed|ing|er|ers)?\b"
+    r"|\bfair[- ]play (?:rules?|violations?|breach(?:es)?|case|investigation)\b"
+    r"|\b(?:conceal(?:ed|ing)?|hid(?:ing|den)?|hide) (?:a |his |her )?(?:mobile )?phone\b"
+    r"|\bengine (?:use|assistance|help)\b|\b(?:banned|suspended) (?:for|from)\b"
+    r"|\b(?:title|grandmaster title|GM title) (?:revoked|stripped)\b",
+    re.IGNORECASE)
+
+
+def is_cheating_story(item: dict) -> bool:
+    text = f"{item.get('title') or ''} {lead_opening(item, KEYWORD_OPENING_CHARS)}"
+    return bool(CHEATING_RE.search(text))
 PRODIGY_MAX_AGE = 15
 # Ages read anywhere in the opening ("13-year-old", "13 years old", "aged
 # 13", "age of 13", "at just 13"); a bare "at 13" or ", 13," only in the
@@ -977,6 +996,8 @@ def score_item(item: dict) -> tuple[int, dict]:
             breakdown["titleNorm"] = TITLE_NORM_BONUS
         if is_prodigy_story(item):
             breakdown["prodigy"] = PRODIGY_BONUS
+    if not governance and is_cheating_story(item):
+        breakdown["cheating"] = CHEATING_BONUS
     _title = item.get("title") or ""
     _opening = lead_opening(item, KEYWORD_OPENING_CHARS)
     if (not (feature or governance) and (NATIONAL_TITLE_RE.search(_opening) or NATIONAL_HEADLINE_RE.search(_title))

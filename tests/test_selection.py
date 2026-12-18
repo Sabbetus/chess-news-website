@@ -221,3 +221,12 @@ def test_feature_gets_no_band():
     col = {"sourceName": "ChessBase", "title": "Jon Speelman: Learning through teaching",
            "summary": "In his latest column, Jon Speelman reflects on teaching before a game from the London Chess Classic Open."}
     assert selection.score_item(col)[0] == selection.FEATURE_BONUS
+
+
+def test_cheating_story_scores_high():
+    import selection
+    item = {"sourceName": "ChessBase", "title": 'Kirill Shevchenko apologises: "I take full responsibility"',
+            "summary": "Kirill Shevchenko has publicly apologised for concealing a mobile phone during the 2024 Spanish Team Championship."}
+    assert selection.score_item(item)[0] >= selection.CHEATING_BONUS
+    explainer = {"sourceName": "ChessBase", "title": "How anti-cheating tools work", "summary": "Anti-cheating software explained."}
+    assert not selection.is_cheating_story(explainer)
