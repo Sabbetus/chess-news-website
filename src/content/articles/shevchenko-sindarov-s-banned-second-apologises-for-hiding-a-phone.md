@@ -1,6 +1,7 @@
 ---
 title: "Shevchenko, Sindarov's Banned Second, Apologises for Hiding a Phone"
 publishDate: "2026-12-18"
+publishedAt: "2026-12-18T10:17:53Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/kirill-shevchenko-apologises"
 lens: "drama"
