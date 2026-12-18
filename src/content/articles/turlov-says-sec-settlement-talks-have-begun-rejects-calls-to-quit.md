@@ -15,6 +15,13 @@ image:
   credit: "LennartOotes, CC BY 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AWadim_Rosenstein.jpg"
   caption: "Wadim Rosenstein"
+tweetEmbeds:
+  - url: "https://x.com/OlanderAleksi/status/2129586014947512468"
+    author: "Aleksi Olander"
+    handle: "OlanderAleksi"
+    after: "Finnish Chess Federation head Aleksi Olander"
+    text: "FIDE's proposed 81% budget increase by 2028 relies on funding from companies linked to Turlov. Freedom Holding is also the proposed main partner of the 2030 Chess Olympiad. Given the SEC lawsuit, this poses a potential existential risk to FIDE without independent legal review."
+    date: "2026-12-06"
 ---
 
 FIDE President Timur Turlov says Freedom Holding has started settlement talks with the U.S. Securities and Exchange Commission and expects to close the matter early next year. In a December 12 interview in Geneva with Chess.com's FM Mike Klein, held after the Salesforce FIDE World Championship 2026, [he also rejected calls to step down](https://www.chess.com/news/view/turlov-sec-settlement-talks-fide-resignation).

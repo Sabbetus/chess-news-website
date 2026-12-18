@@ -246,7 +246,10 @@
   and a relay's paraphrase, for the review to add by hand. New reactions to the last two days'
   controversy pieces are listed for the morning review, which suggests a
   separate follow-up piece when one is due -- the published piece is not
-  extended. Quoted posts sit after the paragraph about them
+  extended. Posts a source article embeds or links (tweets.py, through
+  the fetch proxy) are added whatever their age; every review reads
+  data/x-posts.json and the source's own posts, for hand-written pieces
+  too (user's call, 2026-12-18). Quoted posts sit after the paragraph about them
   (scripts/inline-tweets.mjs), else in the end block. The quarterly
   review keeps the account list current.
 
@@ -356,7 +359,19 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 6.**
+- **Current review-acceptance streak: 0.**
+- 2026-12-18 (later): user found a missed problem (6 -> 0): I did not
+  check X for any of the day's pieces. The Turlov piece lacked Olander's
+  post (embedded in Chess.com's source; added) and the hand-written
+  Shevchenko piece his own statement on X (added). Rosenstein's post from
+  that page is about Turlov's 2022 Ukrainian sanctions, a legal-sensitive
+  claim the piece doesn't cover -- left for the user. Fixed at the
+  source: tweets.py fetches source pages through the fetch proxy
+  (Chess.com 403'd every direct request, so no source-embedded post had
+  been found since 4 December) and also takes posts the text links to;
+  x_watch saves what it reads to data/x-posts.json; Rosenstein and
+  Olander are followed; the "Fetch proxy test" workflow takes article
+  URLs and prints their posts.
 - 2026-12-18: accepted (5 -> 6). The Shevchenko apology, flagged as
   borderline, was ruled a missed story (user's call): the cheating signal
   was added and the piece written by hand from ChessBase and published
