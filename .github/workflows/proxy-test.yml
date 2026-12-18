@@ -2,7 +2,13 @@
 # GitHub runner, the same network the pipeline runs on. Prints each URL's
 # status direct and through the proxy, and the body size and start.
 name: Fetch proxy test
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      tweets_for:
+        description: "Space-separated article URLs: print the X posts each embeds or links (scripts/tweets.py, through the proxy)"
+        required: false
+        default: ""
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -24,3 +30,18 @@ jobs:
             echo "proxy:  $p ($(wc -c </tmp/p) bytes)"
             head -c 200 /tmp/p | tr '\n' ' '; echo
           done
+      - uses: actions/checkout@v4
+        if: ${{ inputs.tweets_for != '' }}
+      - uses: actions/setup-python@v5
+        if: ${{ inputs.tweets_for != '' }}
+        with:
+          python-version: "3.11"
+      - name: Posts embedded or linked in the given articles
+        if: ${{ inputs.tweets_for != '' }}
+        env:
+          FETCH_PROXY_URL: ${{ secrets.FETCH_PROXY_URL }}
+          FETCH_PROXY_KEY: ${{ secrets.FETCH_PROXY_KEY }}
+          TWEETS_FOR: ${{ inputs.tweets_for }}
+        run: |
+          pip install requests
+          cd scripts && python tweets.py $TWEETS_FOR

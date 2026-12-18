@@ -1533,3 +1533,9 @@ def test_cross_day_check_reads_first_json_object_only():
 def test_only_round_reports_get_later_rounds():
     # 2026-12-12: an interview naming Game 6 was rewritten as a Games 7-13 report.
     assert "people" not in draft.ROUND_REPORT_LENSES and "results" in draft.ROUND_REPORT_LENSES
+
+
+def test_linked_x_status_found():
+    import tweets
+    html = '<p>He <a href="https://x.com/Chesser_22/status/2133087238758031388">posted the statement on X</a>.</p>'
+    assert tweets.find_linked_tweets(html) == [("Chesser_22", "2133087238758031388")]

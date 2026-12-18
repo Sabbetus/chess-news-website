@@ -23,6 +23,8 @@ from datetime import datetime
 
 import requests
 
+import fetch_proxy
+
 USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 OEMBED_URL = "https://publish.twitter.com/oembed"
 REQUEST_TIMEOUT = 20
@@ -72,6 +74,22 @@ def find_embedded_tweets(page_html: str) -> list[tuple[str, str]]:
             continue
         seen.add(status_id)
         found.append((handle, status_id))
+    return found
+
+
+_LINKED_STATUS_RE = re.compile(
+    r'<a [^>]*href="https?://(?:www\.)?(?:twitter|x)\.com/([A-Za-z0-9_]{1,15})/status/(\d+)[^"]*"', re.IGNORECASE)
+
+
+def find_linked_tweets(page_html: str) -> list[tuple[str, str]]:
+    """(handle, status_id) for posts the page links to in its text rather
+    than embeds (2026-12-18: ChessBase linked Shevchenko's statement as
+    "posted the statement on X"), in page order."""
+    found, seen = [], set()
+    for handle, status_id in _LINKED_STATUS_RE.findall(page_html):
+        if status_id not in seen:
+            seen.add(status_id)
+            found.append((handle, status_id))
     return found
 
 
@@ -139,10 +157,17 @@ def tweet_quotes_for_item(item: dict) -> list[dict]:
     quotes, seen = [], set()
     for url in urls[:MAX_SOURCE_PAGES]:
         try:
-            page = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
+            # Through the fetch proxy: Chess.com answers 403 to a direct
+            # request from GitHub's runners, so its embedded posts were
+            # never found (2026-12-18: Rosenstein's and Olander's posts in
+            # the Turlov interview).
+            page = fetch_proxy.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
             if page.status_code != 200:
+                print(f"  tweet quotes: source page answered {page.status_code}: {url}", file=sys.stderr)
                 continue
             candidates = find_embedded_tweets(page.text)
+            embedded = {sid for _, sid in candidates}
+            candidates += [c for c in find_linked_tweets(page.text) if c[1] not in embedded]
         except requests.RequestException:
             continue
         for handle, status_id in candidates:

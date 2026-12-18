@@ -14,6 +14,13 @@ image:
   credit: "Krzysztof Szeląg, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File:2022-Kirill-Shevchenko.JPG"
   caption: "Kirill Shevchenko in 2022"
+tweetEmbeds:
+  - url: "https://x.com/Chesser_22/status/2133087238758031388"
+    author: "Kirill Shevchenko"
+    handle: "Chesser_22"
+    after: "He posted the statement on X"
+    text: "My public Statement to chess community."
+    date: "2026-12-16"
 ---
 
 Kirill Shevchenko has [publicly apologised](https://en.chessbase.com/post/kirill-shevchenko-apologises) for concealing a mobile phone during a game at the Spanish Team Championship in October 2024. He posted the statement on X on 16 December, two months after the active part of his FIDE ban ended.

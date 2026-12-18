@@ -140,6 +140,24 @@ def normalize(results: list[dict], account: dict) -> list[dict]:
     return out
 
 
+POSTS_PATH = ROOT / "data" / "x-posts.json"
+
+
+def _save_posts(now: datetime | None) -> None:
+    """Keep what the watch read (the window's posts, per account) in
+    data/x-posts.json, committed with the draft batch, so the morning review
+    can see what was there (user's call, 2026-12-18). Best effort."""
+    try:
+        cutoff = ((now or datetime.now(timezone.utc)) - timedelta(hours=WINDOW_HOURS)).timestamp()
+        out = {
+            "readAt": (now or datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "accounts": {h: [p for p in posts if p["ts"] >= cutoff] for h, posts in (_cache or {}).items()},
+        }
+        POSTS_PATH.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
+    except (OSError, TypeError, ValueError, KeyError) as exc:
+        print(f"  x watch: could not save posts: {exc}", file=sys.stderr)
+
+
 def all_recent_posts(now: datetime | None = None) -> list[dict]:
     """Every followed account's posts from the last WINDOW_HOURS, fetched once
     per run, deduplicated (a quotable copy wins over a lead copy)."""
@@ -152,6 +170,7 @@ def all_recent_posts(now: datetime | None = None) -> list[dict]:
             _cache[account["handle"]] = normalize(_fetch(account["handle"]), account)
         fetched = sum(1 for v in _cache.values() if v)
         print(f"  x watch: posts from {fetched}/{len(_cache)} followed account(s)", file=sys.stderr)
+        _save_posts(now)
     cutoff = ((now or datetime.now(timezone.utc)) - timedelta(hours=WINDOW_HOURS)).timestamp()
     best: dict[str, dict] = {}
     for posts in _cache.values():
