@@ -349,8 +349,11 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 4.**
-- 2026-12-17: pending (morning batch below).
+- **Current review-acceptance streak: 5.**
+- 2026-12-18: pending (morning batch below).
+- 2026-12-17: accepted (4 -> 5). Speelman's column leading the front page
+  was put as a scoring request (like the 12-12 Oro order): the feature
+  band was removed, 80 -> 15.
 - 2026-12-16: accepted (silence, 3 -> 4).
 - 2026-12-15: accepted (2 -> 3). The continental-championship signal was
   put to the user, who left it for later; the rotating festival banner
@@ -569,6 +572,28 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-18: drafts/2026-12-18 reset (streak stays at 0). Cron run at
+  06:22. Three drafts: Chess.com's Speed Chess R16 Carlsen-Movahed and
+  Abdusattorov-Keymer (90), its Turlov SEC-settlement interview (35),
+  North America's January calendar. ChessBase's Keymer-Abdusattorov live
+  preview dropped as stale; Chess.com's Improvement Challenge skipped as a
+  promotion. Reset: "Carlsen picked Abdusattorov as only a slight
+  favorite in that match" (Carlsen-Abdusattorov) -- Carlsen's pick was
+  for Abdusattorov-Keymer (cut; now his eight-game streak). Borderline,
+  user to rule: ChessBase's "Kirill Shevchenko apologises" (Sindarov's
+  second, banned for cheating in 2024) scored 0 and was not considered.
+  Minor: calendar "Copa Gambito del Otoño" (the data says Otoao, Utuado's
+  Taino name), calendar social copy's "North America's chess tournaments
+  in" (a 14-day phrase repeat); board caption (5+1 game 7,
+  Carlsen-Movahed 1-0, the 12.h4 game; PGN dated 16 November by
+  Chess.com, set to 17 December), Carlsen photo year. Checked: every
+  claim against Chess.com (91 percent, 6.5-0.5, stalemate, 47.Kf2!!,
+  31 moves, 12.h4!!, 4.5-2.5, zombie/Australia, 23.Nxd3!!, the rook,
+  9-5, 5-2, 5+1 5-2, 93.Re7, Giri, 48.a6?, 6.5-2.5, eight in a row,
+  $50 million "made up", Istanbul, London 5 February; every Turlov quote,
+  date and figure, €18.9/28.4/34.2 million, CySEC 9 December, Bangkok
+  25-28 December, 27 December), all 20 calendar entries against the
+  data, all three photos, the built pages' automatic links.
 - 2026-12-17: drafts/2026-12-17 reset (streak stays at 0). Cron run
   at 06:59. Three drafts: Speelman's column (80), ChessBase's essay on
   Sindarov's age among champions (25), Chess.com's Sindarov-Caruana Speed
