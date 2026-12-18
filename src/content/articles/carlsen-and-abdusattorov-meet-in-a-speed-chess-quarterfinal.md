@@ -1,6 +1,7 @@
 ---
 title: "Carlsen and Abdusattorov Meet in a Speed Chess Quarterfinal"
 publishDate: "2026-12-18"
+publishedAt: "2026-12-18T07:55:33Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer"
 lens: "results"
