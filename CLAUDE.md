@@ -360,6 +360,9 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 0.**
+- 2026-12-19: pending (morning batch below). 2026-12-18's later
+  correction stands (0); the Rosenstein sanctions post stays out (user's
+  call).
 - 2026-12-18 (later): user found a missed problem (6 -> 0): I did not
   check X for any of the day's pieces. The Turlov piece lacked Olander's
   post (embedded in Chess.com's source; added) and the hand-written
@@ -597,7 +600,28 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 0 consecutive clean batches.**
+- **Current streak: 1 consecutive clean batch.**
+- 2026-12-19: drafts/2026-12-19 clean (streak 0 -> 1; borderline, user
+  to rule). Cron run at 05:59; X watch 21/29, its reads saved in
+  data/x-posts.json for the first time. Two pieces: Chess.com's Speed
+  Chess quarterfinal Carlsen-Abdusattorov merged with ChessBase's live
+  page (90), Chess.com's 3+0 Thursday (30). Dropped as covered: the
+  Shevchenko and Turlov sources (already ours) and ChessBase's R16 round-up.
+  Borderline: "This was a rematch of sorts after the previous day's Round
+  of 16" (they hadn't met; both had doubled their opponents' scores) and
+  the 3+0 piece's "The younger winners each had to get past him" (both
+  lost to Nakamura and won anyway) -- both rewritten. Minor: board
+  captions (5+1 game 1, Carlsen-Abdusattorov 0-1, the 31.g4 game; first
+  event round 7, Nakamura-Bortnyk 1-0), photo years. Checked: every claim
+  against Chess.com and ChessBase (segment scores, $11,576.09/$3,423.91,
+  13%, "a bug", 31.g4?, 97 accuracy, game 4 on time, Game of the Day,
+  24...f5!/24...Qc6?, Sachdev, 58...Rd8!, four knights, mate in one, the
+  disconnect and 11 minutes, 26...Rxd5??/28.Nd6!, 45...Kg7??, quotes,
+  trained before Total Chess, CCT, 21 December schedule, Move Cup; every
+  3+0 result, round and score), both photos, the built pages' automatic
+  links. Not drafted: FIDE's statement on late entries for Istanbul
+  (skipped as a notice by the model check) and Chess.com's Freestyle
+  qualifiers (-10, weekly online).
 - 2026-12-18: drafts/2026-12-18 reset (streak stays at 0). Cron run at
   06:22. Three drafts: Chess.com's Speed Chess R16 Carlsen-Movahed and
   Abdusattorov-Keymer (90), its Turlov SEC-settlement interview (35),
