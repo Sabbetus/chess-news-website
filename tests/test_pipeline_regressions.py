@@ -1539,3 +1539,21 @@ def test_linked_x_status_found():
     import tweets
     html = '<p>He <a href="https://x.com/Chesser_22/status/2133087238758031388">posted the statement on X</a>.</p>'
     assert tweets.find_linked_tweets(html) == [("Chesser_22", "2133087238758031388")]
+
+
+def test_every_game_file_has_moves():
+    # 2026-12-19: a hand edit truncated a published article's PGN to 0
+    # bytes and the page silently lost its board (the viewer renders
+    # nothing on an unreadable game).
+    import re
+    from pathlib import Path
+    root = Path(__file__).resolve().parent.parent / "src" / "content" / "articles"
+    bad = []
+    for md in root.glob("*.md"):
+        m = re.search(r'^gamePgn:\s*"([^"]+)"', md.read_text(), re.M)
+        if not m:
+            continue
+        pgn = root / "_games" / m.group(1)
+        if not pgn.exists() or not re.search(r"\b1\.\s*\S", pgn.read_text()):
+            bad.append(md.stem)
+    assert not bad, bad

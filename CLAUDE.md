@@ -360,9 +360,13 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 0.**
-- 2026-12-19: pending (morning batch below). 2026-12-18's later
-  correction stands (0); the Rosenstein sanctions post stays out (user's
-  call).
+- 2026-12-19: user found a missed problem (stays 0): the Carlsen-
+  Abdusattorov piece went out with no board. My review edit (setting the
+  PGN's round) opened the file for writing before reading it, leaving it
+  empty; the viewer renders nothing on an unreadable game and the build
+  passed. Restored; a test now fails on any article whose game file is
+  missing or has no moves. The Rosenstein sanctions post stays out
+  (user's call).
 - 2026-12-18 (later): user found a missed problem (6 -> 0): I did not
   check X for any of the day's pieces. The Turlov piece lacked Olander's
   post (embedded in Chess.com's source; added) and the hand-written
@@ -600,9 +604,11 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 1 consecutive clean batch.**
-- 2026-12-19: drafts/2026-12-19 clean (streak 0 -> 1; borderline, user
-  to rule). Cron run at 05:59; X watch 21/29, its reads saved in
+- **Current streak: 0 consecutive clean batches.**
+- 2026-12-19: drafts/2026-12-19 reset (streak 1 -> 0, user caught it):
+  my review edit emptied the Carlsen piece's game file, so it went out
+  with no board (see the acceptance streak). First logged as clean
+  (borderline). Cron run at 05:59; X watch 21/29, its reads saved in
   data/x-posts.json for the first time. Two pieces: Chess.com's Speed
   Chess quarterfinal Carlsen-Abdusattorov merged with ChessBase's live
   page (90), Chess.com's 3+0 Thursday (30). Dropped as covered: the
