@@ -1,6 +1,7 @@
 ---
 title: "Usov and Xiao Break Through as Nakamura Wins 3+0 Thursday"
 publishDate: "2026-12-19"
+publishedAt: "2026-12-19T07:54:48Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/nakamura-usov-xiao-3-0-thursday-12-17-2026"
 lens: "results"
