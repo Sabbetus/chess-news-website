@@ -2,6 +2,7 @@
 title: "Weekly Recap: Sindarov's Title Aftermath and a Speed Chess Run Through the Quarterfinals"
 type: "recap"
 publishDate: "2026-12-20"
+publishedAt: "2026-12-20T08:02:49Z"
 continent: "global"
 selectionScore: 0
 reviewStatus: "published"
