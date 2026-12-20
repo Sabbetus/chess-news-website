@@ -230,3 +230,12 @@ def test_cheating_story_scores_high():
     assert selection.score_item(item)[0] >= selection.CHEATING_BONUS
     explainer = {"sourceName": "ChessBase", "title": "How anti-cheating tools work", "summary": "Anti-cheating software explained."}
     assert not selection.is_cheating_story(explainer)
+
+
+def test_otb_invitational_with_top100_field_gets_live_bonus():
+    import selection as S
+    item = {"title": "Niemann and Erdogmus among six contenders at Gashimov Memorial",
+            "summary": "Hans Niemann, Ediz Gurel Erdogmus, Parham Maghsoodloo and Raunak Sadhwani play in Shusha."}
+    assert S.score_item(item)[1]["liveEvent"] == S.OTB_FIELD_BONUS
+    online = dict(item, summary=item["summary"] + " Played online on Chess.com.")
+    assert S.score_item(online)[1]["liveEvent"] == 0

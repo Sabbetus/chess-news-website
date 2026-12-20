@@ -168,6 +168,14 @@
   gets +60 (selection.CHEATING_BONUS), features included. Replayed on
   183 candidates since mid-September: Shevchenko's apology 0 -> 60, the
   Sindarov team piece (already published) 35 -> 95; nothing else matched.
+  2026-12-20 (user's call: the Gashimov Memorial, a live invitational,
+  scored 15 under a weekly online Bullet Brawl at 30): an over-the-board
+  event with no event page and off the major list gets +20 live-event
+  points when two or more open top-100 players are named in the headline
+  or opening and the headline names a tournament (memorial, invitational,
+  open, cup, masters, festival, tournament, round N; not the title
+  match); nothing online. Replayed on 265 candidates since mid-September:
+  only the Gashimov piece changed (15 -> 35).
   2026-12-15 (pipeline fix after FIDE's "Adar Tarhan wins 2026 Turkish
   Championship" scored 0): a "<Nationality> (Chess) Championship"
   headline counts for the national signal too; continental and

@@ -907,6 +907,43 @@ def lead_opening(item: dict, chars: int) -> str:
     return f"{item.get('title', '')} {(item.get('summary') or '').strip()[:chars]}"
 
 
+# A live over-the-board invitational with no event page and not on the major
+# list (user's call, 2026-12-20: the Gashimov Memorial, Niemann, Erdogmus,
+# Tabatabaei, Sadhwani in Shusha, scored 15 below a weekly online Bullet
+# Brawl at 30). Two or more open top-100 players named in the headline or
+# opening, nothing online, gets OTB_FIELD_BONUS. A Lichess-broadcast check
+# was considered but selection runs before the event's name is known.
+OTB_FIELD_BONUS = 20
+# The headline must name a tournament of its own (interviews, verdicts and
+# title-match game reports named two top players and matched otherwise).
+OTB_EVENT_RE = re.compile(
+    r"\b(memorial|invitational|open|cup|masters|festival|tournament|super\s?bet|round\s+\d+)\b",
+    re.IGNORECASE,
+)
+_top100_tokens_cache: list[set[str]] | None = None
+
+
+def _top100_name_tokens() -> list[set[str]]:
+    global _top100_tokens_cache
+    if _top100_tokens_cache is None:
+        try:
+            data = json.loads((Path(__file__).resolve().parent.parent / "data" / "fide-top100.json").read_text())
+            players = data.get("players", [])
+        except (OSError, ValueError):
+            players = []
+        # Surname-like tokens only: the longest word of each name.
+        _top100_tokens_cache = [
+            {max((w.lower() for w in re.findall(r"[A-Za-z][\w'-]+", p["name"]) if len(w) >= 4), key=len, default="")} - {""}
+            for p in players
+        ]
+    return _top100_tokens_cache
+
+
+def top100_count(text: str) -> int:
+    words = set(re.findall(r"[a-z][\w'-]+", text.lower()))
+    return sum(1 for tokens in _top100_name_tokens() if tokens and tokens & words)
+
+
 def _top_player_in(title: str) -> bool:
     words = set(re.findall(r"[a-z][\w'-]+", title.lower()))
     return any(tokens & words for tokens in _elite_name_tokens())
@@ -972,6 +1009,17 @@ def score_item(item: dict) -> tuple[int, dict]:
         and not _ONLINE_RE.search(lead)
     )
     breakdown["liveEvent"] = LIVE_EVENT_BONUS if live else 0
+    if (
+        not live
+        and not (feature or governance or weekly)
+        and not _ONLINE_RE.search(lead)
+        and not MEDIA_ANNOUNCEMENT_RE.search(item.get("title") or "")
+        and not any(int(y) > _date.today().year for y in re.findall(r"\b(20\d\d)\b", item.get("title") or ""))
+        and OTB_EVENT_RE.search(item.get("title") or "")
+        and not re.search(r"world championship", item.get("title") or "", re.IGNORECASE)
+        and top100_count(lead_opening(item, KEYWORD_OPENING_CHARS)) >= 2
+    ):
+        breakdown["liveEvent"] = OTB_FIELD_BONUS
     if PRESS_ROUNDUP_RE.search(item.get("title") or ""):
         for key in ("followUp", "eventPage", "liveEvent", "eliteField", "majorTournament"):
             breakdown[key] = 0

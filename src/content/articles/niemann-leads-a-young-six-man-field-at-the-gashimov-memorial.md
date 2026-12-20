@@ -6,7 +6,7 @@ sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/gashimov-memorial-2026-preview"
 lens: "results"
 continent: "asia"
-selectionScore: 15
+selectionScore: 35
 reviewStatus: "published"
 socialCopy: "Niemann and Tabatabaei lead the Gashimov Memorial in Shusha on 3.5/5 after the first rapid day. Six young grandmasters, 20 games each, with rapid and blitz counting equally."
 metaDescription: "Hans Niemann and Amin Tabatabaei lead the 12th Gashimov Memorial in Shusha on 3.5/5 after day one of a six-player rapid and blitz double round-robin."
