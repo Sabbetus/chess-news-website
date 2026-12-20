@@ -66,6 +66,21 @@ def is_russian_event(t: dict) -> bool:
         return True
     return bool(re.search(r"\bRussian\b", t.get("organizer") or ""))
 
+# A listing whose name puts it in another continent ("European Women's
+# Rapid & Blitz" filed under Ecuador with a Monaco address, 2026-12-20) is
+# misfiled data: it never appears in this continent's calendar piece.
+_CONTINENT_NAME_RE = {
+    "EU": re.compile(r"\bEuropean\b", re.I),
+    "AS": re.compile(r"\bAsian\b", re.I),
+    "AF": re.compile(r"\bAfrican\b", re.I),
+}
+
+
+def is_misfiled_event(t: dict, code: str) -> bool:
+    name = t.get("name") or ""
+    return any(rx.search(name) for c, rx in _CONTINENT_NAME_RE.items() if c != code)
+
+
 def load_seen() -> set[str]:
     if SEEN_PATH.exists():
         return set(json.loads(SEEN_PATH.read_text()))
@@ -352,7 +367,7 @@ def _build_biggest(code: str, today: date) -> dict | None:
     pool = [
         t for t in concluded
         if continent_code_for(t.get("countryCode")) == code and in_range(t, last_month_start, last_month_end)
-        and not is_russian_event(t)
+        and not is_russian_event(t) and not is_misfiled_event(t, code)
     ]
     ranked = _rank_notable(pool)
     if not ranked:
@@ -394,7 +409,7 @@ def _build_comingup(code: str, today: date) -> dict | None:
     pool = [
         t for t in upcoming
         if continent_code_for(t.get("countryCode")) == code and in_range(t, next_month_start, next_month_end)
-        and not is_russian_event(t)
+        and not is_russian_event(t) and not is_misfiled_event(t, code)
     ]
     if not pool:
         return None

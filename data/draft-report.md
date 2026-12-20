@@ -1,18 +1,19 @@
-Drafted 2 of 2 selected item(s).
+Drafted 3 of 3 selected item(s).
 
 **Quoted moves not in the game's main line** (side lines are expected; anything else is a typo to check):
 
-- carlsen-survives-illness-and-abdusattorov-scare-12-5-10-5 — 24...f5!, 24...Qc6?, 58...Rd8!, 26...Rxd5??, 28.Nd6!, 45...Kg7??
+- woodward-s-34-game-streak-beats-nakamura-by-10-in-bullet-brawl — 26.Rxe5!!
 
 **Reactions from followed X accounts** (ADDED: check each sentence against its post and that the author is a party to the story; leads and opinions were not added -- add one by hand if it deserves it):
 
-- Usov and Xiao Break Through as Nakamura Wins 3+0 Thursday — lead, not quoted @chesscomsupport: Chess.com Support says recent service interruptions come from DDoS attacks. It is an official statement from the platform that hosts these events, but it is not quotable here and the article does not mention disruptions. -- https://x.com/chesscomsupport/status/2133692606890823952
+- Niemann Leads a Young Six-Man Field at the Gashimov Memorial — lead, not quoted @ChessbaseIndia: Day 1 result the article lacks: Niemann and Tabatabaei lead on 3.5/5 after five rapid rounds, with Erdogmus, Sadhwani and Suleymanli on 2.5/5. The article still says only that the rapid section finishes today. -- https://x.com/ChessbaseIndia/status/2134521678289834133
+- Niemann Leads a Young Six-Man Field at the Gashimov Memorial — lead, not quoted @ChessbaseIndia: Opening ceremony detail: the drawing of lots was done with dice (nard/backgammon style), and the video includes an interview with Vugar Gashimov's brother Sarkhan. -- https://x.com/ChessbaseIndia/status/2134303221359550521
+- Niemann Leads a Young Six-Man Field at the Gashimov Memorial — lead, not quoted @ChessbaseIndia: ChessBase India interview with Azerbaijan Chess Federation president Mahir Mammadov about the event. It could be a source for quotes. -- https://x.com/ChessbaseIndia/status/2134267840161366335
 
 **New on X about recent controversy pieces** (judge whether a follow-up piece is due):
 
-- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @M_Stoettinger: Michael Stöttinger, a new named official, publicly replies to Rosenstein, attacking his motives and defending the Kazakhstan Olympiad bid as the only one. The article does not include this. https://x.com/M_Stoettinger/status/2133944846536597609
-- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @M_Stoettinger: Stöttinger defends the Kazakhstan 2030 Olympiad bid as the sole bidder with a record budget and invites Rosenstein to bid for Germany in 2032. The article has no such response. https://x.com/M_Stoettinger/status/2133947400045605331
-- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @OlanderAleksi: Olander says Qatar and Georgia had submitted bids in Samarkand and asks why bidding is not reopened for the Olympiad. This is a new substantive challenge to the Kazakhstan award that the article lacks. https://x.com/OlanderAleksi/status/2134038291548921994
-- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @WadimRosenstein: Rosenstein publishes a satirical open reply to Stöttinger's letter. This is a new statement in the dispute that the article does not cover. https://x.com/WadimRosenstein/status/2133953566385520673
-- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @theworldchess: World Chess relays an Austrian federation statement on X saying 'You will never win against Timur', which is a federation publicly taking Turlov's side and is not in the article. https://x.com/theworldchess/status/2133951471158730883
-- shevchenko-sindarov-s-banned-second-apologises-for-hiding-a-phone -- @ChessbaseIndia: ChessBase India published a separate interview in which Shevchenko discusses how his work with Sindarov began, the preparation before Game 6 and the 2024 case. The article does not include this material. https://x.com/ChessbaseIndia/status/2133784380539916769
+- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @somosFEPARAJ: The Paraguayan Chess Federation sent FIDE an official letter asking for its 2030 Olympiad bid to be considered. This is a new rival to Kazakhstan's bid, which the article does not mention. https://x.com/somosFEPARAJ/status/2134104523610194223
+- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @WadimRosenstein: Rosenstein published a direct reply to Turlov's interview, answering his 'civil dispute' and 'standard practice' remarks. The article only has his earlier call to resign. https://x.com/WadimRosenstein/status/2133886090029187527
+- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @M_Stoettinger: Michael Stöttinger, a new figure in the dispute, publicly attacked Rosenstein's conduct and motives. The article does not mention him. https://x.com/M_Stoettinger/status/2133944846536597609
+- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @BruvschessMedia: BruvsChess reports that Rosenstein, Stöttinger and Kachulski are trading public attacks over Turlov, the SEC case and chess money. Kachulski is a new participant not in the article. https://x.com/BruvschessMedia/status/2134242949194195306
+- turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit -- @WadimRosenstein: Rosenstein publicly welcomed Paraguay's alternative 2030 Olympiad bid and tied it to Latin American and African votes. The article has neither the bid nor this position. https://x.com/WadimRosenstein/status/2134236486211867095

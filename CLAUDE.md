@@ -360,6 +360,7 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 0.**
+- 2026-12-20: pending (morning batch below).
 - 2026-12-19: user found a missed problem (stays 0): the Carlsen-
   Abdusattorov piece went out with no board. My review edit (setting the
   PGN's round) opened the file for writing before reading it, leaving it
@@ -605,6 +606,33 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-20: drafts/2026-12-20 reset (streak stays at 0). Cron run at
+  05:58; X watch 29/29. Three drafts: Chess.com's Bullet Brawl (Woodward's
+  34-game streak, 30), ChessBase's Gashimov Memorial preview (15), South
+  America's January calendar. Dropped as covered: five sources we already
+  published from. Skipped as a press release: ChessBase's "So and Erigaisi
+  join Wijk aan Zee field as Sindarov and Firouzja withdraw" (the
+  no-exceptions rule; put to the user). Reset: the calendar piece gave
+  Monaco's European Women's and Senior Rapid & Blitz championships their
+  own section (the data files them under Ecuador; cut). Minor: the
+  Gashimov piece, a preview published after day one, now leads with the
+  day-one standings from the Lichess broadcast (Niemann and Tabatabaei
+  3.5/5; Erdogmus, Sadhwani, Suleymanli 2.5; Muradli 0.5), headline "Niemann
+  and Tabatabaei Share the Gashimov Memorial Lead After Day One", board now
+  Erdogmus-Niemann rapid round 2 0-1 (was Gashimov-Stellwagen 2009 with a
+  "*" result), photo year 2026; calendar "a children's event" for the Baby
+  Ajedrez field, two lines about the data, social copy's "chess
+  tournaments in January" (14-day repeat); Bullet Brawl board caption
+  (Nakamura-Woodward, their first meeting, 1-0 in 27), photo year. Checked:
+  every claim against Chess.com and ChessBase (242/232/172/165, 34 games,
+  15 GMs and four IMs, 7.5/11, 3662 on 27 March, 26/30, move 27,
+  26.Rxe5!!, Zherebukh, 3/4, 78 and 29 wins, Woodward's 2, prizes, 228
+  players, 26 December; every Gashimov rating, format, date, past winner,
+  the 2025 tiebreak, the Stellwagen monument), every day-one result
+  against the broadcast, all calendar entries against the data, all three
+  photos, the built pages' automatic links. Fixed at the source: calendar
+  pieces skip listings whose name puts them in another continent
+  ("European", "Asian", "African").
 - 2026-12-19: drafts/2026-12-19 reset (streak 1 -> 0, user caught it):
   my review edit emptied the Carlsen piece's game file, so it went out
   with no board (see the acceptance streak). First logged as clean

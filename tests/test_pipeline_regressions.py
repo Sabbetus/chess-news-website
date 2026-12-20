@@ -1557,3 +1557,10 @@ def test_every_game_file_has_moves():
         if not pgn.exists() or not re.search(r"\b1\.\s*\S", pgn.read_text()):
             bad.append(md.stem)
     assert not bad, bad
+
+
+def test_misfiled_continental_listing_skipped():
+    import ingest
+    t = {"name": "European Women's Rapid & Blitz Chess Championship", "countryCode": "EC"}
+    assert ingest.is_misfiled_event(t, "SA")
+    assert not ingest.is_misfiled_event(t, "EU")
