@@ -1,6 +1,7 @@
 ---
 title: "Niemann and Tabatabaei Share the Gashimov Memorial Lead After Day One"
 publishDate: "2026-12-20"
+publishedAt: "2026-12-20T07:55:31Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/gashimov-memorial-2026-preview"
 lens: "results"
