@@ -606,6 +606,19 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-20: weekly recap clean (streak stays at 0). Started by hand
+  right after the morning push. No fixes needed. Checked: all 21 links
+  resolve to this week's published pieces and every claim against its
+  linked article (Anand's peak form/flexibility/practical decisions, 21
+  years and two days, fourth on the list, Shevchenko 16 December,
+  13.5-8.5 and $6,555.40, Nihal four down and 6.5-1.5, 14-7, 16.5-7.5,
+  12.5-10.5, Usov and Xiao, 242 and 34 games, Niemann and Tabatabaei
+  after day one, Lodici and Zimina, 15 of 36 and two-thirds, 29
+  countries, blitz 13-14 December, five of twelve golds, Begmuratov,
+  Turlov's settlement talks, Speelman's "last refuge of a scoundrel" (in
+  his column), the four calendar leads, Istanbul 26-30 December and
+  over EUR 1 million); the photo (Sindarov, 2024 Olympiad); the 14-day
+  phrase check.
 - 2026-12-20: drafts/2026-12-20 reset (streak stays at 0). Cron run at
   05:58; X watch 29/29. Three drafts: Chess.com's Bullet Brawl (Woodward's
   34-game streak, 30), ChessBase's Gashimov Memorial preview (15), South
