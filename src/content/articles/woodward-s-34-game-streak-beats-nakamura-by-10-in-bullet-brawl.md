@@ -1,6 +1,7 @@
 ---
 title: "Woodward's 34-Game Streak Beats Nakamura by 10 in Bullet Brawl"
 publishDate: "2026-12-20"
+publishedAt: "2026-12-20T07:55:31Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/andy-woodward-wins-bullet-brawl-dec-19-2026"
 lens: "results"

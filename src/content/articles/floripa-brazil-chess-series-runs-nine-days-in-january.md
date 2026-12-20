@@ -1,6 +1,7 @@
 ---
 title: "Floripa Brazil Chess Series Runs Nine Days in January"
 publishDate: "2026-12-20"
+publishedAt: "2026-12-20T07:55:31Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/south-america/"
 lens: "tournament-db"
