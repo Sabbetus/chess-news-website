@@ -1,6 +1,7 @@
 ---
 title: "Sargsyan Goes Unbeaten to Win the Karen Asrian Memorial"
 publishDate: "2026-12-21"
+publishedAt: "2026-12-21T07:55:42Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/karen-asrian-memorial-2026-report"
 lens: "results"
