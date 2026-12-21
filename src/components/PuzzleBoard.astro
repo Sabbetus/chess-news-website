@@ -1,0 +1,401 @@
+---
+// The daily tactics puzzle (user's call, 2026-12-21), from the Lichess
+// puzzle database (CC0). The page carries today's puzzle and the next
+// few days', and the script picks by the reader's own date, so a day
+// without a deploy still shows the right one.
+//
+// Lichess puzzle format: FEN is the position before the opponent's move;
+// moves[0] is that move (played automatically), then the solver and the
+// opponent alternate. Any mating move counts on the last move, as on
+// Lichess.
+import type { Puzzle } from '../lib/puzzles';
+import { themeLabels } from '../lib/puzzles';
+
+interface Props {
+  puzzles: Puzzle[];
+  compact?: boolean;
+}
+const { puzzles, compact = false } = Astro.props;
+const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.themes) })));
+---
+
+<div class:list={['pz', { compact }]} data-puzzles={data}>
+  <p class="pz-prompt" aria-live="polite">Loading today's puzzle…</p>
+  <div class="pz-board" role="grid" aria-label="Puzzle board"></div>
+  <div class="pz-controls">
+    <button type="button" data-act="hint">Hint</button>
+    <button type="button" data-act="solution">Show solution</button>
+    <button type="button" data-act="reset">Restart</button>
+  </div>
+  <p class="pz-meta" hidden></p>
+  <noscript><p>The puzzle needs JavaScript. You can solve today's puzzle on <a href="https://lichess.org/training/daily">Lichess</a>.</p></noscript>
+  {!compact && (
+    <p class="pz-credit">
+      Puzzles from the <a href="https://database.lichess.org/#puzzles" target="_blank" rel="noopener">Lichess puzzle database</a> (CC0).
+      Pieces: <a href="https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces" target="_blank" rel="noopener">Cburnett</a>, CC BY-SA 3.0.
+    </p>
+  )}
+</div>
+
+<script>
+  import { parseFen, makeFen } from 'chessops/fen';
+  import { Chess } from 'chessops/chess';
+  import { parseUci, parseSquare, makeSquare } from 'chessops/util';
+  import { makeSan } from 'chessops/san';
+  import type { NormalMove } from 'chessops/types';
+
+  type P = { date: string; id: string; fen: string; moves: string[]; rating: number; labels: string[] };
+  const PIECES: Record<string, string> = {
+    K: 'wK', Q: 'wQ', R: 'wR', B: 'wB', N: 'wN', P: 'wP',
+    k: 'bK', q: 'bQ', r: 'bR', b: 'bB', n: 'bN', p: 'bP',
+  };
+  const localDate = () => {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  };
+
+  // Solved dates live in the reader's own browser only; a private window
+  // or blocked storage just means no streak.
+  const KEY = 'pz-solved';
+  const solvedDates = (): string[] => {
+    try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; }
+  };
+  const markSolved = (date: string) => {
+    try {
+      const s = new Set(solvedDates());
+      s.add(date);
+      localStorage.setItem(KEY, JSON.stringify([...s].sort().slice(-400)));
+    } catch { /* no storage */ }
+  };
+  const streak = (today: string): number => {
+    const s = new Set(solvedDates());
+    let n = 0;
+    const d = new Date(today + 'T12:00:00');
+    if (!s.has(today)) d.setDate(d.getDate() - 1);
+    for (;;) {
+      const k = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      if (!s.has(k)) return n;
+      n += 1;
+      d.setDate(d.getDate() - 1);
+    }
+  };
+
+  function setup(root: HTMLElement) {
+    const list: P[] = JSON.parse(root.dataset.puzzles || '[]');
+    const today = localDate();
+    const puzzle = [...list].reverse().find((p) => p.date <= today) || list[0];
+    if (!puzzle) return;
+    const prompt = root.querySelector<HTMLElement>('.pz-prompt')!;
+    const meta = root.querySelector<HTMLElement>('.pz-meta')!;
+    const boardEl = root.querySelector<HTMLElement>('.pz-board')!;
+
+    let pos: Chess;
+    let step = 1;
+    let selected: string | null = null;
+    let last: [string, string] | null = null;
+    let busy = false;
+    let done = false;
+    let hint: string | null = null;
+    let mistakes = 0;
+
+    const start = Chess.fromSetup(parseFen(puzzle.fen).unwrap()).unwrap();
+    // The solver plays the side to move after the opponent's first move.
+    const solverWhite = start.turn === 'black';
+    const order: string[] = [];
+    for (let r = 0; r < 8; r++) for (let f = 0; f < 8; f++) {
+      const sq = 'abcdefgh'[f] + (8 - r);
+      order.push(sq);
+    }
+    if (!solverWhite) order.reverse();
+    const squares = new Map<string, HTMLElement>();
+    order.forEach((sq, i) => {
+      const el = document.createElement('div');
+      const file = sq.charCodeAt(0) - 97;
+      const rank = Number(sq[1]) - 1;
+      el.className = `pz-sq ${(file + rank) % 2 === 0 ? 'dark' : 'light'}`;
+      el.dataset.sq = sq;
+      el.setAttribute('role', 'gridcell');
+      el.setAttribute('aria-label', sq);
+      if (i % 8 === 0) el.insertAdjacentHTML('beforeend', `<span class="pz-coord pz-rank">${sq[1]}</span>`);
+      if (i >= 56) el.insertAdjacentHTML('beforeend', `<span class="pz-coord pz-file">${sq[0]}</span>`);
+      boardEl.appendChild(el);
+      squares.set(sq, el);
+    });
+
+    function render() {
+      const placement = makeFen(pos.toSetup()).split(' ')[0].split('/');
+      squares.forEach((el) => {
+        el.classList.remove('last', 'sel', 'dest', 'hint', 'wrong');
+        el.querySelector('img')?.remove();
+      });
+      placement.forEach((row, r) => {
+        let f = 0;
+        for (const ch of row) {
+          if (/\d/.test(ch)) { f += Number(ch); continue; }
+          const img = document.createElement('img');
+          img.src = `/pieces/cburnett/${PIECES[ch]}.svg`;
+          img.alt = '';
+          img.draggable = false;
+          squares.get('abcdefgh'[f] + (8 - r))!.appendChild(img);
+          f += 1;
+        }
+      });
+      if (last) last.forEach((sq) => squares.get(sq)?.classList.add('last'));
+      if (hint) squares.get(hint)?.classList.add('hint');
+      if (selected) {
+        squares.get(selected)?.classList.add('sel');
+        for (const d of pos.dests(parseSquare(selected)!)) squares.get(makeSquare(d))?.classList.add('dest');
+      }
+    }
+
+    function play(uci: string) {
+      const move = parseUci(uci) as NormalMove;
+      const san = makeSan(pos, move);
+      pos.play(move);
+      last = [makeSquare(move.from), makeSquare(move.to)];
+      return san;
+    }
+
+    const side = solverWhite ? 'White' : 'Black';
+    function finish(solvedByReader: boolean) {
+      done = true;
+      busy = false;
+      if (solvedByReader) {
+        markSolved(puzzle.date);
+        const s = streak(today);
+        prompt.textContent = mistakes ? 'Solved. ' + (s > 1 ? `Streak: ${s} days.` : '') : `Solved at the first attempt! ${s > 1 ? `Streak: ${s} days.` : ''}`;
+      } else {
+        prompt.textContent = 'That was the solution. A new puzzle comes tomorrow.';
+      }
+      prompt.classList.add('ok');
+      meta.hidden = false;
+      meta.innerHTML = `Rated ${puzzle.rating} on Lichess${puzzle.labels.length ? ' · ' + puzzle.labels.join(', ') : ''} · <a href="https://lichess.org/training/${puzzle.id}" target="_blank" rel="noopener">Puzzle ${puzzle.id} on Lichess</a>`;
+      render();
+    }
+
+    function reply() {
+      if (step >= puzzle.moves.length) return finish(true);
+      busy = true;
+      setTimeout(() => {
+        play(puzzle.moves[step]);
+        step += 1;
+        busy = false;
+        render();
+        if (step >= puzzle.moves.length) finish(true);
+        else prompt.textContent = 'Good. Keep going.';
+      }, 450);
+    }
+
+    function attempt(from: string, to: string) {
+      const expected = puzzle.moves[step];
+      let uci = from + to;
+      const piece = pos.board.get(parseSquare(from)!);
+      if (piece?.role === 'pawn' && (to[1] === '8' || to[1] === '1')) {
+        uci += expected.startsWith(uci) && expected.length === 5 ? expected[4] : 'q';
+      }
+      const move = parseUci(uci)!;
+      if (!pos.isLegal(move)) return;
+      const test = pos.clone();
+      test.play(move);
+      const lastMove = step === puzzle.moves.length - 1;
+      if (uci === expected || (lastMove && test.isCheckmate())) {
+        selected = null;
+        hint = null;
+        play(uci);
+        step += 1;
+        render();
+        reply();
+      } else {
+        mistakes += 1;
+        selected = null;
+        render();
+        squares.get(to)?.classList.add('wrong');
+        prompt.textContent = `Not the move. Try again (${side} to play).`;
+      }
+    }
+
+    boardEl.addEventListener('click', (e) => {
+      if (busy || done) return;
+      const el = (e.target as HTMLElement).closest<HTMLElement>('.pz-sq');
+      if (!el) return;
+      const sq = el.dataset.sq!;
+      const piece = pos.board.get(parseSquare(sq)!);
+      if (selected && selected !== sq && !(piece && piece.color === pos.turn)) {
+        attempt(selected, sq);
+        return;
+      }
+      selected = piece && piece.color === pos.turn && selected !== sq ? sq : null;
+      render();
+    });
+
+    // Drag and drop with pointer events (mouse and touch).
+    let dragFrom: string | null = null;
+    let ghost: HTMLImageElement | null = null;
+    boardEl.addEventListener('pointerdown', (e) => {
+      if (busy || done) return;
+      const el = (e.target as HTMLElement).closest<HTMLElement>('.pz-sq');
+      const img = el?.querySelector('img');
+      if (!el || !img) return;
+      const piece = pos.board.get(parseSquare(el.dataset.sq!)!);
+      if (!piece || piece.color !== pos.turn) return;
+      dragFrom = el.dataset.sq!;
+      ghost = img.cloneNode() as HTMLImageElement;
+      const size = el.getBoundingClientRect().width;
+      Object.assign(ghost.style, { position: 'fixed', width: `${size}px`, height: `${size}px`, pointerEvents: 'none', zIndex: '50', left: `${e.clientX - size / 2}px`, top: `${e.clientY - size / 2}px` });
+      document.body.appendChild(ghost);
+      img.style.opacity = '0.3';
+    });
+    window.addEventListener('pointermove', (e) => {
+      if (!ghost) return;
+      const size = parseFloat(ghost.style.width);
+      ghost.style.left = `${e.clientX - size / 2}px`;
+      ghost.style.top = `${e.clientY - size / 2}px`;
+    });
+    window.addEventListener('pointerup', (e) => {
+      if (!ghost || !dragFrom) return;
+      ghost.remove();
+      ghost = null;
+      const target = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('.pz-sq');
+      const from = dragFrom;
+      dragFrom = null;
+      if (target && target.dataset.sq !== from && boardEl.contains(target)) {
+        e.stopPropagation();
+        selected = null;
+        attempt(from, target.dataset.sq!);
+        // The click that follows a drop must not reselect.
+        boardEl.addEventListener('click', (ev) => ev.stopImmediatePropagation(), { capture: true, once: true });
+      } else {
+        // A tap, not a drag: leave the board as it is so the click that
+        // follows (which selects the piece) still lands on its square.
+        boardEl.querySelectorAll<HTMLImageElement>('img').forEach((img) => { img.style.opacity = ''; });
+      }
+    });
+
+    root.addEventListener('click', (e) => {
+      const act = (e.target as HTMLElement).closest<HTMLElement>('[data-act]')?.dataset.act;
+      if (!act) return;
+      if (act === 'reset') return init();
+      if (done || busy) return;
+      if (act === 'hint') {
+        hint = puzzle.moves[step].slice(0, 2);
+        mistakes += 1;
+        render();
+        prompt.textContent = 'Hint: the highlighted piece moves.';
+      }
+      if (act === 'solution') {
+        busy = true;
+        selected = null;
+        hint = null;
+        const next = () => {
+          if (step >= puzzle.moves.length) return finish(false);
+          play(puzzle.moves[step]);
+          step += 1;
+          render();
+          setTimeout(next, 700);
+        };
+        next();
+      }
+    });
+
+    function init() {
+      pos = start.clone();
+      step = 1;
+      selected = null;
+      hint = null;
+      done = false;
+      busy = true;
+      mistakes = 0;
+      meta.hidden = true;
+      prompt.classList.remove('ok');
+      last = null;
+      render();
+      prompt.textContent = `${side} to play. Find the best move.`;
+      // The opponent's move that sets the puzzle, shown after a beat.
+      setTimeout(() => {
+        play(puzzle.moves[0]);
+        busy = false;
+        render();
+      }, 600);
+    }
+    init();
+  }
+
+  document.querySelectorAll<HTMLElement>('.pz').forEach(setup);
+</script>
+
+<style>
+  .pz {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .pz.compact { max-width: 360px; }
+  .pz-prompt {
+    font: 600 15px/1.4 system-ui, sans-serif;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+  .pz-prompt.ok { color: #3b7a2a; }
+  .pz-board {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    aspect-ratio: 1;
+    user-select: none;
+    touch-action: none;
+    border: 1px solid var(--rule-soft);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .pz-board :global(.pz-sq) { position: relative; cursor: pointer; }
+  .pz-board :global(.pz-sq.light) { background: #f0d9b5; }
+  .pz-board :global(.pz-sq.dark) { background: #b58863; }
+  .pz-board :global(.pz-sq.last.light) { background: #cdd26a; }
+  .pz-board :global(.pz-sq.last.dark) { background: #aaa23a; }
+  .pz-board :global(.pz-sq.sel) { box-shadow: inset 0 0 0 3px rgba(20, 85, 30, 0.7); }
+  .pz-board :global(.pz-sq.hint) { box-shadow: inset 0 0 0 4px #2f6fd6; }
+  .pz-board :global(.pz-sq.wrong) { box-shadow: inset 0 0 0 4px #c0392b; }
+  .pz-board :global(.pz-sq.dest)::after {
+    content: '';
+    position: absolute;
+    inset: 38%;
+    border-radius: 50%;
+    background: rgba(20, 85, 30, 0.45);
+    z-index: 1;
+  }
+  .pz-board :global(.pz-sq img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .pz-board :global(.pz-coord) {
+    position: absolute;
+    font: 600 10px/1 system-ui, sans-serif;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .pz-board :global(.pz-sq.light .pz-coord) { color: #b58863; }
+  .pz-board :global(.pz-sq.dark .pz-coord) { color: #f0d9b5; }
+  .pz-board :global(.pz-rank) { top: 2px; left: 3px; }
+  .pz-board :global(.pz-file) { bottom: 2px; right: 3px; }
+  .pz-controls {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  .pz-controls button {
+    flex: 1;
+    padding: 8px 6px;
+    font: 500 14px/1 system-ui, sans-serif;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--rule-soft);
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .pz-controls button:hover { background: var(--rule-soft); }
+  .pz-meta, .pz-credit {
+    font: 13px/1.5 system-ui, sans-serif;
+    color: var(--ink-soft);
+    margin: 10px 0 0;
+  }
+</style>

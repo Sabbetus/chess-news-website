@@ -1564,3 +1564,27 @@ def test_misfiled_continental_listing_skipped():
     t = {"name": "European Women's Rapid & Blitz Chess Championship", "countryCode": "EC"}
     assert ingest.is_misfiled_event(t, "SA")
     assert not ingest.is_misfiled_event(t, "EU")
+
+
+def test_daily_puzzles_are_legal_and_daily():
+    """data/puzzles.json (user's call, 2026-12-21): one puzzle per date,
+    no gaps or repeats, every move legal, and the solver's last move
+    ends the line."""
+    import json
+    from datetime import date, timedelta
+    from pathlib import Path
+
+    import chess
+
+    puzzles = json.loads((Path(__file__).resolve().parent.parent / "data" / "puzzles.json").read_text())["puzzles"]
+    assert len(puzzles) >= 365
+    assert len({p["id"] for p in puzzles}) == len(puzzles)
+    first = date.fromisoformat(puzzles[0]["date"])
+    for i, p in enumerate(puzzles):
+        assert p["date"] == (first + timedelta(days=i)).isoformat()
+        assert len(p["moves"]) % 2 == 0
+        board = chess.Board(p["fen"])
+        for uci in p["moves"]:
+            move = chess.Move.from_uci(uci)
+            assert move in board.legal_moves, (p["id"], uci)
+            board.push(move)

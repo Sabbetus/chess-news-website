@@ -70,6 +70,8 @@ const jsonLd = [
     sameAs: ['https://nordicchess.fi', 'https://chesstournamentcalendar.com'],
   },
 ];
+import PuzzleBoard from '../components/PuzzleBoard.astro';
+import { upcoming } from '../lib/puzzles';
 ---
 
 <BaseLayout
@@ -202,6 +204,16 @@ const jsonLd = [
       }
     </section>
   </div>
+
+  <section class="puzzle-row">
+    <div class="puzzle-text">
+      <span class="recap-label">Daily Puzzle</span>
+      <h2><a href="/learn/puzzle/">Find the best move</a></h2>
+      <p>A new tactic every day, easiest on Monday and hardest on Sunday. Move a piece on the board to answer; a hint and the solution are a click away.</p>
+      <a class="recap-link" href="/learn/">More puzzles and guides in Learn &rarr;</a>
+    </div>
+    <PuzzleBoard puzzles={upcoming()} compact />
+  </section>
 
   {
     secondarySecondHalf.length > 0 && (
@@ -447,6 +459,30 @@ const jsonLd = [
        stretching them to match keeps their bottom edges aligned instead
        of one looking randomly taller than the other. */
     align-items: stretch;
+  }
+
+  .puzzle-row {
+    margin: 0 0 38px;
+    padding: 28px 32px;
+    display: grid;
+    grid-template-columns: 1fr 360px;
+    gap: 35px;
+    align-items: center;
+    background: var(--digest-tint);
+    border-top: 3px solid var(--brass);
+    border-bottom: 3px solid var(--brass);
+  }
+  .puzzle-text h2 {
+    margin: 0 0 10px;
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 540;
+    font-size: clamp(22px, 2.6vw, 28px);
+  }
+  .puzzle-text h2 a { color: var(--ink); text-decoration: none; }
+  .puzzle-text h2 a:hover { color: var(--accent); }
+  .puzzle-text p { margin: 0 0 14px; color: var(--digest-text); font-size: 15.5px; line-height: 1.6; }
+  @media (max-width: 760px) {
+    .puzzle-row { grid-template-columns: 1fr; padding: 22px 16px; gap: 18px; }
   }
 
   .recap-block {

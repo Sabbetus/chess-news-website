@@ -28,7 +28,7 @@ interface Props {
   // URLs -- linked from TagRow's continent tag -- just not from the top
   // nav) so they still get the correct non-front-page BrandTag treatment
   // below without wrongly lighting up an unrelated nav item.
-  activeSection?: Lens | 'events' | 'rankings' | 'players' | 'front-page' | 'archive' | 'recaps' | 'continent' | 'contact' | 'privacy' | 'about' | 'not-found';
+  activeSection?: Lens | 'events' | 'learn' | 'rankings' | 'players' | 'front-page' | 'archive' | 'recaps' | 'continent' | 'contact' | 'privacy' | 'about' | 'not-found';
   // Keeps a page out of search results. Only the 404 uses this -- it has no
   // stable URL of its own (GitHub Pages serves it for every unmatched path),
   // so an indexed copy would compete with real pages for no benefit.
@@ -81,10 +81,19 @@ const sections: NavItem[] = [
   { id: 'players', label: 'Players', href: '/players/' },
   { id: 'events', label: 'Major events', href: '/events/' },
   { id: 'tournament-db', label: 'Where to play', href: `/lens/${LENS_SLUGS['tournament-db']}/` },
+  {
+    id: 'learn', label: 'Learn', href: '/learn/',
+    children: [
+      { id: 'learn-puzzle', label: 'Daily puzzle', href: '/learn/puzzle/' },
+      { id: 'learn-guides', label: 'Guides', href: '/learn/#guides' },
+    ],
+  },
 ];
 // Which child is current: rankings by URL, the rest by activeSection.
 const childOn = (id: string) =>
-  id.startsWith('rankings-')
+  id.startsWith('learn-')
+    ? id === 'learn-puzzle' && path.startsWith('/learn/puzzle')
+    : id.startsWith('rankings-')
     ? activeSection === 'rankings' &&
       (id === 'rankings-rapid' ? path.startsWith('/rankings/rapid') : id === 'rankings-blitz' ? path.startsWith('/rankings/blitz') : !/^\/rankings\/(rapid|blitz)/.test(path))
     : id === activeSection;
