@@ -1,6 +1,7 @@
 ---
 title: "Finek, 16, Beats Navara 3½-2½ as Prague Match Series Ends"
 publishDate: "2026-12-21"
+publishedAt: "2026-12-21T07:55:42Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/match-navara-finek-2026-report"
 lens: "results"
