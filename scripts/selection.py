@@ -1362,7 +1362,7 @@ def _compatible_for_merge(a: dict, b: dict) -> bool:
     return "feature" not in (kind_a, kind_b) and kind_a == kind_b
 
 
-MERGE_CHECK_MODEL = "claude-sonnet-5-5"
+MERGE_CHECK_MODEL = "claude-sonnet-5-6"
 _merge_verdicts: dict = {}
 
 
@@ -1637,7 +1637,7 @@ def _lead_with_fullest(result: list[dict]) -> None:
 
 
 
-PROMO_CHECK_MODEL = "claude-sonnet-5-5"
+PROMO_CHECK_MODEL = "claude-sonnet-5-6"
 
 _PROMO_CHECK_PROMPT = (
     "Is this item from a chess news feed actual NEWS (a result, a game, an "

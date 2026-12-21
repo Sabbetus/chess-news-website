@@ -14,10 +14,11 @@ from collections import defaultdict
 
 # USD per million tokens: input, output, cache write (5 min), cache read.
 PRICES = {
+    "claude-sonnet-5-6": (2.00, 10.00, 2.50, 0.10),
     "claude-sonnet-5-5": (2.00, 10.00, 2.50, 0.10),
     "claude-haiku-5-5": (0.10, 0.50, 0.125, 0.01),
 }
-DEFAULT_PRICE = PRICES["claude-sonnet-5-5"]
+DEFAULT_PRICE = PRICES["claude-sonnet-5-6"]
 
 
 def _log_path() -> str | None:
@@ -136,7 +137,7 @@ def summary(path: str) -> str:
         )
     lines += ["", "</details>"]
     lines.append("")
-    lines.append("Output tokens include thinking. Prices: Sonnet 5.5 list rates, see scripts/api_usage.py.")
+    lines.append("Output tokens include thinking. Prices: Sonnet 5.6 list rates, see scripts/api_usage.py.")
     return "\n".join(lines)
 
 

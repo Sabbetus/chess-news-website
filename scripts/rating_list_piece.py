@@ -125,10 +125,11 @@ def _month_name(period: str) -> str:
 def write_piece(data: dict, today: str, client) -> Path:
     period = data["period"]
     resp = client.messages.create(
-        model=MODEL, max_tokens=4000,
+        model=MODEL, max_tokens=4000, output_config={"effort": "medium"},
         messages=[{"role": "user", "content": PROMPT.format(month=_month_name(period), facts=facts(data), today=today)}],
     )
-    raw = resp.content[0].text.strip()
+    # A thinking block can come before the text.
+    raw = "".join(b.text for b in resp.content if b.type == "text").strip()
     piece = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])
     exclude = used_image_source_urls()
     photo = _player_photo(piece.get("subject", ""), exclude)

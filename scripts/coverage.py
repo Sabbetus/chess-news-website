@@ -38,7 +38,7 @@ ARTICLES_DIR = Path(__file__).parent.parent / "src" / "content" / "articles"
 
 # Same model as draft.py's MODEL -- kept in sync by hand because draft.py
 # imports selection.py, so selection.py (and this module) can't import it back.
-COVERAGE_MODEL = "claude-sonnet-5-5"
+COVERAGE_MODEL = "claude-sonnet-5-6"
 
 LOOKBACK_DAYS = 7
 MAX_CANDIDATES_CHECKED = 20
