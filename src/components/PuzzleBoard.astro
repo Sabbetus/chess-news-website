@@ -334,6 +334,7 @@ const data = JSON.stringify(puzzles);
     root.addEventListener('click', async (e) => {
       const act = (e.target as HTMLElement).closest<HTMLElement>('[data-act]')?.dataset.act;
       if (!act) return;
+      (e.target as HTMLElement).closest<HTMLElement>('button')?.blur();
       if (act === 'reset') return begin();
       if (act === 'next') {
         prompt.textContent = 'Loading the next puzzle…';
@@ -426,9 +427,11 @@ const data = JSON.stringify(puzzles);
     .pz.compact { max-width: none; }
     /* Only the board goes edge to edge; text and buttons keep the
        page's side margins. */
-    .pz.compact .pz-prompt,
-    .pz.compact .pz-controls,
-    .pz.compact .pz-after { padding: 0 16px; }
+    .pz .pz-kind,
+    .pz .pz-prompt,
+    .pz .pz-controls,
+    .pz .pz-after,
+    .pz .pz-credit { padding: 0 16px; }
   }
   /* The front-page block names the puzzle already. */
   .pz.compact .pz-kind { display: none; }
@@ -507,11 +510,19 @@ const data = JSON.stringify(puzzles);
     cursor: pointer;
     transition: color 120ms, border-color 120ms, background 120ms;
   }
-  .pz-controls button:hover {
-    color: var(--ink);
-    border-color: var(--ink-soft);
-    background: var(--paper-raised);
+  /* Hover only where there is a real pointer: on a phone a tap leaves
+     :hover stuck on the button (user's call, 2026-12-21: Restart stayed
+     highlighted). A tap gets a brief :active flash instead. */
+  @media (hover: hover) and (pointer: fine) {
+    .pz-controls button:hover {
+      color: var(--ink);
+      border-color: var(--ink-soft);
+      background: var(--paper-raised);
+    }
+    .pz-next:hover { background: #2f6322; }
   }
+  .pz-controls button:active { background: var(--paper-raised); color: var(--ink); }
+  .pz-controls button:focus:not(:focus-visible) { outline: none; }
   .pz-after { margin-top: 12px; }
   .pz-next {
     display: block;
@@ -530,7 +541,6 @@ const data = JSON.stringify(puzzles);
     cursor: pointer;
     text-decoration: none;
   }
-  .pz-next:hover { background: #2f6322; }
   .pz-meta, .pz-credit {
     font: 13px/1.5 system-ui, sans-serif;
     color: var(--ink-soft);
