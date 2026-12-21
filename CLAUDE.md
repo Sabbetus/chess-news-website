@@ -338,6 +338,11 @@
   what was pushed. New features, content changes and judgment calls still
   need the go-ahead.
 
+- **An unanswered proposal is a no** (user's call, 2026-12-21, after
+  the Wijk aan Zee withdrawals piece was asked about twice). When the
+  user doesn't comment on something put to them (a piece to write, a
+  follow-up, a rule change), drop it and don't ask again.
+
 ## Clean-review streak tracker
 
 The user's long-term plan: once a full week of daily batches goes by with
@@ -367,8 +372,9 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 1.**
-- 2026-12-21: pending (morning batch below).
+- **Current review-acceptance streak: 2.**
+- 2026-12-21: accepted ("All good", 1 -> 2). The Wijk aan Zee
+  withdrawals piece was not written: an unanswered proposal is a no.
 - 2026-12-20: accepted ("All good except", 0 -> 1). The Gashimov
   piece scoring under the online Bullet Brawl was put as a scoring
   request (like the 12-17 Speelman order): live invitationals with a
