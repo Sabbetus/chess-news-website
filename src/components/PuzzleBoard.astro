@@ -419,8 +419,12 @@ const data = JSON.stringify(puzzles);
     max-width: 520px;
     margin: 0 auto;
   }
-  /* Front page: the full content width (user's call, 2026-12-21). */
-  .pz.compact { max-width: none; width: 100%; margin: 0; }
+  .pz.compact { max-width: 360px; width: 100%; margin: 0; }
+  /* Phones: the full content width on the front page (user's call,
+     2026-12-21). */
+  @media (max-width: 760px) {
+    .pz.compact { max-width: none; }
+  }
   /* The front-page block names the puzzle already. */
   .pz.compact .pz-kind { display: none; }
   .pz-kind {

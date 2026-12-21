@@ -464,8 +464,9 @@ import { upcoming } from '../lib/puzzles';
     margin: 0 0 38px;
     padding: 28px 32px;
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 18px;
+    grid-template-columns: 1fr 360px;
+    gap: 35px;
+    align-items: center;
     background: var(--digest-tint);
     border-top: 3px solid var(--brass);
     border-bottom: 3px solid var(--brass);
@@ -480,7 +481,10 @@ import { upcoming } from '../lib/puzzles';
   .puzzle-text h2 a:hover { color: var(--accent); }
   .puzzle-text p { margin: 0 0 14px; color: var(--digest-text); font-size: 15.5px; line-height: 1.6; }
   @media (max-width: 760px) {
-    .puzzle-row { grid-template-columns: 1fr; padding: 22px 16px; gap: 18px; }
+    /* Phones: the board takes the full content width (user's call,
+       2026-12-21), so the row drops its side padding. */
+    .puzzle-row { grid-template-columns: 1fr; padding: 22px 0; gap: 18px; }
+    .puzzle-text { padding: 0 16px; }
   }
 
   .recap-block {
