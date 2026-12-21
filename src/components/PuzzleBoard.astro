@@ -266,11 +266,19 @@ const data = JSON.stringify(puzzles);
       }
     }
 
-    boardEl.addEventListener('click', (e) => {
-      if (busy || done) return;
-      const el = (e.target as HTMLElement).closest<HTMLElement>('.pz-sq');
-      if (!el) return;
-      const sq = el.dataset.sq!;
+    // Input with pointer events only, no click events (user's call,
+    // 2026-12-21: taps were unreliable on phones). The square comes from
+    // the pointer's position on the board, not from the element under it,
+    // and a press only becomes a drag once it moves a few pixels, so a tap
+    // with a slight wobble still counts as a tap.
+    function squareAt(x: number, y: number): string | null {
+      const r = boardEl.getBoundingClientRect();
+      const col = Math.floor(((x - r.left) / r.width) * 8);
+      const row = Math.floor(((y - r.top) / r.height) * 8);
+      if (col < 0 || col > 7 || row < 0 || row > 7) return null;
+      return solverWhite ? 'abcdefgh'[col] + (8 - row) : 'abcdefgh'[7 - col] + (row + 1);
+    }
+    function tap(sq: string) {
       const piece = pos.board.get(parseSquare(sq)!);
       if (selected && selected !== sq && !(piece && piece.color === pos.turn)) {
         attempt(selected, sq);
@@ -278,48 +286,63 @@ const data = JSON.stringify(puzzles);
       }
       selected = piece && piece.color === pos.turn && selected !== sq ? sq : null;
       render();
-    });
+    }
 
-    // Drag and drop with pointer events (mouse and touch).
-    let dragFrom: string | null = null;
+    let press: { sq: string; x: number; y: number; id: number } | null = null;
     let ghost: HTMLImageElement | null = null;
+    const DRAG_PX = 8;
+    function dropGhost() {
+      ghost?.remove();
+      ghost = null;
+      boardEl.querySelectorAll<HTMLImageElement>('img').forEach((img) => { img.style.opacity = ''; });
+    }
     boardEl.addEventListener('pointerdown', (e) => {
-      if (busy || done) return;
-      const el = (e.target as HTMLElement).closest<HTMLElement>('.pz-sq');
-      const img = el?.querySelector('img');
-      if (!el || !img) return;
-      const piece = pos.board.get(parseSquare(el.dataset.sq!)!);
-      if (!piece || piece.color !== pos.turn) return;
-      dragFrom = el.dataset.sq!;
-      ghost = img.cloneNode() as HTMLImageElement;
-      const size = el.getBoundingClientRect().width;
-      Object.assign(ghost.style, { position: 'fixed', width: `${size}px`, height: `${size}px`, pointerEvents: 'none', zIndex: '50', left: `${e.clientX - size / 2}px`, top: `${e.clientY - size / 2}px` });
-      document.body.appendChild(ghost);
-      img.style.opacity = '0.3';
+      if (busy || done || !e.isPrimary) return;
+      const sq = squareAt(e.clientX, e.clientY);
+      if (!sq) return;
+      e.preventDefault();
+      boardEl.setPointerCapture(e.pointerId);
+      press = { sq, x: e.clientX, y: e.clientY, id: e.pointerId };
     });
-    window.addEventListener('pointermove', (e) => {
-      if (!ghost) return;
+    boardEl.addEventListener('pointermove', (e) => {
+      if (!press || e.pointerId !== press.id) return;
+      if (!ghost) {
+        if (Math.hypot(e.clientX - press.x, e.clientY - press.y) < DRAG_PX) return;
+        const piece = pos.board.get(parseSquare(press.sq)!);
+        const img = squares.get(press.sq)?.querySelector('img');
+        if (!piece || piece.color !== pos.turn || !img) return;
+        ghost = img.cloneNode() as HTMLImageElement;
+        const size = boardEl.getBoundingClientRect().width / 8;
+        Object.assign(ghost.style, { position: 'fixed', width: `${size}px`, height: `${size}px`, pointerEvents: 'none', zIndex: '50' });
+        document.body.appendChild(ghost);
+        img.style.opacity = '0.3';
+        selected = press.sq;
+        render();
+        squares.get(press.sq)?.querySelector('img')?.style.setProperty('opacity', '0.3');
+      }
       const size = parseFloat(ghost.style.width);
       ghost.style.left = `${e.clientX - size / 2}px`;
       ghost.style.top = `${e.clientY - size / 2}px`;
     });
-    window.addEventListener('pointerup', (e) => {
-      if (!ghost || !dragFrom) return;
-      ghost.remove();
-      ghost = null;
-      const target = document.elementFromPoint(e.clientX, e.clientY)?.closest<HTMLElement>('.pz-sq');
-      const from = dragFrom;
-      dragFrom = null;
-      if (target && target.dataset.sq !== from && boardEl.contains(target)) {
-        selected = null;
-        attempt(from, target.dataset.sq!);
-        // The click that follows a drop must not reselect.
-        boardEl.addEventListener('click', (ev) => ev.stopImmediatePropagation(), { capture: true, once: true });
+    boardEl.addEventListener('pointerup', (e) => {
+      if (!press || e.pointerId !== press.id) return;
+      const from = press.sq;
+      const dragged = ghost !== null;
+      press = null;
+      dropGhost();
+      if (busy || done) return;
+      if (dragged) {
+        const to = squareAt(e.clientX, e.clientY);
+        if (to && to !== from) attempt(from, to);
+        else { selected = from; render(); }
       } else {
-        // A tap, not a drag: leave the board as it is so the click that
-        // follows (which selects the piece) still lands on its square.
-        boardEl.querySelectorAll<HTMLImageElement>('img').forEach((img) => { img.style.opacity = ''; });
+        tap(from);
       }
+    });
+    boardEl.addEventListener('pointercancel', () => {
+      press = null;
+      dropGhost();
+      render();
     });
 
     root.addEventListener('click', async (e) => {
