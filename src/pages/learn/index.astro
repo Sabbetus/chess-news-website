@@ -1,11 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PuzzleBoard from '../../components/PuzzleBoard.astro';
+import PuzzleBlock from '../../components/PuzzleBlock.astro';
 import LearnTabs from '../../components/LearnTabs.astro';
-import { upcoming } from '../../lib/puzzles';
 
-// Learn (user's call, 2026-12-21): one page for the puzzles -- the daily
-// puzzle, then "Next puzzle" for practice on the same board.
+// Learn (user's call, 2026-12-21): one page for the puzzles -- the same
+// block as the front page, with a bigger board.
 ---
 
 <BaseLayout
@@ -18,10 +17,11 @@ import { upcoming } from '../../lib/puzzles';
   </header>
   <LearnTabs on="puzzles" />
 
-  <p class="how">A new puzzle every day, easiest on Monday. Then keep going with puzzles matched to your rating.</p>
-  <div class="puzzle-panel">
-    <PuzzleBoard puzzles={upcoming()} />
-  </div>
+  <PuzzleBlock size={480} />
+  <p class="credit">
+    Puzzles from the <a href="https://database.lichess.org/#puzzles" target="_blank" rel="noopener">Lichess puzzle database</a> (CC0).
+    Pieces: <a href="https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces" target="_blank" rel="noopener">Cburnett</a>, CC BY-SA 3.0.
+  </p>
 </BaseLayout>
 
 <style>
@@ -32,23 +32,9 @@ import { upcoming } from '../../lib/puzzles';
     font-weight: 540;
     font-size: clamp(30px, 4.5vw, 44px);
   }
-  .how {
-    max-width: 680px;
-    margin: 0 0 18px;
-    font-size: 16px;
-    line-height: 1.55;
+  .credit {
+    margin: 12px 0 28px;
+    font: 13px/1.5 system-ui, sans-serif;
     color: var(--ink-soft);
-  }
-  /* The same tinted panel as the front page's puzzle block (user's call,
-     2026-12-21: one design for both). */
-  .puzzle-panel {
-    padding: 28px 32px;
-    background: var(--digest-tint);
-    border-top: 3px solid var(--brass);
-    border-bottom: 3px solid var(--brass);
-  }
-  @media (max-width: 760px) {
-    .puzzle-panel { padding: 22px 0; }
-    .how { margin-bottom: 14px; }
   }
 </style>

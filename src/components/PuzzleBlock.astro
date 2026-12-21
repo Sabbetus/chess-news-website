@@ -1,0 +1,50 @@
+---
+// The puzzle block, identical on the front page and the Learn page
+// (user's call, 2026-12-21: one design). Text on the left and the board on
+// the right on desktop; stacked on phones, where the board runs edge to
+// edge. "Next puzzle" continues on the same board in both places.
+import PuzzleBoard from './PuzzleBoard.astro';
+import { upcoming } from '../lib/puzzles';
+
+interface Props {
+  /** The heading links to the Learn page from the front page. */
+  link?: boolean;
+  /** Board column width on desktop. */
+  size?: number;
+}
+const { link = false, size = 360 } = Astro.props;
+---
+
+<section class="puzzle-block" style={`--pz-size: ${size}px`}>
+  <div class="puzzle-text">
+    <h2>{link ? <a href="/learn/">Find the best move</a> : 'Find the best move'}</h2>
+    <p>A new tactic every day, easiest on Monday and hardest on Sunday. Then keep going with puzzles matched to your rating.</p>
+  </div>
+  <PuzzleBoard puzzles={upcoming()} />
+</section>
+
+<style>
+  .puzzle-block {
+    padding: 28px 32px;
+    display: grid;
+    grid-template-columns: 1fr var(--pz-size);
+    gap: 35px;
+    align-items: center;
+    background: var(--digest-tint);
+    border-top: 3px solid var(--brass);
+    border-bottom: 3px solid var(--brass);
+  }
+  .puzzle-text h2 {
+    margin: 0 0 10px;
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 540;
+    font-size: clamp(22px, 2.6vw, 28px);
+  }
+  .puzzle-text h2 a { color: var(--ink); text-decoration: none; }
+  .puzzle-text h2 a:hover { color: var(--accent); }
+  .puzzle-text p { margin: 0; color: var(--digest-text); font-size: 15.5px; line-height: 1.6; }
+  @media (max-width: 760px) {
+    .puzzle-block { grid-template-columns: 1fr; padding: 22px 0; gap: 14px; }
+    .puzzle-text { padding: 0 16px; }
+  }
+</style>

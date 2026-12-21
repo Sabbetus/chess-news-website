@@ -18,13 +18,12 @@ import type { Puzzle } from '../lib/puzzles';
 
 interface Props {
   puzzles: Puzzle[];
-  compact?: boolean;
 }
-const { puzzles, compact = false } = Astro.props;
+const { puzzles } = Astro.props;
 const data = JSON.stringify(puzzles);
 ---
 
-<div class:list={['pz', { compact }]} data-puzzles={data} data-compact={compact ? '1' : ''}>
+<div class="pz" data-puzzles={data}>
   <p class="pz-kind"></p>
   <p class="pz-prompt" aria-live="polite">Loading today's puzzle…</p>
   <div class="pz-board" role="grid" aria-label="Puzzle board"></div>
@@ -35,19 +34,9 @@ const data = JSON.stringify(puzzles);
   </div>
   <div class="pz-after" hidden>
     <p class="pz-meta"></p>
-    {compact ? (
-      <a class="pz-next" href="/learn/#practice">Keep solving &rarr;</a>
-    ) : (
-      <button type="button" class="pz-next" data-act="next">Next puzzle &rarr;</button>
-    )}
+    <button type="button" class="pz-next" data-act="next">Next puzzle &rarr;</button>
   </div>
   <noscript><p>The puzzle needs JavaScript.</p></noscript>
-  {!compact && (
-    <p class="pz-credit">
-      Puzzles from the <a href="https://database.lichess.org/#puzzles" target="_blank" rel="noopener">Lichess puzzle database</a> (CC0).
-      Pieces: <a href="https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces" target="_blank" rel="noopener">Cburnett</a>, CC BY-SA 3.0.
-    </p>
-  )}
 </div>
 
 <script>
@@ -123,7 +112,6 @@ const data = JSON.stringify(puzzles);
 
   function setup(root: HTMLElement) {
     const list: P[] = JSON.parse(root.dataset.puzzles || '[]');
-    const compact = root.dataset.compact === '1';
     const today = ymd(new Date());
     const daily = [...list].reverse().find((p) => (p.date ?? '') <= today) || list[0];
     if (!daily) return;
@@ -270,7 +258,10 @@ const data = JSON.stringify(puzzles);
         mistakes += 1;
         selected = null;
         render();
-        squares.get(to)?.classList.add('wrong');
+        const wrong = squares.get(to);
+        wrong?.classList.add('wrong');
+        // The red mark is a flash, not a state (user's call, 2026-12-21).
+        setTimeout(() => wrong?.classList.remove('wrong'), 700);
         prompt.textContent = `Not the move. Try again (${side()} to play).`;
       }
     }
@@ -407,7 +398,7 @@ const data = JSON.stringify(puzzles);
 
     begin();
     // "Keep solving" from the front page lands here with #practice.
-    if (!compact && location.hash === '#practice') {
+    if (location.hash === '#practice') {
       root.querySelector<HTMLButtonElement>('[data-act="next"]')?.click();
     }
   }
@@ -416,25 +407,16 @@ const data = JSON.stringify(puzzles);
 </script>
 
 <style>
-  .pz {
-    max-width: 520px;
-    margin: 0 auto;
-  }
-  .pz.compact { max-width: 360px; width: 100%; margin: 0; }
-  /* Phones: the full content width on the front page (user's call,
-     2026-12-21). */
+  /* Laid out by PuzzleBlock: the board fills its column. */
+  .pz { width: 100%; }
   @media (max-width: 760px) {
-    .pz.compact { max-width: none; }
     /* Only the board goes edge to edge; text and buttons keep the
        page's side margins. */
     .pz .pz-kind,
     .pz .pz-prompt,
     .pz .pz-controls,
-    .pz .pz-after,
-    .pz .pz-credit { padding: 0 16px; }
+    .pz .pz-after { padding: 0 16px; }
   }
-  /* The front-page block names the puzzle already. */
-  .pz.compact .pz-kind { display: none; }
   .pz-kind {
     font: 500 11px/1 'IBM Plex Mono', monospace;
     letter-spacing: 0.1em;
@@ -541,10 +523,9 @@ const data = JSON.stringify(puzzles);
     cursor: pointer;
     text-decoration: none;
   }
-  .pz-meta, .pz-credit {
+  .pz-meta {
     font: 13px/1.5 system-ui, sans-serif;
     color: var(--ink-soft);
     margin: 0;
   }
-  .pz-credit { margin-top: 12px; }
 </style>
