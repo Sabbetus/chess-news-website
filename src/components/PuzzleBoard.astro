@@ -36,7 +36,7 @@ const data = JSON.stringify(puzzles);
   <div class="pz-after" hidden>
     <p class="pz-meta"></p>
     {compact ? (
-      <a class="pz-next" href="/learn/puzzle/#practice">Keep solving &rarr;</a>
+      <a class="pz-next" href="/learn/#practice">Keep solving &rarr;</a>
     ) : (
       <button type="button" class="pz-next" data-act="next">Next puzzle &rarr;</button>
     )}
@@ -419,7 +419,10 @@ const data = JSON.stringify(puzzles);
     max-width: 520px;
     margin: 0 auto;
   }
-  .pz.compact { max-width: 360px; }
+  /* Front page: the full content width (user's call, 2026-12-21). */
+  .pz.compact { max-width: none; width: 100%; margin: 0; }
+  /* The front-page block names the puzzle already. */
+  .pz.compact .pz-kind { display: none; }
   .pz-kind {
     font: 500 11px/1 'IBM Plex Mono', monospace;
     letter-spacing: 0.1em;

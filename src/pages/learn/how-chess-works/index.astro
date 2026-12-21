@@ -1,0 +1,48 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LearnTabs from '../../../components/LearnTabs.astro';
+import { excerptFrom } from '../../../lib/excerpt';
+
+// Our evergreen guides (user's call, 2026-12-21: "How chess works",
+// separate from the puzzles).
+const GUIDES = ['time-controls', 'chess-ratings', 'chess-titles', 'swiss-system-tiebreaks', 'chess960-freestyle', 'anti-cheating'];
+const all = await getCollection('articles', ({ data, slug }) => data.reviewStatus === 'published' && GUIDES.includes(slug));
+const guides = GUIDES.map((s) => all.find((a) => a.slug === s)).filter((a) => a !== undefined);
+---
+
+<BaseLayout
+  title="How Chess Works | The Chess Herald"
+  description="Plain-language guides to chess time controls, ratings, titles, tiebreaks, Chess960 and anti-cheating."
+  activeSection="learn"
+>
+  <header class="section-head">
+    <h1>Learn</h1>
+  </header>
+  <LearnTabs on="how" />
+
+  <section class="guides">
+    {guides.map((g) => (
+      <article class="row">
+        <h2><a href={`/articles/${g.slug}/`}>{g.data.title}</a></h2>
+        <p>{g.data.metaDescription ?? excerptFrom(g.body, 180)}</p>
+      </article>
+    ))}
+  </section>
+</BaseLayout>
+
+<style>
+  .section-head { padding: 34px 0 14px; }
+  .section-head h1 {
+    margin: 0;
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 540;
+    font-size: clamp(30px, 4.5vw, 44px);
+  }
+  .guides { max-width: var(--content-width); margin: 0 auto; }
+  .row { padding: 14px 0; border-top: 1px solid var(--rule-soft); }
+  .row h2 { margin: 0 0 4px; font-family: 'Fraunces', Georgia, serif; font-weight: 540; font-size: 21px; }
+  .row h2 a { color: var(--ink); text-decoration: none; }
+  .row h2 a:hover { color: var(--accent); }
+  .row p { margin: 0; color: var(--ink-soft); line-height: 1.5; }
+</style>

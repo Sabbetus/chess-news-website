@@ -208,9 +208,8 @@ import { upcoming } from '../lib/puzzles';
   <section class="puzzle-row">
     <div class="puzzle-text">
       <span class="recap-label">Daily Puzzle</span>
-      <h2><a href="/learn/puzzle/">Find the best move</a></h2>
-      <p>A new tactic every day, easiest on Monday and hardest on Sunday. Move a piece on the board to answer, then keep going with practice puzzles matched to your level.</p>
-      <a class="recap-link" href="/learn/">More puzzles and guides in Learn &rarr;</a>
+      <h2><a href="/learn/">Find the best move</a></h2>
+      <p>A new tactic every day, easiest on Monday and hardest on Sunday.</p>
     </div>
     <PuzzleBoard puzzles={upcoming()} compact />
   </section>
@@ -465,9 +464,8 @@ import { upcoming } from '../lib/puzzles';
     margin: 0 0 38px;
     padding: 28px 32px;
     display: grid;
-    grid-template-columns: 1fr 360px;
-    gap: 35px;
-    align-items: center;
+    grid-template-columns: 1fr;
+    gap: 18px;
     background: var(--digest-tint);
     border-top: 3px solid var(--brass);
     border-bottom: 3px solid var(--brass);
