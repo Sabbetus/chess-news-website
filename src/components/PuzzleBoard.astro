@@ -4,22 +4,28 @@
 // few days', and the script picks by the reader's own date, so a day
 // without a deploy still shows the right one.
 //
+// After the daily puzzle, "Next puzzle" keeps the reader solving here
+// (user's call, same day: hooked readers shouldn't have to hop to
+// Lichess). Practice puzzles come from public/learn/practice/<band>.json
+// (100-point bands, see scripts/build_puzzle_pool.py), matched to a
+// puzzle rating kept in the reader's own browser.
+//
 // Lichess puzzle format: FEN is the position before the opponent's move;
 // moves[0] is that move (played automatically), then the solver and the
 // opponent alternate. Any mating move counts on the last move, as on
 // Lichess.
 import type { Puzzle } from '../lib/puzzles';
-import { themeLabels } from '../lib/puzzles';
 
 interface Props {
   puzzles: Puzzle[];
   compact?: boolean;
 }
 const { puzzles, compact = false } = Astro.props;
-const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.themes) })));
+const data = JSON.stringify(puzzles);
 ---
 
-<div class:list={['pz', { compact }]} data-puzzles={data}>
+<div class:list={['pz', { compact }]} data-puzzles={data} data-compact={compact ? '1' : ''}>
+  <p class="pz-kind"></p>
   <p class="pz-prompt" aria-live="polite">Loading today's puzzle…</p>
   <div class="pz-board" role="grid" aria-label="Puzzle board"></div>
   <div class="pz-controls">
@@ -27,8 +33,15 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
     <button type="button" data-act="solution">Show solution</button>
     <button type="button" data-act="reset">Restart</button>
   </div>
-  <p class="pz-meta" hidden></p>
-  <noscript><p>The puzzle needs JavaScript. You can solve today's puzzle on <a href="https://lichess.org/training/daily">Lichess</a>.</p></noscript>
+  <div class="pz-after" hidden>
+    <p class="pz-meta"></p>
+    {compact ? (
+      <a class="pz-next" href="/learn/puzzle/#practice">Keep solving &rarr;</a>
+    ) : (
+      <button type="button" class="pz-next" data-act="next">Next puzzle &rarr;</button>
+    )}
+  </div>
+  <noscript><p>The puzzle needs JavaScript.</p></noscript>
   {!compact && (
     <p class="pz-credit">
       Puzzles from the <a href="https://database.lichess.org/#puzzles" target="_blank" rel="noopener">Lichess puzzle database</a> (CC0).
@@ -41,55 +54,90 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
   import { parseFen, makeFen } from 'chessops/fen';
   import { Chess } from 'chessops/chess';
   import { parseUci, parseSquare, makeSquare } from 'chessops/util';
-  import { makeSan } from 'chessops/san';
   import type { NormalMove } from 'chessops/types';
+  import { themeLabels } from '../lib/puzzleThemes';
 
-  type P = { date: string; id: string; fen: string; moves: string[]; rating: number; labels: string[] };
+  type P = { date?: string; id: string; fen: string; moves: string[]; rating: number; themes: string[] };
   const PIECES: Record<string, string> = {
     K: 'wK', Q: 'wQ', R: 'wR', B: 'wB', N: 'wN', P: 'wP',
     k: 'bK', q: 'bQ', r: 'bR', b: 'bB', n: 'bN', p: 'bP',
   };
-  const localDate = () => {
-    const d = new Date();
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-  };
+  const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
-  // Solved dates live in the reader's own browser only; a private window
-  // or blocked storage just means no streak.
-  const KEY = 'pz-solved';
-  const solvedDates = (): string[] => {
-    try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch { return []; }
+  // Everything kept lives in the reader's own browser; a private window or
+  // blocked storage just means no streak and a fresh 1500 rating.
+  const load = <T,>(key: string, fallback: T): T => {
+    try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch { return fallback; }
   };
-  const markSolved = (date: string) => {
-    try {
-      const s = new Set(solvedDates());
-      s.add(date);
-      localStorage.setItem(KEY, JSON.stringify([...s].sort().slice(-400)));
-    } catch { /* no storage */ }
+  const save = (key: string, value: unknown) => {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* no storage */ }
   };
+  const markSolved = (date: string) => save('pz-solved', [...new Set([...load<string[]>('pz-solved', []), date])].sort().slice(-400));
   const streak = (today: string): number => {
-    const s = new Set(solvedDates());
+    const s = new Set(load<string[]>('pz-solved', []));
     let n = 0;
     const d = new Date(today + 'T12:00:00');
     if (!s.has(today)) d.setDate(d.getDate() - 1);
-    for (;;) {
-      const k = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-      if (!s.has(k)) return n;
-      n += 1;
-      d.setDate(d.getDate() - 1);
-    }
+    while (s.has(ymd(d))) { n += 1; d.setDate(d.getDate() - 1); }
+    return n;
   };
+
+  // A simple Elo puzzle rating: a clean solve (no wrong move, no hint) is a
+  // win against the puzzle's rating, anything else a loss. Faster at first.
+  const rating = () => load<{ r: number; n: number }>('pz-rating', { r: 1500, n: 0 });
+  function rate(puzzleRating: number, won: boolean): [number, number] {
+    const { r, n } = rating();
+    const k = n < 15 ? 40 : 20;
+    const expected = 1 / (1 + 10 ** ((puzzleRating - r) / 400));
+    const next = Math.round(Math.min(2800, Math.max(600, r + k * ((won ? 1 : 0) - expected))));
+    save('pz-rating', { r: next, n: n + 1 });
+    return [next, next - r];
+  }
+
+  // Practice puzzles, fetched one 100-point band at a time.
+  const bands = new Map<number, P[]>();
+  async function practicePuzzle(): Promise<P | null> {
+    const seen = new Set(load<string[]>('pz-seen', []));
+    const r = rating().r;
+    const base = Math.min(2700, Math.max(600, Math.round(r / 100) * 100));
+    // Mostly at the reader's level, sometimes a band either side.
+    const roll = Math.random();
+    const order = roll < 0.6 ? [base, base - 100, base + 100] : roll < 0.8 ? [base + 100, base, base - 100] : [base - 100, base, base + 100];
+    for (const band of order) {
+      if (band < 600 || band > 2700) continue;
+      if (!bands.has(band)) {
+        try {
+          const res = await fetch(`/learn/practice/${band}.json`);
+          const rows: [string, string, string, number, string][] = res.ok ? await res.json() : [];
+          bands.set(band, rows.map(([id, fen, moves, rating, themes]) => ({ id, fen, moves: moves.split(' '), rating, themes: themes.split(' ') })));
+        } catch {
+          bands.set(band, []);
+        }
+      }
+      const fresh = bands.get(band)!.filter((p) => !seen.has(p.id));
+      if (fresh.length) return fresh[Math.floor(Math.random() * fresh.length)];
+    }
+    return null;
+  }
 
   function setup(root: HTMLElement) {
     const list: P[] = JSON.parse(root.dataset.puzzles || '[]');
-    const today = localDate();
-    const puzzle = [...list].reverse().find((p) => p.date <= today) || list[0];
-    if (!puzzle) return;
+    const compact = root.dataset.compact === '1';
+    const today = ymd(new Date());
+    const daily = [...list].reverse().find((p) => (p.date ?? '') <= today) || list[0];
+    if (!daily) return;
+    const kind = root.querySelector<HTMLElement>('.pz-kind')!;
     const prompt = root.querySelector<HTMLElement>('.pz-prompt')!;
+    const after = root.querySelector<HTMLElement>('.pz-after')!;
     const meta = root.querySelector<HTMLElement>('.pz-meta')!;
     const boardEl = root.querySelector<HTMLElement>('.pz-board')!;
 
+    let puzzle: P = daily;
+    let isDaily = true;
+    let start: Chess;
     let pos: Chess;
+    let solverWhite = true;
     let step = 1;
     let selected: string | null = null;
     let last: [string, string] | null = null;
@@ -97,30 +145,30 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
     let done = false;
     let hint: string | null = null;
     let mistakes = 0;
-
-    const start = Chess.fromSetup(parseFen(puzzle.fen).unwrap()).unwrap();
-    // The solver plays the side to move after the opponent's first move.
-    const solverWhite = start.turn === 'black';
-    const order: string[] = [];
-    for (let r = 0; r < 8; r++) for (let f = 0; f < 8; f++) {
-      const sq = 'abcdefgh'[f] + (8 - r);
-      order.push(sq);
-    }
-    if (!solverWhite) order.reverse();
+    let rated = false;
+    let token = 0;
     const squares = new Map<string, HTMLElement>();
-    order.forEach((sq, i) => {
-      const el = document.createElement('div');
-      const file = sq.charCodeAt(0) - 97;
-      const rank = Number(sq[1]) - 1;
-      el.className = `pz-sq ${(file + rank) % 2 === 0 ? 'dark' : 'light'}`;
-      el.dataset.sq = sq;
-      el.setAttribute('role', 'gridcell');
-      el.setAttribute('aria-label', sq);
-      if (i % 8 === 0) el.insertAdjacentHTML('beforeend', `<span class="pz-coord pz-rank">${sq[1]}</span>`);
-      if (i >= 56) el.insertAdjacentHTML('beforeend', `<span class="pz-coord pz-file">${sq[0]}</span>`);
-      boardEl.appendChild(el);
-      squares.set(sq, el);
-    });
+
+    function drawSquares() {
+      boardEl.textContent = '';
+      squares.clear();
+      const order: string[] = [];
+      for (let r = 0; r < 8; r++) for (let f = 0; f < 8; f++) order.push('abcdefgh'[f] + (8 - r));
+      if (!solverWhite) order.reverse();
+      order.forEach((sq, i) => {
+        const el = document.createElement('div');
+        const file = sq.charCodeAt(0) - 97;
+        const rank = Number(sq[1]) - 1;
+        el.className = `pz-sq ${(file + rank) % 2 === 0 ? 'dark' : 'light'}`;
+        el.dataset.sq = sq;
+        el.setAttribute('role', 'gridcell');
+        el.setAttribute('aria-label', sq);
+        if (i % 8 === 0) el.insertAdjacentHTML('beforeend', `<span class="pz-coord pz-rank">${sq[1]}</span>`);
+        if (i >= 56) el.insertAdjacentHTML('beforeend', `<span class="pz-coord pz-file">${sq[0]}</span>`);
+        boardEl.appendChild(el);
+        squares.set(sq, el);
+      });
+    }
 
     function render() {
       const placement = makeFen(pos.toSetup()).split(' ')[0].split('/');
@@ -150,33 +198,46 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
 
     function play(uci: string) {
       const move = parseUci(uci) as NormalMove;
-      const san = makeSan(pos, move);
       pos.play(move);
       last = [makeSquare(move.from), makeSquare(move.to)];
-      return san;
     }
 
-    const side = solverWhite ? 'White' : 'Black';
+    const side = () => (solverWhite ? 'White' : 'Black');
     function finish(solvedByReader: boolean) {
       done = true;
       busy = false;
-      if (solvedByReader) {
-        markSolved(puzzle.date);
-        const s = streak(today);
-        prompt.textContent = mistakes ? 'Solved. ' + (s > 1 ? `Streak: ${s} days.` : '') : `Solved at the first attempt! ${s > 1 ? `Streak: ${s} days.` : ''}`;
+      const clean = solvedByReader && mistakes === 0;
+      let ratingLine = '';
+      // Each puzzle counts toward the rating once, the first time it is
+      // finished (a reload or Restart replays it unrated).
+      const seen = load<string[]>('pz-seen', []);
+      if (!rated && !seen.includes(puzzle.id)) {
+        rated = true;
+        const [r, delta] = rate(puzzle.rating, clean);
+        ratingLine = ` · Your puzzle rating: ${r} (${delta >= 0 ? '+' : ''}${delta})`;
+        save('pz-seen', [...seen, puzzle.id].slice(-3000));
       } else {
-        prompt.textContent = 'That was the solution. A new puzzle comes tomorrow.';
+        ratingLine = ` · Your puzzle rating: ${rating().r}`;
       }
+      if (solvedByReader && isDaily) markSolved(daily.date!);
+      const s = isDaily ? streak(today) : 0;
+      prompt.textContent = !solvedByReader
+        ? 'That was the solution.'
+        : (clean ? 'Solved at the first attempt!' : 'Solved.') + (s > 1 ? ` Daily streak: ${s} days.` : '');
       prompt.classList.add('ok');
-      meta.hidden = false;
-      meta.innerHTML = `Rated ${puzzle.rating} on Lichess${puzzle.labels.length ? ' · ' + puzzle.labels.join(', ') : ''} · <a href="https://lichess.org/training/${puzzle.id}" target="_blank" rel="noopener">Puzzle ${puzzle.id} on Lichess</a>`;
+      const labels = themeLabels(puzzle.themes);
+      if (!isDaily) kind.textContent = `Practice puzzle · your rating ${rating().r}`;
+      meta.textContent = `Puzzle rated ${puzzle.rating}${labels.length ? ' · ' + labels.join(', ') : ''}${ratingLine}`;
+      after.hidden = false;
       render();
     }
 
     function reply() {
       if (step >= puzzle.moves.length) return finish(true);
       busy = true;
+      const mine = token;
       setTimeout(() => {
+        if (mine !== token) return;
         play(puzzle.moves[step]);
         step += 1;
         busy = false;
@@ -210,7 +271,7 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
         selected = null;
         render();
         squares.get(to)?.classList.add('wrong');
-        prompt.textContent = `Not the move. Try again (${side} to play).`;
+        prompt.textContent = `Not the move. Try again (${side()} to play).`;
       }
     }
 
@@ -259,7 +320,6 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
       const from = dragFrom;
       dragFrom = null;
       if (target && target.dataset.sq !== from && boardEl.contains(target)) {
-        e.stopPropagation();
         selected = null;
         attempt(from, target.dataset.sq!);
         // The click that follows a drop must not reselect.
@@ -271,10 +331,23 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
       }
     });
 
-    root.addEventListener('click', (e) => {
+    root.addEventListener('click', async (e) => {
       const act = (e.target as HTMLElement).closest<HTMLElement>('[data-act]')?.dataset.act;
       if (!act) return;
-      if (act === 'reset') return init();
+      if (act === 'reset') return begin();
+      if (act === 'next') {
+        prompt.textContent = 'Loading the next puzzle…';
+        after.hidden = true;
+        const next = await practicePuzzle();
+        if (!next) {
+          prompt.textContent = "You've solved every practice puzzle at your level. Come back tomorrow for the daily one.";
+          return;
+        }
+        puzzle = next;
+        isDaily = false;
+        rated = false;
+        return begin();
+      }
       if (done || busy) return;
       if (act === 'hint') {
         hint = puzzle.moves[step].slice(0, 2);
@@ -286,7 +359,10 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
         busy = true;
         selected = null;
         hint = null;
+        mistakes += 1;
+        const mine = token;
         const next = () => {
+          if (mine !== token) return;
           if (step >= puzzle.moves.length) return finish(false);
           play(puzzle.moves[step]);
           step += 1;
@@ -297,7 +373,12 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
       }
     });
 
-    function init() {
+    function begin() {
+      token += 1;
+      start = Chess.fromSetup(parseFen(puzzle.fen).unwrap()).unwrap();
+      // The solver plays the side to move after the opponent's first move.
+      solverWhite = start.turn === 'black';
+      drawSquares();
       pos = start.clone();
       step = 1;
       selected = null;
@@ -305,19 +386,29 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
       done = false;
       busy = true;
       mistakes = 0;
-      meta.hidden = true;
+      after.hidden = true;
       prompt.classList.remove('ok');
       last = null;
       render();
-      prompt.textContent = `${side} to play. Find the best move.`;
+      kind.textContent = isDaily
+        ? `Daily puzzle · ${WEEKDAYS[new Date((daily.date ?? today) + 'T12:00:00').getDay()]}`
+        : `Practice puzzle · your rating ${rating().r}`;
+      prompt.textContent = `${side()} to play. Find the best move.`;
       // The opponent's move that sets the puzzle, shown after a beat.
+      const mine = token;
       setTimeout(() => {
+        if (mine !== token) return;
         play(puzzle.moves[0]);
         busy = false;
         render();
       }, 600);
     }
-    init();
+
+    begin();
+    // "Keep solving" from the front page lands here with #practice.
+    if (!compact && location.hash === '#practice') {
+      root.querySelector<HTMLButtonElement>('[data-act="next"]')?.click();
+    }
   }
 
   document.querySelectorAll<HTMLElement>('.pz').forEach(setup);
@@ -329,6 +420,13 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
     margin: 0 auto;
   }
   .pz.compact { max-width: 360px; }
+  .pz-kind {
+    font: 500 11px/1 'IBM Plex Mono', monospace;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: 0 0 6px;
+  }
   .pz-prompt {
     font: 600 15px/1.4 system-ui, sans-serif;
     margin: 0 0 8px;
@@ -393,9 +491,27 @@ const data = JSON.stringify(puzzles.map((p) => ({ ...p, labels: themeLabels(p.th
     cursor: pointer;
   }
   .pz-controls button:hover { background: var(--rule-soft); }
+  .pz-after { margin-top: 12px; }
+  .pz-next {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 8px;
+    padding: 11px 6px;
+    text-align: center;
+    font: 600 15px/1 system-ui, sans-serif;
+    background: #3b7a2a;
+    color: #fff;
+    border: 0;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .pz-next:hover { background: #2f6322; }
   .pz-meta, .pz-credit {
     font: 13px/1.5 system-ui, sans-serif;
     color: var(--ink-soft);
-    margin: 10px 0 0;
+    margin: 0;
   }
+  .pz-credit { margin-top: 12px; }
 </style>
