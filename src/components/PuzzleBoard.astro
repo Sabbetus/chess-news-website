@@ -73,11 +73,13 @@ const data = JSON.stringify(puzzles);
   };
 
   // A simple Elo puzzle rating: a clean solve (no wrong move, no hint) is a
-  // win against the puzzle's rating, anything else a loss. Faster at first.
+  // win against the puzzle's rating, anything else a loss.
   const rating = () => load<{ r: number; n: number }>('pz-rating', { r: 1500, n: 0 });
   function rate(puzzleRating: number, won: boolean): [number, number] {
     const { r, n } = rating();
-    const k = n < 15 ? 40 : 20;
+    // Big steps first, so a new reader reaches their level in a handful
+    // of puzzles (user's call, 2026-12-21).
+    const k = n < 5 ? 150 : n < 15 ? 80 : 20;
     const expected = 1 / (1 + 10 ** ((puzzleRating - r) / 400));
     const next = Math.round(Math.min(2800, Math.max(600, r + k * ((won ? 1 : 0) - expected))));
     save('pz-rating', { r: next, n: n + 1 });
