@@ -341,7 +341,11 @@
 - **An unanswered proposal is a no** (user's call, 2026-12-21, after
   the Wijk aan Zee withdrawals piece was asked about twice). When the
   user doesn't comment on something put to them (a piece to write, a
-  follow-up, a rule change), drop it and don't ask again.
+  rule change), drop it and don't ask again. Ongoing stories are
+  different (user's call, 2026-12-21: the Turlov/Rosenstein dispute):
+  silence drops only that day's suggestion; keep reporting new
+  developments in the morning recap, since a later one may warrant a
+  new piece.
 
 ## Clean-review streak tracker
 
