@@ -18,8 +18,8 @@ import { upcoming } from '../../lib/puzzles';
   </header>
   <LearnTabs on="puzzles" />
 
-  <PuzzleBoard puzzles={upcoming()} />
   <p class="how">A new puzzle every day, easiest on Monday. Then keep going with puzzles matched to your rating.</p>
+  <PuzzleBoard puzzles={upcoming()} />
 </BaseLayout>
 
 <style>
@@ -32,8 +32,9 @@ import { upcoming } from '../../lib/puzzles';
   }
   .how {
     max-width: 520px;
-    margin: 16px auto 0;
-    font: 14px/1.5 system-ui, sans-serif;
+    margin: 0 auto 18px;
+    font-size: 16px;
+    line-height: 1.55;
     color: var(--ink-soft);
   }
 </style>

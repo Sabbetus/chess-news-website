@@ -30,7 +30,7 @@ const data = JSON.stringify(puzzles);
   <div class="pz-board" role="grid" aria-label="Puzzle board"></div>
   <div class="pz-controls">
     <button type="button" data-act="hint">Hint</button>
-    <button type="button" data-act="solution">Show solution</button>
+    <button type="button" data-act="solution">Solution</button>
     <button type="button" data-act="reset">Restart</button>
   </div>
   <div class="pz-after" hidden>
@@ -424,6 +424,11 @@ const data = JSON.stringify(puzzles);
      2026-12-21). */
   @media (max-width: 760px) {
     .pz.compact { max-width: none; }
+    /* Only the board goes edge to edge; text and buttons keep the
+       page's side margins. */
+    .pz.compact .pz-prompt,
+    .pz.compact .pz-controls,
+    .pz.compact .pz-after { padding: 0 16px; }
   }
   /* The front-page block names the puzzle already. */
   .pz.compact .pz-kind { display: none; }
@@ -487,26 +492,37 @@ const data = JSON.stringify(puzzles);
     gap: 8px;
     margin-top: 10px;
   }
+  /* Quiet outlined buttons in the site's mono label face (user's call,
+     2026-12-21: the grey blocks looked ugly). */
   .pz-controls button {
     flex: 1;
-    padding: 8px 6px;
-    font: 500 14px/1 system-ui, sans-serif;
-    background: var(--surface);
-    color: var(--ink);
-    border: 1px solid var(--rule-soft);
-    border-radius: 4px;
+    padding: 10px 6px;
+    font: 500 12px/1 'IBM Plex Mono', monospace;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    background: transparent;
+    color: var(--ink-soft);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
     cursor: pointer;
+    transition: color 120ms, border-color 120ms, background 120ms;
   }
-  .pz-controls button:hover { background: var(--rule-soft); }
+  .pz-controls button:hover {
+    color: var(--ink);
+    border-color: var(--ink-soft);
+    background: var(--paper-raised);
+  }
   .pz-after { margin-top: 12px; }
   .pz-next {
     display: block;
     width: 100%;
     box-sizing: border-box;
     margin-top: 8px;
-    padding: 11px 6px;
+    padding: 12px 6px;
     text-align: center;
-    font: 600 15px/1 system-ui, sans-serif;
+    font: 500 13px/1 'IBM Plex Mono', monospace;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
     background: #3b7a2a;
     color: #fff;
     border: 0;
