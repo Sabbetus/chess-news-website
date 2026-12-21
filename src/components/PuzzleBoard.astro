@@ -408,7 +408,7 @@ const data = JSON.stringify(puzzles);
       kind.textContent = isDaily
         ? `Daily puzzle · ${WEEKDAYS[new Date((daily.date ?? today) + 'T12:00:00').getDay()]}`
         : `Practice puzzle · your rating ${rating().r}`;
-      prompt.textContent = `${side()} to play. Find the best move.`;
+      prompt.textContent = `${side()} to play.`;
       // The opponent's move that sets the puzzle, shown after a beat.
       const mine = token;
       setTimeout(() => {
