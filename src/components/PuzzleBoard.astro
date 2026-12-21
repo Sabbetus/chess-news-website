@@ -34,7 +34,10 @@ const data = JSON.stringify(puzzles);
   </div>
   <div class="pz-after" hidden>
     <p class="pz-meta"></p>
-    <button type="button" class="pz-next" data-act="next">Next puzzle &rarr;</button>
+    <button type="button" class="pz-next" data-act="next">
+      <span>Next puzzle</span>
+      <svg viewBox="0 0 16 10" width="16" height="10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
+    </button>
   </div>
   <noscript><p>The puzzle needs JavaScript.</p></noscript>
 </div>
@@ -367,10 +370,17 @@ const data = JSON.stringify(puzzles);
       }
       if (done || busy) return;
       if (act === 'hint') {
-        hint = puzzle.moves[step].slice(0, 2);
-        mistakes += 1;
+        // A second press takes the hint away again (the puzzle still counts
+        // as solved with help).
+        if (hint) {
+          hint = null;
+          prompt.textContent = `${side()} to play.`;
+        } else {
+          hint = puzzle.moves[step].slice(0, 2);
+          mistakes += 1;
+          prompt.textContent = 'Hint: the highlighted piece moves.';
+        }
         render();
-        prompt.textContent = 'Hint: the highlighted piece moves.';
       }
       if (act === 'solution') {
         busy = true;
@@ -532,7 +542,10 @@ const data = JSON.stringify(puzzles);
   .pz-controls button:focus:not(:focus-visible) { outline: none; }
   .pz-after { margin-top: 12px; }
   .pz-next {
-    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
     width: 100%;
     box-sizing: border-box;
     margin-top: 8px;

@@ -18,7 +18,7 @@ const { link = false, size = 360 } = Astro.props;
 <section class="puzzle-block" style={`--pz-size: ${size}px`}>
   <div class="puzzle-text">
     <h2>{link ? <a href="/learn/">Find the best move</a> : 'Find the best move'}</h2>
-    <p>A new tactic every day, easiest on Monday and hardest on Sunday. Then keep going with puzzles matched to your rating.</p>
+    <p>A new tactic every day, easiest on Monday and hardest on Sunday.</p>
   </div>
   <PuzzleBoard puzzles={upcoming()} />
 </section>
