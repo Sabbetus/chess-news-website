@@ -2187,7 +2187,10 @@ def draft_one(
         # doubled the output and two of three drafts were cut off mid-article.
         max_tokens=DRAFT_MAX_TOKENS,
         system=system_prompt,
-        output_config={"effort": "medium"},
+        # Low since 2026-12-22 (user's call): Sonnet 5.6 always thinks, and
+        # medium doubled a draft's tokens over 5.5. The fact check that
+        # follows (verify_claims) stays at medium.
+        output_config={"effort": "low"},
     )
 
     messages = [{"role": "user", "content": user_prompt}]

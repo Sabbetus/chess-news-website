@@ -365,8 +365,11 @@ Update this after every batch review.
 
 ### Sonnet 5.6 trial (user's call, 2026-12-22)
 
-The drafter stays on Sonnet 5.6 at medium effort while cost and error rate
-are tracked; the user decides later what to do. After every morning batch
+The main drafter (draft_one) runs on Sonnet 5.6 at low effort since the
+evening of 2026-12-22 (user's call: 5.6 always thinks, and medium doubled
+a draft's tokens); the fact check stays at medium. Cost and error rate are
+tracked; the user decides later what to do. Suggest medium again if wrong
+facts or text fixes clearly rise. After every morning batch
 add a row and give the running comparison in the recap. Tokens and cost
 come from the PR's "API usage this run" table (final run only). "Wrong
 facts" = misleading claims in the drafted text, including a link to the
@@ -377,9 +380,9 @@ Baseline on 5.5: about 1,740 output tokens a draft and 1,600 a fact check;
 four of the six batches of 16-21 December had a misleading claim in the
 text (one of them borderline), and a fifth had a wrong-game link.
 
-| Batch | Drafts | Tokens/draft | Tokens/fact check | Run cost | Wrong facts | Text fixes |
-|---|---:|---:|---:|---:|---:|---:|
-| 2026-12-22 | 4 | 3,494 | 3,117 | $0.57 | 0 | 4 |
+| Batch | Draft effort | Drafts | Tokens/draft | Tokens/fact check | Run cost | Wrong facts | Text fixes |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 2026-12-22 | medium | 4 | 3,494 | 3,117 | $0.57 | 0 | 4 |
 
 ### Review-acceptance streak (separate, user's rule 2026-10-06)
 
