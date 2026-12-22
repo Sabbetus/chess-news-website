@@ -66,6 +66,7 @@ SELECTED_PATH = DATA_DIR / "selected.json"
 ARTICLES_DIR = ROOT / "src" / "content" / "articles"
 
 MODEL = "claude-sonnet-5-6"
+DRAFT_MAX_TOKENS = 16000
 
 CALENDAR_KINDS = {"calendar-biggest", "calendar-comingup"}
 
@@ -2130,7 +2131,7 @@ def extend_with_later_rounds(client: anthropic.Anthropic, fields: dict, later_te
     )
     try:
         response = client.messages.create(
-            model=MODEL, max_tokens=4096, system=_LATER_ROUNDS_PROMPT,
+            model=MODEL, max_tokens=DRAFT_MAX_TOKENS, system=_LATER_ROUNDS_PROMPT,
             output_config={"effort": "medium"},
             messages=[{"role": "user", "content": user}],
         )
@@ -2182,13 +2183,19 @@ def draft_one(
 
     create_kwargs = dict(
         model=MODEL,
-        max_tokens=4096,
+        # 4096 until 2026-12-22, when Sonnet 5.6's thinking (counted here)
+        # doubled the output and two of three drafts were cut off mid-article.
+        max_tokens=DRAFT_MAX_TOKENS,
         system=system_prompt,
         output_config={"effort": "medium"},
     )
 
     messages = [{"role": "user", "content": user_prompt}]
     response = client.messages.create(messages=messages, **create_kwargs)
+    # The body is the last field, so a cut-off reply still parses: without
+    # this check it went into the PR as a finished article.
+    if response.stop_reason == "max_tokens":
+        raise RuntimeError(f"Draft hit max_tokens and was cut off: {item['title']}")
 
     text_blocks = [b.text for b in response.content if b.type == "text"]
     if not text_blocks:

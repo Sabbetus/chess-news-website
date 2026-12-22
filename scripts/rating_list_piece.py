@@ -125,7 +125,7 @@ def _month_name(period: str) -> str:
 def write_piece(data: dict, today: str, client) -> Path:
     period = data["period"]
     resp = client.messages.create(
-        model=MODEL, max_tokens=4000, output_config={"effort": "medium"},
+        model=MODEL, max_tokens=16000, output_config={"effort": "medium"},
         messages=[{"role": "user", "content": PROMPT.format(month=_month_name(period), facts=facts(data), today=today)}],
     )
     # A thinking block can come before the text.

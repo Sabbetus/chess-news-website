@@ -442,7 +442,7 @@ def main() -> None:
         # documented in draft.py's paragraph fix-up, just not yet guarded
         # against here). Scales with entry count instead of a flat number,
         # same reasoning as that fix.
-        max_tokens=max(4096, 512 * len(entries)),
+        max_tokens=max(16000, 512 * len(entries)),
         system=RECAP_SYSTEM_PROMPT,
         output_config={"effort": "medium"},
         messages=[{"role": "user", "content": user_prompt}],

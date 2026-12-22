@@ -1588,3 +1588,21 @@ def test_daily_puzzles_are_legal_and_daily():
             move = chess.Move.from_uci(uci)
             assert move in board.legal_moves, (p["id"], uci)
             board.push(move)
+
+
+def test_cut_off_draft_fails_instead_of_shipping():
+    """2026-12-22: Sonnet 5.6 used up the 4096-token limit and two articles
+    went into the PR cut off mid-story; the reply still parsed."""
+    from types import SimpleNamespace
+
+    import pytest
+
+    import draft
+
+    text = "@@TITLE@@\nA title\n@@BODY_MARKDOWN@@\nHalf a story"
+    reply = SimpleNamespace(stop_reason="max_tokens", content=[SimpleNamespace(type="text", text=text)])
+    client = SimpleNamespace(messages=SimpleNamespace(create=lambda **kw: reply))
+    item = {"kind": "news", "title": "X", "summary": "Y", "sourceName": "Z", "sourceUrl": "https://example.com/a"}
+    with pytest.raises(RuntimeError, match="cut off"):
+        draft.draft_one(client, item)
+    assert draft.DRAFT_MAX_TOKENS >= 16000
