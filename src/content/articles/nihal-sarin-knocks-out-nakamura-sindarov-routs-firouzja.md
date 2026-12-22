@@ -1,6 +1,7 @@
 ---
 title: "Nihal Sarin Knocks Out Nakamura, Sindarov Routs Firouzja"
 publishDate: "2026-12-22"
+publishedAt: "2026-12-22T08:07:17Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-speed-chess-championship-qf-nakamura-nihal-firouzja-sindarov"
 lens: "results"

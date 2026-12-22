@@ -1,6 +1,7 @@
 ---
 title: "Niemann Wins Gashimov Memorial Despite Two Losses to Erdogmus"
 publishDate: "2026-12-22"
+publishedAt: "2026-12-22T08:07:17Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/gashimov-memorial-2026-final"
 lens: "results"
