@@ -185,6 +185,9 @@ ADMIN_NOTICE_TITLE_PATTERNS = [
     # Fan side-event programmes (caught 2026-10-20: "Join side activities of
     # the ... World Championship Match", a sign-up notice).
     r"\bside (activities|events)\b", r"\bjoin (the )?(fan |side )?(activities|events)\b",
+    # Entry rules ("FIDE Statement on late entries for the World Rapid and
+    # Blitz", 2026-12-22: the model check caught it three days, then not).
+    r"\blate entr(y|ies)\b",
     # Viewing notices ("How To Watch FIDE World Championship 2026 Game 3",
     # 2026-11-26: drafted next to that day's game report and dropped).
     r"^how to watch\b",

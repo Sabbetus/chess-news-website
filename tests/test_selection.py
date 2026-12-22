@@ -239,3 +239,8 @@ def test_otb_invitational_with_top100_field_gets_live_bonus():
     assert S.score_item(item)[1]["liveEvent"] == S.OTB_FIELD_BONUS
     online = dict(item, summary=item["summary"] + " Played online on Chess.com.")
     assert S.score_item(online)[1]["liveEvent"] == 0
+
+
+def test_late_entries_statement_is_a_notice():
+    import selection as S
+    assert S.is_promotional({"title": "FIDE Statement on late entries for the World Rapid and Blitz Championships 2026 in Istanbul", "summary": ""})

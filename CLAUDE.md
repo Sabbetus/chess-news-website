@@ -377,6 +377,7 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 2.**
+- 2026-12-22: pending (morning batch below).
 - 2026-12-21: accepted ("All good", 1 -> 2). The Wijk aan Zee
   withdrawals piece was not written: an unanswered proposal is a no.
 - 2026-12-20: accepted ("All good except", 0 -> 1). The Gashimov
@@ -627,7 +628,30 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 1 consecutive clean batch.**
+- **Current streak: 0 consecutive clean batches.**
+- 2026-12-22: drafts/2026-12-22 reset (streak 1 -> 0). Cron run at 07:25,
+  the first on Sonnet 5.6. Reset: two of three drafts were cut off
+  mid-article (the Speed Chess piece had no Sindarov-Firouzja section, the
+  Gashimov piece ended after the rapid) -- 5.6 used 3,457 output tokens a
+  draft against 1,740 on 5.5 and hit the 4,096 limit; and Chess.com's
+  17,801-character report was itself cut at our 12,000-character cap. Both
+  fixed and pushed (16,000 tokens, a cut-off draft now fails; 20,000
+  characters), PR closed, pipeline rerun (3,494 tokens a draft, $0.57).
+  Published: Speed Chess quarterfinals (90), Gashimov Memorial final (60),
+  Africa's January calendar. Dropped: FIDE's statement on late entries for
+  Istanbul (50; an administrative notice the model check had skipped on
+  three earlier days). Also a reset: the Gashimov photo was from the same
+  UzChess Cup shoot as the 20 December piece still on the front page (now
+  Erdogmus, August 2026). Minor: Speed Chess 3+1 score missing, board and
+  photo captions, social copy phrase repeats, "5 Hurghada Open", Gashimov
+  continent (Azerbaijan is Asia here). Event page: Nihal added to the
+  players who have beaten Nakamura, semifinal pairings. Checked: every
+  claim against Chess.com and ChessBase, every Niemann result against the
+  Lichess broadcasts (7.5/8 against Suleymanli and Muradli, 5.5/12 against
+  the rest, 1.5-2.5 with Erdogmus), the 20...Qb6 line, both boards, both X
+  posts, all calendar entries, the photos, the built pages' automatic
+  links. Fixed at the source: "late entries" headlines are notices; "held
+  the balance" no longer reads as a draw in the board check.
 - 2026-12-21: drafts/2026-12-21 clean (streak 0 -> 1). Cron run at
   07:00; X watch 11/29. Two pieces: ChessBase's Karen Asrian Memorial
   (Sargsyan, 20) and Finek-Navara match (15). Dropped as covered: seven
