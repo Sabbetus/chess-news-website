@@ -1606,3 +1606,11 @@ def test_cut_off_draft_fails_instead_of_shipping():
     with pytest.raises(RuntimeError, match="cut off"):
         draft.draft_one(client, item)
     assert draft.DRAFT_MAX_TOKENS >= 16000
+
+
+def test_pr_report_never_mentions_github_users():
+    """2026-12-22: X handles in the PR report notified GitHub users of that name."""
+    text = "ADDED @anishgiri: said so (@CNN) -- https://youtube.com/@chess `@done`"
+    assert draft.no_github_mentions(text) == (
+        "ADDED `@anishgiri`: said so (`@CNN`) -- https://youtube.com/@chess `@done`"
+    )

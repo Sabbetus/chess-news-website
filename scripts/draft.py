@@ -2771,6 +2771,16 @@ def check_time_words(text: str, published) -> list[str]:
     return notes
 
 
+_MENTION_RE = re.compile(r"`[^`\n]*`|(?<![\w/@.`])@\w+")
+
+
+def no_github_mentions(text: str) -> str:
+    """Put @handles in backticks: the reports go into PR descriptions, where
+    GitHub notified whoever owns an X handle's name there (2026-12-22).
+    Text already in backticks and handles inside URLs stay as they are."""
+    return _MENTION_RE.sub(lambda m: m.group(0) if m.group(0).startswith("`") else f"`{m.group(0)}`", text)
+
+
 def write_run_report(
     written: list, failed: list, selected_count: int, long_paragraphs: list, bad_link_articles: list
 ) -> None:
@@ -2830,7 +2840,7 @@ def write_run_report(
         for path, bad_links in bad_link_articles:
             lines.append(f"- {path.stem} — {', '.join(f'`{link}`' for link in bad_links)}")
     RUN_REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    RUN_REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    RUN_REPORT_PATH.write_text(no_github_mentions("\n".join(lines)) + "\n", encoding="utf-8")
 
 
 def main() -> None:

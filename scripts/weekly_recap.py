@@ -25,6 +25,7 @@ import anthropic
 from api_usage import track
 
 from draft import (
+    no_github_mentions,
     no_semicolons,
     bold_subheads,
     ARTICLES_DIR,
@@ -524,7 +525,7 @@ def main() -> None:
         ]
         lines += [f"- `{link}`" for link in bad_links]
     RUN_REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    RUN_REPORT_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    RUN_REPORT_PATH.write_text(no_github_mentions("\n".join(lines)) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
