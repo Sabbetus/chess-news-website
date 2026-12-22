@@ -1,6 +1,7 @@
 ---
 title: "Hurghada Open Brings Nine Days of Classical Chess to Egypt"
 publishDate: "2026-12-22"
+publishedAt: "2026-12-22T08:07:17Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/africa/"
 lens: "tournament-db"
