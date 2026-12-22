@@ -22,7 +22,7 @@ import fetch_proxy
 
 REQUEST_TIMEOUT = 20
 USER_AGENT = "chess-herald-ingest/0.1 (+https://github.com/Sabbetus/chess-news-website)"
-MAX_ARTICLE_TEXT_CHARS = 12000
+MAX_ARTICLE_TEXT_CHARS = 20000  # 12000 cut off a two-match Speed Chess report (2026-12-22)
 
 _BLOCK_TAGS = {"p", "h1", "h2", "h3", "h4", "h5", "h6", "li", "blockquote", "tr", "br"}
 _SKIPPED_TAGS = {"script", "style", "iframe", "noscript"}
