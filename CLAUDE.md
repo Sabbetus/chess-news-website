@@ -384,6 +384,16 @@ text (one of them borderline), and a fifth had a wrong-game link.
 |---|---|---:|---:|---:|---:|---:|---:|
 | 2026-12-22 | medium | 4 | 3,494 | 3,117 | $0.57 | 0 | 4 |
 
+The other pipelines stay at medium (user's call, 2026-12-22) and get a row
+here after each run, reported on their own in that day's recap: the weekly
+recap (Sundays, from its own PR) and the monthly rating-list piece (1st-3rd,
+the rating_list_piece.py line in the daily PR; no 5.5 baseline). Weekly
+recap on 5.5, last five: 2,133-2,419 output tokens, average 2,280, $0.036.
+The hand-run backfill logs no usage.
+
+| Date | Pipeline | Output tokens | Cost | Wrong facts | Text fixes |
+|---|---|---:|---:|---:|---:|
+
 ### Review-acceptance streak (separate, user's rule 2026-10-06)
 
 Tracks whether the user accepted Claude's review as proposed (fix list,
