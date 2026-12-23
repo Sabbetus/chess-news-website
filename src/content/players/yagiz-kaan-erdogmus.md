@@ -10,6 +10,8 @@ peakRating:
   rating: 2716
   month: "August 2026"
 aliases:
+  - "Yagiz Erdogmus"
+  - "Yağız Erdoğmuş"
   - "Yağız Kaan Erdoğmuş"
   - "Yagiz Kaan Erdogmus"
   - "Yağız Kaan Erdoğmuş"

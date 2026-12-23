@@ -10,6 +10,7 @@ peakRating:
   rating: 2680
   month: "September 2022"
 aliases:
+  - "Jaime Santos"
   - "Jaime Santos Latasa"
 highlights:
   - "European Rapid Champion in 2022"

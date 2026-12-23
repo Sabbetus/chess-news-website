@@ -10,6 +10,7 @@ peakRating:
   rating: 2643
   month: "March 2025"
 aliases:
+  - "Leon Mendonca"
   - "Leon Luke Mendonca"
 highlights:
   - "Won the 2024 Tata Steel Challengers"

@@ -7,6 +7,7 @@ federation: "IND"
 title: "IM"
 titleYear: 2025
 aliases:
+  - "Savitha Shri"
   - "Savitha Shri Baskar"
   - "Savitha Shri B"
 highlights:
