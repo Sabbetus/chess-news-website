@@ -1,6 +1,7 @@
 ---
 title: "Tari Wins in Buenos Aires, Oro Stops Five Points Short of 2600"
 publishDate: "2026-12-23"
+publishedAt: "2026-12-23T07:57:30Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/tari-wins-2026-szmetan-giardelli-masters-oro-close-to-2600"
 lens: "results"

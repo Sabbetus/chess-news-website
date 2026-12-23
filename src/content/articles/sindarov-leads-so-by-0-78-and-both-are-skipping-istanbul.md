@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Leads So by 0.78 in the FIDE Circuit, and Both Skip Istanbul"
 publishDate: "2026-12-23"
+publishedAt: "2026-12-23T07:57:30Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/fide-circuit-2026-27-sindarov-leads-before-the-final-competition-of-the-year/"
 lens: "results"
