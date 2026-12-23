@@ -192,6 +192,7 @@ _BUSINESS_OR_STREET_RE = re.compile(
     # Places and memorials named after a person (caught 2026-11-06: "Entrance
     # to Nona Gaprindashvili Chess Palace" was captioned as Gaprindashvili).
     r"|palace|entrance|museum|monument|statue|memorial|bust|plaque|gravestone|grave|tomb|square|stadium"
+    r"|alameda|parque|avenida|calle|plaza|paseo|rue"
     # Objects made after a game or a player (caught 2026-11-10: "Botvinnik -
     # Tal ... wood handicraft chess board" captioned "Mikhail Tal"; 2026-10-06
     # the same for Larsen).
@@ -295,6 +296,22 @@ _NAME_SUFFIX_OK = {
 }
 
 
+def _name_words_together(parts: list[str], words: list[str]) -> bool:
+    """Whether a name's words stand together in a file name: in order with at
+    most two words between them, or in any order with at most one ("Dommaraju_
+    Gukesh", "Dominguez_Perez_Leinier"). Caught 2026-12-23: "Alameda Chabuca Granda en 29 de julio" (a
+    park in Lima; "julio" is July) was used as the player Julio Granda."""
+    n = len(parts)
+    for i in range(len(words)):
+        if not set(parts) - set(words[i : i + n + 1]):
+            return True
+        if words[i] == parts[0]:
+            rest = iter(words[i + 1 : i + n + 2])
+            if all(part in rest for part in parts[1:]):
+                return True
+    return False
+
+
 def _title_matches_query(title: str, query: str, strict: bool) -> bool:
     """Require the candidate's filename to actually contain part of the
     search query, not just something Commons' full-text search matched
@@ -379,7 +396,10 @@ def _title_matches_query(title: str, query: str, strict: bool) -> bool:
                 ):
                     return False
         if all(_word_present(word) for word in significant_words):
-            return True
+            name = [w.lower() for w in significant_words if w.lower() != "chess"]
+            if not 2 <= len(name) <= 3:
+                return True
+            return _name_words_together(name, re.findall(r"[a-z]+", title_lower))
         # Names run together in the filename ("JonSpeelman24.jpg") -- caught
         # live 2026-10-03: Speelman's own 2024 photo was skipped this way and
         # the piece got Nigel Short instead. All the words, in order, with
@@ -1229,14 +1249,14 @@ def person_caption(source_url: str, names: list) -> str | None:
     stem = _fold(urllib.parse.unquote(source_url).rsplit("/", 1)[-1])
     if _BUSINESS_OR_STREET_RE.search(re.sub(r"[^a-z]+", " ", stem)):
         return None
-    file_words = set(re.findall(r"[a-z]+", stem))
+    file_words = re.findall(r"[a-z]+", stem)
     for name in names or []:
         parts = re.findall(r"[a-z]+", _fold(name))
         if len(parts) < 2 or any(p in _NON_PERSON_WORDS for p in parts):
             continue
         # Accent-stripped and umlaut-expanded spellings both count.
         alt = re.findall(r"[a-z]+", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower())
-        if all(p in file_words for p in parts) or all(p in file_words for p in alt):
+        if _name_words_together(parts, file_words) or _name_words_together(alt, file_words):
             return name.strip()
         # Run-together names ("AndyWoodward2026.jpg", caught 2026-10-15).
         compact = re.sub(r"[^a-z]", "", stem)

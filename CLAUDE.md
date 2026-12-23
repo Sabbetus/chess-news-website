@@ -383,6 +383,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | Batch | Draft effort | Drafts | Tokens/draft | Tokens/fact check | Run cost | Wrong facts | Text fixes |
 |---|---|---:|---:|---:|---:|---:|---:|
 | 2026-12-22 | medium | 4 | 3,494 | 3,117 | $0.57 | 0 | 4 |
+| 2026-12-23 | low | 2 | 3,542 | 3,300 | $0.33 | 1 | 3 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -407,8 +408,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 2.**
-- 2026-12-22: pending (morning batch below).
+- **Current review-acceptance streak: 3.**
+- 2026-12-23: pending (morning batch below).
+- 2026-12-22: accepted (silence on the review, 2 -> 3); the Sonnet 5.6
+  effort change, the trial tables and the @handle fix were new requests.
 - 2026-12-21: accepted ("All good", 1 -> 2). The Wijk aan Zee
   withdrawals piece was not written: an unanswered proposal is a no.
 - 2026-12-20: accepted ("All good except", 0 -> 1). The Gashimov
@@ -660,6 +663,26 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-23: drafts/2026-12-23 reset (streak stays at 0). Cron run at
+  06:57; X watch 29/29; first batch with the drafter at low effort. Two
+  pieces: Chess.com's Szmetan-Giardelli Masters (75), FIDE's Circuit
+  standings (15). Dropped as covered: ChessBase's Speed Chess
+  quarterfinals. Resets: the Tari piece showed a park in Lima ("Alameda
+  Chabuca Granda en 29 de julio") captioned "Julio Granda", with the
+  headline rewritten around it (now Oro's 2025 photo and "Tari Wins in
+  Buenos Aires, Oro Stops Five Points Short of 2600"); and it dated
+  Erdogmus's live 2600 to 13 years 118 days in October 2024 -- Chess.com's
+  table gives the published list, the live mark was two months earlier
+  (checked by the birth dates). Minor: board captions, Circuit headline
+  didn't name the Circuit, "a two-year label on the standings",
+  Assaubayeva "has won the world blitz title before" (she is the
+  defending champion). Checked: every claim against Chess.com and FIDE,
+  every Tari, Oro and Granda result and the final table against the
+  Lichess broadcast, the quoted moves, both boards, photos, the 14-day
+  phrase check, the built pages' automatic links. Fixed at the source: a
+  name's words must stand together in a photo's file name, and park,
+  avenue and plaza names in Spanish and French never count as a person
+  (checked against 343 photos in use: no real match lost).
 - 2026-12-22: drafts/2026-12-22 reset (streak 1 -> 0). Cron run at 07:25,
   the first on Sonnet 5.6. Reset: two of three drafts were cut off
   mid-article (the Speed Chess piece had no Sindarov-Firouzja section, the

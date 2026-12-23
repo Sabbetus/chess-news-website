@@ -1614,3 +1614,14 @@ def test_pr_report_never_mentions_github_users():
     assert draft.no_github_mentions(text) == (
         "ADDED `@anishgiri`: said so (`@CNN`) -- https://youtube.com/@chess `@done`"
     )
+
+
+def test_place_file_with_scattered_name_words_is_not_the_player():
+    """2026-12-23: a Lima park photo ("... Granda en 29 de julio") ran as Julio Granda."""
+    park = "Alameda_Chabuca_Granda_en_29_de_julio.jpg"
+    url = "https://commons.wikimedia.org/wiki/File:"
+    assert not images._title_matches_query("File:" + park, "Julio Granda", True)
+    assert not images._title_matches_query("File:Granda_en_29_de_julio.jpg", "Julio Granda", True)
+    assert images.person_caption(url + "Granda_en_29_de_julio.jpg", ["Julio Granda"]) is None
+    assert images.person_caption(url + "Julio_Granda_Zuniga_2014.jpg", ["Julio Granda"]) == "Julio Granda"
+    assert images._title_matches_query("File:Dommaraju_Gukesh_Tata.jpg", "Gukesh Dommaraju", True)
