@@ -4,7 +4,8 @@
 // and the drafting pipeline needs no change.
 //
 // Rules: full names and listed aliases only (a bare surname collides --
-// Javokhir vs Komil Sindarov); each player or event linked at most once;
+// Javokhir vs Komil Sindarov); each player or event linked at most once in
+// the text, and once more in each table;
 // never inside headings, quotes, code or an existing link; only published
 // player/event pages; articles and player/event page bodies (a page never
 // links to itself).
@@ -105,7 +106,7 @@ export default function linkHubs() {
       });
     })(tree);
 
-    const used = new Set(own ? [`/${own[1]}/${own[2]}/`] : []);
+    let used = new Set(own ? [`/${own[1]}/${own[2]}/`] : []);
     const counts = { player: 0, event: 0 };
     // Links the article already has to our own pages count as used.
     (function collect(node) {
@@ -137,7 +138,15 @@ export default function linkHubs() {
       const out = [];
       for (const child of node.children) {
         if (child.type === 'element') {
-          if (!SKIP.has(child.tagName)) walk(child);
+          if (child.tagName === 'table') {
+            // Each table links its own rows, even names already linked in
+            // the text above it: one plain name among linked ones looks
+            // like a missing page (user's report, 2026-12-23).
+            const before = used;
+            used = new Set(own ? [`/${own[1]}/${own[2]}/`] : []);
+            walk(child);
+            used = new Set([...before, ...used]);
+          } else if (!SKIP.has(child.tagName)) walk(child);
           out.push(child);
           continue;
         }
