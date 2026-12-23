@@ -1,50 +1,48 @@
 ---
 // The puzzle block, identical on the front page and the Learn page
-// (user's call, 2026-12-21: one design). Text on the left and the board on
-// the right on desktop; stacked on phones, where the board runs edge to
-// edge. "Next puzzle" continues on the same board in both places.
+// (user's call, 2026-12-21: one design). On desktop the board fills the
+// right side and everything else stands beside it, with the week's puzzles
+// as a clickable chart (user's call, 2026-12-23: the old left side was one
+// line in a big empty space). Stacked on phones, board edge to edge.
 import PuzzleBoard from './PuzzleBoard.astro';
 import { upcoming } from '../lib/puzzles';
 
 interface Props {
   /** The heading links to the Learn page from the front page. */
   link?: boolean;
-  /** Board column width on desktop. */
+  /** Board width on desktop. */
   size?: number;
 }
-const { link = false, size = 360 } = Astro.props;
+const { link = false, size = 460 } = Astro.props;
 ---
 
 <section class="puzzle-block" style={`--pz-size: ${size}px`}>
-  <div class="puzzle-text">
+  <PuzzleBoard puzzles={upcoming()}>
     <h2>{link ? <a href="/learn/">Find the best move</a> : 'Find the best move'}</h2>
     <p>New puzzle daily, easiest on Monday and hardest on Sunday. Keep going with puzzles matched to your rating.</p>
-  </div>
-  <PuzzleBoard puzzles={upcoming()} />
+  </PuzzleBoard>
 </section>
 
 <style>
   .puzzle-block {
-    padding: 28px 32px;
-    display: grid;
-    grid-template-columns: 1fr var(--pz-size);
-    gap: 35px;
-    align-items: center;
+    padding: 32px;
     background: var(--digest-tint);
     border-top: 3px solid var(--brass);
     border-bottom: 3px solid var(--brass);
   }
-  .puzzle-text h2 {
+  h2 {
     margin: 0 0 10px;
     font-family: 'Fraunces', Georgia, serif;
     font-weight: 540;
-    font-size: clamp(22px, 2.6vw, 28px);
+    font-size: 34px;
+    line-height: 1.12;
   }
-  .puzzle-text h2 a { color: var(--ink); text-decoration: none; }
-  .puzzle-text h2 a:hover { color: var(--accent); }
-  .puzzle-text p { margin: 0; color: var(--digest-text); font-size: 15.5px; line-height: 1.6; }
+  h2 a { color: var(--ink); text-decoration: none; }
+  h2 a:hover { color: var(--accent); }
+  p { margin: 0; color: var(--digest-text); font-size: 15.5px; line-height: 1.6; }
+  @media (max-width: 1000px) { h2 { font-size: 26px; } }
   @media (max-width: 760px) {
-    .puzzle-block { grid-template-columns: 1fr; padding: 22px 0; gap: 14px; }
-    .puzzle-text { padding: 0 16px; }
+    .puzzle-block { padding: 22px 0; }
+    h2 { font-size: 22px; line-height: 1.3; }
   }
 </style>

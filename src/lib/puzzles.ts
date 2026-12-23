@@ -32,7 +32,9 @@ export function puzzleFor(day: string = iso(new Date())): Puzzle {
 export function upcoming(days = 10, from: string = iso(new Date())): Puzzle[] {
   const today = puzzleFor(from);
   const start = all.indexOf(today);
-  return all.slice(Math.max(0, start - 1), start + days);
+  // Back a full week, so every day since Monday can be opened from the
+  // week chart whatever the reader's time zone or the last deploy.
+  return all.slice(Math.max(0, start - 7), start + days);
 }
 
 export { themeLabels } from './puzzleThemes';

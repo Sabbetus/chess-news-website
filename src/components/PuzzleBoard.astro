@@ -24,6 +24,7 @@ const data = JSON.stringify(puzzles);
 ---
 
 <div class="pz" data-puzzles={data}>
+  <div class="pz-intro"><slot /></div>
   <p class="pz-kind"></p>
   <p class="pz-prompt" aria-live="polite">Loading today's puzzle…</p>
   <div class="pz-board" role="grid" aria-label="Puzzle board"></div>
@@ -31,14 +32,13 @@ const data = JSON.stringify(puzzles);
     <button type="button" data-act="hint">Hint</button>
     <button type="button" data-act="solution">Solution</button>
     <button type="button" data-act="reset">Restart</button>
-  </div>
-  <div class="pz-after" hidden>
-    <p class="pz-meta"></p>
-    <button type="button" class="pz-next" data-act="next">
+    <button type="button" class="pz-next" data-act="next" hidden>
       <span>Next puzzle</span>
       <svg viewBox="0 0 16 10" width="16" height="10" aria-hidden="true"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
     </button>
   </div>
+  <p class="pz-meta"></p>
+  <div class="pz-week" role="group" aria-label="This week's puzzles"></div>
   <noscript><p>The puzzle needs JavaScript.</p></noscript>
 </div>
 
@@ -65,6 +65,9 @@ const data = JSON.stringify(puzzles);
   const save = (key: string, value: unknown) => {
     try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* no storage */ }
   };
+  // Past days solved late: ticked in the week chart, but not part of the
+  // daily streak, which counts puzzles solved on their own day.
+  const markLate = (date: string) => save('pz-late', [...new Set([...load<string[]>('pz-late', []), date])].sort().slice(-400));
   const markSolved = (date: string) => save('pz-solved', [...new Set([...load<string[]>('pz-solved', []), date])].sort().slice(-400));
   const streak = (today: string): number => {
     const s = new Set(load<string[]>('pz-solved', []));
@@ -122,7 +125,8 @@ const data = JSON.stringify(puzzles);
     if (!daily) return;
     const kind = root.querySelector<HTMLElement>('.pz-kind')!;
     const prompt = root.querySelector<HTMLElement>('.pz-prompt')!;
-    const after = root.querySelector<HTMLElement>('.pz-after')!;
+    const next = root.querySelector<HTMLElement>('.pz-next')!;
+    const week = root.querySelector<HTMLElement>('.pz-week')!;
     const meta = root.querySelector<HTMLElement>('.pz-meta')!;
     const boardEl = root.querySelector<HTMLElement>('.pz-board')!;
 
@@ -141,6 +145,43 @@ const data = JSON.stringify(puzzles);
     let rated = false;
     let token = 0;
     const squares = new Map<string, HTMLElement>();
+
+    // The meta line under the buttons: rating and streak while solving, the
+    // puzzle's details once it is finished.
+    function showStats() {
+      const s = streak(today);
+      meta.textContent = `Your rating ${rating().r}` + (s > 0 ? ` · Daily streak ${s} ${s === 1 ? 'day' : 'days'}` : '');
+    }
+
+    // Monday to Sunday of the reader's week. Today and the days before it
+    // open that day's puzzle (user's call, 2026-12-23).
+    function drawWeek() {
+      const solved = new Set([...load<string[]>('pz-solved', []), ...load<string[]>('pz-late', [])]);
+      const current = daily.date!;
+      const monday = new Date(current + 'T12:00:00');
+      monday.setDate(monday.getDate() - ((monday.getDay() + 6) % 7));
+      week.textContent = '';
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(monday);
+        d.setDate(d.getDate() + i);
+        const date = ymd(d);
+        const name = WEEKDAYS[d.getDay()];
+        const open = date <= current && list.some((p) => p.date === date);
+        const done = solved.has(date);
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'pz-day' + (done ? ' done' : '') + (date === current ? ' today' : '');
+        b.disabled = !open;
+        if (open) {
+          b.dataset.act = 'day';
+          b.dataset.date = date;
+          b.setAttribute('aria-pressed', String(isDaily && puzzle.date === date));
+        }
+        b.setAttribute('aria-label', `${name}'s puzzle${date === current ? ', today' : ''}${done ? ', solved' : open ? ', not solved yet' : ', not out yet'}`);
+        b.innerHTML = `<span class="pz-bar" style="--h:${i}">${done ? '<svg viewBox="0 0 12 10" width="12" height="10" aria-hidden="true"><path d="M1 5l3.5 3.5L11 1" fill="none" stroke="currentColor" stroke-width="2" /></svg>' : ''}</span><span class="pz-dayname">${name.slice(0, 3)}</span>`;
+        week.appendChild(b);
+      }
+    }
 
     function drawSquares() {
       boardEl.textContent = '';
@@ -212,8 +253,11 @@ const data = JSON.stringify(puzzles);
       } else {
         ratingLine = ` · Your puzzle rating: ${rating().r}`;
       }
-      if (solvedByReader && isDaily) markSolved(daily.date!);
-      const s = isDaily ? streak(today) : 0;
+      if (solvedByReader && isDaily) {
+        if (puzzle.date === daily.date) markSolved(daily.date!);
+        else markLate(puzzle.date!);
+      }
+      const s = isDaily && puzzle.date === daily.date ? streak(today) : 0;
       prompt.textContent = !solvedByReader
         ? 'That was the solution.'
         : (clean ? 'Solved at the first attempt!' : 'Solved.') + (s > 1 ? ` Daily streak: ${s} days.` : '');
@@ -221,7 +265,9 @@ const data = JSON.stringify(puzzles);
       const labels = themeLabels(puzzle.themes);
       if (!isDaily) kind.textContent = `Practice puzzle · your rating ${rating().r}`;
       meta.textContent = `Puzzle rated ${puzzle.rating}${labels.length ? ' · ' + labels.join(', ') : ''}${ratingLine}`;
-      after.hidden = false;
+      root.classList.add('is-done');
+      next.hidden = false;
+      drawWeek();
       render();
     }
 
@@ -355,15 +401,24 @@ const data = JSON.stringify(puzzles);
       if (!act) return;
       (e.target as HTMLElement).closest<HTMLElement>('button')?.blur();
       if (act === 'reset') return begin();
+      if (act === 'day') {
+        const date = (e.target as HTMLElement).closest<HTMLElement>('[data-date]')!.dataset.date;
+        puzzle = list.find((p) => p.date === date)!;
+        isDaily = true;
+        rated = false;
+        return begin();
+      }
       if (act === 'next') {
         prompt.textContent = 'Loading the next puzzle…';
-        after.hidden = true;
-        const next = await practicePuzzle();
-        if (!next) {
+        const mine = token;
+        const fresh = await practicePuzzle();
+        // The reader opened another puzzle while this one loaded.
+        if (mine !== token) return;
+        if (!fresh) {
           prompt.textContent = "You've solved every practice puzzle at your level. Come back tomorrow for the daily one.";
           return;
         }
-        puzzle = next;
+        puzzle = fresh;
         isDaily = false;
         rated = false;
         return begin();
@@ -388,15 +443,15 @@ const data = JSON.stringify(puzzles);
         hint = null;
         mistakes += 1;
         const mine = token;
-        const next = () => {
+        const advance = () => {
           if (mine !== token) return;
           if (step >= puzzle.moves.length) return finish(false);
           play(puzzle.moves[step]);
           step += 1;
           render();
-          setTimeout(next, 700);
+          setTimeout(advance, 700);
         };
-        next();
+        advance();
       }
     });
 
@@ -413,12 +468,16 @@ const data = JSON.stringify(puzzles);
       done = false;
       busy = true;
       mistakes = 0;
-      after.hidden = true;
+      root.classList.remove('is-done');
+      root.dataset.side = solverWhite ? 'white' : 'black';
+      next.hidden = true;
+      showStats();
+      drawWeek();
       prompt.classList.remove('ok');
       last = null;
       render();
       kind.textContent = isDaily
-        ? `Daily puzzle · ${WEEKDAYS[new Date((daily.date ?? today) + 'T12:00:00').getDay()]}`
+        ? `Daily puzzle · ${WEEKDAYS[new Date((puzzle.date ?? today) + 'T12:00:00').getDay()]}`
         : `Practice puzzle · your rating ${rating().r}`;
       prompt.textContent = `${side()} to play.`;
       // The opponent's move that sets the puzzle, shown after a beat.
@@ -442,15 +501,38 @@ const data = JSON.stringify(puzzles);
 </script>
 
 <style>
-  /* Laid out by PuzzleBlock: the board fills its column. */
-  .pz { width: 100%; }
+  /* Desktop: the board on the right, everything else beside it, the week
+     chart taking up the slack so both sides end level. */
+  .pz {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(var(--pz-size, 460px), 50%);
+    grid-template-rows: auto auto 1fr auto auto auto;
+    grid-template-areas:
+      'kind board'
+      'intro board'
+      'week board'
+      'prompt board'
+      'controls board'
+      'meta board';
+    column-gap: 44px;
+  }
+  .pz-intro { grid-area: intro; }
+  .pz-kind { grid-area: kind; }
+  .pz-prompt { grid-area: prompt; }
+  .pz-board { grid-area: board; align-self: start; }
+  .pz-controls { grid-area: controls; }
+  .pz-meta { grid-area: meta; }
+  .pz-week { grid-area: week; align-self: center; }
   @media (max-width: 760px) {
+    .pz {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: none;
+      grid-template-areas: 'intro' 'kind' 'prompt' 'board' 'controls' 'meta' 'week';
+    }
     /* Only the board goes edge to edge; text and buttons keep the
        page's side margins. */
-    .pz .pz-kind,
-    .pz .pz-prompt,
-    .pz .pz-controls,
-    .pz .pz-after { padding: 0 16px; }
+    .pz > :not(.pz-board) { padding-left: 16px; padding-right: 16px; }
+    .pz-intro { margin-bottom: 14px; }
   }
   .pz-kind {
     font: 500 11px/1 'IBM Plex Mono', monospace;
@@ -522,7 +604,7 @@ const data = JSON.stringify(puzzles);
     text-transform: uppercase;
     background: transparent;
     color: var(--ink-soft);
-    border: 1px solid var(--rule);
+    border: 1px solid color-mix(in srgb, var(--digest-text) 35%, transparent);
     border-radius: 3px;
     cursor: pointer;
     transition: color 120ms, border-color 120ms, background 120ms;
@@ -536,34 +618,100 @@ const data = JSON.stringify(puzzles);
       border-color: var(--ink-soft);
       background: var(--paper-raised);
     }
-    .pz-next:hover { background: #2f6322; }
   }
   .pz-controls button:active { background: var(--paper-raised); color: var(--ink); }
   .pz-controls button:focus:not(:focus-visible) { outline: none; }
-  .pz-after { margin-top: 12px; }
-  .pz-next {
+  .pz-controls .pz-next {
+    flex: 2;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 10px;
-    width: 100%;
-    box-sizing: border-box;
-    margin-top: 8px;
-    padding: 12px 6px;
-    text-align: center;
-    font: 500 13px/1 'IBM Plex Mono', monospace;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     background: #3b7a2a;
+    border-color: #3b7a2a;
     color: #fff;
-    border: 0;
-    border-radius: 4px;
-    cursor: pointer;
-    text-decoration: none;
   }
+  .pz-controls .pz-next[hidden] { display: none; }
+  .pz-controls .pz-next:active { background: #2f6322; color: #fff; }
+  @media (hover: hover) and (pointer: fine) {
+    .pz-controls .pz-next:hover { background: #2f6322; border-color: #2f6322; color: #fff; }
+  }
+  /* Finished: Hint and Solution give their place to Next puzzle. */
+  .is-done .pz-controls [data-act='hint'],
+  .is-done .pz-controls [data-act='solution'] { display: none; }
   .pz-meta {
     font: 13px/1.5 system-ui, sans-serif;
     color: var(--ink-soft);
-    margin: 0;
+    margin: 10px 0 0;
+  }
+
+  .pz-week {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+    align-items: end;
+    padding: 16px 0;
+  }
+  .pz-week :global(.pz-day) {
+    padding: 0;
+    border: 0;
+    background: none;
+    font: 500 11px/1 'IBM Plex Mono', monospace;
+    color: var(--ink-soft);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .pz-week :global(.pz-day:disabled) { cursor: default; opacity: 0.55; }
+  .pz-week :global(.pz-bar) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    height: calc(30px + var(--h) * 9px);
+    margin-bottom: 7px;
+    border-radius: 3px;
+    border: 2px solid transparent;
+    background: color-mix(in srgb, var(--digest-text) 26%, transparent);
+  }
+  .pz-week :global(.pz-day.today .pz-dayname) { color: var(--ink); font-weight: 700; }
+  .pz-week :global(.pz-day:not(:disabled):not(.done) .pz-bar) { background: color-mix(in srgb, var(--brass) 55%, transparent); }
+  .pz-week :global(.pz-day.done .pz-bar) { background: #3b7a2a; color: #fff; }
+  .pz-week :global(.pz-day[aria-pressed='true'] .pz-bar) { border-color: var(--ink); }
+  .pz-week :global(.pz-day:focus-visible) { outline: 2px solid var(--focus); outline-offset: 3px; }
+  @media (hover: hover) and (pointer: fine) {
+    .pz-week :global(.pz-day:not(:disabled):hover .pz-bar) { border-color: var(--ink-soft); }
+  }
+  @media (max-width: 760px) {
+    .pz-week { padding-top: 18px; padding-bottom: 0; }
+    .pz-week :global(.pz-bar) { height: calc(32px + var(--h) * 4px); }
+  }
+  @media (min-width: 761px) {
+    .pz .pz-kind { color: var(--brass); margin-bottom: 14px; }
+    .pz .pz-prompt {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0;
+      padding-top: 18px;
+      border-top: 1px solid color-mix(in srgb, var(--digest-text) 30%, transparent);
+      font-size: 19px;
+      line-height: 1.3;
+    }
+    /* Whose move it is, as a white or black disc. */
+    .pz .pz-prompt::before {
+      content: '';
+      flex: none;
+      width: 18px;
+      height: 18px;
+      border: 2px solid #1c1b18;
+      border-radius: 50%;
+      background: #fff;
+    }
+    .pz[data-side='black'] .pz-prompt::before { background: #1c1b18; border-color: var(--ink-soft); }
+    .pz .pz-prompt.ok::before { display: none; }
+    .pz .pz-controls { margin-top: 14px; }
+    /* Room for two lines, so the chart doesn't move when a puzzle ends. */
+    .pz .pz-meta { min-height: 39px; }
+    .pz .pz-controls button { padding-top: 13px; padding-bottom: 13px; }
   }
 </style>
