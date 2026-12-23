@@ -4,6 +4,9 @@
 export function excerptFrom(bodyMarkdown: string, maxLen = 200): string {
   const plain = bodyMarkdown
     .replace(/^#.*$/gm, '')
+    // A bold line of its own is a sub-heading: run into the next sentence it
+    // read "The new champion Viswanathan Anand reviewed..." (2026-12-23).
+    .replace(/^\s*\*\*[^*\n]+\*\*\s*$/gm, '')
     .replace(/[*_`>#]/g, '')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/\s+/g, ' ')
