@@ -589,14 +589,24 @@ def _search_tours(event: str, around: datetime) -> list[dict]:
     """Broadcasts matching the event name and date, best name match first."""
     tours: list[dict] = []
     seen: set[str] = set()
+    waited = False
     for query in _search_queries(event):
         try:
-            response = requests.get(
-                "https://lichess.org/api/broadcast/search",
-                params={"q": query},
-                headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
-                timeout=REQUEST_TIMEOUT,
-            )
+            for _ in range(2):
+                response = requests.get(
+                    "https://lichess.org/api/broadcast/search",
+                    params={"q": query},
+                    headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+                    timeout=REQUEST_TIMEOUT,
+                )
+                # One pause per event, as Lichess asks (caught 2026-12-24:
+                # every query for the North American Junior got a 429, so its
+                # broadcast was never found).
+                if getattr(response, "status_code", 200) != 429 or waited:
+                    break
+                waited = True
+                print(f"    lichess lookup: search rate-limited, waiting {_RATE_LIMIT_WAIT}s", file=sys.stderr)
+                time.sleep(_RATE_LIMIT_WAIT)
             response.raise_for_status()
             results = response.json().get("currentPageResults", [])
         except (requests.RequestException, ValueError) as exc:

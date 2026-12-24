@@ -859,7 +859,7 @@ PRODIGY_MAX_AGE = 15
 # 13", "age of 13", "at just 13"); a bare "at 13" or ", 13," only in the
 # headline -- in a body they are clock times, dates and scores ("at 9").
 _PRODIGY_AGE_RE = re.compile(
-    r"\b(\d{1,2})-year-old\b|\b(\d{1,2})\s+years?\s+old\b|\b(?:aged|age of)\s+(\d{1,2})\b"
+    r"(?<!\.)\b(\d{1,2})-year-old\b|(?<!\.)\b(\d{1,2})\s+years?\s+old\b|\b(?:aged|age of)\s+(\d{1,2})\b"
     r"|\bat\s+(?:just|only)\s+(\d{1,2})\b", re.IGNORECASE)
 _PRODIGY_TITLE_AGE_RE = re.compile(r"\bat\s+(\d{1,2})\s*$|\bat\s+(\d{1,2})\b(?!\s*[:.%/-])|,\s+(\d{1,2}),", re.IGNORECASE)
 PRODIGY_FEAT_RE = re.compile(
@@ -903,6 +903,10 @@ NOTABLE_FEAT_RE = re.compile(
 YOUNG_OR_RECORD_RE = re.compile(r"\b(\d{1,2}-year-old|youngest|record)\b", re.IGNORECASE)
 TITLE_NORM_RE = re.compile(
     r"\b(gm norm|im norm|wgm norm|wim norm|grandmaster norm|becomes? (a |\w+'s )?(grandmaster|gm)"
+    # "Earns Grandmaster Title" (2026-12-24: Tani Adewumi's scored 21, last
+    # of the day).
+    r"|(earns?|clinch(es)?|gets?|secures?|completes?|gains?) (the |his |her |a )?(final )?"
+    r"(gm|im|wgm|wim|(woman )?grandmaster|international master) title"
     r"|\d+(st|nd|rd|th) (gm|grandmaster))\b", re.IGNORECASE)
 
 
@@ -1010,6 +1014,9 @@ def score_item(item: dict) -> tuple[int, dict]:
         not (feature or governance or weekly)
         and (breakdown["eventPage"] or breakdown["majorTournament"] == MAJOR_TOURNAMENT_BONUS)
         and not _ONLINE_RE.search(lead)
+        # Nor is a later year's edition being played now (2026-12-24: "Chennai
+        # ... to host ... in March 2027" took 30 live-event points).
+        and not any(int(y) > _date.today().year for y in re.findall(r"\b(20\d\d)\b", item.get("title") or ""))
     )
     breakdown["liveEvent"] = LIVE_EVENT_BONUS if live else 0
     if (

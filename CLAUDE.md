@@ -384,6 +384,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 |---|---|---:|---:|---:|---:|---:|---:|
 | 2026-12-22 | medium | 4 | 3,494 | 3,117 | $0.57 | 0 | 4 |
 | 2026-12-23 | low | 2 | 3,542 | 3,300 | $0.33 | 1 | 3 |
+| 2026-12-24 | low | 4 | 2,515 | 2,102 | $0.39 | 0 | 5 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -408,8 +409,13 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 3.**
-- 2026-12-23: pending (morning batch below).
+- **Current review-acceptance streak: 0.**
+- 2026-12-24: pending (morning batch below).
+- 2026-12-23: user found a missed problem (3 -> 0): Erdogmus had no link in
+  the Oro piece's list. His page lacked the short name (added, with three
+  other players'), and names already linked in the text were left plain in
+  tables (tables now link every player in them). Reviews look for missing
+  player links too, not only wrong ones. The puzzle slot work was new.
 - 2026-12-22: accepted (silence on the review, 2 -> 3); the Sonnet 5.6
   effort change, the trial tables and the @handle fix were new requests.
 - 2026-12-21: accepted ("All good", 1 -> 2). The Wijk aan Zee
@@ -663,6 +669,26 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-24: drafts/2026-12-24 reset (streak stays at 0). Cron run at
+  07:12; X watch 26/29. Four pieces: FIDE's Total Chess Tour opener in
+  Chennai (95, rescored 65), its India school nationals (85, rescored 35),
+  Chess.com's Tani Adewumi GM title (21, rescored 36), Oceania's January
+  calendar. Dropped as covered: ChessBase's Gashimov and Szmetan-Giardelli
+  reports. No wrong facts in the text. Reset: scoring bugs put a school
+  event above the day's best story ("3.5 years old" read as a prodigy aged
+  5, +50; a March 2027 event took live-event points; "Earns Grandmaster
+  Title" missed the title bonus). Minor: Adewumi had a generic pawn photo
+  (now him and his father in 2019), the school piece a city flag (now
+  Gukesh, headline names him; lens results), Chennai's Anand photo had no
+  caption and the headline didn't name him, "dated yesterday", "an FIDE
+  Master", board now the Lichess game (Lee-Adewumi, round 6), Oceania's
+  social copy phrase repeat. Event page: Total Chess Tour next edition
+  (Chennai, March 2027). Checked: every claim against FIDE, ChessBase and
+  Chess.com, all nine Adewumi results and the final table against the
+  Lichess broadcast, 39.c4/39...Kg7, both X posts, the calendar entries,
+  photos, 14-day phrases, the built pages' automatic and missing links.
+  Fixed at the source: the three scoring bugs; the Lichess broadcast
+  search waits once on a rate limit instead of giving up.
 - 2026-12-23: drafts/2026-12-23 reset (streak stays at 0). Cron run at
   06:57; X watch 29/29; first batch with the drafter at low effort. Two
   pieces: Chess.com's Szmetan-Giardelli Masters (75), FIDE's Circuit

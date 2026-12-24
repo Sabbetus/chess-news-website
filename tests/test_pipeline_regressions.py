@@ -1625,3 +1625,44 @@ def test_place_file_with_scattered_name_words_is_not_the_player():
     assert images.person_caption(url + "Granda_en_29_de_julio.jpg", ["Julio Granda"]) is None
     assert images.person_caption(url + "Julio_Granda_Zuniga_2014.jpg", ["Julio Granda"]) == "Julio Granda"
     assert images._title_matches_query("File:Dommaraju_Gukesh_Tata.jpg", "Gukesh Dommaraju", True)
+
+
+def test_decimal_age_is_not_a_prodigy():
+    """2026-12-24: "just 3.5 years old" read as a 5-year-old's record (+50)."""
+    title = "15th India National Schools Chess Championship breaks participation record"
+    assert not selection.is_prodigy_story(news(title, "The youngest participant, Krishna Gang, was just 3.5 years old."))
+    assert selection.is_prodigy_story(news("Oro wins title", "Oro, 13 years old, won."))
+
+
+def test_search_waits_once_when_lichess_rate_limits(monkeypatch):
+    """2026-12-24: every search query got a 429, so no broadcast was found."""
+    import lichess_game
+    from datetime import datetime, timezone
+    calls, naps = [], []
+
+    class Reply:
+        def __init__(self, code):
+            self.status_code = code
+
+        def raise_for_status(self):
+            if self.status_code != 200:
+                raise lichess_game.requests.HTTPError("429")
+
+        def json(self):
+            return {"currentPageResults": [{"tour": {"id": "x", "name": "North American Junior 2026", "slug": "north-american-junior-2026"}}]}
+
+    def get(url, **kwargs):
+        calls.append(url)
+        return Reply(429 if len(calls) == 1 else 200)
+
+    monkeypatch.setattr(lichess_game.requests, "get", get)
+    monkeypatch.setattr(lichess_game.time, "sleep", naps.append)
+    monkeypatch.setattr(lichess_game, "_tour_matches_date", lambda tour, around: True)
+    tours = lichess_game._search_tours("North American Junior 2026", datetime.now(timezone.utc))
+    assert [t["id"] for t in tours] == ["x"] and len(naps) == 1
+
+
+def test_earning_the_grandmaster_title_gets_the_title_bonus():
+    """2026-12-24: "Tani Adewumi Earns Grandmaster Title" missed the +15."""
+    assert selection.TITLE_NORM_RE.search("16-Year-Old Tani Adewumi Earns Grandmaster Title, America's 3rd Black GM")
+    assert not selection.TITLE_NORM_RE.search("Grandmaster title revoked")

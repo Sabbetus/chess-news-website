@@ -1,11 +1,16 @@
 ---
 name: "Total Chess World Championship Tour"
-summary: "A new elite series founded by Norway Chess and approved by FIDE, combining 45-minute Fast Classic, rapid and blitz chess. A 24-player pilot was played in Budapest in November 2026, won by Alireza Firouzja; the full Tour starts in 2027."
+summary: "A new elite series founded by Norway Chess and approved by FIDE, combining 45-minute Fast Classic, rapid and blitz chess. A 24-player pilot was played in Budapest in November 2026, won by Alireza Firouzja; the full Tour starts in Chennai in March 2027."
 category: "elite"
 frequency: "Pilot in November 2026; the Tour from 2027"
 founded: 2026
 location: "Budapest, Hungary (pilot)"
 format: "Three time controls: Fast Classic (45 minutes plus 30 seconds a move), rapid (15+10) and blitz (3+2). The 2027 Tour is meant to crown the first FIDE World Combined Champion"
+nextEdition:
+  label: "First leg of the 2027 Tour, March 2027"
+  location: "Chennai, India"
+  checked: 2026-12-24
+  sourceUrl: "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/"
 officialUrl: "https://www.totalchess.com/"
 organizer: { name: "Total Chess", url: "https://www.totalchess.com/" }
 aliases:
@@ -21,11 +26,11 @@ image:
 winners:
   - { year: 2026, names: ["Alireza Firouzja"] }
 reviewStatus: "published"
-updatedDate: "2026-11-21"
+updatedDate: "2026-12-24"
 ---
 
 The Total Chess World Championship Tour is a new series from the people behind Norway Chess. Its founder, Kjell Madland, also founded Norway Chess, and the organisers describe it as a world championship approved by FIDE. For the first time the world's top players compete across three chess disciplines, Fast Classic, rapid and blitz, to decide a combined champion.
 
 The first event is a pilot at the Anantara New York Palace Hotel in Budapest, from 10 to 20 November 2026. It has 24 players, a prize fund of US$650,000 and awards no Tour points. It opened with a nine-round blitz event, won by Magnus Carlsen on 7/9, followed by a Fast Classic group stage in four groups of six, with three points for a win and one for a draw. Only the four group winners play for the title, while the other places are decided in separate knockouts. Alireza Firouzja won the pilot, beating Anish Giri in an armageddon after the final's two sets were split.
 
-The full Tour begins in 2027 and is planned to cross several cities and continents. Its final event is meant to crown the first FIDE World Combined Champion. Every report we have published on the pilot is listed below, newest first; the format is explained in our [guide to the Budapest pilot](/articles/total-chess-budapest-pilot-how-the-format-works/).
+The full Tour has four legs in 2027. The first is in Chennai in March, under a three-year agreement with the government of Tamil Nadu. The fourth and final leg is meant to crown the first FIDE World Combined Champion. Every report we have published on the pilot is listed below, newest first; the format is explained in our [guide to the Budapest pilot](/articles/total-chess-budapest-pilot-how-the-format-works/).

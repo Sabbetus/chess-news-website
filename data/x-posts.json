@@ -1,493 +1,50 @@
 {
- "readAt": "2026-12-23T07:04:19Z",
+ "readAt": "2026-12-24T07:17:21Z",
  "accounts": {
-  "BruvschessMedia": [
-   {
-    "id": "2135535720626520117",
-    "url": "https://x.com/BruvschessMedia/status/2135535720626520117",
-    "handle": "BruvschessMedia",
-    "name": "BruvsChess Media",
-    "text": "REPORT: IM & IO George Mastrokoukos has written to FIDE member federations urging a \"no\" vote on 27 December against what he calls FIDE President Turlov's attempt to award the 2030 Chess Olympiad to Kazakhstan without an open bidding process.",
-    "ts": 1797986366,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135535722513969245",
-    "url": "https://x.com/BruvschessMedia/status/2135535722513969245",
-    "handle": "BruvschessMedia",
-    "name": "BruvsChess Media",
-    "text": "George Mastrokoukos Urges Federations to Reject Kazakhstan’s 2030 Olympiad Bid\nhttps://bruvschessmedia.com/george-mastrokoukos-urges-federations-to-reject-kazakhstans-2030-olympiad-bid/?v=3",
-    "ts": 1797986367,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135529699627704417",
-    "url": "https://x.com/BruvschessMedia/status/2135529699627704417",
-    "handle": "BruvschessMedia",
-    "name": "BruvsChess Media",
-    "text": "George Mastrokoukos Urges Federations to Reject Kazakhstan’s 2030 Olympiad Bid https://bruvschessmedia.com/george-mastrokoukos-urges-federations-to-reject-kazakhstans-2030-olympiad-bid/",
-    "ts": 1797984931,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135341340049236017",
-    "url": "https://x.com/BruvschessMedia/status/2135341340049236017",
-    "handle": "BruvschessMedia",
-    "name": "BruvsChess Media",
-    "text": "ALERT: A developer has open-sourced a system pairing Meta Ray-Ban glasses with Stockfish and a vision AI model, whispering best moves in real time. Setup now takes a single terminal command, turning a consumer device into an over-the-board cheating tool at scale. https://x.com/Danny_Crypton/status/2135073655986192892/video/1",
-    "ts": 1797940022,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135097254214312237",
-    "url": "https://x.com/BruvschessMedia/status/2135097254214312237",
-    "handle": "BruvschessMedia",
-    "name": "BruvsChess Media",
-    "text": "REPORT: Rosalyn Yalow founder Alec Diacou, a former economist who opened the school in 2015, says his goal is clear: \"I want to prove that these kids are equal. I want them to know they can compete with the kids that go to Dalton or any other private school.\"",
-    "ts": 1797881828,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135097197460939104",
-    "url": "https://x.com/BruvschessMedia/status/2135097197460939104",
-    "handle": "BruvschessMedia",
-    "name": "BruvsChess Media",
-    "text": "REPORT: Samuel Chang Lin, a Rosalyn Yalow sixth-grader who had never played chess before joining in 3rd grade, is now ranked in the top 20% of players in the country, per chess-analytics site Glitchess.",
-    "ts": 1797881814,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135097144570740857",
-    "url": "https://x.com/BruvschessMedia/status/2135097144570740857",
-    "handle": "BruvschessMedia",
-    "name": "BruvsChess Media",
-    "text": "REPORT: U.S. GM Irina Krush, the first and only woman to earn the grandmaster title representing the U.S., is coaching at Rosalyn Yalow in the South Bronx, a school where 22% of students experience homelessness.",
-    "ts": 1797881802,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135097046923354134",
-    "url": "https://x.com/BruvschessMedia/status/2135097046923354134",
-    "handle": "BruvschessMedia",
-    "name": "BruvsChess Media",
-    "text": "JUST IN: Rosalyn Yalow, a South Bronx charter school where 95% of students are economically disadvantaged, took 3rd at the National Elementary Championships K-6 under-600 section and competed in more sections than almost any other school in the country.",
-    "ts": 1797881778,
-    "quotable": false,
-    "via": null
-   }
-  ],
-  "chessbaseindia": [
-   {
-    "id": "2135608598936035551",
-    "url": "https://x.com/ChessbaseIndia/status/2135608598936035551",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Lost in game 5 of the final. Then a piece sacrifice in Armageddon against Arjun Erigaisi!\n\nM. Pranesh is the chess champion of Google Play Arena 2026. The best moments, a 3-second finish and the day MS Dhoni came:\n\nhttps://chessbase.in/news/pranesh-wins-google-play-arena-2026\n\n📷 Tanmesh Mokal/ChessBase India",
-    "ts": 1798003742,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135582498830925998",
-    "url": "https://x.com/ChessbaseIndia/status/2135582498830925998",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Levon Aronian (2727) sacrificed a knight against English IM Jonah Willow (2351). Willow took it, ran with his king and won with seconds on his clock.\n\nJonah shows us the whole game. Interview by Anay Gupta.\n\n@london_chess @LevAronian",
-    "ts": 1797997519,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135436892472848782",
-    "url": "https://x.com/ChessbaseIndia/status/2135436892472848782",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "11-year-old Aarit Kapil wins the Forintos Memorial GM-B in Budapest!\n\nSeeded 9th of 10, he beat all three GMs in the field, scored 6.5/9 and gained 59 Elo. Live rating about 2461.\n\nA last-round draw would have been his first GM norm.\n\nhttps://chessbase.in/news-bites/aarit-kapil-wins-budapest-gm-round-robin-2026",
-    "ts": 1797962804,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135412760301212148",
-    "url": "https://x.com/FIDE_chess/status/2135412760301212148",
-    "handle": "FIDE_chess",
-    "name": "International Chess Federation",
-    "text": "🏆 Javokhir Sindarov remains at the top of the FIDE Circuit 2026–27 standings, but the race is far from over!\n\nWesley So is just 0.78 points behind, with Fabiano Caruana in third. In the Women's Circuit, Bibisara Assaubayeva has extended her lead over Zhu Jiner, while Tan Zhongyi and Alice Lee have made significant gains. \n\nWith all the main contenders registered for the World Rapid & Blitz, the fight for the top spot promises to be exciting! Who will finish the year on top?\n\nRead more: https://ow.ly/oFfl510iGue\n\n#FIDECircuit",
-    "ts": 1797957050,
-    "quotable": false,
-    "via": "chessbaseindia"
-   },
-   {
-    "id": "2135386046011764923",
-    "url": "https://x.com/ChessbaseIndia/status/2135386046011764923",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Walked into a mate in one. Missed a winning move. \"I didn't start tilting.\"\n\nWorld Champion @GMJSindarov beat @AlirezaFirouzja 14-8 in the @chesscom Speed Chess Championship and goes to London!\n\nSolve the key moments: https://chessbase.in/news/sindarov-beats-firouzja-speed-chess-2026\n\n📷 https://Chess.com",
-    "ts": 1797950681,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135381804500791789",
-    "url": "https://x.com/ChessbaseIndia/status/2135381804500791789",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Sindarov is there for Abdusattorov's college graduation!",
-    "ts": 1797949670,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135340505177469028",
-    "url": "https://x.com/ChessbaseIndia/status/2135340505177469028",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "The two Uzbek stars - World Champion Javokhir Sindarov, and World no.5 Nodirbek Abdusattorov graduated from the Turin Polytechnic University in Tashkent, Uzbekistan today! \n\nPhoto: Turin University Instagram page",
-    "ts": 1797939823,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135379916346826954",
-    "url": "https://x.com/ChessbaseIndia/status/2135379916346826954",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "@NodirbekGM @GMJSindarov A clarification post: It was Nodirbek Abdusattorov who actually graduated from University, and Javokhir Sindarov accompanied him in the ceremony!",
-    "ts": 1797949220,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135374603996610680",
-    "url": "https://x.com/ChessbaseIndia/status/2135374603996610680",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Congratulations on 10 Million Subscribers @GothamChess 🔥",
-    "ts": 1797947953,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135372087917240661",
-    "url": "https://x.com/gwjwang/status/2135372087917240661",
-    "handle": "gwjwang",
-    "name": "JW",
-    "text": "@ChessbaseIndia @NodirbekGM @GMJSindarov Brotherly love at its best!",
-    "ts": 1797947353,
-    "quotable": true,
-    "via": "chessbaseindia"
-   },
-   {
-    "id": "2135141213351084183",
-    "url": "https://x.com/GMHikaru/status/2135141213351084183",
-    "handle": "GMHikaru",
-    "name": "Hikaru Nakamura",
-    "text": "I have seen the future and he is not me. @NihalSarin Well played. Thank you for all the kind words in your post-match interview. India has reared up some of the classiest and best chess players.  Good luck in London!!",
-    "ts": 1797892308,
-    "quotable": true,
-    "via": "NihalSarin"
-   },
-   {
-    "id": "2135141213351084183",
-    "url": "https://x.com/GMHikaru/status/2135141213351084183",
-    "handle": "GMHikaru",
-    "name": "Hikaru Nakamura",
-    "text": "I have seen the future and he is not me. @NihalSarin Well played. Thank you for all the kind words in your post-match interview. India has reared up some of the classiest and best chess players.  Good luck in London!!",
-    "ts": 1797892308,
-    "quotable": true,
-    "via": "chessbaseindia"
-   },
-   {
-    "id": "2135351374431060464",
-    "url": "https://x.com/TaniaSachdev/status/2135351374431060464",
-    "handle": "TaniaSachdev",
-    "name": "Tania Sachdev",
-    "text": "CH7SS. Thala for a reason",
-    "ts": 1797942415,
-    "quotable": true,
-    "via": "chessbaseindia"
-   },
-   {
-    "id": "2135011493276262478",
-    "url": "https://x.com/ChessbaseIndia/status/2135011493276262478",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Tania Sachdev meets Dhoni",
-    "ts": 1797861381,
-    "quotable": false,
-    "via": "TaniaSachdev"
-   },
-   {
-    "id": "2135336844158194148",
-    "url": "https://x.com/ChessbaseIndia/status/2135336844158194148",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "The World Champion is all set for London! Javokhir Sindarov scored a massive 14-8 win over Alireza Firouzja in the Speed Chess Championship Quarterfinals - not to mention this is his first SCC. Javokhir will now play in London on 5th February at the Semifinals- he will be up against Denis Lazavik!",
-    "ts": 1797938950,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135320839713423849",
-    "url": "https://x.com/ChessbaseIndia/status/2135320839713423849",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Hans Niemann The Champion👑",
-    "ts": 1797935135,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135288971714298267",
-    "url": "https://x.com/ChessbaseIndia/status/2135288971714298267",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Three wins to start. Two lost positions saved with seconds on the clock. A bullet comeback that came too late.\n\nNihal Sarin knocked out five-time champion Hikaru Nakamura 11.5-9.5, and next he plays Magnus Carlsen in London on 5 February!\n\nhttps://chessbase.in/news/nihal-sarin-beats-hikaru-nakamura-at-speed-chess-championships-2026-27\n\n📷 http://Chess.com",
-    "ts": 1797927537,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135287774068736304",
-    "url": "https://x.com/ChessbaseIndia/status/2135287774068736304",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Remember the banter? @vishy64theking and @RaviShastriOfc finally met at the tennis court. Losers pay for breakfast 😄\n\nWhich piece is your favourite? Ravi has a clear answer 🦁",
-    "ts": 1797927251,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135274051820199999",
-    "url": "https://x.com/ChessbaseIndia/status/2135274051820199999",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "Ravi Shastri is \"planning to transition to chess\". @vishy64theking offered him a few extra pieces. @RaviShastriOfc said he could handle \"a few wooden horses\".\n\nVishy: \"They're called knights, Ravi\" 😄\n\nThe full banter: https://chessbase.in/news-bites/the-vishy-anand-and-ravi-shastri-banter",
-    "ts": 1797923980,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135245252583948577",
-    "url": "https://x.com/vishy64theking/status/2135245252583948577",
-    "handle": "vishy64theking",
-    "name": "Viswanathan Anand",
-    "text": "Five world championships. Countless calculated moves.\nAnd @RaviShastriOfc still managed to walk off with my credit card.\n@CheQ_One , looks like I’ll need another one.\n\n#CheQ #TheCoolestCreditCardInTown #CheQCreditCard #IndiasfirstLEDcreditcard #12%Rewards",
-    "ts": 1797917113,
-    "quotable": true,
-    "via": "chessbaseindia"
-   },
-   {
-    "id": "2135239372748325274",
-    "url": "https://x.com/RaviShastriOfc/status/2135239372748325274",
-    "handle": "RaviShastriOfc",
-    "name": "Ravi Shastri",
-    "text": "I'm still clueless about wooden horses, but that last move of yours, @vishy64theking? Classy. 😉 \nAll thanks to the coolest credit card in town.\n\n#CheQ #TheCoolestCreditCardInTown #CheQCreditCard #IndiasFirstLEDcreditcard\n\nhttps://x.com/CheQ_One/status/2135235343091892358?a=MVvywrqGUZN6tc35ol4&s=20/video/1",
-    "ts": 1797915711,
-    "quotable": true,
-    "via": "chessbaseindia"
-   },
-   {
-    "id": "2135235343091892358",
-    "url": "https://x.com/CheQ_One/status/2135235343091892358",
-    "handle": "CheQ_One",
-    "name": "CheQ",
-    "text": "It took a credit card to get Ravi Shastri and Viswanathan Anand to agree on something.\n\nCheQ AU Credit Card. The coolest credit card in town.\n\nThe debate is settled. The ownership isn't.\n\n#CheQ #TheCoolestCreditCardInTown #RaviShastri #ViswanathanAnand",
-    "ts": 1797914751,
-    "quotable": true,
-    "via": "RaviShastriOfc"
-   }
-  ],
-  "chesscom": [
-   {
-    "id": "2135348050382242225",
-    "url": "https://x.com/horseindanger/status/2135348050382242225",
-    "handle": "horseindanger",
-    "name": "horse",
-    "text": "Imagine a horse\n\nNow imagine two",
-    "ts": 1797941622,
-    "quotable": true,
-    "via": "chesscom"
-   },
-   {
-    "id": "2135461185155981736",
-    "url": "https://x.com/chesscom/status/2135461185155981736",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "\"Go to your room!!\" - @DanielRensch 🤣",
-    "ts": 1797968596,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135461248548671847",
-    "url": "https://x.com/chesscom/status/2135461248548671847",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "Tune into the Christmas Bullet Bash: https://www.youtube.com/watch?v=4e_PUfaMOzM",
-    "ts": 1797968611,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135441676344930662",
-    "url": "https://x.com/chesscom/status/2135441676344930662",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "Danny's Christmas Bullet Bash is live!! 🎅🎄\n\nCome hang out and win fun prizes 👇",
-    "ts": 1797963944,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135441679012532664",
-    "url": "https://x.com/chesscom/status/2135441679012532664",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "https://www.youtube.com/watch?v=4e_PUfaMOzM",
-    "ts": 1797963945,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135421076947525880",
-    "url": "https://x.com/chesscom/status/2135421076947525880",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "Throwback to the greatest chess clip of all time 🔥",
-    "ts": 1797959033,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135382614999433221",
-    "url": "https://x.com/chesscom/status/2135382614999433221",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "NINE MOVES TO CHECKMATE?! White's play!",
-    "ts": 1797949863,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135196104908005568",
-    "url": "https://x.com/chesscom/status/2135196104908005568",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "only 500 more chess games till Christmas",
-    "ts": 1797905396,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135132832179634198",
-    "url": "https://x.com/chesscom/status/2135132832179634198",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "THE NEW WORLD CHAMPION MAKES IT HAPPEN!!\n\nGM Javokhir Sindarov 🇺🇿 secures a decisive win over Alireza to join Magnus, Denis, and Nihal in the #SpeedChess Championship semifinals in London!!",
-    "ts": 1797890310,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135103959194861954",
-    "url": "https://x.com/chesscom/status/2135103959194861954",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "A Green Pawn holiday tradition - for better or for worse 😝",
-    "ts": 1797883426,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135080989508460570",
-    "url": "https://x.com/chesscom/status/2135080989508460570",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "Once a chess player, always a chess player.",
-    "ts": 1797877950,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135077426954993707",
-    "url": "https://x.com/chesscom/status/2135077426954993707",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "ABSOLUTE CINEMA - NIHAL MAKES THE UPSET!! 🤯\n\nGM Nihal Sarin 🇮🇳 defeats the 5x SCC Champ Hikaru Nakamura and advances to the live finals event in London!!\n\nHe joins Magnus, Denis, and the winner of the upcoming Sindarov vs. Alireza match in the semifinals! #SpeedChess",
-    "ts": 1797877101,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135061543259631865",
-    "url": "https://x.com/DanielRensch/status/2135061543259631865",
-    "handle": "DanielRensch",
-    "name": "Daniel Rensch",
-    "text": "Hohoho! Time to hang some mistletoe and some pieces 🎅🎄\n\nCome win fun holiday prizes at my Bullet Bash chess arena on Tuesday!! 🙌 90-minute 1+0 arena, with lots of prizes and a giveaway featuring a Speed Chess Championship care package!",
-    "ts": 1797873314,
-    "quotable": true,
-    "via": "chesscom"
-   },
-   {
-    "id": "2135058925548417455",
-    "url": "https://x.com/chesscom/status/2135058925548417455",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "The next installment of the Chess Club Showdown is Wednesday, December 23rd! Compete alongside your favorite players and esports teams! 🏆",
-    "ts": 1797872689,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135052826837651770",
-    "url": "https://x.com/anishgiri/status/2135052826837651770",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "This \"Grandmasters\" trailer looks kinda fun. \n\nIs it actually good, has anyone watched it?",
-    "ts": 1797871235,
-    "quotable": true,
-    "via": "chesscom"
-   },
-   {
-    "id": "2135040760433009087",
-    "url": "https://x.com/chesscom/status/2135040760433009087",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "Magnus reacts to his own viral edits 😂",
-    "ts": 1797868359,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135027556722020852",
-    "url": "https://x.com/ChesscomNews/status/2135027556722020852",
-    "handle": "ChesscomNews",
-    "name": "Chess.com News",
-    "text": "Bullet Chess Champion Nihal is given as a favorite in Bullet, but it's no surprise 5-time #SpeedChess Champion Nakamura is the overall favorite!",
-    "ts": 1797865211,
-    "quotable": false,
-    "via": "chesscom"
-   },
-   {
-    "id": "2135036934288244924",
-    "url": "https://x.com/ChesscomNews/status/2135036934288244924",
-    "handle": "ChesscomNews",
-    "name": "Chess.com News",
-    "text": "Nihal takes over in a level endgame and now has a 3-0 lead! 🤯 https://www.chess.com/events/2026-speed-chess-championship/dashboard/02-03/Nakamura_Hikaru-Nihal_Sarin\n\n#SpeedChess",
-    "ts": 1797867446,
-    "quotable": false,
-    "via": "chesscom"
-   }
-  ],
+  "BruvschessMedia": [],
+  "chessbaseindia": [],
+  "chesscom": [],
   "chessbase": [
+   {
+    "id": "2135995923461210423",
+    "url": "https://x.com/ChessBase/status/2135995923461210423",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "FIDE Circuit 2026-27: Sindarov leads before the final competition of the year #FIDE #Sindarov #ChessNews https://en.chessbase.com/post/fide-circuit-update-december-2026?utm_source=twitter&utm_medium=social",
+    "ts": 1798096087,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135833384765034929",
+    "url": "https://x.com/ChessBase/status/2135833384765034929",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place #Chess #Schach #ChessNews https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report?utm_source=twitter&utm_medium=social",
+    "ts": 1798057335,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135735111169483154",
+    "url": "https://x.com/ChessBase/status/2135735111169483154",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "Chennai to host inaugural round of Total Chess Tour in March 2027 #Chess #Schach #ChessNews https://en.chessbase.com/post/total-chess-tour-2027-chennai?utm_source=twitter&utm_medium=social",
+    "ts": 1798033905,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135633073404276783",
+    "url": "https://x.com/ChessBase/status/2135633073404276783",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "Speed Chess Championship: Sindarov beats Firouzja, Nihal stuns Nakamura #SpeedChessChampionship #Sindarov #ChessNews https://en.chessbase.com/post/speed-chess-ch-2026-qf-underdogs?utm_source=twitter&utm_medium=social",
+    "ts": 1798009577,
+    "quotable": false,
+    "via": null
+   },
    {
     "id": "2135442380186591362",
     "url": "https://x.com/ChessBase/status/2135442380186591362",
@@ -557,130 +114,69 @@
     "ts": 1797930669,
     "quotable": false,
     "via": null
-   },
-   {
-    "id": "2135271801911415263",
-    "url": "https://x.com/ChessBase/status/2135271801911415263",
-    "handle": "ChessBase",
-    "name": "ChessBase",
-    "text": "Hans Niemann Niemann lives up to his billing at the Gashimov Memorial #Niemann #Chess #ChessNews https://en.chessbase.com/post/gashimov-memorial-2026-final?utm_source=twitter&utm_medium=social",
-    "ts": 1797923443,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135094131785363591",
-    "url": "https://x.com/ChessBase/status/2135094131785363591",
-    "handle": "ChessBase",
-    "name": "ChessBase",
-    "text": "Chess brings together refugee and host communities at the Kakuma and Kalobeyei End of Year Tournament #Chess #Schach #ChessNews https://en.chessbase.com/post/kakuma-end-of-year-tournament-2026?utm_source=twitter&utm_medium=social",
-    "ts": 1797881083,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135082794959155329",
-    "url": "https://x.com/ChessBase/status/2135082794959155329",
-    "handle": "ChessBase",
-    "name": "ChessBase",
-    "text": "Speed Chess Championship live: Sindarov vs Firouzja #SpeedChessChampionship #Sindarov #ChessNews https://en.chessbase.com/post/speed-chess-championship-live-sindarov-vs-firouzja?utm_source=twitter&utm_medium=social",
-    "ts": 1797878380,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135056283237511471",
-    "url": "https://x.com/ChessBase/status/2135056283237511471",
-    "handle": "ChessBase",
-    "name": "ChessBase",
-    "text": "Adar Tarhan wins 2026 Turkish Championship #Chess #Schach #ChessNews https://en.chessbase.com/post/turkish-championship-2026-report?utm_source=twitter&utm_medium=social",
-    "ts": 1797872060,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135026001969131544",
-    "url": "https://x.com/ChessBase/status/2135026001969131544",
-    "handle": "ChessBase",
-    "name": "ChessBase",
-    "text": "Speed Chess Championship live: Nakamura vs Nihal #SpeedChessChampionship #Nakamura #ChessNews https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal?utm_source=twitter&utm_medium=social",
-    "ts": 1797864840,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2134908869797118417",
-    "url": "https://x.com/ChessBase/status/2134908869797118417",
-    "handle": "ChessBase",
-    "name": "ChessBase",
-    "text": "Kasparov Chess University Cup #Kasparov #Chess #ChessNews https://en.chessbase.com/post/kasparov-chess-foundation-university?utm_source=twitter&utm_medium=social",
-    "ts": 1797836913,
-    "quotable": false,
-    "via": null
    }
   ],
-  "TarjeiJS": [
-   {
-    "id": "2135147019496767518",
-    "url": "https://x.com/chesscom/status/2135147019496767518",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "Levy Rozman AKA @GothamChess has reached 10 MILLION YouTube subscribers, the first chess creator to do so! 🤯\n\nCongratulations to the internet’s chess teacher - let’s take a trip down memory lane!",
-    "ts": 1797893693,
-    "quotable": false,
-    "via": "TarjeiJS"
-   },
-   {
-    "id": "2135099543251513740",
-    "url": "https://x.com/TarjeiJS/status/2135099543251513740",
-    "handle": "TarjeiJS",
-    "name": "Tarjei J. Svensen",
-    "text": "Tania is one of the absolute best commentators we have. Her enthusiasm, passion, and professionalism in leading a broadcast  are reasons she is constantly hired by @chesscom, EWC, FIDE, and other tournament organizers. The chess world is lucky to have her. 🥇",
-    "ts": 1797882373,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135041845168144794",
-    "url": "https://x.com/anishgiri/status/2135041845168144794",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "Tuned it for a few minutes.🍿\n\nTania envisioning the d4 Nf6-Nd5-Nc3 maneuver long before it happened was classy!",
-    "ts": 1797868617,
-    "quotable": true,
-    "via": "TarjeiJS"
-   },
-   {
-    "id": "2135030918788288793",
-    "url": "https://x.com/davidllada/status/2135030918788288793",
-    "handle": "davidllada",
-    "name": "David Llada ♞",
-    "text": "BETBY just dropped a new Magnus Carlsen ad.",
-    "ts": 1797866012,
-    "quotable": false,
-    "via": "TarjeiJS"
-   }
-  ],
+  "TarjeiJS": [],
   "davidllada": [
    {
-    "id": "2135340505177469028",
-    "url": "https://x.com/ChessbaseIndia/status/2135340505177469028",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "The two Uzbek stars - World Champion Javokhir Sindarov, and World no.5 Nodirbek Abdusattorov graduated from the Turin Polytechnic University in Tashkent, Uzbekistan today! \n\nPhoto: Turin University Instagram page",
-    "ts": 1797939823,
+    "id": "2135993224887992461",
+    "url": "https://x.com/davidllada/status/2135993224887992461",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "\"An extremist for three weeks: Turlov left Russia and forgot to leave.\n\nIn 2022, Turlov publicly divorced Russia, in front of the press and witnesses. He renounced his Russian citizenship, announced his retirement, and sold his Russian business: the brokerage company Freedom Finance and the bank of the same name. The buyer was Maxim Povalishin, deputy general director and board member of Freedom, and in 2023, the companies were renamed Tsifra Broker and Tsifra Bank [where FIDE still currently has bank abbounts, BTW]. \n\nThis is how you divorce your wife by presenting her as your driver: on paper, you are now strangers, but the same driver delivers the car in the mornings. \n\nHowever, Turlov managed to buy a few things before the divorce...\"\n\nREAD MORE:\nhttps://in-spi.com/news/ekstremist-na-tri-nedeli-turlov-ushel-iz-rossii-i-zabyl-uyti",
+    "ts": 1798095444,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135984525804978395",
+    "url": "https://x.com/davidllada/status/2135984525804978395",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "THIS is brilliant management.",
+    "ts": 1798093370,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135823401617146332",
+    "url": "https://x.com/USChess/status/2135823401617146332",
+    "handle": "USChess",
+    "name": "US Chess",
+    "text": "Congratulations to Tanitoluwa \"Tani\" Adewumi on winning the 2026 North American Junior Championship @CLTchesscenter and, as a result, earning his third and final GM norm!\n\nIt feels like only yesterday the world was learning about an eight-year-old prodigy rocking the New York State Scholastic Chess Championship, and it's been an honor to follow Tani's journey over the past eight years.\n\nhttps://new.uschess.org/news/tani-adewumi-earns-final-gm-norm-2026-north-american-junior-championship",
+    "ts": 1798054955,
     "quotable": false,
     "via": "davidllada"
    },
    {
-    "id": "2135523740008030696",
-    "url": "https://x.com/davidllada/status/2135523740008030696",
-    "handle": "davidllada",
-    "name": "David Llada ♞",
-    "text": "We have an arbiter at @SunwayChessOpen who is “just” an FM. But he's VERY dangerous at blitz. Give him a couple of drinks and he can take down anyone. A few nights ago, he crushed @AlojzijeJ. Tonight, he did what nobody else could: beat tournament winner Brandon Jacobson!",
-    "ts": 1797983510,
-    "quotable": false,
-    "via": null
+    "id": "2135726598536233237",
+    "url": "https://x.com/Bodenseeperlen/status/2135726598536233237",
+    "handle": "Bodenseeperlen",
+    "name": "Perlen vom Bodensee",
+    "text": "Why exactly did Georgia suddenly agree? \nThere's a story for sure.",
+    "ts": 1798031875,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2135725445006213303",
+    "url": "https://x.com/Meyer_Dunker/status/2135725445006213303",
+    "handle": "Meyer_Dunker",
+    "name": "Paul Meyer-Dunker",
+    "text": "The bidding process for the 2030 Chess Olympiad must be reopened. \n\nFederations were never told Qatar had withdrawn. Yet Kazakhstan miraculously submitted a bid in about a month, although Georgia was still available as reserve candidate. But Georgia then suddenly agreed to this..",
+    "ts": 1798031600,
+    "quotable": true,
+    "via": "Bodenseeperlen"
+   },
+   {
+    "id": "2135662939952525432",
+    "url": "https://x.com/viper_48_txt/status/2135662939952525432",
+    "handle": "viper_48_txt",
+    "name": "viper",
+    "text": "🎄Day 23: Veselin Topalov visiting Mexican football club Monarcas Morelia on a rest day during the 2006 Morelia-Linares tournament. The reigning FIDE World Champion (split title era) was welcomed with a game of giant chess on the football pitch. ☺️\nPhoto: Nadja Woisin / ChessBase",
+    "ts": 1798016698,
+    "quotable": true,
+    "via": "davidllada"
    },
    {
     "id": "2135299367242252589",
@@ -690,190 +186,230 @@
     "text": "🎄Day 22: Anatoly Karpov and Pia Cramling dressed as king and queen for the opening ceremony of the Scandinavian Chess Tournament in Österskär, Sweden, in August 1994. 😁\nThis very photo graced the Christmas cover of Chess Life that year.\n📷 Peter Walz",
     "ts": 1797930015,
     "quotable": true,
-    "via": "davidllada"
-   },
-   {
-    "id": "2134937185082126790",
-    "url": "https://x.com/viper_48_txt/status/2134937185082126790",
-    "handle": "viper_48_txt",
-    "name": "viper",
-    "text": "🎄Day 21: Tony Miles, the man who defeated reigning World Champion Karpov with 1...a6! 😁\n\nHere we see him on the right at a simultaneous chess exhibition in Amsterdam on July 9, 1983, which was billed as the world's largest chess simul.\n\nPhoto: Marcel Antonisse / Anefo",
-    "ts": 1797843664,
-    "quotable": true,
     "via": "viper_48_txt"
    },
    {
-    "id": "2135484394726903872",
-    "url": "https://x.com/davidllada/status/2135484394726903872",
+    "id": "2135982052155785437",
+    "url": "https://x.com/davidllada/status/2135982052155785437",
     "handle": "davidllada",
     "name": "David Llada ♞",
-    "text": "Some people will take with them the trophies.\n\nI will take with me the friendships. \n\n@SunwayChessOpen 💙",
-    "ts": 1797974129,
+    "text": "Mieses is an underrated figure. Dubbed \"the last Romantic\", he was among the first 27 players to receive the Grandmaster title when FIDE introduced it in 1950. An OG, as the zoomers would say.\n\nA prolific author, he also organized the 1911 and 1912 tournaments in San Sebastian.",
+    "ts": 1798092780,
     "quotable": false,
     "via": null
    },
    {
-    "id": "2135116001373241462",
-    "url": "https://x.com/thegiftofchess/status/2135116001373241462",
-    "handle": "thegiftofchess",
-    "name": "The Gift of Chess",
-    "text": "2026 Year-End Report",
-    "ts": 1797886297,
+    "id": "2135848311064056037",
+    "url": "https://x.com/ilan_ruby/status/2135848311064056037",
+    "handle": "ilan_ruby",
+    "name": "Elk and Ruby Publishing House",
+    "text": "\"The Seven-Decade Odyssey: A Chess Biography of Jacques Mieses\" by Taylor Kingston is now available on @ForwardChess \nhttps://forwardchess.com/product/the-seven-decade-odyssey-a-chess-biography-of-jacques-mieses",
+    "ts": 1798060894,
     "quotable": true,
     "via": "davidllada"
    },
    {
-    "id": "2135467313218683340",
-    "url": "https://x.com/davidllada/status/2135467313218683340",
+    "id": "2135724004556325156",
+    "url": "https://x.com/ninansusan/status/2135724004556325156",
+    "handle": "ninansusan",
+    "name": "Susan Ninan",
+    "text": "🚨 \n\nSometime in January, Aditya Mittal’s phone buzzed with a message from a childhood friend. The request delighted him and took him a little by surprise. Gukesh D, then the reigning world chess champion, wanted to know if his fellow Indian grandmaster would join the team for his title defence against Javokhir Sindarov.\n\nDuring the match in Geneva, Aditya worked out of a cousin’s place in Cologne, Germany while the rest of the core team was based in the island nation of Curaçao.\n\nIn an interview to @htTweets, Aditya spoke about the match experience and the trickiest part of preparing for Sindarov, among other things \n\nHindustan Times http://share.google/ejjM2Qfq1u5HUA…",
+    "ts": 1798031257,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2135964976389210522",
+    "url": "https://x.com/davidllada/status/2135964976389210522",
     "handle": "davidllada",
     "name": "David Llada ♞",
-    "text": "Julio's talent is off the charts, really.",
-    "ts": 1797970057,
+    "text": "After a month-long trip, there is only one thing better than going back home: Going back to your mum’s. ☺️",
+    "ts": 1798088709,
     "quotable": false,
     "via": null
    },
    {
-    "id": "2135386804358410261",
-    "url": "https://x.com/LereydaGranda/status/2135386804358410261",
-    "handle": "LereydaGranda",
-    "name": "Lereyda Granda",
-    "text": "Lo de mi padre es de otro planeta con casi 60 años, retirado de la competición, vuelve a un torneo en Argentina, animado principalmente por la amistad y el cariño\nhacia sus organizadores.\nY va y nos regala partidas de infarto\nSubcampeón! Wow! @GMJulioGranda",
-    "ts": 1797950862,
+    "id": "2135769465166119385",
+    "url": "https://x.com/davidllada/status/2135769465166119385",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "Christmas at home with all the family is something I rarely have had the chance to experience. ☺️",
+    "ts": 1798042095,
+    "quotable": false,
+    "via": "davidllada"
+   },
+   {
+    "id": "2135848386561819009",
+    "url": "https://x.com/stevenstrogatz/status/2135848386561819009",
+    "handle": "stevenstrogatz",
+    "name": "Steven Strogatz",
+    "text": "Chess is going strong in the age of AI. Will the same be true for math?\n\nI’ve been hearing lots of people invoking chess as an analogy for the future of math.\n\nAccording to this hopeful argument, there’s nothing to worry about -- the best computers have been beating the best humans for decades, and so what? Chess is more popular than ever! Maybe the future is equally bright for math, and all we need is for the mathematicians to get over themselves and stop kvetching. The golden age is coming. Stop being elitist gatekeepers and Luddites. Suck it up!\n\nAs you can already tell, I’m skeptical of this argument, and I want to explain why. But there are some aspects of the analogy between chess and math that are very interesting and ultimately enlightening and convincing. I want to give them a fair shake as well. And to do all that, I think it helps to tease out a few distinctions.\n\nThree roles\n\nMy main concern with the way the analogy is often used: I believe people who invoke the math/chess analogy often overlook or glide right past the very different impact that AI will have on humans in three roles that occur in both activities. Let’s call those roles amateurs, teachers, and practitioners.\n\n1. Amateurs: People who play chess, watch chess, do math, or play with math, literally for the love of it.\n\n2. Teachers: Coaches, professors, writers, or anyone else devoted to helping others love or appreciate or get better at playing chess or exploring math.\n\n3. Practitioners: Professional chess players and research mathematicians.\n\nMy claims\n\nI agree that the future is bright for both amateur chess players and fans and for amateur (aka recreational) mathematicians, and that AI doesn’t hurt us in either domain.\n\nBut the future seems hazier for human teachers of both chess and math, and appears downright gloomy for human research mathematicians, yet remains perfectly sunny for human chess professionals.\n\nBottom line: the analogy works for amateurs, is unclear for teachers, and fails for practitioners.\n\nI could say a lot more in subsequent tweets, but that was my main point.\n\nNotice that I’m talking about the future of human mathematicians and chess players, not the future of math and chess themselves. Mathematics could enter a golden age, with tremendous benefits for humankind, even as human research mathematicians become obsolete.\n\nIn case you are wondering why I care about this math/chess analogy, I’ve been in love with math since childhood and have devoted my professional life to it; if you’re so inclined, you can calibrate me on Wikipedia or skim my personal website. As for chess, I’m neither a grandmaster nor a fish. About fifty years ago, I played third board for the Princeton team, behind Ken Regan and Mark Ginsburg, who went on to become International Masters. I was rated 2100 Elo back then, and these days I'm rated over 2300 on Lichess in bullet, blitz, and rapid.\n\nLet me know if you’d like to hear further thoughts. I’d have a lot more to get off my chest about how chess is like math, or not like math, and what that suggests for the future of both in the age of AI.\n\nAnd I’d be curious to hear what you all are thinking.",
+    "ts": 1798060912,
     "quotable": true,
     "via": "davidllada"
    },
    {
-    "id": "2135409283873341539",
-    "url": "https://x.com/thechessnerd/status/2135409283873341539",
-    "handle": "thechessnerd",
-    "name": "Zach",
-    "text": "Sunway Sitges prolly top 5 chess tournament experiences at this point",
-    "ts": 1797956221,
+    "id": "2135865059968426089",
+    "url": "https://x.com/davidllada/status/2135865059968426089",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "Some Christmas gifts from a friends who knows me well. Gracias, @esquivelgolcher!",
+    "ts": 1798064887,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135826654312194350",
+    "url": "https://x.com/hellokostya/status/2135826654312194350",
+    "handle": "hellokostya",
+    "name": "Kostya Kavutskiy",
+    "text": "Won the @SunwayChessOpen Streamer Blitz with 8.5/9, earning a full leg of ham 🍖 as the prize!! 🥇\n\nBy far the best trophy I've ever received 😊",
+    "ts": 1798055730,
     "quotable": true,
     "via": "davidllada"
    },
    {
-    "id": "2135348382591836256",
-    "url": "https://x.com/thechesswirecom/status/2135348382591836256",
+    "id": "2135802434916344135",
+    "url": "https://x.com/davidllada/status/2135802434916344135",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "Please consider supporting Damian, an enthusiastic chess talent, and a very kind young man.",
+    "ts": 1798049956,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135472982935937479",
+    "url": "https://x.com/thechesswirecom/status/2135472982935937479",
     "handle": "thechesswirecom",
     "name": "The Chess Wire",
-    "text": "FIDE's income from sponsorship and donations would go from €500,000 to €14 million in one year.\n\nThat is 49% of the 2027 income in the budget up for a vote on Sunday. FIDE says President Timur Turlov secured the commitments \"from companies associated with him\".",
-    "ts": 1797941701,
+    "text": "Timur Turlov's broker sued its former vice-president twice, for $5 million each time.\n\nThe judge set it at $100,000 in both cases, and wrote in the first that Turlov was “acting in bad faith”. He also ruled that Yegor Romanyuk had broken his silence deal.",
+    "ts": 1797971408,
     "quotable": true,
     "via": "davidllada"
    },
    {
-    "id": "2135391771224138208",
-    "url": "https://x.com/davidllada/status/2135391771224138208",
+    "id": "2135674887804957155",
+    "url": "https://x.com/agadmator/status/2135674887804957155",
+    "handle": "agadmator",
+    "name": "agadmator",
+    "text": "@OpenAI next time someone uses Skydive to cheat at chess, make it suggest horrible moves",
+    "ts": 1798019546,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2135716567602151906",
+    "url": "https://x.com/ChessTopics/status/2135716567602151906",
+    "handle": "ChessTopics",
+    "name": "Chess Topics",
+    "text": "Freedom Holding is not just doing business in Kazakhstan, it is financially backing major state-linked projects, with billions at stake. \n\nNow its CEO faces a major SEC fraud lawsuit, while a $400m Nvidia chip deal raises another concern: could advanced technology end up in Russia, which desperately needs it? \n\nFIDE is tying its own future to the same man. What could possibly go wrong?\n\nhttps://chesstopics.com/freedoms-kazakhstan-exposure-and-why-fide-is-taking-the-same-risk/",
+    "ts": 1798029484,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2135780765535461501",
+    "url": "https://x.com/davidllada/status/2135780765535461501",
     "handle": "davidllada",
     "name": "David Llada ♞",
-    "text": "I can’t think of a better way to spend Christmas, to be honest.",
-    "ts": 1797952046,
+    "text": "The “complacent folks”, who represent national federations, should be held accountable at home.",
+    "ts": 1798044790,
     "quotable": false,
     "via": null
    },
    {
-    "id": "2135309923970138410",
-    "url": "https://x.com/RenierCast/status/2135309923970138410",
-    "handle": "RenierCast",
-    "name": "GM Renier Castellanos",
-    "text": "Killer Chess Training Christmas Camp \nDecember 27 to January 3\nTopic: Karpov The Logic of Prophylaxis\nPresenter: GM Castellanos \n\nFREE for all members of the academy and anyone who joins with a membership.\nhttps://killerchesstraining.com/product/1-year…",
-    "ts": 1797932532,
+    "id": "2135774125297738165",
+    "url": "https://x.com/vlad_chess/status/2135774125297738165",
+    "handle": "vlad_chess",
+    "name": "Vlad Ghita",
+    "text": "This wild gambit that Turlov is playing is only possible because the chess world is full of complacent folks who refuse to call out inappropriate behavior of any kind for fear of repercussions.\n\nA slap on the hand at the GA and a DOJ indictment could be in the cards later on. Let's see if Santa Claus delivers the good holiday cheer to Mr. Timur.",
+    "ts": 1798043206,
     "quotable": true,
     "via": "davidllada"
    },
    {
-    "id": "2135384597827625368",
-    "url": "https://x.com/SunwayChessOpen/status/2135384597827625368",
-    "handle": "SunwayChessOpen",
-    "name": "Sunway Chess Festival",
-    "text": "He couldn't keep pace with the winner, but nevertheless, this was a great result for Volodymyr Vetoshko (🇺🇦 2519): clear second, with 8/10 and a 2582 performance. Congratulations! 🥈\n\n📸: @davidllada",
-    "ts": 1797950336,
+    "id": "2135434968113586268",
+    "url": "https://x.com/Dixit__Nikhil/status/2135434968113586268",
+    "handle": "Dixit__Nikhil",
+    "name": "Nikhil Dixit",
+    "text": "Congratulations to Levy! 10M is massive. I remember when Agadmator reached 1M - I thought how chess creater even reached to 1M 🤣 \n\nConsistency, dedication and hardwork pays off. Well done ✅",
+    "ts": 1797962345,
     "quotable": true,
     "via": "davidllada"
    },
    {
-    "id": "2135382162618601981",
-    "url": "https://x.com/SunwayChessOpen/status/2135382162618601981",
-    "handle": "SunwayChessOpen",
-    "name": "Sunway Chess Festival",
-    "text": "WE HAVE A WINNER!! 🏆  Brandon Jacobson wins his final game with Black to seal tournament victory with an impressive 9/10, finishing unbeaten with a 2749 performance rating and a full point ahead of Volodymyr Vetoshko.\n\nThe Grandmaster from New Jersey finished second in 2023. This time, he came back to finish the job!",
-    "ts": 1797949755,
+    "id": "2135502220791570737",
+    "url": "https://x.com/GMJacobAagaard/status/2135502220791570737",
+    "handle": "GMJacobAagaard",
+    "name": "GM Jacob Aagaard",
+    "text": "From https://radarchess.com",
+    "ts": 1797978379,
     "quotable": true,
     "via": "davidllada"
    },
    {
-    "id": "2135321914222469548",
-    "url": "https://x.com/SunwayChessOpen/status/2135321914222469548",
-    "handle": "SunwayChessOpen",
-    "name": "Sunway Chess Festival",
-    "text": "Dimitris Alexakis (🇬🇷 2485) vs. Brandon Jacobson (🇺🇸 2631).\n\nAnd we have a French McCutcheon for the final and decisive game!",
-    "ts": 1797935391,
+    "id": "2135725445006213303",
+    "url": "https://x.com/Meyer_Dunker/status/2135725445006213303",
+    "handle": "Meyer_Dunker",
+    "name": "Paul Meyer-Dunker",
+    "text": "The bidding process for the 2030 Chess Olympiad must be reopened. \n\nFederations were never told Qatar had withdrawn. Yet Kazakhstan miraculously submitted a bid in about a month, although Georgia was still available as reserve candidate. But Georgia then suddenly agreed to this..",
+    "ts": 1798031600,
     "quotable": true,
     "via": "davidllada"
    },
    {
-    "id": "2135324250819137788",
-    "url": "https://x.com/SunwayChessOpen/status/2135324250819137788",
-    "handle": "SunwayChessOpen",
-    "name": "Sunway Chess Festival",
-    "text": "Happy birthday, @DinaBelenkaya! \n\nThe famous content creator and Woman Grandmaster turns 33 today, during the final round of our open.",
-    "ts": 1797935948,
+    "id": "2135701389997158501",
+    "url": "https://x.com/GMastrokoukos/status/2135701389997158501",
+    "handle": "GMastrokoukos",
+    "name": "George Mastrokoukos",
+    "text": "https://x.com/i/article/2135691857896132608",
+    "ts": 1798025865,
     "quotable": true,
-    "via": "davidllada"
-   },
-   {
-    "id": "2135310071869419930",
-    "url": "https://x.com/davidllada/status/2135310071869419930",
-    "handle": "davidllada",
-    "name": "David Llada ♞",
-    "text": "Aleister Crowley was an English occultist, ceremonial magician, poet, novelist, mountaineer, and painter. He founded his own religion, \"Thelema\", in the early 20th century, and he proclaimed himself as its prophet. He was also a keen chess player.",
-    "ts": 1797932567,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135307064159223884",
-    "url": "https://x.com/davidllada/status/2135307064159223884",
-    "handle": "davidllada",
-    "name": "David Llada ♞",
-    "text": "A second try: can you recognize this game if you see only the black pieces? Note that the board is shown from Black's perspective.",
-    "ts": 1797931850,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135280619680907482",
-    "url": "https://x.com/RoizMichael83/status/2135280619680907482",
-    "handle": "RoizMichael83",
-    "name": "Michael Roiz",
-    "text": "An intriguing position from Tulegen – Chinguun (Sitges 2026). 🧩\nWhat should Black play here, and why does 16...b5 go wrong?",
-    "ts": 1797925545,
-    "quotable": true,
-    "via": "davidllada"
-   },
-   {
-    "id": "2135284215386394789",
-    "url": "https://x.com/SunwayChessOpen/status/2135284215386394789",
-    "handle": "SunwayChessOpen",
-    "name": "Sunway Chess Festival",
-    "text": "IM Sohum Lohia (🏴󠁧󠁢󠁥󠁮󠁧󠁿 2392) goes into the final round of our Open as the highest-placed English player, with 6½/9 and still unbeaten, despite not gaining any rating points. Can he finish on an even higher note in his final game? \n\n📸: @davidllada",
-    "ts": 1797926403,
-    "quotable": true,
-    "via": "davidllada"
-   },
-   {
-    "id": "2135284137523032119",
-    "url": "https://x.com/davidllada/status/2135284137523032119",
-    "handle": "davidllada",
-    "name": "David Llada ♞",
-    "text": "Former Vice President of Freedom Bank Kazakhstan explains why he resigned. \n\nhttps://youtu.be/vPegrMn2PN4?is=e4dO7p5ZHgSBPsmh",
-    "ts": 1797926384,
-    "quotable": false,
-    "via": null
+    "via": "Meyer_Dunker"
    }
   ],
   "FIDE_chess": [
+   {
+    "id": "2135771282025152898",
+    "url": "https://x.com/FIDE_chess/status/2135771282025152898",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "♟️ A record-breaking celebration of school chess in India!\n\nThe 15th India National Schools Chess Championship brought together 1,909 players in Ahmedabad across 12 age categories (Open and Girls, U7–U17), setting a new participation record for a single-phase, single-venue national championship in India.\n\nA special highlight: the youngest participant was just 3.5 years old! 🇮🇳\n\n👉 Read more: https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/ \n\n📷 Gujrat State Chess Association",
+    "ts": 1798042529,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135699938822529104",
+    "url": "https://x.com/FIDE_chess/status/2135699938822529104",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🔥 3 DAYS TO GO! Are you ready? 🤩\n\n♟ FIDE World Rapid & Blitz Championships 2026\n📍 Istanbul, Türkiye 🇹🇷\n🗓 Games: December 26-30, 2026\n\n🎟 Buy tickets: https://worldrapidandblitz.fide.com\n\n#RapidBlitz",
+    "ts": 1798025519,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135676952363012253",
+    "url": "https://x.com/FIDE_chess/status/2135676952363012253",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "⚡️ The world’s fastest minds are coming to Istanbul!\n\nWe are delighted to welcome Turkcell (@Turkcell) as the Strategic Partner of the 2026 FIDE World Rapid & Blitz Championships.\n\nTogether with Turkcell, we’re bringing the excitement of rapid and blitz chess to fans around the world 💛\n\n📍 Istanbul, Türkiye 🇹🇷\n🗓 December 26–30, 2026\n\n#RapidBlitz",
+    "ts": 1798020039,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135668079103209569",
+    "url": "https://x.com/FIDE_chess/status/2135668079103209569",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Chennai, home of Viswanathan Anand, to host inaugural round of Total Chess World Championship Tour in March 2027 🇮🇳✨\n\n♟️ After drawing fans from more than 200 countries in its Budapest pilot, the global chess spectacle opens its first season in the home of five-time World Champion Viswanathan Anand and D. Gukesh, the youngest-ever World Chess Champion.\n\n🔸 SDAT signs landmark three-year agreement with @TotalChess to host one round annually in Chennai, as the Tour prepares to launch its inaugural season in March 2027.\n\nℹ️ Read more: https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/\n\n#TotalChess",
+    "ts": 1798017923,
+    "quotable": false,
+    "via": null
+   },
    {
     "id": "2135412760301212148",
     "url": "https://x.com/FIDE_chess/status/2135412760301212148",
@@ -913,49 +449,29 @@
     "ts": 1797935181,
     "quotable": false,
     "via": null
-   },
-   {
-    "id": "2135027548547436806",
-    "url": "https://x.com/FIDE_chess/status/2135027548547436806",
-    "handle": "FIDE_chess",
-    "name": "International Chess Federation",
-    "text": "What's your favourite FIDE event? 👀♟️",
-    "ts": 1797865209,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135011816732254516",
-    "url": "https://x.com/FIDE_chess/status/2135011816732254516",
-    "handle": "FIDE_chess",
-    "name": "International Chess Federation",
-    "text": "✨ Chess can be a powerful educational tool and a way for communities to celebrate their culture. In Matanzas,🇨🇺 Cuba, an exhibition brought sport and art together to honor local chess legends and recognize the people helping a new generation learn the game. Chess in public spaces is a great way to promote the unifying power of chess, and raise awareness of its use as a tool for social transformation.\n\n♟️ Matanzas earned the nickname “the Athens of Cuba” in the 19th century for its abundance of poets, writers, and artists. The exhibition celebrated another part of the city’s cultural heritage by recognizing local chess figures, including Grandmaster Reynaldo Vera and Woman Grandmaster Vivian Ramon. Carlos Rivero, president of the Cuban Chess Federation, and Rodney Perez, head coach of Cuba’s national Olympic chess team, also attended. National Master Raul Cepedo Alvarez was honored for his work with school-age players in the municipality of Cardenas.\n\n🔹 During the simultaneous exhibition, Grandmaster Kevel Oliva won all 15 games. Among the players who gave him the toughest challenges were Helder Ávila Calderín, who turns 13 in November, and John Richard Williams Junco.\n\nHector Luis “Kiki” Morales Tejera, an enthusiastic former chess player from Matanzas, organized the 15-board simultaneous exhibition along with GM Kevel Oliva.\n\nBy honoring the people who helped shape local chess and giving young players a chance to test themselves against a grandmaster, Matanzas brought generations together around a shared tradition. Chess is also a great way to bring different generations together in a fun and engaging way.\n\n👏 Congratulations to everyone who helped bring this celebration to life!\n\nKnow an educational chess project making a difference?\n✉️ Share it with us at socialmedia@fide.com  \n\n#EducationalChess2026 #EveryLessonCounts",
-    "ts": 1797861458,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135007860912201823",
-    "url": "https://x.com/FIDE_chess/status/2135007860912201823",
-    "handle": "FIDE_chess",
-    "name": "International Chess Federation",
-    "text": "🔥 The world's best are ready for battle!\n\nCheck out the top 10 seeds for the FIDE World Rapid Championship. Who's your pick to take home the titles? 🏆♟\n\n♟ FIDE World Rapid & Blitz Championships 2026\n📍 Istanbul, Türkiye 🇹🇷\n🗓 December 26–30, 2026\n\n🎟 Buy tickets: http://worldrapidandblitz.fide.com\n\n#RapidBlitz",
-    "ts": 1797860515,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2134985445713084831",
-    "url": "https://x.com/FIDE_chess/status/2134985445713084831",
-    "handle": "FIDE_chess",
-    "name": "International Chess Federation",
-    "text": "🏆🏆 Magnus Carlsen overcame every challenge to claim both trophies at the FIDE World Rapid & Blitz Championships 2025.\n\nCan he do it again in Istanbul 2026? 👀♟\n\n♟ FIDE World Rapid & Blitz Championships 2026\n📍 Istanbul, Türkiye 🇹🇷\n🗓 December 26–30, 2026\n\n🎟 Buy tickets: http://worldrapidandblitz.fide.com\n\n#RapidBlitz",
-    "ts": 1797855171,
-    "quotable": false,
-    "via": null
    }
   ],
   "TotalChess": [
+   {
+    "id": "2135744737881522560",
+    "url": "https://x.com/TotalChess/status/2135744737881522560",
+    "handle": "TotalChess",
+    "name": "Total Chess",
+    "text": "Dear Santa, I've been good. Please be generous with my rating this year 🎅\n– a loyal chess fan\n\nPS. Any other wishes? 😉\n\n📸 Total Chess & FIDE / Michał Walusza, Maria Emelianova\n\n#TotalChess",
+    "ts": 1798036200,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2135697541127696545",
+    "url": "https://x.com/TotalChess/status/2135697541127696545",
+    "handle": "TotalChess",
+    "name": "Total Chess",
+    "text": "THE TOTAL CHESS WORLD CHAMPIONSHIP TOUR IS COMING TO CHENNAI, INDIA!🇮🇳",
+    "ts": 1798024947,
+    "quotable": false,
+    "via": null
+   },
    {
     "id": "2135382351978881524",
     "url": "https://x.com/TotalChess/status/2135382351978881524",
@@ -963,16 +479,6 @@
     "name": "Total Chess",
     "text": "🇮🇳 Vaishali Rameshbabu played a brilliant bishop sacrifice against 🇳🇱 Anish Giri and trapped his bishop afterwards!\n\nShe played a beautiful game with 99% accuracy, which ended in a draw in Round 7 of the Blitz Tiebreaker at the Total Chess Pilot in Budapest.\n\n#TotalChess",
     "ts": 1797949800,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2135019961827663909",
-    "url": "https://x.com/TotalChess/status/2135019961827663909",
-    "handle": "TotalChess",
-    "name": "Total Chess",
-    "text": "Even more of the world's best chess players share their advice for beginners ♟️\nDid your favourite GM make the cut? 👀\n\nPart 3 of 3 🏁\n\n#TotalChess",
-    "ts": 1797863400,
     "quotable": false,
     "via": null
    }
@@ -990,163 +496,64 @@
     "ts": 1797980340,
     "quotable": true,
     "via": null
-   },
-   {
-    "id": "2135141213351084183",
-    "url": "https://x.com/GMHikaru/status/2135141213351084183",
-    "handle": "GMHikaru",
-    "name": "Hikaru Nakamura",
-    "text": "I have seen the future and he is not me. @NihalSarin Well played. Thank you for all the kind words in your post-match interview. India has reared up some of the classiest and best chess players.  Good luck in London!!",
-    "ts": 1797892308,
-    "quotable": true,
-    "via": null
    }
   ],
   "FabianoCaruana": [],
   "anishgiri": [
    {
-    "id": "2135257143133741441",
-    "url": "https://x.com/anishgiri/status/2135257143133741441",
+    "id": "2135828548539576580",
+    "url": "https://x.com/anishgiri/status/2135828548539576580",
     "handle": "anishgiri",
     "name": "Anish Giri",
-    "text": "Indian brands doing ads on social media is on a whole another level.\n\nA lot to learn for ChessMonitor!😂",
-    "ts": 1797919948,
+    "text": "Check my Instagram story.🥶",
+    "ts": 1798056182,
     "quotable": true,
     "via": null
    },
    {
-    "id": "2135108891667034587",
-    "url": "https://x.com/anishgiri/status/2135108891667034587",
+    "id": "2135787621469360134",
+    "url": "https://x.com/anishgiri/status/2135787621469360134",
     "handle": "anishgiri",
     "name": "Anish Giri",
-    "text": "Viral post incoming tomorrow.",
-    "ts": 1797884602,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2135078144277409860",
-    "url": "https://x.com/anishgiri/status/2135078144277409860",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "Honestly, when Nihal has a good internet connection, nothing can stop him.💪",
-    "ts": 1797877272,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2135077405903691812",
-    "url": "https://x.com/srinathchess/status/2135077405903691812",
-    "handle": "srinathchess",
-    "name": "Srinath Narayanan",
-    "text": "Amazing to see @NihalSarin beat 5-time champion @GMHikaru  11.5-9.5 in the Speedchess Championship! Nihal won convincingly, beating Hikaru in Hikaru’s style! \n\nHikaru is a SCC legend, and it’s hard to describe in the words how phenomenal this achievement is. So proud!!!",
-    "ts": 1797877096,
+    "text": "You have to see what Skydive can do when given full access to ChessMonitor Studio.",
+    "ts": 1798046424,
     "quotable": true,
     "via": "anishgiri"
    },
    {
-    "id": "2135052826837651770",
-    "url": "https://x.com/anishgiri/status/2135052826837651770",
+    "id": "2135787621469360134",
+    "url": "https://x.com/anishgiri/status/2135787621469360134",
     "handle": "anishgiri",
     "name": "Anish Giri",
-    "text": "This \"Grandmasters\" trailer looks kinda fun. \n\nIs it actually good, has anyone watched it?",
-    "ts": 1797871235,
+    "text": "You have to see what Skydive can do when given full access to ChessMonitor Studio.",
+    "ts": 1798046424,
     "quotable": true,
     "via": null
    },
    {
-    "id": "2135041845168144794",
-    "url": "https://x.com/anishgiri/status/2135041845168144794",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "Tuned it for a few minutes.🍿\n\nTania envisioning the d4 Nf6-Nd5-Nc3 maneuver long before it happened was classy!",
-    "ts": 1797868617,
+    "id": "2135674887804957155",
+    "url": "https://x.com/agadmator/status/2135674887804957155",
+    "handle": "agadmator",
+    "name": "agadmator",
+    "text": "@OpenAI next time someone uses Skydive to cheat at chess, make it suggest horrible moves",
+    "ts": 1798019546,
     "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2135042012433055809",
-    "url": "https://x.com/anishgiri/status/2135042012433055809",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "To be fair Hikaru went via f8-e6-g7-f5-e7, but who would be able to predict that lol",
-    "ts": 1797868657,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2135028547240771768",
-    "url": "https://x.com/anishgiri/status/2135028547240771768",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "AI trying to escape the sandbox again.\n\n😭",
-    "ts": 1797865447,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2134997913931550727",
-    "url": "https://x.com/ginger_gm/status/2134997913931550727",
-    "handle": "ginger_gm",
-    "name": "Simon Williams",
-    "text": "I bet you can solve this one @chesscoachandra 😁\nWho are the players? Bonus points for year and tournament!",
-    "ts": 1797858143,
-    "quotable": true,
-    "via": "anishgiri"
-   },
-   {
-    "id": "2135029085956907058",
-    "url": "https://x.com/anishgiri/status/2135029085956907058",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "Solved it, of course.",
-    "ts": 1797865575,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2134985445713084831",
-    "url": "https://x.com/FIDE_chess/status/2134985445713084831",
-    "handle": "FIDE_chess",
-    "name": "International Chess Federation",
-    "text": "🏆🏆 Magnus Carlsen overcame every challenge to claim both trophies at the FIDE World Rapid & Blitz Championships 2025.\n\nCan he do it again in Istanbul 2026? 👀♟\n\n♟ FIDE World Rapid & Blitz Championships 2026\n📍 Istanbul, Türkiye 🇹🇷\n🗓 December 26–30, 2026\n\n🎟 Buy tickets: http://worldrapidandblitz.fide.com\n\n#RapidBlitz",
-    "ts": 1797855171,
-    "quotable": false,
-    "via": "anishgiri"
-   },
-   {
-    "id": "2134986488358355230",
-    "url": "https://x.com/anishgiri/status/2134986488358355230",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "A blueprint for how chess should be supported and developed in a European country!",
-    "ts": 1797855419,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2134973997141909640",
-    "url": "https://x.com/anishgiri/status/2134973997141909640",
-    "handle": "anishgiri",
-    "name": "Anish Giri",
-    "text": "Good to see ChatGPT merging work and chat into one.\n\nNow, can someone explain me why skydive is a separate app?🤔",
-    "ts": 1797852441,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2134934181172195755",
-    "url": "https://x.com/ChessbaseIndia/status/2134934181172195755",
-    "handle": "ChessbaseIndia",
-    "name": "ChessBase India",
-    "text": "\"I am very happy that the World Rapid and Blitz Championship is happening in Istanbul\"- Yagiz Kaan Erdogmus\n\nWe caught up with Turkish talent Yagiz Kaan Erdogmus after the rapid section of the 12th Vugar Gashimov Memorial. In this interview, he discusses his games from the tournament and talks about the upcoming World Rapid & Blitz in Turkey. @gmyagizkaan @GashimovC @tsfresmi",
-    "ts": 1797842948,
-    "quotable": false,
     "via": "anishgiri"
    }
   ],
   "WesleySo_": [],
-  "LevAronian": [],
+  "LevAronian": [
+   {
+    "id": "2135756450957778986",
+    "url": "https://x.com/LevAronian/status/2135756450957778986",
+    "handle": "LevAronian",
+    "name": "Levon Aronian",
+    "text": "Every time I listen to Janaček’s operas I feel inspired. There is something optimistic even in his darkest works that I connect to. What a unique master…",
+    "ts": 1798038993,
+    "quotable": true,
+    "via": null
+   }
+  ],
   "Vachier_Lagrave": [
    {
     "id": "2135438256808574994",
@@ -1165,90 +572,79 @@
   "rpraggnachess": [],
   "vishy64theking": [
    {
-    "id": "2135245252583948577",
-    "url": "https://x.com/vishy64theking/status/2135245252583948577",
+    "id": "2135669328431505504",
+    "url": "https://x.com/vishy64theking/status/2135669328431505504",
     "handle": "vishy64theking",
     "name": "Viswanathan Anand",
-    "text": "Five world championships. Countless calculated moves.\nAnd @RaviShastriOfc still managed to walk off with my credit card.\n@CheQ_One , looks like I’ll need another one.\n\n#CheQ #TheCoolestCreditCardInTown #CheQCreditCard #IndiasfirstLEDcreditcard #12%Rewards",
-    "ts": 1797917113,
+    "text": "Thank you @CMOTamilnadu  Respected Thiru. C. Joseph Vijay for your support in bringing a world class event to Chennai, the heart of chess.\n@FIDE_chess and @TotalChess are very proud that this partnership will  bring  Chess and Chennai together again.",
+    "ts": 1798018221,
     "quotable": true,
     "via": null
    },
    {
-    "id": "2134994476934566094",
-    "url": "https://x.com/vishy64theking/status/2134994476934566094",
-    "handle": "vishy64theking",
-    "name": "Viswanathan Anand",
-    "text": "Fine. Loser buys breakfast. Please carry your credit card @RaviShastriOfc",
-    "ts": 1797857324,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2134991429470736555",
-    "url": "https://x.com/RaviShastriOfc/status/2134991429470736555",
-    "handle": "RaviShastriOfc",
-    "name": "Ravi Shastri",
-    "text": "@vishy64theking Enough of your board games, Vishy. Let's settle this on the tennis court.",
-    "ts": 1797856597,
-    "quotable": true,
-    "via": "vishy64theking"
-   },
-   {
-    "id": "2134973024520507452",
-    "url": "https://x.com/vishy64theking/status/2134973024520507452",
-    "handle": "vishy64theking",
-    "name": "Viswanathan Anand",
-    "text": "They’re called knights, Ravi. But I appreciate the confidence",
-    "ts": 1797852209,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2134968478838980979",
-    "url": "https://x.com/RaviShastriOfc/status/2134968478838980979",
-    "handle": "RaviShastriOfc",
-    "name": "Ravi Shastri",
-    "text": "@vishy64theking Mate, I’ve faced some of the most dangerous bowlers in the world. I think I can handle a few wooden horses.",
-    "ts": 1797851125,
-    "quotable": true,
-    "via": "vishy64theking"
-   },
-   {
-    "id": "2134964688735846564",
-    "url": "https://x.com/vishy64theking/status/2134964688735846564",
-    "handle": "vishy64theking",
-    "name": "Viswanathan Anand",
-    "text": "Come over @RaviShastriOfc I’ll even let you start with a few extra pieces.",
-    "ts": 1797850222,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2134959827701108864",
-    "url": "https://x.com/RaviShastriOfc/status/2134959827701108864",
-    "handle": "RaviShastriOfc",
-    "name": "Ravi Shastri",
-    "text": "Planning to transition to Chess! Not perennially though 😊",
-    "ts": 1797849063,
+    "id": "2135632427494040057",
+    "url": "https://x.com/CMOTamilnadu/status/2135632427494040057",
+    "handle": "CMOTamilnadu",
+    "name": "CMOTamilNadu",
+    "text": "மாண்புமிகு தமிழ்நாடு முதலமைச்சர் திரு.ச.ஜோசப் விஜய் அவர்களை இன்று (23.12.2026) தலைமைச் செயலகத்தில், செஸ் கிராண்ட் மாஸ்டர் மற்றும் உலக செஸ் சம்மேளனத்தின் (FIDE) துணைத் தலைவர் திரு.விஸ்வநாதன் ஆனந்த் மற்றும் நார்வே செஸ் பிரதிநிதி திருமதி நந்தினி குமார் ஆகியோர் சந்தித்து, டோட்டல் செஸ் உலக சாம்பியன்ஷிப் சுற்றுப்பயணத்தின் (Total Chess World Championship Tour) தொடக்கச் சுற்றுப் போட்டிக்களை முதல் நகரமாகச் சென்னையில் 2027-ஆம் ஆண்டு மார்ச் மாதம் நடத்துவது குறித்து ஆலோசனை மேற்கொண்டனர்.\n\nThe Hon'ble Chief Minister of Tamil Nadu Thiru.C.Joseph Vijay was called on by Thiru. Viswanathan Anand, Chess Grandmaster and Deputy President of the International Chess Federation (FIDE), and Tmt. Nandhini Kumar, Representative of Norway Chess, who held discussions on hosting the inaugural leg of the Total Chess World Championship Tour in Chennai as the first host city in March 2027, at the Secretariat today (23.12.2026).\n\n#CMJosephVijay",
+    "ts": 1798009423,
     "quotable": true,
     "via": "vishy64theking"
    }
   ],
   "humpy_koneru": [],
-  "GMJuditPolgar": [
+  "GMJuditPolgar": [],
+  "PHChess": [
    {
-    "id": "2135042627036655962",
-    "url": "https://x.com/GMJuditPolgar/status/2135042627036655962",
-    "handle": "GMJuditPolgar",
-    "name": "Judit Polgar",
-    "text": "#PartFour - #GukeshSindarov - Qe2 \nThe new king, and a remarkable closure, aka #highlight4\nOnce #Sindarov sensed that #Gukesh was lost in the forest, he began to build an increasingly powerful position. Eventually, there was such chaos among Gukesh's pieces that Sindarov could finish the game in spectacular style with a queen sacrifice: 33...Qe2!! Gukesh resigned.\nGoing into Game 13, Gukesh was once again two points behind. It was remarkable that he still managed to create a winning position. Sindarov was on the verge of defeat, but finding the winning move was far from easy. Sindarov managed to save the game and, with it, secure the world championship title.\n👉 When Gukesh won the world championship against Ding Liren in Singapore, he cried. When he shook hands with Sindarov at the end of their final game, having lost his title, he was smiling. What an uplifting display of maturity from a 20-year-old. To lose with such dignity and grace.\nThese two young men gave an extraordinary gift to chess enthusiasts around the world. Beyond their chess, they showed that fair play and mutual respect are possible even at the highest level of competition, when both players want the same thing and know that only one can have it.\nCongratulations to Sindarov, the new world champion!\nIt was an honor and an absolute joy to commentate on this historic match.🙂🙏\n(Over.)\n#ChessConnectsUs #WorldChessChampionship #newgenerationofchess\n📷 FIDE / Y.E.Nisenbaum & Michal Walusza",
-    "ts": 1797868804,
+    "id": "2135723615438188990",
+    "url": "https://x.com/PHChess/status/2135723615438188990",
+    "handle": "PHChess",
+    "name": "Peter Heine Nielsen",
+    "text": "\"Russia🇷🇺 is represented by the Kurchakov school\"\n\nThe Suspended Chess Federation of Russia 🇷🇺 do not hide, that despite the suspension, @FIDE_chess is allowing Russian 🇷🇺 teams to play in FIDE events.",
+    "ts": 1798031164,
     "quotable": true,
     "via": null
-   }
-  ],
-  "PHChess": [
+   },
+   {
+    "id": "2135687953917817046",
+    "url": "https://x.com/ruchess_ru/status/2135687953917817046",
+    "handle": "ruchess_ru",
+    "name": "CFR",
+    "text": "Финал командного первенства мира среди школьников пройдет в Стамбуле. Россию представит Курчатовская школа https://ruchess.ru/news/all/final_komandnogo_pervenstva_mira_sredi_shkolnikov_proydet_v_stambule_/",
+    "ts": 1798022662,
+    "quotable": true,
+    "via": "PHChess"
+   },
+   {
+    "id": "2135701389997158501",
+    "url": "https://x.com/GMastrokoukos/status/2135701389997158501",
+    "handle": "GMastrokoukos",
+    "name": "George Mastrokoukos",
+    "text": "https://x.com/i/article/2135691857896132608",
+    "ts": 1798025865,
+    "quotable": true,
+    "via": "PHChess"
+   },
+   {
+    "id": "2135715149256302696",
+    "url": "https://x.com/PHChess/status/2135715149256302696",
+    "handle": "PHChess",
+    "name": "Peter Heine Nielsen",
+    "text": "Dear @Braze_Baiba, \n\nThe Riga 🇱🇻 State University is listed to participate in the World Schools Team Championship starting in Istanbul 🇹🇷 December 26, together with the Moscow 🇷🇺 based Kurchatov School. \n\nIs that in line with Latvia´s 🇱🇻 sporting boycott of Russian 🇷🇺 teams ?",
+    "ts": 1798029145,
+    "quotable": true,
+    "via": null
+   },
+   {
+    "id": "2135673237933805767",
+    "url": "https://x.com/PHChess/status/2135673237933805767",
+    "handle": "PHChess",
+    "name": "Peter Heine Nielsen",
+    "text": "The Ukrainian 🇺🇦 Chess Federation protest has been rejected by @FIDE_chess \n\nThe Moscow🇷🇺 Kurchatov School will be play in the FIDE Championship, starting in Istanbul 🇹🇷 2026, despite the schools numerous pro-war activities and Russia🇷🇺 being suspended by FIDE.\n\n@TurlovforChess",
+    "ts": 1798019153,
+    "quotable": true,
+    "via": null
+   },
    {
     "id": "2135305228681658508",
     "url": "https://x.com/PHChess/status/2135305228681658508",
@@ -1268,42 +664,53 @@
     "ts": 1797926384,
     "quotable": false,
     "via": "PHChess"
-   },
-   {
-    "id": "2135085042540122430",
-    "url": "https://x.com/PHChess/status/2135085042540122430",
-    "handle": "PHChess",
-    "name": "Peter Heine Nielsen",
-    "text": "Sindarov🇺🇿 vs. Firouzja🇫🇷 right now! \n\nA very interesting match up!\n\nhttps://www.chess.com/events/2026-speed-chess-championship/games",
-    "ts": 1797878916,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2134938738044113311",
-    "url": "https://x.com/PHChess/status/2134938738044113311",
-    "handle": "PHChess",
-    "name": "Peter Heine Nielsen",
-    "text": "Dear @FIDE_chess President @TurlovforChess \n\nThe Russian 🇷🇺 Kurchatov School is listed to participate in the FIDE championship starting in Istanbul December 26. \n\nHowever Russia is suspended by FIDE, and the School is an active supporter of Russia´s illegal invasion of Ukraine 🇺🇦",
-    "ts": 1797844035,
-    "quotable": true,
-    "via": null
    }
   ],
   "GothamChess": [],
   "SorokinaChess": [
    {
-    "id": "2134923619624976776",
-    "url": "https://x.com/wr_chess/status/2134923619624976776",
-    "handle": "wr_chess",
-    "name": "WR Chess",
-    "text": "Is your national team in?\n\nRegistration for the Pacific Islands National Teams Coaching Programme closes on 4 Jan 2027. \n\nMore info:\nhttps://wr-chess.com/news/wr-chess-opens-registration-for-the-pacific-islands-national-teams-coaching-programme-2027",
-    "ts": 1797840430,
+    "id": "2135701389997158501",
+    "url": "https://x.com/GMastrokoukos/status/2135701389997158501",
+    "handle": "GMastrokoukos",
+    "name": "George Mastrokoukos",
+    "text": "https://x.com/i/article/2135691857896132608",
+    "ts": 1798025865,
     "quotable": true,
     "via": "SorokinaChess"
+   },
+   {
+    "id": "2135725445006213303",
+    "url": "https://x.com/Meyer_Dunker/status/2135725445006213303",
+    "handle": "Meyer_Dunker",
+    "name": "Paul Meyer-Dunker",
+    "text": "The bidding process for the 2030 Chess Olympiad must be reopened. \n\nFederations were never told Qatar had withdrawn. Yet Kazakhstan miraculously submitted a bid in about a month, although Georgia was still available as reserve candidate. But Georgia then suddenly agreed to this..",
+    "ts": 1798031600,
+    "quotable": true,
+    "via": "SorokinaChess"
+   },
+   {
+    "id": "2135701389997158501",
+    "url": "https://x.com/GMastrokoukos/status/2135701389997158501",
+    "handle": "GMastrokoukos",
+    "name": "George Mastrokoukos",
+    "text": "https://x.com/i/article/2135691857896132608",
+    "ts": 1798025865,
+    "quotable": true,
+    "via": "Meyer_Dunker"
    }
   ],
   "WadimRosenstein": [],
-  "OlanderAleksi": []
+  "OlanderAleksi": [
+   {
+    "id": "2135701389997158501",
+    "url": "https://x.com/GMastrokoukos/status/2135701389997158501",
+    "handle": "GMastrokoukos",
+    "name": "George Mastrokoukos",
+    "text": "https://x.com/i/article/2135691857896132608",
+    "ts": 1798025865,
+    "quotable": true,
+    "via": "OlanderAleksi"
+   }
+  ]
  }
 }
