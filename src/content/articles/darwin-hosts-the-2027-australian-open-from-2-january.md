@@ -1,6 +1,7 @@
 ---
 title: "Darwin Hosts the 2027 Australian Open From 2 January"
 publishDate: "2026-12-24"
+publishedAt: "2026-12-24T07:59:53Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/oceania/"
 lens: "tournament-db"

@@ -1,6 +1,7 @@
 ---
 title: "Tani Adewumi, From a Homeless Shelter to Grandmaster at 16"
 publishDate: "2026-12-24"
+publishedAt: "2026-12-24T07:59:53Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/tani-adewumi-grandmaster-2026-north-american-junior-championship"
 lens: "people"

@@ -1,6 +1,7 @@
 ---
 title: "In Gukesh's India, School Nationals Draw a Record 1,909 Players"
 publishDate: "2026-12-24"
+publishedAt: "2026-12-24T07:59:53Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/15th-india-national-schools-chess-championships-break-participation-record/"
 lens: "results"

@@ -1,6 +1,7 @@
 ---
 title: "Anand's Chennai Gets the Total Chess Tour Opener in a Three-Year Deal"
 publishDate: "2026-12-24"
+publishedAt: "2026-12-24T07:59:53Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/chennai-home-of-viswanathan-anand-to-host-inaugural-round-of-total-chess-world-championship-tour-in-march-2027/"
 lens: "money-angle"
