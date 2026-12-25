@@ -95,4 +95,4 @@ Only 19 players have held the undisputed title. Magnus Carlsen held it for a dec
 
 **What is at stake.** The world title. The 2026 match, Gukesh Dommaraju against Javokhir Sindarov, had a $2.5 million prize fund, with $200,000 going to the winner of each decisive game.
 
-*Part of the World Championship cycle: [World Cup](/events/chess-world-cup/) → [Grand Swiss](/events/fide-grand-swiss/) → [Candidates](/events/candidates-tournament/) → World Championship. Last checked 3 October 2026 against FIDE's 2026 match regulations.*
+*Part of the World Championship cycle: [World Cup](/events/chess-world-cup/) → [Grand Swiss](/events/fide-grand-swiss/) → [Candidates](/events/candidates-tournament/) → World Championship.*

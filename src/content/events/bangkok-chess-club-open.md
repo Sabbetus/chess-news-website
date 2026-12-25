@@ -12,7 +12,7 @@ aliases:
   - "BCC Open"
   - "Bangkok Chess Open"
 winnersSource:
-  label: "FIDE, Chess.com, ChessBase and ChessBase India reports"
+  label: "news reports"
   url: "https://www.fide.com/vitaliy-bernadskiy-wins-21st-bangkok-chess-club-open/"
 winners:
   - { year: 2026, names: ["Dau Khuong Duy"], note: "won on tiebreak from a nine-way tie; Hua Hin" }

@@ -12,7 +12,7 @@ aliases:
   - "Menorca Open"
   - "Menorca Masters"
 winnersSource:
-  label: "FIDE, ChessBase and ChessBase India reports"
+  label: "FIDE"
   url: "https://www.fide.com/arjun-erigaisi-wins-iii-open-chess-menorca/"
 winners:
   - { year: 2026, names: ["Abhimanyu Mishra"], note: "unbeaten on 7½/9; Masters: Nihal Sarin" }

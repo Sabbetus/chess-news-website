@@ -49,5 +49,3 @@ Magnus Carlsen has dominated both, winning the rapid six times and the blitz nin
 **The format.** The rapid comes first, at 15 minutes plus 10 seconds a move. The Open is a 13-round [Swiss](/articles/swiss-system-tiebreaks/) and the women play 11 rounds in 2026, with a blitz playoff if there is a tie for first. The blitz follows at 3 minutes plus 2 seconds: 19 rounds in the Open and 15 for the women. The top four in the Open blitz then play a knockout for the title, as the top four women also did in 2025.
 
 **What is at stake.** Four world titles, two in the Open and two for women, and a combined prize fund of more than €1 million in 2026.
-
-*Last checked 25 December 2026 against the 2026 schedule and the 2025 rules.*

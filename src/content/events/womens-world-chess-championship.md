@@ -52,4 +52,4 @@ Ju Wenjun has held the title since 2018 and defended it four times. Her next cha
 
 **What is at stake.** The women's world title. In 2025 the winner received €300,000 and the loser €200,000.
 
-*Part of the women's World Championship cycle: [Women's World Cup](/events/womens-world-cup/) → Women's [Grand Swiss](/events/fide-grand-swiss/) → [Women's Candidates](/events/womens-candidates-tournament/) → Women's World Championship. Last checked 25 December 2026 against the 2025 match.*
+*Part of the women's World Championship cycle: [Women's World Cup](/events/womens-world-cup/) → Women's [Grand Swiss](/events/fide-grand-swiss/) → [Women's Candidates](/events/womens-candidates-tournament/) → Women's World Championship.*

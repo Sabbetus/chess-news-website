@@ -77,5 +77,3 @@ The Soviet Union won almost every open title from 1952 to 1990. Since then the g
 **The format.** An 11-round Swiss between teams. All four boards play at once, and the team that scores more game points wins the match. Classical time control, 90 minutes for 40 moves plus extra time after.
 
 **What is at stake.** Teams are ranked by match points: 2 for a match win, 1 for a draw. Ties are broken by Sonneborn-Berger, which rewards results against stronger teams. Players also win individual medals on each board, by performance rating.
-
-*Last checked 3 October 2026 against the 2026 Olympiad in Samarkand.*

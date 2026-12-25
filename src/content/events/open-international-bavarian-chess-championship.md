@@ -23,7 +23,7 @@ nextEdition:
   sourceUrl: "https://en.chessbase.com/post/tegernsee-open-2026-r9"
   checked: 2026-11-09
 winnersSource:
-  label: "chess-results.com, ChessBase, the organisers and published winner lists"
+  label: "chess-results.com"
   url: "https://chess-results.com/tnr1434293.aspx?lan=1"
 winners:
   - { year: 2026, names: ["Krishnan Sasikiran"], note: "29th edition, 7½/9, on tiebreak" }
@@ -65,10 +65,6 @@ reviewStatus: "published"
 updatedDate: "2026-12-25"
 ---
 
-The Open International Bavarian Chess Championship, known in German as the OIBM, is a Swiss open played every autumn in the Tegernsee valley south of Munich. The first edition, in 1997, was won by Gerald Hertneck. For many years it was played in Bad Wiessee, and it now takes place at the Gut Kaltenbrunn estate on the northern shore of the lake, in Gmund.
+The Open International Bavarian Chess Championship, known in German as the OIBM, has been played every autumn in the Tegernsee valley south of Munich since 1997, when Gerald Hertneck won the first edition. It moved from Bad Wiessee to the Gut Kaltenbrunn estate on the lake's northern shore.
 
-It draws one of the largest fields of any tournament in Germany, more than 500 players in recent years, with professionals at the top and club players of every level below them. The 2025 edition was won by Amin Tabatabaei with 8/9, a point clear of the field. Jan-Christian Schröder's win in 2022 made him the first German winner since 2011.
-
-Accelerated pairings bring the top seeds together sooner than in a plain Swiss, and with so many players the title often comes down to tiebreaks. A field this strong also offers norm chances: Roven Vogel completed his grandmaster title at Tegernsee in 2023.
-
-*Last checked 9 November 2026, after the 29th edition (won by Krishnan Sasikiran on tiebreak). Winners from 2021 on are checked against the final standings and reports; earlier years come from published winner lists.*
+With more than 500 players in recent years, it is one of the largest tournaments in Germany. Amin Tabatabaei won in 2025 with 8/9, and Krishnan Sasikiran won in 2026 on tiebreak.

@@ -44,4 +44,4 @@ The field qualifies through the World Cup, the Grand Swiss, the FIDE Circuit and
 
 **What is at stake.** Only first place counts. The winner plays the reigning champion in the [World Championship](/events/world-chess-championship/) match. The 2026 prize fund was about $1 million.
 
-*Part of the World Championship cycle: [World Cup](/events/chess-world-cup/) → [Grand Swiss](/events/fide-grand-swiss/) → Candidates → [World Championship](/events/world-chess-championship/). Last checked 3 October 2026 against FIDE's 2026 regulations.*
+*Part of the World Championship cycle: [World Cup](/events/chess-world-cup/) → [Grand Swiss](/events/fide-grand-swiss/) → Candidates → [World Championship](/events/world-chess-championship/).*

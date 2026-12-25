@@ -64,5 +64,3 @@ The modern event is one of the strongest closed tournaments of the year: a twelv
 **The format.** A single round robin of 11 rounds at classical time control. Since 2014 the event has been a round robin; between 1999 and 2013 it was mostly a larger Swiss.
 
 **What is at stake.** The national title and prize money, plus places in the next FIDE World Cup for the top finishers. A tie for first place is settled by a playoff of rapid games and, if needed, Armageddon, not by tiebreak scores.
-
-*Last checked 22 October 2026 against the 2026 edition.*

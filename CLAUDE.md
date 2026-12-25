@@ -288,8 +288,12 @@
   event works from its one-line format: title-cycle and team events, and
   special formats (Norway Chess, Speed Chess, Total Chess, Grand Chess
   Tour, World Rapid & Blitz). Regular opens and invitational round-robins
-  don't get it; anything distinctive goes in the main text. The U.S.
-  Championship keeps its section.
+  don't get it, and its content isn't moved elsewhere on the page. The
+  U.S. Championship keeps its section.
+- **Event pages stay short** (user's call, 2026-12-25). The history is
+  about 60-100 words, like the other opens: who, where, since when, a few
+  notable winners. No tiebreak details, no notes on similarly named
+  events, no "last checked" or where-we-sourced-it lines.
 
 - **Morning batch: fix and publish** (user's rule, 2026-11-03). The
   morning check no longer waits for approval. Review the draft PR as

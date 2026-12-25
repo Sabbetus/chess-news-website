@@ -48,5 +48,3 @@ Carlsen has won it seven times. In 2026 the event moved from Stavanger to Oslo, 
 **The format.** Everyone plays everyone twice, over ten rounds, with 120 minutes each and a 10-second increment only from move 41. A classical win is worth three points. After a draw the same two players go straight into armageddon: White has 10 minutes, Black has 7, and Black wins if that game is drawn too. The armageddon winner takes 1½ points and the loser 1, so nobody leaves a round level.
 
 **What is at stake.** The title and prize money. Because a classical win is worth twice as much as a draw followed by an armageddon win, one decisive game can turn the standings around.
-
-*Last checked 25 December 2026 against the 2026 regulations.*

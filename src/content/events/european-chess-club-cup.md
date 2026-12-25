@@ -80,5 +80,3 @@ The women's event is dominated by Cercle d'Echecs de Monte-Carlo, record winners
 **The format.** A 7-round Swiss between teams. In the open section six boards play at once, with two reserves; in the women's section four boards, with one reserve. Each game counts for the team score, and the team scoring more game points wins the match.
 
 **What is at stake.** Teams are ranked on match points. With so many teams and only seven rounds, the top seeds are paired against much lower-rated clubs early on, so the decisive meetings between favourites usually come in the second half. From 2026 the top open teams also qualify for the new European Chess Super League.
-
-*Last checked 19 October 2026 against the 41st edition in Budva.*

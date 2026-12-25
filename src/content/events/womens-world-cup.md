@@ -39,4 +39,4 @@ It has already produced a surprise winner: in 2025, 19-year-old Divya Deshmukh w
 
 **What is at stake.** The top three in 2025 qualified for the [Women's Candidates](/events/womens-candidates-tournament/). The 2025 prize fund was about $690,000, with $50,000 for the winner.
 
-*Part of the women's World Championship cycle: Women's World Cup → Women's [Grand Swiss](/events/fide-grand-swiss/) → [Women's Candidates](/events/womens-candidates-tournament/) → [Women's World Championship](/events/womens-world-chess-championship/). Last checked 25 December 2026 against the 2025 edition and FIDE's announcement of the 2027 format.*
+*Part of the women's World Championship cycle: Women's World Cup → Women's [Grand Swiss](/events/fide-grand-swiss/) → [Women's Candidates](/events/womens-candidates-tournament/) → [Women's World Championship](/events/womens-world-chess-championship/).*

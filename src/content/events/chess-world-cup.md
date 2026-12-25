@@ -46,4 +46,4 @@ Its knockout format makes upsets common, and the event has launched several care
 
 **What is at stake.** The top three qualify for the [Candidates](/events/candidates-tournament/). The 2025 prize fund was $2 million, with $120,000 for the winner.
 
-*Part of the World Championship cycle: World Cup → [Grand Swiss](/events/fide-grand-swiss/) → [Candidates](/events/candidates-tournament/) → [World Championship](/events/world-chess-championship/). Last checked 3 October 2026 against the 2025 edition.*
+*Part of the World Championship cycle: World Cup → [Grand Swiss](/events/fide-grand-swiss/) → [Candidates](/events/candidates-tournament/) → [World Championship](/events/world-chess-championship/).*

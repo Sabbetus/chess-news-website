@@ -89,5 +89,3 @@ The league was founded in 1974 in four regional groups, with a final for the nat
 **The format.** Every team plays every other team once, 15 rounds in all. From 2026/27 the rounds are played over five weekends of three rounds each, with the last weekend at a single venue (Neuwied, 2 to 4 April 2027). Players have 90 minutes for 40 moves and 30 more for the rest of the game, with 30 seconds added per move.
 
 **What is at stake.** A match win is worth two match points and a draw one; board points only separate teams level on match points. The champion is German team champion, and three teams are relegated to the 2. Bundesliga.
-
-*Last checked 19 October 2026 against the 2026/27 season.*

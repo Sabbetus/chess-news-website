@@ -1,11 +1,11 @@
 ---
 name: "Sunway Sitges Chess Festival"
-summary: "The big December open on the Catalan coast, a ten-round Swiss held since 2014 where the top places are settled by blitz playoffs."
+summary: "The big December open on the Catalan coast, held since 2014."
 category: "open"
 frequency: "Annual, December"
 founded: 2014
 location: "Hotel Sunway Playa Golf & Spa, Sitges, Spain"
-format: "Ten-round Swiss open (nine rounds until 2017), with blitz playoffs for tied top places"
+format: "Ten-round Swiss open"
 officialUrl: "https://sunwaychessfestival.com/en/sitges/"
 aliases:
   - "Sunway Sitges International Chess Festival"
@@ -20,15 +20,15 @@ nextEdition:
   sourceUrl: "https://sunwaychessfestival.com/en/sitges/"
   checked: 2026-12-25
 winnersSource:
-  label: "the festival's results archive and ChessBase reports"
+  label: "Sunway Sitges"
   url: "https://sunwaychessfestival.com/en/sitges/results/2018_A"
 winners:
   - { year: 2026, names: ["Brandon Jacobson"], note: "13th edition, 9/10" }
-  - { year: 2025, names: ["Mahdi Gholami Orimi"], note: "12th edition, 8/10, blitz playoff" }
-  - { year: 2024, names: ["Savva Vetokhin"], note: "11th edition, 8/10, blitz playoff" }
+  - { year: 2025, names: ["Mahdi Gholami Orimi"], note: "12th edition, 8/10" }
+  - { year: 2024, names: ["Savva Vetokhin"], note: "11th edition, 8/10" }
   - { year: 2023, names: ["Abhimanyu Puranik"], note: "10th edition, 8½/10" }
   - { year: 2022, names: ["Kirill Alekseenko"], note: "9th edition, 8½/10" }
-  - { year: 2021, names: ["Nodirbek Abdusattorov"], note: "8th edition, 8/10, blitz playoff" }
+  - { year: 2021, names: ["Nodirbek Abdusattorov"], note: "8th edition, 8/10" }
   - { year: 2020, names: ["Ivan Cheparinov"], note: "7th edition, 8/10" }
   - { year: 2019, names: ["Anton Korobov"], note: "6th edition, 8½/10" }
   - { year: 2018, names: ["Àlvar Alonso Rosell"], note: "5th edition, 8/10" }
@@ -45,12 +45,6 @@ reviewStatus: "published"
 updatedDate: "2026-12-25"
 ---
 
-The Sunway Sitges Chess Festival is played every December at a seafront town about 35 kilometres south-west of Barcelona. Vladimir Baklan won the first edition in 2014, and it has been held every year since, including 2020. No one has won it twice.
+The Sunway Sitges Chess Festival is played every December in a seaside town just south-west of Barcelona. Vladimir Baklan won the first edition in 2014, and no one has won it twice.
 
-Several winners were on their way up. Nodirbek Abdusattorov won a four-way playoff here in December 2021, days before he became World Rapid Champion at 17. Savva Vetokhin was 15 when he won in 2024. Brandon Jacobson's 9/10 in 2026 is the highest winning score so far.
-
-What sets it apart from most opens is how ties are broken. Players level near the top play blitz for the places instead of being separated by a calculation, and the title itself was decided that way in 2021, 2024 and 2025. Open A had 329 players in 2023 and 191 in 2026, with a smaller Group B alongside.
-
-It is a different event from the older Vila de Sitges open, played in the same town in summer.
-
-*Last checked 25 December 2026, after the 13th edition. The winners from 2014 to 2018 come from the festival's own results archive (2015 from its round-by-round results and FIDE's tournament report), later ones from ChessBase's reports.*
+Several winners were on their way up. Nodirbek Abdusattorov won in 2021, days before he became World Rapid Champion at 17, and Savva Vetokhin was 15 when he won in 2024. Brandon Jacobson's 9/10 in 2026 is the highest winning score so far.

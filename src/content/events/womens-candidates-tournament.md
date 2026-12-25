@@ -51,4 +51,4 @@ Vaishali Rameshbabu won the 2026 edition in Cyprus, beating Kateryna Lagno in th
 
 **What is at stake.** The winner plays the champion for the title in the [Women's World Championship](/events/womens-world-chess-championship/) match. The 2026 prize fund was at least €300,000.
 
-*Part of the women's World Championship cycle: [Women's World Cup](/events/womens-world-cup/) → Women's [Grand Swiss](/events/fide-grand-swiss/) → Women's Candidates → [Women's World Championship](/events/womens-world-chess-championship/). Last checked 25 December 2026 against the 2026 edition.*
+*Part of the women's World Championship cycle: [Women's World Cup](/events/womens-world-cup/) → Women's [Grand Swiss](/events/fide-grand-swiss/) → Women's Candidates → [Women's World Championship](/events/womens-world-chess-championship/).*
