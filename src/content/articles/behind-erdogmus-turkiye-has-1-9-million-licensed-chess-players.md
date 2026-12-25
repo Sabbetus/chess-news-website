@@ -1,6 +1,7 @@
 ---
 title: "Behind Erdoğmuş, Türkiye Has 1.9 Million Licensed Chess Players"
 publishDate: "2026-12-25"
+publishedAt: "2026-12-25T07:57:19Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/timur-turlov-and-enes-efendioglu-discuss-world-rapid-and-blitz-championships-and-the-rise-of-turkish-chess/"
 lens: "people"

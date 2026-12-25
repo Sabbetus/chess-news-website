@@ -1,6 +1,7 @@
 ---
 title: "Brandon Jacobson Wins Sitges as Jules Moussard Takes Third Place"
 publishDate: "2026-12-25"
+publishedAt: "2026-12-25T07:57:19Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/sunway-sitges-2026-final-report"
 lens: "results"
