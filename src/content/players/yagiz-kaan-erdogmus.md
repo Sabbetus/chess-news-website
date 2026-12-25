@@ -7,8 +7,8 @@ federation: "TUR"
 title: "GM"
 titleYear: 2024
 peakRating:
-  rating: 2716
-  month: "August 2026"
+  rating: 2731
+  month: "October 2026"
 aliases:
   - "Yagiz Erdogmus"
   - "Yağız Erdoğmuş"

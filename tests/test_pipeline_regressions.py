@@ -1666,3 +1666,10 @@ def test_earning_the_grandmaster_title_gets_the_title_bonus():
     """2026-12-24: "Tani Adewumi Earns Grandmaster Title" missed the +15."""
     assert selection.TITLE_NORM_RE.search("16-Year-Old Tani Adewumi Earns Grandmaster Title, America's 3rd Black GM")
     assert not selection.TITLE_NORM_RE.search("Grandmaster title revoked")
+
+
+def test_slug_keeps_accented_letters_as_plain_ones():
+    # 2026-12-25: "Türkiye Hosts ..." became "t-rkiye-hosts-...".
+    import draft
+
+    assert draft.slugify("Türkiye Hosts Erdoğmuş, Łódź and Işık") == "turkiye-hosts-erdogmus-lodz-and-isik"

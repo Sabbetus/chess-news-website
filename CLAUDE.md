@@ -385,6 +385,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-22 | medium | 4 | 3,494 | 3,117 | $0.57 | 0 | 4 |
 | 2026-12-23 | low | 2 | 3,542 | 3,300 | $0.33 | 1 | 3 |
 | 2026-12-24 | low | 4 | 2,515 | 2,102 | $0.39 | 0 | 5 |
+| 2026-12-25 | low | 2 | 3,411 | 2,808 | $0.34 | 0 | 3 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -409,8 +410,9 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 0.**
-- 2026-12-24: pending (morning batch below).
+- **Current review-acceptance streak: 1.**
+- 2026-12-25: pending (morning batch below).
+- 2026-12-24: accepted (silence, 0 -> 1).
 - 2026-12-23: user found a missed problem (3 -> 0): Erdogmus had no link in
   the Oro piece's list. His page lacked the short name (added, with three
   other players'), and names already linked in the text were left plain in
@@ -668,7 +670,22 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 0 consecutive clean batches.**
+- **Current streak: 1 consecutive clean batch.**
+- 2026-12-25: drafts/2026-12-25 clean (streak 0 -> 1). Cron run at 07:30;
+  X watch 10/29. Two pieces: FIDE's Turlov-Efendioglu meeting on Turkish
+  chess (50), ChessBase's Sunway Sitges final (15). Dropped as covered:
+  ChessBase's/FIDE's North American Junior report (Adewumi). Minor: the
+  Turkish piece's headline and opening said "tomorrow" (now dated, headline
+  names Erdogmus), Russia's 2012 women's Olympiad gold cut (Russia rule),
+  "He also made a forecast" after the Ramesh line (Efendioglu), the
+  December rating added (2719, 21st), the photo was the 22 December one
+  (now his other one), lens people; Sitges captions and social hashtag.
+  Player page: Erdogmus's peak is 2731 (October). Checked: every claim
+  against FIDE and ChessBase, every Jacobson and Vetoshko result and the
+  board (Moussard-Jacobson 0-1) against the Lichess broadcast, Ramesh's
+  contract against the federation's post, photos, 14-day phrases, the built
+  pages' automatic links. Fixed at the source: slugs turn accented letters
+  into plain ones ("t-rkiye" -> "turkiye").
 - 2026-12-24: drafts/2026-12-24 reset (streak stays at 0). Cron run at
   07:12; X watch 26/29. Four pieces: FIDE's Total Chess Tour opener in
   Chennai (95, rescored 65), its India school nationals (85, rescored 35),

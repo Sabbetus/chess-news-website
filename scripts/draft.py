@@ -22,6 +22,7 @@ Every article carries two independent pieces of metadata:
 
 import json
 import re
+import unicodedata
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -675,7 +676,12 @@ the full article body in Markdown, 300-600 words If you use section subheadings,
 
 
 def slugify(title: str) -> str:
-    slug = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+    # Accented letters become their plain form ("Türkiye" -> "turkiye", not
+    # "t-rkiye", caught 2026-12-25).
+    plain = title.translate(str.maketrans("ıİøØłŁđĐ", "iIoOlLdD"))
+    plain = unicodedata.normalize("NFKD", plain.replace("ß", "ss"))
+    plain = "".join(c for c in plain if not unicodedata.combining(c))
+    slug = re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")
     return slug[:80].rstrip("-")
 
 
