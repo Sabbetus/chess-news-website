@@ -283,6 +283,14 @@
   in the same PR (check the edit in review); its Titles list is built from
   the event pages, so it needs no edit.
 
+- **"How it works" on event pages is for unusual events only** (user's
+  call, 2026-12-25). Include it when a chess fan couldn't guess how the
+  event works from its one-line format: title-cycle and team events, and
+  special formats (Norway Chess, Speed Chess, Total Chess, Grand Chess
+  Tour, World Rapid & Blitz). Regular opens and invitational round-robins
+  don't get it; anything distinctive goes in the main text. The U.S.
+  Championship keeps its section.
+
 - **Morning batch: fix and publish** (user's rule, 2026-11-03). The
   morning check no longer waits for approval. Review the draft PR as
   always, apply the fixes judged appropriate, drop what existing rules

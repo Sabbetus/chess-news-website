@@ -24,9 +24,19 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ADivya_Deshmukh_in_2025.jpg"
   caption: "Divya Deshmukh, champion 2025"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-25"
 ---
 
 The Women's World Cup was launched in 2021 as the women's counterpart to the open World Cup, and qualifies its top finishers for the Women's Candidates.
 
 It has already produced a surprise winner: in 2025, 19-year-old Divya Deshmukh won in Batumi, beating Koneru Humpy in the final and earning the grandmaster title along the way.
+
+## How it works
+
+**Who plays.** 107 players in 2025, with the top 21 seeds skipping the first round. From 2027 the field grows to 128.
+
+**The format.** In 2025 it was a straight knockout: two classical games per match, then rapid, then blitz if the players were still level. From 2027 it starts with two Swiss pools of nine rounds, played at 45 minutes plus 30 seconds a move. The top eight from each pool go into a 16-player knockout with classical games.
+
+**What is at stake.** The top three in 2025 qualified for the [Women's Candidates](/events/womens-candidates-tournament/). The 2025 prize fund was about $690,000, with $50,000 for the winner.
+
+*Part of the women's World Championship cycle: Women's World Cup → Women's [Grand Swiss](/events/fide-grand-swiss/) → [Women's Candidates](/events/womens-candidates-tournament/) → [Women's World Championship](/events/womens-world-chess-championship/). Last checked 25 December 2026 against the 2025 edition and FIDE's announcement of the 2027 format.*

@@ -34,9 +34,19 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AVincent_Keymer_2026_Norway_Chess.jpg"
   caption: "Vincent Keymer, Norway Chess 2026"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-25"
 ---
 
 Norway Chess was founded in 2013 and quickly became one of the strongest events on the calendar, helped by Magnus Carlsen's home appeal. Since 2019 every drawn classical game is followed by an armageddon game for extra points, which guarantees decisive results every day.
 
 Carlsen has won it seven times. In 2026 the event moved from Stavanger to Oslo, and Rameshbabu Praggnanandhaa became the first Indian winner, beating Carlsen in both of their classical games.
+
+## How it works
+
+**Who plays.** Six invited players in the main event and six in Norway Chess Women.
+
+**The format.** Everyone plays everyone twice, over ten rounds, with 120 minutes each and a 10-second increment only from move 41. A classical win is worth three points. After a draw the same two players go straight into armageddon: White has 10 minutes, Black has 7, and Black wins if that game is drawn too. The armageddon winner takes 1½ points and the loser 1, so nobody leaves a round level.
+
+**What is at stake.** The title and prize money. Because a classical win is worth twice as much as a draw followed by an armageddon win, one decisive game can turn the standings around.
+
+*Last checked 25 December 2026 against the 2026 regulations.*

@@ -49,15 +49,7 @@ The Sunway Sitges Chess Festival is played every December at a seafront town abo
 
 Several winners were on their way up. Nodirbek Abdusattorov won a four-way playoff here in December 2021, days before he became World Rapid Champion at 17. Savva Vetokhin was 15 when he won in 2024. Brandon Jacobson's 9/10 in 2026 is the highest winning score so far.
 
-## How it works
-
-**Who plays.** Grandmasters, title hopefuls and strong club players share the main event, Open A, and a separate Group B is played alongside it. Open A had 329 players in 2023 and 191 in 2026, when 10 grandmasters and 20 international masters took part.
-
-**The format.** Ten rounds of classical chess, paired as a [Swiss](/articles/swiss-system-tiebreaks/). In 2026 players had 90 minutes for 40 moves and 30 minutes for the rest, with a 30-second increment, and a rest day after round five.
-
-**The playoffs.** Most opens separate tied players by a calculation. Sitges makes them play blitz for the top places instead. The title itself was decided that way in 2021, 2024 and 2025.
-
-**What is at stake.** The 2026 winner took €5,000 from a €23,750 prize fund. Norms matter as much to many entrants: Aman Hambleton completed his grandmaster title here in 2017.
+What sets it apart from most opens is how ties are broken. Players level near the top play blitz for the places instead of being separated by a calculation, and the title itself was decided that way in 2021, 2024 and 2025. Open A had 329 players in 2023 and 191 in 2026, with a smaller Group B alongside.
 
 It is a different event from the older Vila de Sitges open, played in the same town in summer.
 

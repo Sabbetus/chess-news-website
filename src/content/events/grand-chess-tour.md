@@ -32,9 +32,19 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ARameshbabu_Praggnanandhaa_in_2023_%2852638384854%29.jpg"
   caption: "Rameshbabu Praggnanandhaa in 2023, who won the 2026 Grand Chess Tour"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-25"
 ---
 
 The Grand Chess Tour was announced at the Saint Louis Chess Club in 2015 to link the world's top invitational events into one season with a single overall winner.
 
 Today it combines classical events, such as the Sinquefield Cup and the Super Chess Classic in Romania, with rapid and blitz legs in Europe and the United States, ending with a knockout finals in St. Louis. Rameshbabu Praggnanandhaa won the 2026 tour, beating Fabiano Caruana in the final.
+
+## How it works
+
+**Who plays.** A small group of invited full-tour players, nine in 2026, joined at each stop by wildcards who don't count in the tour standings.
+
+**The format.** Five events in 2026: two classical (Bucharest and the [Sinquefield Cup](/events/sinquefield-cup/)) and three in rapid and blitz (Warsaw, Zagreb and St. Louis). Each finish earns tour points, from 13 for an outright win down to 1 for tenth. The top four go to the finals, a knockout in which every match mixes two classical, two rapid and four blitz games. A classical win is worth three times as much as a blitz win.
+
+**What is at stake.** The tour title and a share of about $2 million in prize money over the season, with $200,000 for the winner of the finals.
+
+*Last checked 25 December 2026 against the 2026 season.*

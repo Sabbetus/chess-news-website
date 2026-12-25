@@ -36,9 +36,19 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ALei_Tingjie_-_Vaishali%2C_Women%27s_Candidates_Tournament_2024.jpg"
   caption: "Lei Tingjie vs Vaishali, 2024"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-25"
 ---
 
 The Women's Candidates was first held in 1967 and ran until 1997, then disappeared while the women's title was decided by knockout events. It returned in 2019 and now uses the same eight-player, double round-robin format as the open Candidates.
 
 Vaishali Rameshbabu won the 2026 edition in Cyprus, beating Kateryna Lagno in the final round to finish on 8½/14. She will challenge Ju Wenjun for the title in 2027.
+
+## How it works
+
+**Who plays.** Eight players. For 2026: the top three at the [Women's World Cup](/events/womens-world-cup/), the top two at the Women's [Grand Swiss](/events/fide-grand-swiss/), the top two in the Women's Grand Prix, and one more from a ranking of results in FIDE women's events.
+
+**The format.** A double round-robin: everyone plays everyone twice, once with each colour, over 14 rounds. Players have 90 minutes for 40 moves and 30 more for the rest of the game, with 30 seconds added per move. A tie for first goes to faster playoff games.
+
+**What is at stake.** The winner plays the champion for the title in the [Women's World Championship](/events/womens-world-chess-championship/) match. The 2026 prize fund was at least €300,000.
+
+*Part of the women's World Championship cycle: [Women's World Cup](/events/womens-world-cup/) → Women's [Grand Swiss](/events/fide-grand-swiss/) → Women's Candidates → [Women's World Championship](/events/womens-world-chess-championship/). Last checked 25 December 2026 against the 2026 edition.*

@@ -62,4 +62,4 @@ Gopal, 37, became Kerala's first GM in 2007 at 18. He finished fourth here in 20
 
 Another strong finish would better that. The field of 548 players has plenty of rivals with 2500-plus ratings still within half a point.
 
-For how the Swiss system pairs leaders against each other in the closing rounds, see our guide to [how the event works](/events/open-international-bavarian-chess-championship/#how-it-works).
+For how the Swiss system pairs leaders against each other in the closing rounds, see our guide to [Swiss tournaments and tiebreaks](/articles/swiss-system-tiebreaks/).
