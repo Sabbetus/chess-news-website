@@ -15,6 +15,7 @@ image:
   credit: "Barnos, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJules_Moussard_und_Ruben_Gideon_K%C3%B6llner_26-4-26.jpg"
   caption: "Jules Moussard (left) in 2026"
+eventResult: { event: "sunway-sitges-chess-festival", year: 2026, winners: ["Brandon Jacobson"] }
 gameEmbed:
   url: "https://lichess.org/embed/broadcast/sunway-sitges-2026-group-a/round-8/QhYabBGe/quUzwJlR"
 gameCaption: "Round 8: Moussard - Jacobson, 0-1"
