@@ -217,6 +217,16 @@ const currentLabel =
       })();
     </script>
 
+    <!-- Events for things a page view can't show: puzzles, boards, shares
+         and searches (user's call, 2026-12-27). Does nothing for an
+         opted-out reader, who never gets gtag. New events belong on the
+         privacy page too. -->
+    <script is:inline>
+      window.trackEvent = function (name, params) {
+        if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+      };
+    </script>
+
     <!-- Google tag (gtag.js), gated on the opt-out set from /privacy/.
          Injected from script rather than a plain <script src> so that an
          opted-out visitor never issues the request at all: a tag that

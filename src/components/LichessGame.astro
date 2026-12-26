@@ -39,6 +39,17 @@ const initialSrc = `${url}?bg=system`;
     frames.forEach(function (frame) {
       frame.src = frame.getAttribute('data-embed-base') + '?bg=' + bg;
     });
+    // Clicks inside Lichess's frame can't be seen from here, but the page
+    // loses focus to the frame on the first one.
+    var used = false;
+    window.addEventListener('blur', function () {
+      setTimeout(function () {
+        var el = document.activeElement;
+        if (used || !el || !el.classList.contains('lichess-embed-frame')) return;
+        used = true;
+        window.trackEvent('board_use', { board_type: 'lichess' });
+      }, 0);
+    });
   })();
 </script>
 

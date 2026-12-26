@@ -214,6 +214,23 @@ const data = JSON.stringify(puzzles);
     let token = 0;
     const squares = new Map<string, HTMLElement>();
 
+    // Puzzle events for analytics, each once per puzzle and page view. The
+    // level is the weekday of a daily puzzle or the practice puzzle's own
+    // hundred ("1500s"); the reader's rating is never sent.
+    const tracked = new Set<string>();
+    function track(name: string, extra: Record<string, string> = {}) {
+      const key = `${name} ${puzzle.id}`;
+      if (tracked.has(key)) return;
+      tracked.add(key);
+      (window as any).trackEvent?.(name, {
+        puzzle_type: isDaily ? 'daily' : 'practice',
+        puzzle_level: isDaily
+          ? WEEKDAYS[new Date((puzzle.date ?? today) + 'T12:00:00').getDay()]
+          : `${Math.floor(puzzle.rating / 100) * 100}s`,
+        ...extra,
+      });
+    }
+
     // The meta line under the buttons: rating and streak while solving, the
     // puzzle's details once it is finished.
     function showStats() {
@@ -344,6 +361,7 @@ const data = JSON.stringify(puzzles);
       done = true;
       busy = false;
       const clean = solvedByReader && mistakes === 0;
+      track('puzzle_finish', { puzzle_result: clean ? 'first_try' : solvedByReader ? 'solved' : 'solution' });
       let ratingLine = '';
       let change: number | null = null;
       // Each puzzle counts toward the rating once, the first time it is
@@ -406,6 +424,7 @@ const data = JSON.stringify(puzzles);
       }
       const move = parseUci(uci)!;
       if (!pos.isLegal(move)) return;
+      track('puzzle_start');
       const test = pos.clone();
       test.play(move);
       const lastMove = step === puzzle.moves.length - 1;
@@ -526,6 +545,7 @@ const data = JSON.stringify(puzzles);
         return begin();
       }
       if (act === 'next') {
+        if (e.isTrusted) track('puzzle_next');
         prompt.textContent = 'Loading the next puzzle…';
         const mine = token;
         const fresh = await practicePuzzle();
@@ -541,6 +561,7 @@ const data = JSON.stringify(puzzles);
         return begin();
       }
       if (done || busy) return;
+      track('puzzle_start');
       if (act === 'hint') {
         // A second press takes the hint away again (the puzzle still counts
         // as solved with help).

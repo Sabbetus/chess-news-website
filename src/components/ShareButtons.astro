@@ -38,6 +38,7 @@ const { url, title } = Astro.props;
       clearTimeout(timer);
       copy.classList.toggle('copied', ok);
       label.textContent = ok ? 'Copied' : 'Copy';
+      if (ok) window.trackEvent('share', { method: 'copy_link' });
       done.textContent = ok ? 'Link copied' : 'Press and hold the address bar to copy';
       timer = setTimeout(function () {
         copy.classList.remove('copied');
@@ -49,7 +50,9 @@ const { url, title } = Astro.props;
     if (navigator.share) {
       native.hidden = false;
       native.addEventListener('click', function () {
-        navigator.share({ title: title, url: url }).catch(function () {});
+        navigator.share({ title: title, url: url }).then(function () {
+          window.trackEvent('share', { method: 'share_sheet' });
+        }, function () {});
       });
     }
     copy.addEventListener('click', function () {

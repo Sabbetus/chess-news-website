@@ -95,7 +95,25 @@
       return n;
     }
 
+    // The finished search goes to analytics, not every keystroke: once the
+    // reader stops typing, picks a result or leaves the box. Nothing that
+    // could be an email address or a phone number is sent.
+    var pending = null;
+    var sent = {};
+    var sendTimer;
+    function sendSearch() {
+      clearTimeout(sendTimer);
+      var s = pending;
+      pending = null;
+      if (!s || s.term.length < 3 || sent[s.term] || /@|\d{6}/.test(s.raw.replace(/[\s()+.-]/g, ''))) return;
+      sent[s.term] = true;
+      window.trackEvent('search', { search_term: s.term.slice(0, 80), search_found: s.found ? 'yes' : 'no' });
+    }
+
     function render(matches, query) {
+      clearTimeout(sendTimer);
+      pending = query ? { term: query, raw: input.value, found: matches.length > 0 } : null;
+      if (pending) sendTimer = setTimeout(sendSearch, 2000);
       results.innerHTML = '';
       if (!query) {
         results.hidden = true;
@@ -165,6 +183,8 @@
     input.addEventListener('input', function () {
       search(input.value);
     });
+    input.addEventListener('blur', sendSearch);
+    results.addEventListener('click', sendSearch);
     input.addEventListener('focus', function () {
       if (input.value.trim()) search(input.value);
     });

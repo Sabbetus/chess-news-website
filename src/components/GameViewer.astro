@@ -140,6 +140,13 @@ const data = JSON.stringify(positions);
     const moveButtons = root.querySelectorAll<HTMLButtonElement>('.gv-move');
     const list = root.querySelector<HTMLElement>('.gv-moves')!;
     let current = 0;
+    // One event per page view: did the reader use the board at all?
+    let used = false;
+    function track() {
+      if (used) return;
+      used = true;
+      (window as any).trackEvent?.('board_use', { board_type: 'own' });
+    }
 
     // Slide the moved piece from its old square instead of jumping
     // (user's call, 2026-11-07: instant moves were unnerving). Only for a
@@ -218,13 +225,14 @@ const data = JSON.stringify(positions);
     root.addEventListener('click', (e) => {
       const t = (e.target as HTMLElement).closest<HTMLElement>('[data-ply],[data-go]');
       if (!t) return;
+      track();
       if (t.dataset.ply) return render(Number(t.dataset.ply));
       const go = t.dataset.go;
       render(go === 'first' ? 0 : go === 'last' ? positions.length - 1 : go === 'prev' ? current - 1 : current + 1);
     });
     root.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowLeft') { render(current - 1); e.preventDefault(); }
-      if (e.key === 'ArrowRight') { render(current + 1); e.preventDefault(); }
+      if (e.key === 'ArrowLeft') { track(); render(current - 1); e.preventDefault(); }
+      if (e.key === 'ArrowRight') { track(); render(current + 1); e.preventDefault(); }
     });
 
     // In-article move links: href="#ply-45".
@@ -232,6 +240,7 @@ const data = JSON.stringify(positions);
       const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#ply-"]');
       if (!a) return;
       e.preventDefault();
+      track();
       render(Number(a.getAttribute('href')!.slice(5)));
       root.scrollIntoView({ behavior: 'smooth', block: 'center' });
     });
