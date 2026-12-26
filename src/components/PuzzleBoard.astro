@@ -113,6 +113,9 @@ const data = JSON.stringify(puzzles);
   function rollNumber(el: HTMLElement, from: number, to: number) {
     el.textContent = String(to);
     if (from === to || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Whole-pixel lines, or the strips stop a fraction off the digits
+    // that stand still.
+    el.style.lineHeight = `${Math.round(parseFloat(getComputedStyle(el).lineHeight))}px`;
     const up = to > from;
     const width = Math.max(String(from).length, String(to).length);
     const roll = document.createElement('span');
