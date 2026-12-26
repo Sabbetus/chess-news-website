@@ -557,19 +557,19 @@ const data = JSON.stringify(puzzles);
 </script>
 
 <style>
-  /* Desktop: the board on the right, everything else beside it, the week
+  /* Desktop: the board on the left (user's call, 2026-12-26), everything else beside it, the week
      chart taking up the slack so both sides end level. */
   .pz {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) min(var(--pz-size, 460px), 50%);
+    grid-template-columns: min(var(--pz-size, 460px), 50%) minmax(0, 1fr);
     grid-template-rows: auto auto 1fr auto auto auto;
     grid-template-areas:
-      'kind board'
-      'intro board'
-      'week board'
-      'prompt board'
-      'controls board'
-      'meta board';
+      'board kind'
+      'board intro'
+      'board week'
+      'board prompt'
+      'board controls'
+      'board meta';
     column-gap: 44px;
   }
   .pz-intro { grid-area: intro; }
