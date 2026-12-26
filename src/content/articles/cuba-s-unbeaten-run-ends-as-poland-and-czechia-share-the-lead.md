@@ -23,7 +23,7 @@ The match itself was tight. Marcin Molenda drew Carlos Larduet Despaigne, Aleksa
 
 The Czech Republic seized the same opening. Three games against Israel ended level, but Anna Ryvova's win over Aleksandra Aleksandrova on Board 4 gave the Czechs an identical 2½–1½ scoreline, enough to pull them level with Poland at the top on 9 match points. The two co-leaders now meet each other directly in Round 6, a fixture that will settle who actually leads outright.
 
-Behind them, the chase pack tightened too. The Philippines beat Croatia 2½–1½, IBCA beat Germany by the same margin, and the USA beat Argentina 3–1. Uzbekistan 1 defeated Serbia 2½–1½, India edged IPCA 2½–1½, while Ukraine beat Belarus 3½–½ and Kazakhstan beat Bangladesh by the same score. After five rounds, the Philippines, Cuba and IBCA sit on 8, with the USA, Uzbekistan 1 and India next on 7.
+Behind them, the chase pack tightened too. The Philippines beat Croatia 2½–1½, IBCA beat Germany by the same margin, and the USA beat Argentina 3–1. Uzbekistan 1 defeated Serbia 2½–1½, India narrowly beat IPCA 2½–1½, while Ukraine beat Belarus 3½–½ and Kazakhstan beat Bangladesh by the same score. After five rounds, the Philippines, Cuba and IBCA sit on 8, with the USA, Uzbekistan 1 and India next on 7.
 
 What makes this stretch of the tournament distinct is the overlap now happening on the ground. With the Opening Ceremony of the 46th Olympiad also held that day, the two events are running side by side in Samarkand for the first time, and it's visibly changing the experience for competitors.
 

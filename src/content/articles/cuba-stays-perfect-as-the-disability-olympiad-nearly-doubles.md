@@ -19,7 +19,7 @@ Cuba is the only team left with a perfect record at the 3rd FIDE Chess Olympiad 
 
 The Czech Republic, the third team that had entered Round 4 unbeaten, didn't survive either. Germany held them to a 2–2 draw on board two. Poland produced the round's most lopsided result, thrashing India 4–0 to jump into second place on tiebreaks with seven match points.
 
-Elsewhere among the leading pack, IBCA edged Ukraine 2½–1½, the Philippines routed Egypt 4–0, Croatia beat Spain 2½–1½, and Argentina overcame Mongolia by the same 2½–1½ margin. After four rounds, Israel, the Czech Republic, Germany, Croatia and the Philippines are bunched together on six points apiece, still within reach of the lead.
+Elsewhere among the leading pack, IBCA narrowly beat Ukraine 2½–1½, the Philippines routed Egypt 4–0, Croatia beat Spain 2½–1½, and Argentina overcame Mongolia by the same 2½–1½ margin. After four rounds, Israel, the Czech Republic, Germany, Croatia and the Philippines are bunched together on six points apiece, still within reach of the lead.
 
 What makes this year's event notable isn't just Cuba's clean sheet, it's the scale it's happening at. Chief Arbiter Nebojsa Baralic, who also ran the very first edition of this Olympiad in Belgrade in 2024, watched that tournament field 26 teams. Samarkand has drawn a record 41, a jump he described simply: "more players and more duties, more arbiters, more volunteers, more assistants."
 

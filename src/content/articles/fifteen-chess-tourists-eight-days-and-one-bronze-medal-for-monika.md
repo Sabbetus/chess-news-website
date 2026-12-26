@@ -7,7 +7,7 @@ lens: "people"
 continent: "asia"
 selectionScore: 55
 reviewStatus: "published"
-socialCopy: "Nine Dutch, five Germans and one Italian crossed Uzbekistan during the Olympiad. They played local juniors, watched Germany edge the Netherlands for bronze, and gave a bronze medal to the one non-player."
+socialCopy: "Nine Dutch, five Germans and one Italian crossed Uzbekistan during the Olympiad. They played local juniors, watched Germany narrowly beat the Netherlands for bronze, and gave a bronze medal to the one non-player."
 metaDescription: "A ChessBase travel diary follows a Dutch-German-Italian chess group through Bukhara, Samarkand and Tashkent during the Olympiad."
 image:
   src: "./_images/Chess_game_Staunton_No__6_perfil_view_8.webp"

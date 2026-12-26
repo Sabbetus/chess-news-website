@@ -1,5 +1,5 @@
 ---
-title: "Carlsen Edges Nakamura on Tiebreaks in 3+0 Thursday"
+title: "Carlsen Narrowly Beats Nakamura on Tiebreaks in 3+0 Thursday"
 publishDate: "2026-09-26"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/carlsen-maghsoodloo-ashraf-3-0-thursday-09-24-2026"

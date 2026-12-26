@@ -7,7 +7,7 @@ lens: "results"
 continent: "asia"
 selectionScore: 60
 reviewStatus: "published"
-socialCopy: "Four rapid draws, a blitz split, then Armageddon: Yu Yangyi edged Ding Liren with White to win the Shenzhen Nanshan Masters. Wang Hao took third."
+socialCopy: "Four rapid draws, a blitz split, then Armageddon: Yu Yangyi narrowly beat Ding Liren with White to win the Shenzhen Nanshan Masters. Wang Hao took third."
 metaDescription: "Yu Yangyi beat Ding Liren in an Armageddon decider after four drawn rapid games and a split blitz tiebreak to win the Shenzhen Nanshan Masters 2026."
 image:
   src: "./_images/Yu_Yangyi_Tata_Steel_Chess_2020.webp"

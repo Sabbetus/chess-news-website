@@ -21,7 +21,7 @@ Poland went from a round-one loss to an undefeated title run, [claiming gold at 
 
 The final round settled nothing dramatically at the top since Poland had already done the hard work earlier in the week. They beat the Philippines 3½–½, with IM Marcin Molenda drawing Menandro Redor on board one while IM Pawel Piekielny, IM Aleksander Czerwonski, and Julia Salamon all won to seal the title.
 
-The podium fight below them was tighter. Cuba beat the Czech Republic 2½–1½ to lock up silver, and Uzbekistan 1 edged Israel by the identical 2½–1½ scoreline to take bronze in front of their home crowd.
+The podium fight below them was tighter. Cuba beat the Czech Republic 2½–1½ to lock up silver, and Uzbekistan 1 narrowly beat Israel by the identical 2½–1½ scoreline to take bronze in front of their home crowd.
 
 Poland's path there was anything but smooth. Captain Molenda described it afterward: "It was definitely a rollercoaster. The first round, losing the points. After that, winning every single match. So, I'm quite happy, especially with the team, since we managed to pull this off."
 

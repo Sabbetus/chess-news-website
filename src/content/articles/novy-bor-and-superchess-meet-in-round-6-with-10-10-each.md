@@ -23,7 +23,7 @@ gameEmbed:
 
 Two teams are left on a perfect 10/10 match points in the open section of the European Club Cup in Budva, and they now play each other. After five rounds, [Novy Bor and SuperChess Romania stayed perfect](https://en.chessbase.com/post/european-club-cup-2026-5), setting up a direct clash in Thursday's penultimate round.
 
-**Novy Bor edge Alkaloid**
+**Novy Bor narrowly beat Alkaloid**
 
 Fourth seeds Novy Bor beat second seeds Alkaloid 4-2, handing the North Macedonian side their first loss of the event. David Anton beat Aravindh Chithambaram, and Pentala Harikrishna beat Yu Yangyi after 103 moves to clinch the match.
 

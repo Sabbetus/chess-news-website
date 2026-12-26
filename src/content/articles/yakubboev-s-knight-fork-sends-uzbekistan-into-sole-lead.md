@@ -38,7 +38,7 @@ Elsewhere in the Open section, China delivered a statement result of its own, be
 
 France and England shared the points in a 2-2 draw, while Armenia moved into a tie for third by beating Iran 2.5-1.5. Iran continues to compete without Alireza Firouzja, now representing France and not playing in Samarkand, along with Parham Maghsoodloo and Sina Movahed.
 
-In the Women's section, China kept rolling with a 3.5-0.5 rout of Poland, and Kazakhstan edged Azerbaijan 2.5-1.5 in a match settled by Alua Nurman's win over Gunay Mammadzada. India's women, meanwhile, bounced back to beat the United States after [Erigaisi's earlier stumble had tested India's depth](/articles/erigaisi-falls-but-india-s-bench-holds-at-samarkand/) in the Open section days before.
+In the Women's section, China kept rolling with a 3.5-0.5 rout of Poland, and Kazakhstan narrowly beat Azerbaijan 2.5-1.5 in a match settled by Alua Nurman's win over Gunay Mammadzada. India's women, meanwhile, bounced back to beat the United States after [Erigaisi's earlier stumble had tested India's depth](/articles/erigaisi-falls-but-india-s-bench-holds-at-samarkand/) in the Open section days before.
 
 Round six also carried an unusual subplot that had nothing to do with the board. Both Israeli teams forfeited their matches after requesting a schedule change for Yom Kippur that their opponents, within their rights under the regulations, declined to grant. The Netherlands picked up a 4-0 forfeit win over Israel's men as a result, a quirk of the calendar with real standings consequences heading into the rest day.
 

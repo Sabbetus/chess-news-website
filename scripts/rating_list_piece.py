@@ -28,6 +28,7 @@ import anthropic  # noqa: E402
 
 from api_usage import track  # noqa: E402
 from draft import ARTICLES_DIR, MODEL, RUN_REPORT_PATH, slugify, used_image_source_urls  # noqa: E402
+from wording import clean_article  # noqa: E402
 from images import fallback_image  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -165,7 +166,7 @@ def write_piece(data: dict, today: str, client) -> Path:
             fm.append(f'  caption: "{q(photo["caption"])}"')
     fm.append("---")
     dest = ARTICLES_DIR / f"{slugify(piece['title'])}.md"
-    dest.write_text("\n".join(fm) + "\n\n" + piece["body"].strip() + "\n", encoding="utf-8")
+    dest.write_text(clean_article("\n".join(fm) + "\n\n" + piece["body"].strip() + "\n"), encoding="utf-8")
     return dest
 
 

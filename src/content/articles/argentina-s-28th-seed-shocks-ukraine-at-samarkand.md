@@ -44,7 +44,7 @@ China looked sharp too, beating Bulgaria 3.5-0.5 behind a second win from former
 
 Germany kept up its own streak, following Tuesday's win over Uzbekistan 3 with a 2.5-1.5 win over Uzbekistan 2, Vincent Keymer supplying the decisive point among three draws.
 
-The United States edged past Denmark 2.5-1.5, with Hans Niemann, Wesley So -- who sealed the match with a decisive queen sacrifice -- and Fabiano Caruana carrying the load.
+The United States narrowly beat Denmark 2.5-1.5, with Hans Niemann, Wesley So -- who sealed the match with a decisive queen sacrifice -- and Fabiano Caruana carrying the load.
 
 Awonder Liang lost for a second straight round on board four, a slide [The Chess Herald flagged after his first defeat](/articles/liang-s-shock-loss-and-montenegro-s-draw-rattle-samarkand/), and he may be rested soon as a result.
 

@@ -8,7 +8,7 @@ lens: "results"
 continent: "global"
 selectionScore: 90
 reviewStatus: "published"
-socialCopy: "Sick Carlsen missed a mate in one, lost on time to a disconnect, then edged Abdusattorov 12.5-10.5 to reach the Speed Chess Championship Live Finals in London. #SpeedChess"
+socialCopy: "Sick Carlsen missed a mate in one, lost on time to a disconnect, then narrowly beat Abdusattorov 12.5-10.5 to reach the Speed Chess Championship Live Finals in London. #SpeedChess"
 metaDescription: "Magnus Carlsen beat Nodirbek Abdusattorov 12.5-10.5 in the Speed Chess Championship quarterfinals, surviving a bullet segment full of blunders and a disconnect."
 additionalSources:
   - sourceName: "ChessBase"

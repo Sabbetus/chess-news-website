@@ -35,4 +35,4 @@ A French grandmaster known to fans as MVL. Vachier-Lagrave became a grandmaster 
 
 He won the World Junior Championship in 2009, three French titles, and the Biel Grandmaster Tournament five times. He added the Sinquefield Cup in 2017 and 2021, and finished second at the 2020–21 Candidates.
 
-He is a former World Blitz Champion and plays for the French esports team Vitality. In 2026 he was edged out on tiebreaks by Vincent Keymer at the Grenke Freestyle Open.
+He is a former World Blitz Champion and plays for the French esports team Vitality. In 2026 he was narrowly beaten on tiebreaks by Vincent Keymer at the Grenke Freestyle Open.

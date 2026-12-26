@@ -48,6 +48,6 @@ Aatos (seed 72) beat Cardiff A 4-2, its second win of the event after a 6-0 over
 
 Etela-Vantaan Shakki (seed 71) had the day's biggest Finnish score, 5½-½ over SK Weisse Dame Hamburg. It has two wins and two losses, and meets Multi Essence next.
 
-Gambiitti (seed 88) edged Standard de Liege TAL 3½-2½ after a 5-1 win over S.S. Lazio Scacchi in round three. It faces MTK Budapest 2 in round five.
+Gambiitti (seed 88) narrowly beat Standard de Liege TAL 3½-2½ after a 5-1 win over S.S. Lazio Scacchi in round three. It faces MTK Budapest 2 in round five.
 
 Round five is on Wednesday, October 21, at 8 a.m. ET / 14:00 CEST / 5:30 p.m. IST. The format of the [European Chess Club Cup](/events/european-chess-club-cup/#how-it-works) is explained in our event guide.

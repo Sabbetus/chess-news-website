@@ -38,6 +38,7 @@ from draft import (
     slugify,
 )
 from images import _get, _photo_date
+from wording import clean_article
 
 ROOT = Path(__file__).parent.parent
 DATA_DIR = ROOT / "data"
@@ -504,7 +505,7 @@ def main() -> None:
     body_markdown, repaired_links = repair_recap_links(body_markdown, entries)
     bad_links = check_recap_links(body_markdown, entries)
 
-    out_path.write_text("\n".join(fm_lines) + "\n\n" + body_markdown.strip() + "\n")
+    out_path.write_text(clean_article("\n".join(fm_lines) + "\n\n" + body_markdown.strip() + "\n"))
     print(f"Drafted: {out_path.relative_to(ROOT)} (from {len(entries)} article(s))")
 
     lines = [f"Drafted this week's recap from {len(entries)} article(s)."]

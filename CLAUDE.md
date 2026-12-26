@@ -187,6 +187,12 @@
   sharing a run of 4+ ordinary words (not names or scores) with any
   headline / social copy of the last 14 days; reviews check the same.
 
+- **Never "edged" for a narrow win** (user's rule, 2026-12-26: it has a
+  double meaning). Not in headlines, social copies, body text or event and
+  player pages: "narrowly beat" or "beat" instead. scripts/wording.py
+  rewrites it in every draft and a test fails on any page that has it;
+  other people's quotes are left alone.
+
 - **Reviews check the built page's automatic player/event links too**
   (2026-11-17: "Magnus Carlsen Sanico", a namesake, linked to Carlsen's
   page). The build links full names to our player and event pages; each

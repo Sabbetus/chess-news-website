@@ -42,7 +42,7 @@ Turlov's election drew a ceremonial pause before the round began. Principal arbi
 
 before ceremonial first moves were played on several boards, including Armenia's Haik Martirosyan facing 1.e4 and Uzbekistan's Nodirbek Abdusattorov switching from 1...c6 to a Scandinavian Defence.
 
-In the women's section, China's lead survived a tense tie against India. Vantika Agrawal suffered her first loss of the event against Lu Miaoyi, who is undefeated on 8.5/10, while Savitha Shri improved to a remarkable 8.5/9 by beating Zhai Mo. Kazakhstan closed to within one match point of China after edging France 2.5-1.5, with the deciding moment coming when Elnaz Kaliakhmet turned a losing position against Pauline Guichard.
+In the women's section, China's lead survived a tense tie against India. Vantika Agrawal suffered her first loss of the event against Lu Miaoyi, who is undefeated on 8.5/10, while Savitha Shri improved to a remarkable 8.5/9 by beating Zhai Mo. Kazakhstan closed to within one match point of China after narrowly beating France 2.5-1.5, with the deciding moment coming when Elnaz Kaliakhmet turned a losing position against Pauline Guichard.
 
 Elsewhere, Mongolia's medal push took a serious hit with a 3-1 loss to Poland, while Vietnam kept an outside chance alive by beating Indonesia 2.5-1.5 for a fourth consecutive match win. The final round now decides gold, silver and bronze in both sections, with Uzbekistan's hosts needing one more strong result to complete a home triumph.
 

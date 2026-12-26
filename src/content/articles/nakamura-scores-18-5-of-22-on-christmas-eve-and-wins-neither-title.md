@@ -8,7 +8,7 @@ lens: "results"
 continent: "global"
 selectionScore: 35
 reviewStatus: "published"
-socialCopy: "Hikaru Nakamura scored 18.5/22 across two Christmas Eve blitz events and won neither. Pranav V stopped him in one, and Caruana edged him on tiebreak in the other. #chess"
+socialCopy: "Hikaru Nakamura scored 18.5/22 across two Christmas Eve blitz events and won neither. Pranav V stopped him in one, and Caruana narrowly beat him on tiebreak in the other. #chess"
 metaDescription: "Alexey Sarana, Fabiano Caruana and Sergei Zhigalko won the December 24 3+0 Thursday events, with Hikaru Nakamura twice missing out."
 image:
   src: "./_images/Hikaru_Nakamura_Waits_at_the_2026_Naroditsky_Memorial_Rapid_and_Blitz.webp"

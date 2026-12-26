@@ -41,11 +41,11 @@ Hans Niemann was the notable casualty, dropping out of the 2700 club after a dis
 
 **A quiet top of the list**
 
-Despite many top players being in action in October, the upper reaches barely moved. Wei Yi edged above Vincent Keymer during a strong European Club Cup, then dipped back after three draws in the Chinese League. On the November list the two are level on 2761, sharing eighth.
+Despite many top players being in action in October, the upper reaches barely moved. Wei Yi moved above Vincent Keymer during a strong European Club Cup, then dipped back after three draws in the Chinese League. On the November list the two are level on 2761, sharing eighth.
 
 **Women's list: unchanged top ten, big swings below**
 
-The top ten of the [FIDE Women's Top 25](/rankings/women/) stayed unchanged. Aleksandra Goryachkina and Koneru Humpy edged up slightly after their club, Cercle d'Echecs de Monte-Carlo, won the European Women's Club Cup.
+The top ten of the [FIDE Women's Top 25](/rankings/women/) stayed unchanged. Aleksandra Goryachkina and Koneru Humpy moved up slightly after their club, Cercle d'Echecs de Monte-Carlo, won the European Women's Club Cup.
 
 The bigger movement came from the U.S. Women's Championship.
 

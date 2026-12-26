@@ -38,4 +38,4 @@ Chess.com added two new events to its lineup this week. [The Chess Club Showdown
 
 The Total Chess World Championship Tour also locked in its Budapest pilot field. [Levon Aronian, Liem Le, Jorden van Foreest, Abhimanyu Mishra, Shakhriyar Mamedyarov and Andrew Hong joined a lineup already headlined by Magnus Carlsen and Fabiano Caruana](/articles/total-chess-fills-its-24-player-field-with-six-more-signings/), with the event set for November 10 to 20 at the Anantara New York Palace Budapest Hotel.
 
-Carlsen also showed up for a new bullet series this week. [He edged Hikaru Nakamura on tiebreaks in the debut of 3+0 Thursday on September 24](/articles/carlsen-edges-nakamura-on-tiebreaks-in-3-0-thursday/), a format that split into three separate 11-round Swiss brackets.
+Carlsen also showed up for a new bullet series this week. [He narrowly beat Hikaru Nakamura on tiebreaks in the debut of 3+0 Thursday on September 24](/articles/carlsen-edges-nakamura-on-tiebreaks-in-3-0-thursday/), a format that split into three separate 11-round Swiss brackets.

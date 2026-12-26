@@ -1673,3 +1673,20 @@ def test_slug_keeps_accented_letters_as_plain_ones():
     import draft
 
     assert draft.slugify("Türkiye Hosts Erdoğmuş, Łódź and Işık") == "turkiye-hosts-erdogmus-lodz-and-isik"
+
+
+def test_edged_never_appears_on_the_site():
+    # User's rule, 2026-12-26.
+    import wording
+
+    assert wording.no_edged("Carlsen Edges Nakamura on Tiebreaks") == "Carlsen Narrowly Beats Nakamura on Tiebreaks"
+    assert wording.no_edged("Caruana edged out Nakamura") == "Caruana narrowly beat Nakamura"
+    assert wording.no_edged("he was edged out by Keymer") == "he was narrowly beaten by Keymer"
+    assert wording.no_edged("grinding out small edges over volume") == "grinding out small edges over volume"
+    assert wording.no_edged("Humpy edged up slightly") == "Humpy moved up slightly"
+    assert wording.no_edged("a 30-minute clock edge in Game 1") == "a 30-minute clock edge in Game 1"
+    assert wording.no_edged("[he won](/articles/carlsen-edges-nakamura/)") == "[he won](/articles/carlsen-edges-nakamura/)"
+    from pathlib import Path
+    content = Path(__file__).resolve().parent.parent / "src" / "content"
+    bad = [p.name for p in content.rglob("*.md") if wording.clean_article(p.read_text()) != p.read_text()]
+    assert not bad
