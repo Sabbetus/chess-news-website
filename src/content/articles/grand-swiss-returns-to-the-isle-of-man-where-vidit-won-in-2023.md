@@ -1,6 +1,7 @@
 ---
 title: "Grand Swiss Returns to the Isle of Man, Where Vidit Won in 2023"
 publishDate: "2026-12-26"
+publishedAt: "2026-12-26T07:58:43Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/chess-calendar-2027"
 lens: "results"

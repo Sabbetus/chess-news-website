@@ -1,6 +1,7 @@
 ---
 title: "Nakamura Scores 18.5 of 22 on Christmas Eve and Wins Neither Title"
 publishDate: "2026-12-26"
+publishedAt: "2026-12-26T07:58:43Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/sarana-caruana-zhigalko-3-0-thursday-12-24-2026"
 lens: "results"
