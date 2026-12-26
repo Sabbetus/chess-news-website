@@ -27,8 +27,11 @@ def test_latest_round_named():
     assert lichess_game.latest_round_named("No rounds here") == 0
 
 
-def test_press_roundup_gets_no_event_bonuses():
+def test_press_roundup_gets_no_event_bonuses(monkeypatch):
     import selection
+    # Fixed, not read from the last week's articles: the test failed once the
+    # title match was a week old (2026-12-26).
+    monkeypatch.setattr(selection, "score_follow_up", lambda *a, **k: 25)
     item = {"title": "World Chess Championship: A look at the international press", "summary": "Gukesh Sindarov Geneva",
             "sourceName": "ChessBase", "kind": "rss", "url": "https://x/p"}
     game = dict(item, title="World Championship Game 1: A draw in the Berlin, not without tension")

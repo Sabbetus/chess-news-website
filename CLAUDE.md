@@ -398,6 +398,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-23 | low | 2 | 3,542 | 3,300 | $0.33 | 1 | 3 |
 | 2026-12-24 | low | 4 | 2,515 | 2,102 | $0.39 | 0 | 5 |
 | 2026-12-25 | low | 2 | 3,411 | 2,808 | $0.34 | 0 | 3 |
+| 2026-12-26 | low | 2 | 3,870 | 3,219 | $0.30 | 0 | 5 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -422,8 +423,11 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 1.**
-- 2026-12-25: pending (morning batch below).
+- **Current review-acceptance streak: 2.**
+- 2026-12-26: pending (morning batch below).
+- 2026-12-25: accepted (silence, 1 -> 2). The Sitges event page and the
+  "How it works" and short-history rules were a new request and its
+  corrections, not part of the review.
 - 2026-12-24: accepted (silence, 0 -> 1).
 - 2026-12-23: user found a missed problem (3 -> 0): Erdogmus had no link in
   the Oro piece's list. His page lacked the short name (added, with three
@@ -682,7 +686,24 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 1 consecutive clean batch.**
+- **Current streak: 2 consecutive clean batches.**
+- 2026-12-26: drafts/2026-12-26 clean (streak 1 -> 2; borderline, user to
+  rule). Cron run at 07:04; X watch 11/29. Two pieces: Chess.com's 3+0
+  Thursday (35), ChessBase's 2027 calendar (25). Borderline: FIDE's
+  EUR 14 million memorandum with Freedom Holding (Turlov's company), signed
+  three days before the budget vote, scored 0. It is a press release, so
+  the rules skip it as written; a controversy piece built on it, FIDE's
+  budget papers and our earlier reports waits as a draft for the user.
+  Minor: 3+0 headline, "an earlier 3+0 Thursday" (a week earlier),
+  "decisive" loss count, photo and board captions, board was the round 8
+  Caruana-Nakamura draw the text never mentions (now Pranav-Nakamura 1-0,
+  the first event's last round); calendar photo a FIDE logo (now Vidit,
+  2023 winner, headline names him), lens results, two lines about the
+  list, Istanbul starts today. Checked: every claim against Chess.com and
+  ChessBase, all 22 Nakamura games and both final scores against
+  Chess.com's game records, every calendar date, photos, 14-day phrases,
+  the built pages' automatic links. Fixed: a scoring test that depended on
+  the last week's articles.
 - 2026-12-25: drafts/2026-12-25 clean (streak 0 -> 1). Cron run at 07:30;
   X watch 10/29. Two pieces: FIDE's Turlov-Efendioglu meeting on Turkish
   chess (50), ChessBase's Sunway Sitges final (15). Dropped as covered:
