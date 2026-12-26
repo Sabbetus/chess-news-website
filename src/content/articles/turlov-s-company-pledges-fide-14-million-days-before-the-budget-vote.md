@@ -1,6 +1,7 @@
 ---
 title: "Turlov's Company Pledges FIDE €14 Million Days Before the Budget Vote"
 publishDate: "2026-12-26"
+publishedAt: "2026-12-26T09:59:14Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-outlining-e14-million-in-support-for-chess-in-2027/"
 lens: "drama"
