@@ -106,6 +106,56 @@ const data = JSON.stringify(puzzles);
     return [next, next - r];
   }
 
+  // After a puzzle the rating rolls to its new value like an odometer, up
+  // for a gain and down for a loss (user's call, 2026-12-26). Each digit
+  // passes the numbers it would on a real counter; a big jump skips whole
+  // turns so the last digit stays readable.
+  function rollNumber(el: HTMLElement, from: number, to: number) {
+    el.textContent = String(to);
+    if (from === to || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const up = to > from;
+    const width = Math.max(String(from).length, String(to).length);
+    const roll = document.createElement('span');
+    roll.className = 'pz-roll';
+    roll.setAttribute('role', 'img');
+    roll.setAttribute('aria-label', String(to));
+    const strips: [HTMLElement, number][] = [];
+    for (let k = width - 1; k >= 0; k--) {
+      const unit = 10 ** k;
+      const end = Math.floor(to / unit);
+      let steps = Math.abs(end - Math.floor(from / unit));
+      if (steps > 19) steps = 10 + (steps % 10);
+      const digit = (v: number) => (v <= 0 && k > 0 ? '' : String(((v % 10) + 10) % 10));
+      const col = document.createElement('span');
+      col.className = 'pz-roll-col';
+      // The final digit holds the column's place; the strip moves over it.
+      col.innerHTML = `<span class="pz-roll-end">${digit(end) || '0'}</span>`;
+      const strip = document.createElement('span');
+      strip.className = 'pz-roll-strip';
+      // Top to bottom: old to new when rising, new to old when falling.
+      for (let i = 0; i <= steps; i++) {
+        const cell = document.createElement('span');
+        cell.textContent = digit(up ? end - steps + i : end + i);
+        strip.appendChild(cell);
+      }
+      col.appendChild(strip);
+      roll.appendChild(col);
+      strips.push([strip, steps]);
+    }
+    el.textContent = '';
+    el.appendChild(roll);
+    const runs = strips.map(([strip, steps]) => {
+      const far = `translateY(${(-100 * steps) / (steps + 1)}%)`;
+      const near = 'translateY(0)';
+      return strip.animate([{ transform: up ? near : far }, { transform: up ? far : near }], {
+        duration: 1100,
+        easing: 'cubic-bezier(0.25, 0.1, 0.2, 1)',
+        fill: 'both',
+      }).finished;
+    });
+    Promise.all(runs).then(() => { if (roll.isConnected) el.textContent = String(to); }, () => {});
+  }
+
   // Practice puzzles, fetched one 100-point band at a time.
   const bands = new Map<number, P[]>();
   async function practicePuzzle(): Promise<P | null> {
@@ -184,6 +234,7 @@ const data = JSON.stringify(puzzles);
       const graph = progress.querySelector<HTMLElement>('.pz-graph')!;
       const r = rating().r;
       now.innerHTML = `Your rating <b>${r}</b>${delta === null ? '' : ` <i class="${delta >= 0 ? 'up' : 'down'}">${delta >= 0 ? '+' : '−'}${Math.abs(delta)}</i>`}`;
+      if (delta) rollNumber(now.querySelector('b')!, r - delta, r);
       const points = load<number[]>('pz-history', []).slice(-(GRAPH_PUZZLES + 1));
       if (points.length < 2) {
         graph.removeAttribute('aria-label');
@@ -299,7 +350,7 @@ const data = JSON.stringify(puzzles);
         rated = true;
         const [r, delta] = rate(puzzle.rating, clean);
         change = delta;
-        if (isDaily) ratingLine = ` · Your puzzle rating: ${r} (${delta >= 0 ? '+' : ''}${delta})`;
+        if (isDaily) ratingLine = delta ? ' · Your puzzle rating: ' : ` · Your puzzle rating: ${r} (+0)`;
         save('pz-seen', [...seen, puzzle.id].slice(-3000));
       } else if (isDaily) {
         ratingLine = ` · Your puzzle rating: ${rating().r}`;
@@ -315,6 +366,13 @@ const data = JSON.stringify(puzzles);
       prompt.classList.add('ok');
       const labels = themeLabels(puzzle.themes);
       meta.textContent = `Puzzle rated ${puzzle.rating}${labels.length ? ' · ' + labels.join(', ') : ''}${ratingLine}`;
+      if (isDaily && change) {
+        const now = rating().r;
+        const num = document.createElement('span');
+        num.className = 'pz-num';
+        meta.append(num, ` (${change > 0 ? '+' : ''}${change})`);
+        rollNumber(num, now - change, now);
+      }
       root.classList.add('is-done');
       next.hidden = false;
       drawPanel(change);
@@ -752,6 +810,13 @@ const data = JSON.stringify(puzzles);
     color: var(--digest-text);
   }
   .pz-now :global(b) { color: var(--ink); font-size: 18px; margin-left: 4px; }
+  .pz :global(.pz-num),
+  .pz-now :global(b) { font-variant-numeric: tabular-nums; }
+  .pz :global(.pz-roll) { white-space: nowrap; }
+  .pz :global(.pz-roll-col) { display: inline-block; position: relative; clip-path: inset(0); }
+  .pz :global(.pz-roll-end) { visibility: hidden; }
+  .pz :global(.pz-roll-strip) { position: absolute; top: 0; left: 0; right: 0; }
+  .pz :global(.pz-roll-strip > span) { display: block; height: 1lh; text-align: center; }
   .pz-now :global(i) { font-style: normal; font-weight: 600; margin-left: 4px; }
   .pz-now :global(i.up) { color: var(--green); }
   .pz-now :global(i.down) { color: var(--terracotta); }
