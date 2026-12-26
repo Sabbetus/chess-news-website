@@ -693,7 +693,8 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   EUR 14 million memorandum with Freedom Holding (Turlov's company), signed
   three days before the budget vote, scored 0. It is a press release, so
   the rules skip it as written; a controversy piece built on it, FIDE's
-  budget papers and our earlier reports waits as a draft for the user.
+  budget papers and our earlier reports was held as a draft, then
+  published the same day (user's call).
   Minor: 3+0 headline, "an earlier 3+0 Thursday" (a week earlier),
   "decisive" loss count, photo and board captions, board was the round 8
   Caruana-Nakamura draw the text never mentions (now Pranav-Nakamura 1-0,

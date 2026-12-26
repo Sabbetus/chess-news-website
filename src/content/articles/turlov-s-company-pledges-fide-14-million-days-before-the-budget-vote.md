@@ -6,7 +6,7 @@ sourceUrl: "https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-o
 lens: "drama"
 continent: "global"
 selectionScore: 60
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "At least €14 million for chess in 2027, from a company run by the president of FIDE: Timur Turlov signed the memorandum himself, three days before federations vote on the budget. #chess"
 metaDescription: "FIDE and Freedom Holding signed a memorandum for at least €14 million in 2027. Timur Turlov leads both, and federations vote on the budget December 27."
 image:
