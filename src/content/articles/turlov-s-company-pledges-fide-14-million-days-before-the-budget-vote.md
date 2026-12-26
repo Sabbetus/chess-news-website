@@ -14,6 +14,19 @@ image:
   credit: "Fassileety, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ATimur_Turlov.jpg"
   caption: "Timur Turlov"
+tweetEmbeds:
+  - url: "https://x.com/Meyer_Dunker/status/2135725445006213303"
+    author: "Paul Meyer-Dunker"
+    handle: "Meyer_Dunker"
+    after: "Critics want the bidding reopened."
+    text: "The bidding process for the 2030 Chess Olympiad must be reopened. \n\nFederations were never told Qatar had withdrawn. Yet Kazakhstan miraculously submitted a bid in about a month, although Georgia was still available as reserve candidate. But Georgia then suddenly agreed to this.."
+    date: "2026-12-23"
+  - url: "https://x.com/esquivelgolcher/status/2136114807300301136"
+    author: "Luis Esquivel Golcher"
+    handle: "esquivelgolcher"
+    after: "Panama's Luis Esquivel Golcher proposed"
+    text: "Federations of the Americas: on Sunday we vote on the 2030 Olympiad, and only Astana is in the documents. A simple proposal: postpone, open a short bidding window, and compare. Let Paraguay present its project. May the best bid win. 🇵🇾"
+    date: "2026-12-24"
 ---
 
 FIDE has [signed a memorandum with Freedom Holding](https://www.fide.com/fide-and-freedom-holding-corp-sign-memorandum-outlining-e14-million-in-support-for-chess-in-2027/) that envisages at least €14 million for international chess in 2027. Timur Turlov signed for FIDE as its president. He is also the founder and CEO of Freedom, whose chief financial officer, Valeriy Kim, signed for the company.
@@ -50,4 +63,6 @@ The online Extraordinary General Assembly on December 27 will vote on the 2027 b
 
 It will also choose the host of the 2030 Chess Olympiad. The Council recommends Kazakhstan, whose federation Turlov also heads. FIDE says the earlier candidates did not submit their documents in time, and that bidding had been open for more than a year.
 
-Critics want the choice postponed so that other countries can bid. Panama's Luis Esquivel Golcher [proposed a short new bidding window](https://x.com/esquivelgolcher/status/2136114807300301136), with Paraguay among those presenting a project.
+Critics want the bidding reopened. German Chess Federation president Paul Meyer-Dunker wrote on X that federations were never told Qatar had withdrawn.
+
+Panama's Luis Esquivel Golcher proposed postponing the vote and opening a short bidding window, so that Paraguay can present its project.
