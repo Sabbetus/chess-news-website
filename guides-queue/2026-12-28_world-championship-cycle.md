@@ -34,9 +34,9 @@ Nobody gets a title match by invitation. The road to the [World Championship](/e
 
 ## The road to the title
 
-1. **Qualify** for the Candidates through one of four routes.
-2. **Win the Candidates**, eight players over 14 rounds.
-3. **Beat the champion** in a match of up to 14 classical games.
+- **Qualify** for the Candidates through one of four routes.
+- **Win the Candidates**, eight players over 14 rounds.
+- **Beat the champion** in a match of up to 14 classical games.
 
 ## The four ways into the Candidates
 

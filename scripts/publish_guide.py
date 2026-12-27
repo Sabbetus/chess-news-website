@@ -54,7 +54,7 @@ def requeue_social(slugs: list[str], path: Path = SOCIAL) -> None:
     queue = json.loads(path.read_text(encoding="utf-8"))
     kept = [e for e in queue if e["slug"] not in slugs]
     if len(kept) != len(queue):
-        path.write_text(json.dumps(kept, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        path.write_text(json.dumps(kept, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
