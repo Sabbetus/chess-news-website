@@ -1761,3 +1761,24 @@ def test_calendar_rows_link_to_real_event_pages():
         assert "event" not in row or (root / "src/content/events" / f"{row['event']}.md").exists(), row
     for row in data["events"]:
         assert row["start"] <= row["end"], row
+
+
+def test_queued_guides_publish_in_order_without_dead_links(tmp_path):
+    """guides-queue/ (2026-12-27): publishing day by day never links to a
+    guide that isn't out yet, and every guide fits the paragraph limits."""
+    import shutil
+    from pathlib import Path
+
+    from draft import check_paragraph_lengths
+    from publish_guide import publish_due
+
+    root = Path(__file__).resolve().parent.parent
+    queue, articles = tmp_path / "queue", tmp_path / "articles"
+    shutil.copytree(root / "src" / "content" / "articles", articles, ignore=shutil.ignore_patterns("_images", "_games"))
+    queue.mkdir()
+    for f in (root / "guides-queue").glob("*.md"):
+        shutil.copy(f, queue)
+        assert not check_paragraph_lengths(f.read_text(encoding="utf-8").split("---", 2)[2]), f.name
+    for day in sorted(f.name[:10] for f in queue.glob("*.md")):
+        assert len(publish_due(day, queue, articles)) == 1
+    assert not list(queue.glob("*.md"))

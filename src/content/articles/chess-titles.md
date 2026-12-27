@@ -27,6 +27,6 @@ The next two titles only need a rating. FIDE master takes 2300 and candidate mas
 
 The women's titles run 200 points lower: woman grandmaster at 2300 with three norms, woman international master at 2200 with three norms, then WFM and WCM at 2100 and 2000. Women can hold the open titles too, and many top women are full grandmasters.
 
-Some results give a title straight away. Reaching the last 16 of the [World Cup](/events/chess-world-cup/) makes a player a grandmaster, as does winning the World Junior Championship or the [Women's World Championship](/events/womens-world-chess-championship/).
+Some results give a title straight away. Reaching the last 16 of the [World Cup](/events/chess-world-cup/) makes a player a grandmaster, as does winning the World Junior Championship or the [Women's World Cup](/events/womens-world-cup/).
 
 Titles show up in our coverage as GM, IM, WGM and so on before a player's name. They show a level a player once reached, while a rating shows their current form.

@@ -7,14 +7,14 @@ import { imageAlt } from '../lib/imageAlt';
 interface Props {
   /** Show the photo-credit badge (only the article page's own lead photo). */
   credit?: boolean;
-  lens: Lens;
+  lens?: Lens;
   size: 'lead' | 'card';
   seed?: number;
   image?: { src: ImageMetadata; credit: string; sourceUrl: string; caption?: string };
   alt?: string;
   href?: string;
 }
-const { lens, size, seed = 0, image, alt: headline = '', href, credit = false } = Astro.props;
+const { lens = 'historical-parallel', size, seed = 0, image, alt: headline = '', href, credit = false } = Astro.props;
 // Describe the photo, not the story: the headline is already on the page.
 const alt = image ? imageAlt(image.sourceUrl, headline) : headline;
 const lensMeta = LENS_META[lens];

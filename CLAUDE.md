@@ -196,6 +196,22 @@
   sets the page's <title> tag; the headline is untouched. The drafter writes
   it, reviews check its facts and that it still fits after a headline or
   story change, and hand-written pieces get one too.
+- **Learn guides have their own format** (user's call, 2026-12-27): a "short
+  answer" box on top (`<div class="short-answer">`), headings, small tables,
+  common questions at the end, about 700-1,000 words, no lens. They are
+  listed in src/lib/guides.ts. The user reads the header and the short
+  answer first; headers are plain and natural, and the user checks every
+  guide before it is published. Rules and figures come from FIDE's current
+  handbook; the quarterly review rechecks them.
+- **Two weeks of guides, one a day** (user's call, 2026-12-27: 28 December
+  to 10 January, approved in advance). Every morning check runs
+  `python3 scripts/publish_guide.py` before its tests and build, even on a
+  day with no batch, pushes it with the batch and gives the guide's social
+  copy in the recap. Guides score 0, so they sit below the day's news.
+  Before fide-rating (30 December) and time-controls (6 January), check
+  whether FIDE's 27 December General Assembly changed the November rules on
+  60+30 and 45+30, and correct the queued file. Guides don't count towards
+  the streaks. Remove this rule when guides-queue/ is empty.
 - **Event dates and the calendar** (user's call, 2026-12-27). Event pages'
   `nextEdition` feeds /events/calendar/, a lasting page that moves on to the
   next year; events without a page are in data/chess-calendar.json. The

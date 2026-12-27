@@ -1,6 +1,7 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { getImage } from 'astro:assets';
+import { GUIDES } from '../../lib/guides';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import NcfBanner from '../../components/NcfBanner.astro';
 import ArticleThumb from '../../components/ArticleThumb.astro';
@@ -89,7 +90,8 @@ const allSources =
 // when activeSection is 'front-page'). 'recaps' is a real BaseLayout
 // activeSection identifier with no matching nav item, same as recaps
 // not being in the top nav at all.
-const activeSection = article.data.lens ?? 'recaps';
+const isGuide = GUIDES.includes(article.slug);
+const activeSection = isGuide ? 'learn' : article.data.lens ?? 'recaps';
 
 // The social-card crop: fixed 1200x630 (1.91:1), the size Meta's own docs
 // recommend for Facebook/Threads link previews and the same ratio X's
@@ -165,14 +167,17 @@ const jsonLd = [
         '@type': 'ListItem',
         position: 2,
         // Only calendar pieces sit under a continent (2026-11-21).
-        name:
-          article.data.lens === 'tournament-db'
+        name: isGuide
+          ? 'How chess works'
+          : article.data.lens === 'tournament-db'
             ? continentMeta.label
             : article.data.lens
               ? LENS_META[article.data.lens].label
               : 'Weekly recaps',
         item: new URL(
-          article.data.lens === 'tournament-db'
+          isGuide
+            ? '/learn/how-chess-works/'
+            : article.data.lens === 'tournament-db'
             ? `/continent/${article.data.continent}/`
             : article.data.lens
               ? `/lens/${LENS_SLUGS[article.data.lens]}/`
@@ -207,7 +212,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
   image={ogImageUrl}
   jsonLd={jsonLd}
 >
-  <article class="story">
+  <article class:list={['story', isGuide && 'guide']}>
     <ArticleThumb lens={article.data.lens ?? 'historical-parallel'} size="lead" credit image={article.data.image} alt={article.data.image?.caption ?? article.data.title} />
     {article.data.image?.caption && <p class="photo-caption">{article.data.image.caption}</p>}
 
@@ -356,6 +361,30 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
     text-decoration-color: var(--rule);
     text-underline-offset: 3px;
   }
+  /* Guides' tables hold words, not standings: every column reads left. */
+  .guide .story-body :global(td),
+  .guide .story-body :global(th) {
+    text-align: left !important;
+  }
+  /* The answer up front in our How chess works guides (user's call,
+     2026-12-27). */
+  .story-body :global(.short-answer) {
+    margin: 0 0 1.6em;
+    padding: 18px 22px;
+    background: var(--paper-raised);
+    border-left: 4px solid var(--blue);
+    border-radius: 3px;
+  }
+  .story-body :global(.short-answer p) { margin: 0 0 0.6em; }
+  .story-body :global(.short-answer p:last-child) { margin: 0; }
+  .story-body :global(.short-answer p:first-child) {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--blue);
+  }
+  .story-body :global(.short-answer strong) { font-weight: 500; }
   .story-body :global(blockquote:not(.tweet-quote)) {
     margin: 1.4em 0;
     padding-left: 20px;

@@ -33,7 +33,7 @@
 - [Events](https://chessherald.com/events/): the major events of the chess year, with history, past winners and upcoming dates.
 - [Chess calendar](https://chessherald.com/events/calendar/): the year's major tournaments by month, with dates and places.
 - [Daily chess puzzle](https://chessherald.com/learn/): a new tactics puzzle every day, plus practice puzzles.
-- [How chess works](https://chessherald.com/learn/how-chess-works/): guides to ratings, Swiss tiebreaks, Chess960, anti-cheating and the World Championship cycle.
+- [How chess works](https://chessherald.com/learn/how-chess-works/): guides to first tournaments, over-the-board rules, FIDE ratings, titles, time controls, Swiss tiebreaks, Chess960, anti-cheating and the World Championship cycle.
 - [People](https://chessherald.com/lens/people/)
 - [History](https://chessherald.com/lens/history/)
 - [Money](https://chessherald.com/lens/money/)

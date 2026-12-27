@@ -3,19 +3,22 @@ import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import LearnTabs from '../../../components/LearnTabs.astro';
+import { GUIDES, GUIDE_GROUPS } from '../../../lib/guides';
 import '../../../styles/hubs.css';
 
 // Our evergreen guides (user's call, 2026-12-21: "How chess works",
 // separate from the puzzles, laid out like the Major events page with
 // each guide's photo).
-const GUIDES = ['time-controls', 'chess-ratings', 'chess-titles', 'swiss-system-tiebreaks', 'chess960-freestyle', 'anti-cheating'];
 const all = await getCollection('articles', ({ data, slug }) => data.reviewStatus === 'published' && GUIDES.includes(slug));
-const guides = GUIDES.map((s) => all.find((a) => a.slug === s)).filter((a) => a !== undefined);
+const groups = GUIDE_GROUPS.map((g) => ({
+  label: g.label,
+  guides: g.slugs.map((s) => all.find((a) => a.slug === s)).filter((a) => a !== undefined),
+})).filter((g) => g.guides.length > 0);
 ---
 
 <BaseLayout
   title="How Chess Works | The Chess Herald"
-  description="Plain-language guides to chess time controls, ratings, titles, tiebreaks, Chess960 and anti-cheating."
+  description="Plain-language guides to competitive chess: your first tournament, the rules, ratings, titles, time controls, the world championship and more."
   activeSection="learn"
 >
   <header class="section-head">
@@ -23,10 +26,13 @@ const guides = GUIDES.map((s) => all.find((a) => a.slug === s)).filter((a) => a 
   </header>
   <LearnTabs on="how" />
   <div class="hub">
-    <p class="hub-lede">Articles on how competitive chess is played, rated and refereed.</p>
+    <p class="hub-lede">Guides to playing in tournaments, understanding ratings and following the chess world.</p>
 
+    {groups.map((group) => (
+      <section class="guide-group">
+        <h2>{group.label}</h2>
     <ul class="guide-list">
-      {guides.map((g) => (
+      {group.guides.map((g) => (
         <li>
           <a class="guide-thumb" href={`/articles/${g.slug}/`} tabindex="-1" aria-hidden="true">
             {g.data.image && (
@@ -40,6 +46,8 @@ const guides = GUIDES.map((s) => all.find((a) => a.slug === s)).filter((a) => a 
         </li>
       ))}
     </ul>
+      </section>
+    ))}
   </div>
 </BaseLayout>
 
@@ -53,6 +61,16 @@ const guides = GUIDES.map((s) => all.find((a) => a.slug === s)).filter((a) => a 
   }
   .hub { padding-top: 0; }
   .hub-lede { margin: 0 0 10px; }
+  .guide-group { margin-top: 26px; }
+  .guide-group h2 {
+    margin: 0 0 4px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--blue);
+  }
   .guide-list {
     list-style: none;
     margin: 0;
