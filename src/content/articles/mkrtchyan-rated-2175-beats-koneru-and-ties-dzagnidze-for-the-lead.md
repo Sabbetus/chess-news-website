@@ -6,7 +6,7 @@ sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1"
 lens: "results"
 continent: "europe"
-selectionScore: 90
+selectionScore: 85
 reviewStatus: "published"
 additionalSources:
   - sourceName: "Chess.com"

@@ -1103,6 +1103,53 @@ def _report_round(item: dict) -> tuple[str, int] | None:
     return event.replace("u.s.", "us").replace(" chess ", " "), int(word) if word.isdigit() else _ROUND_WORDS[word]
 
 
+OPEN_SECTION_LEAD = 5
+
+
+def _is_womens_section(item: dict) -> bool:
+    """A report on an event's women's section only, by its headline or URL.
+    A joint report ("Sarana leads Open, 4-way tie in Women") is not one."""
+    title = (item.get("title") or "").lower().replace("\u2019", "'")
+    if re.search(r"\bopen\b", title):
+        return False
+    return "women's" in title or bool(re.search(r"\bwomens?\b", (item.get("sourceUrl") or "").lower()) and "women" not in title)
+
+
+def _section_events(item: dict) -> set[str]:
+    """The events an item opens on, named without their section."""
+    names = _lead_event_phrases(item) | {_lead_event(item) or ""}
+    out = set()
+    for name in names:
+        words = [w for w in name.replace("\u2019", "'").split() if w not in {"women's", "open", "fide"}]
+        if words:
+            out.add(" ".join(words))
+    return out
+
+
+def rank_open_section_first(scored: list[dict]) -> list[dict]:
+    """When a batch has a report on an event's open section and one on its
+    women's section, the open one leads (user's call, 2026-12-27: both World
+    Rapid reports scored 90 and the women's sat on top of the front page).
+    Cheating and prodigy stories are news of their own and keep their score."""
+    for womens in scored:
+        if not _is_womens_section(womens) or is_cheating_story(womens) or is_prodigy_story(womens):
+            continue
+        events = _section_events(womens)
+        opens = [i for i in scored if i is not womens and not _is_womens_section(i) and events & _section_events(i)]
+        if not opens:
+            continue
+        lead = max(opens, key=lambda i: i["selectionScore"])
+        if womens["selectionScore"] <= lead["selectionScore"] - OPEN_SECTION_LEAD:
+            continue
+        # Never below the quality floor: then the open report moves up.
+        new = min(womens["selectionScore"], max(lead["selectionScore"] - OPEN_SECTION_LEAD, MIN_PUBLISH_SCORE))
+        print(f"  Women's section ranked below the open: {womens['title']} ({womens['selectionScore']} -> {new})")
+        womens["selectionScore"] = new
+        lead["selectionScore"] = max(lead["selectionScore"], new + OPEN_SECTION_LEAD)
+    scored.sort(key=lambda x: x["selectionScore"], reverse=True)
+    return scored
+
+
 def drop_superseded_rounds(scored: list[dict]) -> list[dict]:
     """A report on an earlier round of an event is stale once a later
     round's report is in the same batch -- caught live 2026-10-11: the U.S.
@@ -1731,6 +1778,7 @@ def main() -> None:
     scored = drop_already_covered(client, scored)
     scored = drop_superseded_previews(client, scored)
     scored = drop_superseded_rounds(scored)
+    scored = rank_open_section_first(scored)
 
     calendar_items = [item for item in scored if item["kind"] in CALENDAR_KINDS][:MAX_CALENDAR_ARTICLES_PER_DAY]
     external_items = [item for item in scored if item["kind"] not in CALENDAR_KINDS]

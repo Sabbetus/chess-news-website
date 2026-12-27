@@ -1722,3 +1722,18 @@ def test_other_sections_of_a_found_broadcast_are_used_when_search_fails(monkeypa
     now = datetime.now(timezone.utc)
     assert "w" in [t["id"] for t in lichess_game._search_tours("Women's World Rapid Championship 2026", now)]
     assert lichess_game._search_tours("London Chess Classic 2026", now) == []
+
+
+def test_open_section_ranks_above_the_womens_section():
+    # 2026-12-27: both World Rapid day-one reports scored 90.
+    womens = {"title": "Women's World Rapid: Tan, Dzagnidze, Song and Mkrtchyan lead", "summary": "Four players share the lead after the first day of the Women's World Rapid Championship.", "selectionScore": 90, "sourceUrl": ""}
+    opened = {"title": "Sarana Leads On Perfect 5/5, 4-Way Tie In Women", "summary": "Sarana leads the 2026 FIDE World Rapid Championship.", "selectionScore": 90, "sourceUrl": ""}
+    ranked = selection.rank_open_section_first([dict(womens), dict(opened)])
+    assert [i["title"] for i in ranked] == [opened["title"], womens["title"]]
+    assert ranked[0]["selectionScore"] == 90 and ranked[1]["selectionScore"] == 85
+    # At the quality floor the open report moves up; the women's stays in.
+    low = selection.rank_open_section_first([dict(womens, selectionScore=15), dict(opened, selectionScore=15)])
+    assert [i["selectionScore"] for i in low] == [20, 15]
+    # A women's event with no open report in the batch keeps its score.
+    alone = selection.rank_open_section_first([dict(womens), {"title": "Nakamura wins Titled Tuesday", "summary": "", "selectionScore": 15, "sourceUrl": ""}])
+    assert alone[0]["selectionScore"] == 90

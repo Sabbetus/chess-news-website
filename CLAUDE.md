@@ -181,6 +181,15 @@
   headline counts for the national signal too; continental and
   multi-nation names (European, Asian, Pan-American, Nordic...) don't.
 
+- **The open section ranks above the women's section of the same event**
+  (user's call, 2026-12-27: both World Rapid day-one reports scored 90 and
+  the women's sat on top). When a batch has a report on each,
+  selection.rank_open_section_first puts the women's one 5 points below
+  the open one (never under the floor; the open one moves up then).
+  Women's events with no open report that day keep their score, and so do
+  cheating and prodigy stories. Reviews keep the same order when scores
+  are changed by hand.
+
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular
   readers remember them. draft.py rewrites a headline or social copy
