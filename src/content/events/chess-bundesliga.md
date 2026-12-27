@@ -12,6 +12,7 @@ nextEdition:
   end: "2027-04-04"
   location: "Germany; final rounds in Neuwied"
   sourceUrl: "https://en.chessbase.com/post/bundesliga-2026-27-r3"
+  resultsUrl: "https://lichess.org/broadcast/german-bundesliga-202627-schachbundesliga/jJzJv14g"
   checked: "2026-10-19"
 organizer: { name: "Schachbundesliga e.V.", url: "https://www.schachbundesliga.de/" }
 aliases:

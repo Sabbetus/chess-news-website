@@ -4,3 +4,4 @@ anthropic>=0.40.0
 Pillow>=10.4.0
 google-auth>=2.35.0
 chess>=1.11
+PyYAML>=6.0

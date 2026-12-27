@@ -38,6 +38,7 @@ nextEdition:
   end: "2027-01-05"
   location: "Stockholm, Sweden"
   sourceUrl: "https://chesstournamentcalendar.com/tournament/rilton-cup-20262027-1475608/"
+  resultsUrl: "https://chess-results.com/tnr1475608.aspx?lan=1"
   checked: "2026-12-27"
 reviewStatus: "published"
 updatedDate: "2026-12-27"

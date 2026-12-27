@@ -201,6 +201,9 @@ const events = defineCollection({
           // Every date shown needs a source and a last-checked day: dates get
           // announced late and moved.
           sourceUrl: z.string().url(),
+          // The edition's Chess-Results page (scripts/event_watch.py reads the
+          // results there; without it, the Lichess broadcast).
+          resultsUrl: z.string().url().optional(),
           checked: z.coerce.date(),
         })
         .optional(),

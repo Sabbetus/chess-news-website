@@ -219,6 +219,22 @@
   one; a past edition stops showing by itself. An event over the new
   year is listed in the month and year it starts (Rilton Cup: December).
 
+- **We follow every event that has a page** (user's call, 2026-12-27, after
+  the Rilton Cup's first round was in none of our feeds). Every morning
+  check runs `python3 scripts/event_watch.py` after the pipeline: it lists
+  each event being played (or ended in the last two days) with its latest
+  results, standings and our recent articles. When rounds were played and no
+  source gave us a report, the review writes one itself from those results:
+  always for the first round and the final result, and on the days between
+  when there is a story (a new leader, an upset, a change at the top); a day
+  skipped is named in the recap with the reason. One article per event a
+  day. It says only what the results show (who beat whom, colours, ratings,
+  scores, next pairings), nothing about how a game went unless we have its
+  moves; source is the results page. Scored by the usual rules, never under
+  the floor. The final result updates the event page (`eventResult`). Keep
+  `nextEdition.resultsUrl` (Chess-Results or Lichess broadcast) filled in
+  for events about to start: a name search can find a namesake.
+
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular
   readers remember them. draft.py rewrites a headline or social copy

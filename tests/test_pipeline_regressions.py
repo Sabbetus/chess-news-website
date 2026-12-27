@@ -1782,3 +1782,34 @@ def test_queued_guides_publish_in_order_without_dead_links(tmp_path):
     for day in sorted(f.name[:10] for f in queue.glob("*.md")):
         assert len(publish_due(day, queue, articles)) == 1
     assert not list(queue.glob("*.md"))
+
+
+def test_event_watch_finds_live_events_and_their_results_page(tmp_path):
+    """2026-12-27: the Rilton Cup was being played and in none of our feeds."""
+    from datetime import date
+
+    import event_watch as ew
+
+    page = """---
+name: "Test Open"
+aliases:
+  - "The Test"
+nextEdition:
+  label: "2027"
+  start: "2027-01-02"
+  end: "2027-01-05"
+  sourceUrl: "https://chesstournamentcalendar.com/tournament/test-open-2027-1475608/"
+---
+
+Body.
+"""
+    (tmp_path / "test-open.md").write_text(page, encoding="utf-8")
+    assert ew.live_events(date(2027, 1, 1), tmp_path) == []
+    live = ew.live_events(date(2027, 1, 7), tmp_path)
+    assert live[0]["tnr"] == "1475608" and live[0]["tour"] is None
+    assert ew.live_events(date(2027, 1, 8), tmp_path) == []
+    # A Lichess address wins over the name search, which finds namesakes.
+    assert ew.lichess_tour_id({"resultsUrl": "https://lichess.org/broadcast/german-bundesliga/jJzJv14g"}) == "jJzJv14g"
+    rows = ew.table_rows("<tr><td>Date</td><td>x</td></tr><tr><td>Bo.</td><td>a</td><td>b</td><td>c</td><td>d</td></tr>"
+                         "<tr><td>1</td><td>GM</td><td>Xu</td><td>1 - 0</td><td>Aarav</td></tr>")
+    assert rows[1] == ["1", "GM", "Xu", "1 - 0", "Aarav"]
