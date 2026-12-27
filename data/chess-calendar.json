@@ -221,6 +221,12 @@
    "event": "sunway-sitges-chess-festival"
   },
   {
+   "name": "Rilton Cup",
+   "when": "December",
+   "place": "Stockholm, Sweden",
+   "event": "rilton-cup"
+  },
+  {
    "name": "FIDE World Cup",
    "when": "Last quarter",
    "place": "Host to be announced",

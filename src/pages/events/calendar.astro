@@ -24,13 +24,14 @@ const rows: Row[] = [
     }),
   ...calendar.events.map((e) => ({ ...e, start: day(e.start), end: day(e.end) })),
 ]
-  .filter((r) => r.end.getUTCFullYear() === year)
+  // An event over the new year belongs to the year and month it starts in
+  // (user's call, 2026-12-27: the Rilton Cup).
+  .filter((r) => r.start.getUTCFullYear() === year)
   .sort((a, b) => a.start.valueOf() - b.start.valueOf() || a.end.valueOf() - b.end.valueOf());
 
 const months = Array.from({ length: 12 }, (_, m) => ({
   name: new Date(Date.UTC(year, m, 1)).toLocaleDateString('en-US', { month: 'long', timeZone: 'UTC' }),
-  // An event running over the new year belongs to January.
-  rows: rows.filter((r) => (r.start.getUTCFullYear() < year ? 0 : r.start.getUTCMonth()) === m),
+  rows: rows.filter((r) => r.start.getUTCMonth() === m),
 })).filter((m) => m.rows.length > 0);
 
 // Dates without the year, which the page already names, and with short

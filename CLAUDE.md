@@ -200,7 +200,8 @@
   `nextEdition` feeds /events/calendar/, a lasting page that moves on to the
   next year; events without a page are in data/chess-calendar.json. The
   morning review adds or corrects a date when a source we cover announces
-  one; a past edition stops showing by itself.
+  one; a past edition stops showing by itself. An event over the new
+  year is listed in the month and year it starts (Rilton Cup: December).
 
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular
