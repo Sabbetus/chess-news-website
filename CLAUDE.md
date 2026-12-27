@@ -416,6 +416,7 @@ The hand-run backfill logs no usage.
 
 | Date | Pipeline | Output tokens | Cost | Wrong facts | Text fixes |
 |---|---|---:|---:|---:|---:|
+| 2026-12-27 | Weekly recap | 2,840 | $0.041 | 0 | 4 |
 
 ### Review-acceptance streak (separate, user's rule 2026-10-06)
 
@@ -698,6 +699,12 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 3 consecutive clean batches.**
+- 2026-12-27: weekly recap clean (streak stays at 3). Started by hand right
+  after the morning push; first one on Sonnet 5.6. Minor: "Our 18 stories"
+  and "at the time of our story" (lines about ourselves), "Sarin won" (now
+  Nihal), today's FIDE vote added, photo caption. Checked: all 18 links
+  resolve and every claim against its linked article, the photo, the
+  14-day phrases.
 - 2026-12-27: drafts/2026-12-27 clean (streak 2 -> 3). Cron run at 06:56;
   X watch 10/29. Two pieces, both World Rapid day one: the open (Chess.com,
   FIDE and ChessBase merged, 90) and the women's section (ChessBase, 90).

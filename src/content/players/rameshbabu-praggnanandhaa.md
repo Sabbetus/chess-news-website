@@ -13,6 +13,7 @@ peakRating:
 aliases:
   - "Rameshbabu Praggnanandhaa"
   - "R Praggnanandhaa"
+  - "Praggnanandhaa"
   - "Praggnanandhaa Rameshbabu"
 highlights:
   - "Won the 2026 Grand Chess Tour, beating Fabiano Caruana in the final"
