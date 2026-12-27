@@ -109,10 +109,12 @@ const data = JSON.stringify(puzzles);
   // After a puzzle the rating rolls to its new value like an odometer, up
   // for a gain and down for a loss (user's call, 2026-12-26). Each digit
   // passes the numbers it would on a real counter; a big jump skips whole
-  // turns so the last digit stays readable.
+  // turns so the last digit stays readable. Runs even with the system's
+  // reduced-motion setting, like the article boards (user's call,
+  // 2026-12-27).
   function rollNumber(el: HTMLElement, from: number, to: number) {
     el.textContent = String(to);
-    if (from === to || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (from === to) return;
     // Whole-pixel lines, or the strips stop a fraction off the digits
     // that stand still.
     el.style.lineHeight = `${Math.round(parseFloat(getComputedStyle(el).lineHeight))}px`;
