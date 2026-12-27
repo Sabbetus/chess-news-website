@@ -585,6 +585,40 @@ def _tour_has_players(tour_id: str, player1: str, player2: str) -> int:
     return sum(1 for name in (player1, player2) if name and _surname(name) in text)
 
 
+# Every broadcast found by a search in this run.
+_FOUND_TOURS: dict[str, dict] = {}
+
+
+def _sibling_tours(event: str, around: datetime) -> list[dict]:
+    """The other sections of broadcasts already found in this run, when the
+    event shares their name (caught 2026-12-27: the World Rapid open's
+    board was found, then the search for the women's section only got
+    429s, though both belong to one broadcast group)."""
+    wanted = {w.lower() for w in re.findall(r"[a-zA-Z]{4,}", event)}
+    tours: list[dict] = []
+    groups: set[str] = set()
+    for tour_id, found in list(_FOUND_TOURS.items()):
+        if len(wanted & set(re.findall(r"[a-z]{4,}", (found.get("slug") or "").lower()))) < 2 or not _tour_matches_date(found, around):
+            continue
+        try:
+            response = requests.get(
+                f"https://lichess.org/api/broadcast/{tour_id}",
+                headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+                timeout=REQUEST_TIMEOUT,
+            )
+            response.raise_for_status()
+            group = response.json().get("group") or {}
+        except (requests.RequestException, ValueError):
+            continue
+        if group.get("id") in groups:
+            continue
+        groups.add(group.get("id"))
+        for t in group.get("tours", []):
+            name = f"{group.get('name', '')} | {t.get('name', '')}"
+            tours.append({"id": t["id"], "name": name, "slug": re.sub(r"[^a-z0-9]+", "-", name.lower())})
+    return tours
+
+
 def _search_tours(event: str, around: datetime) -> list[dict]:
     """Broadcasts matching the event name and date, best name match first."""
     tours: list[dict] = []
@@ -619,6 +653,9 @@ def _search_tours(event: str, around: datetime) -> list[dict]:
                 tours.append(tour)
         if tours:
             break
+    _FOUND_TOURS.update({t["id"]: t for t in tours})
+    if not tours:
+        tours = _sibling_tours(event, around)
     # A year in the event name must be in the broadcast's name too (a 1968
     # game must not scan this year's event of the same name), and the
     # broadcasts sharing the most words with the event are tried first.

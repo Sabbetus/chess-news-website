@@ -1690,3 +1690,35 @@ def test_edged_never_appears_on_the_site():
     content = Path(__file__).resolve().parent.parent / "src" / "content"
     bad = [p.name for p in content.rglob("*.md") if wording.clean_article(p.read_text()) != p.read_text()]
     assert not bad
+
+
+def test_undated_photo_from_commons_first_years_counts_as_old():
+    # 2026-12-27: a 2000s photo of Humpy Koneru led a current story.
+    assert images.player_page_photo("Humpy Koneru", set()) is None
+    assert images.player_page_photo("Humpy Koneru", set(), historical=True)
+
+
+def test_other_sections_of_a_found_broadcast_are_used_when_search_fails(monkeypatch):
+    # 2026-12-27: the women's World Rapid search only got 429s.
+    from datetime import datetime, timezone
+
+    import lichess_game
+
+    class Reply:
+        def __init__(self, code, data=None):
+            self.status_code, self.data = code, data
+
+        def raise_for_status(self):
+            if self.status_code != 200:
+                raise lichess_game.requests.HTTPError("429")
+
+        def json(self):
+            return self.data
+
+    group = {"id": "g", "name": "FIDE World Rapid & Blitz Championships 2026", "tours": [{"id": "o", "name": "Rapid | Open"}, {"id": "w", "name": "Rapid | Women"}]}
+    monkeypatch.setattr(lichess_game.requests, "get", lambda url, **k: Reply(429) if "search" in url else Reply(200, {"group": group}))
+    monkeypatch.setattr(lichess_game.time, "sleep", lambda s: None)
+    monkeypatch.setattr(lichess_game, "_FOUND_TOURS", {"o": {"id": "o", "slug": "fide-world-rapid-blitz-championships-2026-rapid-open"}})
+    now = datetime.now(timezone.utc)
+    assert "w" in [t["id"] for t in lichess_game._search_tours("Women's World Rapid Championship 2026", now)]
+    assert lichess_game._search_tours("London Chess Classic 2026", now) == []

@@ -405,6 +405,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-24 | low | 4 | 2,515 | 2,102 | $0.39 | 0 | 5 |
 | 2026-12-25 | low | 2 | 3,411 | 2,808 | $0.34 | 0 | 3 |
 | 2026-12-26 | low | 2 | 3,870 | 3,219 | $0.30 | 0 | 5 |
+| 2026-12-27 | low | 2 | 3,893 | 4,162 | $0.44 | 0 | 3 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -429,8 +430,12 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 2.**
-- 2026-12-26: pending (morning batch below).
+- **Current review-acceptance streak: 0.**
+- 2026-12-27: pending (morning batch and weekly recap below).
+- 2026-12-26: user found a missed problem (2 -> 0): the hand-written FIDE
+  EUR 14 million piece went out with no X posts (as on 12-18); Meyer-Dunker's
+  and Golcher's added. The ban on "edged", the event-page length, the puzzle
+  layout and the analytics events were new requests.
 - 2026-12-25: accepted (silence, 1 -> 2). The Sitges event page and the
   "How it works" and short-history rules were a new request and its
   corrections, not part of the review.
@@ -692,7 +697,24 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 2 consecutive clean batches.**
+- **Current streak: 3 consecutive clean batches.**
+- 2026-12-27: drafts/2026-12-27 clean (streak 2 -> 3). Cron run at 06:56;
+  X watch 10/29. Two pieces, both World Rapid day one: the open (Chess.com,
+  FIDE and ChessBase merged, 90) and the women's section (ChessBase, 90).
+  Not considered: FIDE's World Schools Team final opening report (0),
+  Nakamura's 30th Bullet Brawl (skipped as a notice by the model check).
+  Minor: the women's piece had a mid-2000s Humpy Koneru photo with no year
+  (now Dzagnidze, 2019, a co-leader; headline names both), our own board
+  though the game is on Lichess (now the Lichess one), and guessed at round
+  5 pairings that were already out; the open piece repeated the women's
+  results at length (cut to one paragraph with a link). Carlsen's NRK
+  remarks on Niemann added with ChessBase India's post. Checked: every
+  result, rating and pairing against Chess.com, ChessBase and the Lichess
+  broadcast (both sections), photos, 14-day phrases, the built pages'
+  automatic links. Fixed at the source: photos with Commons' automatic "No
+  machine-readable author" credit (2000s uploads) count as old; when the
+  Lichess search fails, the other sections of a broadcast already found in
+  the run are used.
 - 2026-12-26: drafts/2026-12-26 clean (streak 1 -> 2; borderline, user to
   rule). Cron run at 07:04; X watch 11/29. Two pieces: Chess.com's 3+0
   Thursday (35), ChessBase's 2027 calendar (25). Borderline: FIDE's

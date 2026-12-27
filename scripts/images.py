@@ -979,6 +979,11 @@ def player_page_photo(subject: str, exclude_source_urls: set | None, historical:
         year = re.search(r"(?<!\d)(19[5-9]\d|20[0-4]\d)(?!\d)", src)
         if year and not historical and int(year.group(1)) < time.gmtime().tm_year - RECENT_PHOTO_YEARS:
             return None
+        # Commons' automatic "No machine-readable author" credit exists only on
+        # uploads from its first years (about 2005-2008), so the photo is old
+        # even with no year in its name (caught 2026-12-27: Humpy Koneru).
+        if not historical and fields.get("credit", "").startswith("No machine-readable author"):
+            return None
         name = src.rsplit("/", 1)[-1]
         # A "(cropped)" face crop suits the player page's portrait box but
         # zooms into eyes and nose in an article's wide hero (caught
