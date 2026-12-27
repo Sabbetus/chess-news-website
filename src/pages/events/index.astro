@@ -1,8 +1,8 @@
 ---
 import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import EventTabs from '../../components/EventTabs.astro';
 import '../../styles/hubs.css';
-import calendar from '../../../data/chess-calendar.json';
 import { eventPages, EVENT_CATEGORIES, dateRange } from '../../lib/hubs';
 
 const events = await eventPages();
@@ -26,11 +26,11 @@ const description =
 
 <BaseLayout title="Major Chess Tournaments: Dates, History and Winners | The Chess Herald" description={description} activeSection="events">
   <div class="hub">
+    <EventTabs on="events" />
     <header class="hub-head">
       <h1>Major chess events</h1>
       <p class="hub-lede">
         The tournaments that shape each chess year, with their history, past winners, and when each one is played next.
-        For the whole year by month, see the <a href="/events/calendar/">chess calendar {calendar.year}</a>.
       </p>
       <div class="list-search" hidden>
         <label for="eventSearch" class="visually-hidden">Search events</label>

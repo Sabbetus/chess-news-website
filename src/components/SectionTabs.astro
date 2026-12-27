@@ -1,0 +1,31 @@
+---
+// A section's own tabs (Learn, Major events), like the Rankings section's
+// time-control switch.
+interface Props { label: string; tabs: { href: string; text: string; on: boolean }[] }
+const { label, tabs } = Astro.props;
+---
+<nav class="section-switch" aria-label={label}>
+  {tabs.map((t) => <a href={t.href} class={t.on ? 'on' : ''} aria-current={t.on ? 'page' : undefined}>{t.text}</a>)}
+</nav>
+
+<style>
+  .section-switch {
+    margin: 0 0 22px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+  }
+  .section-switch a {
+    padding: 9px 20px;
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+    color: var(--ink-soft);
+    text-decoration: none;
+  }
+  .section-switch a:hover { color: var(--ink); border-color: var(--ink-soft); }
+  .section-switch a.on { background: var(--blue); border-color: var(--blue); color: var(--paper); }
+</style>

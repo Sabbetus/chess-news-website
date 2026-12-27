@@ -1,0 +1,17 @@
+---
+// The Major events section's tabs (user's call, 2026-12-27).
+import SectionTabs from './SectionTabs.astro';
+import calendar from '../../data/chess-calendar.json';
+interface Props { on: 'events' | 'calendar' }
+const { on } = Astro.props;
+---
+<div class="hub-section event-tabs">
+<SectionTabs label="Major events" tabs={[
+  { href: '/events/', text: 'Events', on: on === 'events' },
+  { href: '/events/calendar/', text: `Calendar ${calendar.year}`, on: on === 'calendar' },
+]} />
+</div>
+
+<style>
+  .event-tabs { margin-top: 0; margin-bottom: 0; }
+</style>

@@ -3,6 +3,7 @@
 // (user's call, 2026-12-27). Rows come from two places: every event page's
 // own nextEdition, and data/chess-calendar.json for events without a page.
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import EventTabs from '../../components/EventTabs.astro';
 import '../../styles/hubs.css';
 import calendar from '../../../data/chess-calendar.json';
 import { eventPages, dateRange, longDate } from '../../lib/hubs';
@@ -32,8 +33,10 @@ const months = Array.from({ length: 12 }, (_, m) => ({
   rows: rows.filter((r) => (r.start.getUTCFullYear() < year ? 0 : r.start.getUTCMonth()) === m),
 })).filter((m) => m.rows.length > 0);
 
-// Dates without the year, which the page already names.
-const short = (r: Row) => dateRange(r.start, r.end).replace(/, \d{4}/g, '');
+// Dates without the year, which the page already names, and with short
+// months, so that every date fits on one line on a phone.
+const brief = (s: string) => s.replace(/, \d{4}/g, '').replace(/\b(January|February|March|April|June|July|August|September|October|November|December)\b/g, (m) => m.slice(0, 3));
+const short = (r: Row) => brief(dateRange(r.start, r.end));
 const updated = [day(calendar.updated), ...pages.filter((p) => p.data.nextEdition).map((p) => p.data.updatedDate)].sort((a, b) => b.valueOf() - a.valueOf())[0];
 
 const pageURL = new URL('/events/calendar/', Astro.site).toString();
@@ -57,11 +60,11 @@ const jsonLd = [
   jsonLd={jsonLd}
 >
   <div class="hub">
+    <EventTabs on="calendar" />
     <header class="hub-head">
       <h1>Chess calendar {year}</h1>
       <p class="hub-lede">
-        The year's major tournaments by month: world championship events, elite invitationals, big opens, and the
-        European and youth championships. Looking for a tournament to play in yourself? See <a href="/lens/otb-tournaments/">where to play</a>.
+        The year's major tournaments, month by month. Want to play yourself? See <a href="/lens/otb-tournaments/">where to play</a>.
       </p>
     </header>
 
@@ -94,7 +97,7 @@ const jsonLd = [
             <tbody>
               {calendar.undated.map((r) => (
                 <tr>
-                  <td class="when">{r.when}</td>
+                  <td class="when">{brief(r.when)}</td>
                   <td>
                     {r.event ? <a href={`/events/${r.event}/`}>{r.name}</a> : r.name}
                     <span class="where">{r.place}</span>
@@ -116,9 +119,6 @@ const jsonLd = [
 <style>
   .hub-lede a { color: var(--accent); }
   .cal { width: 100%; table-layout: fixed; }
-  .cal .when { width: 15em; vertical-align: top; }
+  .cal .when { width: 9.5em; vertical-align: top; white-space: nowrap; }
   .cal .where { display: block; color: var(--ink-soft); font-size: 0.88em; }
-  @media (max-width: 560px) {
-    .cal .when { width: 7.5em; }
-  }
 </style>
