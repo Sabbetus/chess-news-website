@@ -1,5 +1,6 @@
 ---
 title: "Gukesh Dommaraju Faces Sindarov After 44 Title Matches in 140 Years"
+searchTitle: "World Chess Championship Matches: 140 Years of Turning Points"
 publishDate: "2026-11-24"
 publishedAt: "2026-11-24T08:04:07Z"
 sourceName: "ChessBase"

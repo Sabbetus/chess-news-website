@@ -1,5 +1,6 @@
 ---
 title: "Singapore Age-Group Championships Top Asia's December Fields at 706"
+searchTitle: "Chess Tournaments in Asia, December 2026"
 publishDate: "2026-11-16"
 publishedAt: "2026-11-16T07:58:17Z"
 sourceName: "Chess Tournament Calendar"

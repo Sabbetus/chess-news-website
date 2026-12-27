@@ -1,5 +1,6 @@
 ---
 title: "Sindarov Wins Game 5 in Geneva, as Carlsen Did Against Anand in 2013"
+searchTitle: "World Chess Championship 2026, Game 5: Sindarov Beats Gukesh"
 publishDate: "2026-11-30"
 publishedAt: "2026-11-30T08:10:07Z"
 sourceName: "ChessBase"

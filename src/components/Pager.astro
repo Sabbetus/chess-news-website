@@ -5,19 +5,22 @@ interface Props {
   label: string;
 }
 const { page, label } = Astro.props;
+// Astro's links lack the final slash, which GitHub Pages answers with a
+// redirect on every page turn.
+const slash = (u: string) => (u.endsWith('/') ? u : `${u}/`);
 ---
 
 {
   page.lastPage > 1 && (
     <nav class="pager" aria-label={label}>
       {page.url.prev ? (
-        <a class="pager-link" href={page.url.prev} rel="prev">&larr; Newer</a>
+        <a class="pager-link" href={slash(page.url.prev)} rel="prev">&larr; Newer</a>
       ) : (
         <span class="pager-link disabled">&larr; Newer</span>
       )}
       <span class="pager-status">Page {page.currentPage} of {page.lastPage}</span>
       {page.url.next ? (
-        <a class="pager-link" href={page.url.next} rel="next">Older &rarr;</a>
+        <a class="pager-link" href={slash(page.url.next)} rel="next">Older &rarr;</a>
       ) : (
         <span class="pager-link disabled">Older &rarr;</span>
       )}

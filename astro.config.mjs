@@ -49,6 +49,21 @@ function articleLastmod() {
 
 const ARTICLE_LASTMOD = articleLastmod();
 
+// Player and event pages carry their own review date; the rankings change
+// with each FIDE list, the calendar with its data file.
+function hubLastmod(section) {
+  const dir = new URL(`./src/content/${section}/`, import.meta.url);
+  return new Map(
+    readdirSync(dir)
+      .filter((n) => n.endsWith('.md'))
+      .map((n) => [n.replace(/\.md$/, ''), readFileSync(new URL(n, dir), 'utf-8').match(/^updatedDate:\s*"?(\d{4}-\d{2}-\d{2})/m)?.[1]])
+  );
+}
+const HUB_LASTMOD = { players: hubLastmod('players'), events: hubLastmod('events') };
+const json = (f) => JSON.parse(readFileSync(new URL(`./data/${f}`, import.meta.url), 'utf-8'));
+HUB_LASTMOD.events.set('calendar', json('chess-calendar.json').updated);
+const RANKINGS_LASTMOD = json('fide-top100.json').fetchedAt;
+
 export default defineConfig({
   site: 'https://chessherald.com',
   output: 'static',
@@ -73,12 +88,19 @@ export default defineConfig({
       // Listed in the index too, so submitting sitemap-index.xml in Search
       // Console covers the news sitemap without a separate submission.
       customSitemaps: ['https://chessherald.com/news-sitemap.xml'],
+      // A redirect to /learn/, not a page.
+      filter: (page) => !page.endsWith('/learn/puzzle/'),
       serialize(item) {
         const slug = item.url.match(/\/articles\/([^/]+)\/$/)?.[1];
-        const date = slug && ARTICLE_LASTMOD.get(slug);
-        // Only articles carry a meaningful per-URL date. Listing pages change
-        // whenever any article does, so stamping them with a build time would
-        // be noise rather than signal, and they're left without one.
+        const [, section, hub] = item.url.match(/\.com\/(players|events)\/([^/]+)\/$/) ?? [];
+        const date = slug
+          ? ARTICLE_LASTMOD.get(slug)
+          : hub
+            ? HUB_LASTMOD[section].get(hub)
+            : item.url.includes('/rankings/') && RANKINGS_LASTMOD;
+        // Listing pages change whenever any article does, so stamping them
+        // with a build time would be noise rather than signal, and they're
+        // left without one.
         if (date) item.lastmod = new Date(`${date}T00:00:00Z`).toISOString();
         return item;
       },

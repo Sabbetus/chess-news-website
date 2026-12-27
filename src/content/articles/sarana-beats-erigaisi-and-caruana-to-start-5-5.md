@@ -1,5 +1,6 @@
 ---
 title: "Sarana Beats Erigaisi and Caruana to Lead the World Rapid on 5/5"
+searchTitle: "World Rapid Championship 2026, Day 1: Sarana Leads on 5/5"
 publishDate: "2026-12-27"
 publishedAt: "2026-12-27T07:57:05Z"
 sourceName: "Chess.com"

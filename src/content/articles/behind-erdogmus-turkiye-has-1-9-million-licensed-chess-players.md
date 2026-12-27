@@ -1,5 +1,6 @@
 ---
 title: "Behind Erdoğmuş, Türkiye Has 1.9 Million Licensed Chess Players"
+searchTitle: "Chess in Türkiye: 1.9 Million Licensed Players Behind Erdoğmuş"
 publishDate: "2026-12-25"
 publishedAt: "2026-12-25T07:57:19Z"
 sourceName: "FIDE"

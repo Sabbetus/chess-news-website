@@ -1,5 +1,6 @@
 ---
 title: "Abdusattorov and Aronian Share the London Classic Lead After Four Rounds"
+searchTitle: "London Chess Classic 2026, Round 4: Two Share the Lead"
 publishDate: "2026-11-29"
 publishedAt: "2026-11-29T12:48:42Z"
 sourceName: "ChessBase"

@@ -62,14 +62,9 @@ const jsonLd = [
     description:
       'Daily chess news from around the world: results, people, history, prize money and the controversies, plus FIDE world rankings, player profiles and tournaments to play in.',
   },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'The Chess Herald',
-    url: 'https://chessherald.com/',
-    sameAs: ['https://nordicchess.fi', 'https://chesstournamentcalendar.com'],
-  },
+  { '@context': 'https://schema.org', ...PUBLISHER },
 ];
+import { PUBLISHER } from '../lib/publisher';
 import PuzzleBlock from '../components/PuzzleBlock.astro';
 ---
 

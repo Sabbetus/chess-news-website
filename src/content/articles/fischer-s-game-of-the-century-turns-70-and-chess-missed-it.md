@@ -1,5 +1,6 @@
 ---
 title: "Fischer's Game of the Century at 70, and the Magazine That Never Printed It"
+searchTitle: "Bobby Fischer's Game of the Century: Byrne-Fischer, 1956"
 publishDate: "2026-10-18"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/my-70th-memorable-game"

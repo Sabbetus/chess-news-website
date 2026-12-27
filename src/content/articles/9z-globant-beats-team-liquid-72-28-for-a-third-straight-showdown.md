@@ -1,5 +1,6 @@
 ---
 title: "Martinez and Oro Lead 9z Globant to a Third Straight Showdown Win"
+searchTitle: "Chess Club Showdown, November 2026: 9z Globant Win Again"
 publishDate: "2026-11-19"
 publishedAt: "2026-11-19T08:02:42Z"
 sourceName: "Chess.com"

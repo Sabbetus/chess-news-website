@@ -1,5 +1,6 @@
 ---
 title: "Abhijeet Gupta and Rakshitta Ravi Win India's National Titles"
+searchTitle: "Indian National Chess Championship 2026: Gupta and Ravi Win"
 publishDate: "2026-12-11"
 publishedAt: "2026-12-11T10:07:58Z"
 sourceName: "FIDE"

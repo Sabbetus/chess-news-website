@@ -1,5 +1,6 @@
 ---
 title: "Mikhail Tal at 90: The Genius Who Gave Away Everything"
+searchTitle: "Mikhail Tal: Life and Games, 90 Years After His Birth"
 publishDate: "2026-11-10"
 publishedAt: "2026-11-10T08:16:43Z"
 sourceName: "ChessBase"

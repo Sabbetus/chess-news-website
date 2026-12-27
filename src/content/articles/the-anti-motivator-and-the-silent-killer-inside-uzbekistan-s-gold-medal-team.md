@@ -1,5 +1,6 @@
 ---
 title: "The Anti-Motivator and the Silent Killer: Inside Uzbekistan's Gold-Medal Team"
+searchTitle: "Uzbekistan's 2026 Chess Olympiad Gold: Inside the Team"
 publishDate: "2026-09-29"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/uzbekistan-winners-interview-olympiad-2026"

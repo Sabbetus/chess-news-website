@@ -1,5 +1,6 @@
 ---
 title: "The Business Case for GCL Season 4: Why Bengaluru, Twice, Makes Financial Sense"
+searchTitle: "Global Chess League Season 4: Why It Is in Bengaluru"
 publishDate: "2026-09-02"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/gcl-season-4-preview-what-to-expect-as-the-worlds-top-players-head-to-bengaluru/"

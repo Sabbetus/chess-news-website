@@ -63,8 +63,12 @@ image:
   credit: "Paul Meyer-Dunker, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ADavid_Navara_Chessolympiad_2022.jpg"
   caption: "David Navara of 1. Nový Bor, winners 2013, 2022, 2024"
+nextEdition:
+  label: "2027 edition, October 2027 (host not yet announced)"
+  sourceUrl: "https://en.chessbase.com/post/chess-calendar-2027"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-10-24"
+updatedDate: "2026-12-27"
 ---
 
 The European Chess Club Cup grew out of the club competitions of the former Yugoslavia. A first edition was played in Belgrade in 1956, won by Partizan Belgrade, and it has been a regular event since 1976 and an annual one since 1992. A women's competition was added in 1996.

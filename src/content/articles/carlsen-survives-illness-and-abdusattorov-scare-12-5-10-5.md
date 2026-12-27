@@ -1,5 +1,6 @@
 ---
 title: "Carlsen Survives Illness and Abdusattorov Scare, 12.5-10.5"
+searchTitle: "Carlsen vs Abdusattorov: Speed Chess Championship 2026 Result"
 publishDate: "2026-12-19"
 publishedAt: "2026-12-19T07:54:48Z"
 sourceName: "Chess.com"

@@ -1,5 +1,6 @@
 ---
 title: "Barcelona's Sants Open and a Romanian Rapid Lead Europe's August Field"
+searchTitle: "Chess Tournaments in Europe, August 2026"
 publishDate: "2026-09-01"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/europe/"

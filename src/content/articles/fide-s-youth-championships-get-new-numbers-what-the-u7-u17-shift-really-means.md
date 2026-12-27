@@ -1,5 +1,6 @@
 ---
 title: "FIDE's Youth Championships Get New Numbers: What the U7-U17 Shift Really Means"
+searchTitle: "FIDE World Youth Championships: The U7-U17 Change Explained"
 publishDate: "2026-08-18"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/fide-world-championships-u7-u17-registration-now-open/"

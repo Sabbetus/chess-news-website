@@ -1,5 +1,6 @@
 ---
 title: "Gukesh Takes a 20-Move Draw as Sindarov Neutralises His London"
+searchTitle: "World Chess Championship 2026, Game 2: Gukesh-Sindarov Draw"
 publishDate: "2026-11-26"
 publishedAt: "2026-11-26T08:08:59Z"
 sourceName: "ChessBase"

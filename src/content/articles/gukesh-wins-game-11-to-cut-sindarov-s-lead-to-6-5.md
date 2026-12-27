@@ -1,5 +1,6 @@
 ---
 title: "Gukesh Dommaraju Grinds Out His First Win and Cuts Sindarov's Lead to 6-5"
+searchTitle: "World Chess Championship 2026, Game 11: Gukesh Beats Sindarov"
 publishDate: "2026-12-08"
 publishedAt: "2026-12-08T08:04:34Z"
 sourceName: "FIDE"

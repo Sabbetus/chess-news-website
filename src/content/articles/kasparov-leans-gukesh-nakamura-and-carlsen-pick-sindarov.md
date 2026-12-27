@@ -1,5 +1,6 @@
 ---
 title: "Kasparov Leans Toward Gukesh, Nakamura and Carlsen Back Sindarov"
+searchTitle: "Gukesh vs Sindarov Predictions: Kasparov, Carlsen, Nakamura"
 publishDate: "2026-11-11"
 publishedAt: "2026-11-11T07:56:24Z"
 sourceName: "Chess.com"

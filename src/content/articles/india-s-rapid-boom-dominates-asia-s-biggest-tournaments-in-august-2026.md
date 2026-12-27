@@ -1,5 +1,6 @@
 ---
 title: "India's Rapid Boom Dominates Asia's Biggest Tournaments in August 2026"
+searchTitle: "Chess Tournaments in Asia, August 2026"
 publishDate: "2026-09-03"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/asia/"

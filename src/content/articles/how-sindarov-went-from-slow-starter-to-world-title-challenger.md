@@ -1,5 +1,6 @@
 ---
 title: "How Sindarov Went From Slow Starter to World Title Challenger"
+searchTitle: "How Javokhir Sindarov Became the 2026 World Title Challenger"
 publishDate: "2026-11-21"
 publishedAt: "2026-11-21T12:13:21Z"
 sourceName: "ChessBase"

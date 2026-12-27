@@ -1,5 +1,6 @@
 ---
 title: "Guatemala's Club Caissa Open Has 166 Players Signed Up for January"
+searchTitle: "Chess Tournaments in North America, January 2027"
 publishDate: "2026-12-18"
 publishedAt: "2026-12-18T07:55:33Z"
 sourceName: "Chess Tournament Calendar"

@@ -1,5 +1,6 @@
 ---
 title: "Leko and Svidler Get the Mic for Gukesh v Sindarov in Geneva"
+searchTitle: "World Chess Championship 2026 Commentators: Leko and Svidler"
 publishDate: "2026-11-06"
 publishedAt: "2026-11-06T07:57:33Z"
 sourceName: "ChessBase"

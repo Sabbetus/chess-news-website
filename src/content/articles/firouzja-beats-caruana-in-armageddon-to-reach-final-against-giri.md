@@ -1,5 +1,6 @@
 ---
 title: "Firouzja Beats Caruana in Armageddon to Reach Final Against Giri"
+searchTitle: "Total Chess Pilot 2026 Semifinals: Firouzja and Giri Win"
 publishDate: "2026-11-19"
 publishedAt: "2026-11-19T08:02:42Z"
 sourceName: "Chess.com"

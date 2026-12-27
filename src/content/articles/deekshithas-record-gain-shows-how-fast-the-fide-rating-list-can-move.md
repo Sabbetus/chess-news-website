@@ -1,5 +1,6 @@
 ---
 title: "Deekshitha's Record Gain Shows How Fast the FIDE Rating List Can Move"
+searchTitle: "FIDE Rating List, September 2026: Deekshitha's Record Gain"
 publishDate: "2026-09-06"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/fide-september-2026-rating-list-published/"

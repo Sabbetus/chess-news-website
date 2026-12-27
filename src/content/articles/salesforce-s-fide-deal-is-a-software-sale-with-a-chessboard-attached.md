@@ -1,5 +1,6 @@
 ---
 title: "Salesforce's FIDE Deal Is a Software Sale With a Chessboard Attached"
+searchTitle: "Salesforce and FIDE: What the Sponsorship Deal Means"
 publishDate: "2026-09-11"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/salesforces-agentforce-360-powers-the-future-of-chess-with-fide/"

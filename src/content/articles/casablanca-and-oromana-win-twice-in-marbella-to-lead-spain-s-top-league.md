@@ -1,5 +1,6 @@
 ---
 title: "Maghsoodloo Beats Eljanov as Oromana and Casablanca Both Win Twice"
+searchTitle: "Spanish Team Chess Championship 2026, Round 2 Results"
 publishDate: "2026-11-22"
 publishedAt: "2026-11-22T08:04:27Z"
 sourceName: "ChessBase"

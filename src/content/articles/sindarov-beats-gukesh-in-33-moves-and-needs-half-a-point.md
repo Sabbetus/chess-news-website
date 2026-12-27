@@ -1,5 +1,6 @@
 ---
 title: "Sindarov Beats Gukesh in 33 Moves and Needs Half a Point"
+searchTitle: "World Chess Championship 2026, Game 12: Sindarov Beats Gukesh"
 publishDate: "2026-12-09"
 publishedAt: "2026-12-09T08:04:20Z"
 sourceName: "FIDE"

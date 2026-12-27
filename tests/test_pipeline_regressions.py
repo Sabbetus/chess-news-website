@@ -1737,3 +1737,27 @@ def test_open_section_ranks_above_the_womens_section():
     # A women's event with no open report in the batch keeps its score.
     alone = selection.rank_open_section_first([dict(womens), {"title": "Nakamura wins Titled Tuesday", "summary": "", "selectionScore": 15, "sourceUrl": ""}])
     assert alone[0]["selectionScore"] == 90
+
+
+def test_search_title_is_kept_only_when_it_fits():
+    # 2026-12-27: search titles name the event; without a usable one the
+    # page falls back to the headline.
+    import draft
+
+    assert draft.clean_search_title(' "World Rapid 2026, Day 1: Sarana Leads on 5/5" ') == "World Rapid 2026, Day 1: Sarana Leads on 5/5"
+    assert draft.clean_search_title("x" * 66) == "" and draft.clean_search_title(None) == ""
+    assert "@@SEARCH_TITLE@@" in draft._CLAIM_VERIFICATION_PROMPT
+    parsed = draft.parse_response("@@LENS@@\nresults\n@@TITLE@@\nT\n@@SEARCH_TITLE@@\nWorld Cup 2027 Final\n@@BODY_MARKDOWN@@\nBody")
+    assert parsed["searchTitle"] == "World Cup 2027 Final"
+
+
+def test_calendar_rows_link_to_real_event_pages():
+    import json
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    data = json.loads((root / "data" / "chess-calendar.json").read_text(encoding="utf-8"))
+    for row in data["events"] + data["undated"]:
+        assert "event" not in row or (root / "src/content/events" / f"{row['event']}.md").exists(), row
+    for row in data["events"]:
+        assert row["start"] <= row["end"], row

@@ -190,6 +190,18 @@
   cheating and prodigy stories. Reviews keep the same order when scores
   are changed by hand.
 
+- **Articles have a separate search title** (user's call, 2026-12-27,
+  after the SEO audit: half the headlines named no event). `searchTitle`
+  (at most 65 characters) names the event or person and the year, and only
+  sets the page's <title> tag; the headline is untouched. The drafter writes
+  it, reviews check its facts and that it still fits after a headline or
+  story change, and hand-written pieces get one too.
+- **Event dates and the calendar** (user's call, 2026-12-27). Event pages'
+  `nextEdition` feeds /events/calendar/, a lasting page that moves on to the
+  next year; events without a page are in data/chess-calendar.json. The
+  morning review adds or corrects a date when a source we cover announces
+  one; a past edition stops showing by itself.
+
 - **Headlines and social copies don't reuse set phrases from the last two
   weeks** (user's rule, 2026-11-07: "Half a Point Back" twice). Regular
   readers remember them. draft.py rewrites a headline or social copy

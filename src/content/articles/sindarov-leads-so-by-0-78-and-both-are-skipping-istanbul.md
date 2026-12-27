@@ -1,5 +1,6 @@
 ---
 title: "Sindarov Leads So by 0.78 in the FIDE Circuit, and Both Skip Istanbul"
+searchTitle: "FIDE Circuit 2026-27 Standings: Sindarov Leads Wesley So"
 publishDate: "2026-12-23"
 publishedAt: "2026-12-23T07:57:30Z"
 sourceName: "FIDE"

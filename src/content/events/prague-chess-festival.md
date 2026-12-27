@@ -27,8 +27,15 @@ image:
   credit: "Husniddin Ato, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANodirbek_Abdusattorov_chess_player.jpg"
   caption: "Nodirbek Abdusattorov, champion 2024, 2026"
+nextEdition:
+  label: "2027 edition"
+  start: "2027-02-16"
+  end: "2027-02-26"
+  location: "Prague, Czech Republic"
+  sourceUrl: "https://en.chessbase.com/post/chess-calendar-2027"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-27"
 ---
 
 The Prague Chess Festival started in 2019 and has quickly become a fixture of the winter calendar. Its Masters is a ten-player round-robin, and the winner of the Challengers group earns a place in the following year's Masters.

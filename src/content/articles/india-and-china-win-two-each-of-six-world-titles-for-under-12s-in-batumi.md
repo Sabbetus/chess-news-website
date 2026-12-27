@@ -1,5 +1,6 @@
 ---
 title: "India and China Win Two Each of Six World Titles for Under-12s in Batumi"
+searchTitle: "World Cadet Chess Championships 2026: Batumi Winners"
 publishDate: "2026-11-30"
 publishedAt: "2026-11-30T10:21:31Z"
 sourceName: "FIDE"

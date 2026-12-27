@@ -1,5 +1,6 @@
 ---
 title: "Why Kramnik's Legal Defeat Over the Naroditsky Article Matters More Than It Looks"
+searchTitle: "Kramnik Loses Lawsuit Against New In Chess Over Naroditsky"
 publishDate: "2026-09-02"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/vladimir-kramnik-loses-new-in-chess-lawsuit"

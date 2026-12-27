@@ -1,5 +1,6 @@
 ---
 title: "September 2026 in European Chess: Craiova Leads a Crowded Continental Calendar"
+searchTitle: "Chess Tournaments in Europe, September 2026"
 publishDate: "2026-08-16"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/europe/"

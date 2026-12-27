@@ -23,8 +23,15 @@ image:
   credit: "TheBoburshokh, CC0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AFIDE_Grand_Swiss_2025_Samarkand_Mukhammadzokhid_Suyarov.jpg"
   caption: "Mukhammadzokhid Suyarov, Samarkand 2025"
+nextEdition:
+  label: "2027 edition"
+  start: "2027-05-10"
+  end: "2027-05-25"
+  location: "Isle of Man"
+  sourceUrl: "https://en.chessbase.com/post/chess-calendar-2027"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-10-03"
+updatedDate: "2026-12-27"
 ---
 
 The Grand Swiss grew out of the Isle of Man International and has been FIDE's official Candidates qualifier since 2019. A field of more than a hundred elite players plays eleven rounds, and the top two qualify for the Candidates.

@@ -1,5 +1,6 @@
 ---
 title: "Sasikiran Catches Gopal on 6/7 at Tegernsee, Svane Among 21 on 5½"
+searchTitle: "Bavarian Chess Championship 2026, Round 7: Two Lead on 6/7"
 publishDate: "2026-11-08"
 publishedAt: "2026-11-08T07:55:41Z"
 sourceName: "ChessBase"

@@ -1,5 +1,6 @@
 ---
 title: "Carlsen Skips a Game With 2800 at Stake as Firouzja and Giri Lead Semifinals"
+searchTitle: "Why Carlsen Forfeited a Game at the Total Chess Pilot 2026"
 publishDate: "2026-11-18"
 publishedAt: "2026-11-18T08:51:46Z"
 sourceName: "Chess.com"

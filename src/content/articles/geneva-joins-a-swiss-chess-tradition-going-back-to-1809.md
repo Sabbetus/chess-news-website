@@ -1,5 +1,6 @@
 ---
 title: "Geneva Follows Smyslov's Zurich 1953 in a Long Line of Swiss Chess Events"
+searchTitle: "Chess History in Switzerland: From Zurich 1953 to Geneva 2026"
 publishDate: "2026-11-28"
 publishedAt: "2026-11-28T08:02:22Z"
 sourceName: "ChessBase"

@@ -1,5 +1,6 @@
 ---
 title: "Carlsen and Abdusattorov Prepare Together for Total Chess"
+searchTitle: "Carlsen and Abdusattorov Train Together for Total Chess 2026"
 publishDate: "2026-11-01"
 publishedAt: "2026-11-01T09:38:09Z"
 sourceName: "Chess.com"

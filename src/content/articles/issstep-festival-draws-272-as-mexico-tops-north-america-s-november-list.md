@@ -1,5 +1,6 @@
 ---
 title: "ISSSTEP Festival Draws 272 as Mexico Tops North America's November List"
+searchTitle: "Chess Tournaments in North America, November 2026"
 publishDate: "2026-12-05"
 publishedAt: "2026-12-05T08:16:02Z"
 sourceName: "Chess Tournament Calendar"

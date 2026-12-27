@@ -23,8 +23,12 @@ image:
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ADivya_Deshmukh_in_2025.jpg"
   caption: "Divya Deshmukh, champion 2025"
+nextEdition:
+  label: "2027 edition, November 2027 (host not yet announced)"
+  sourceUrl: "https://en.chessbase.com/post/chess-calendar-2027"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-27"
 ---
 
 The Women's World Cup was launched in 2021 as the women's counterpart to the open World Cup, and qualifies its top finishers for the Women's Candidates.

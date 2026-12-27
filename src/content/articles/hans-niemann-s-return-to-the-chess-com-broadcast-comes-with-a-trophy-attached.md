@@ -1,5 +1,6 @@
 ---
 title: "Hans Niemann's Return to the Chess.com Broadcast Comes With a Trophy Attached"
+searchTitle: "Hans Niemann Wins Titled Tuesday, September 1, 2026"
 publishDate: "2026-09-01"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/niemann-wins-titled-tuesday-september-1-2026"

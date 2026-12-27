@@ -1,5 +1,6 @@
 ---
 title: "Bodhana Sivanandan Gets £25,000, With £100,000 Covered to 2028"
+searchTitle: "Bodhana Sivanandan Gets £25,000 in UK Chess Funding"
 publishDate: "2026-12-03"
 publishedAt: "2026-12-03T08:04:52Z"
 sourceName: "ChessBase"

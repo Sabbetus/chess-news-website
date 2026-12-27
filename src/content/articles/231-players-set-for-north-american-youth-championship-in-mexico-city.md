@@ -1,5 +1,6 @@
 ---
 title: "231 Players Set for North American Youth Championship in Mexico City"
+searchTitle: "North American Youth Chess Championship 2026 in Mexico City"
 publishDate: "2026-10-18"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/north-america/"

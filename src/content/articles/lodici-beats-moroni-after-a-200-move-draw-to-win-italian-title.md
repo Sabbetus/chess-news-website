@@ -1,5 +1,6 @@
 ---
 title: "Lodici Beats Moroni After a 200-Move Draw to Win Italian Title"
+searchTitle: "Italian Chess Championship 2026: Lodici and Zimina Win"
 publishDate: "2026-12-14"
 publishedAt: "2026-12-14T08:09:05Z"
 sourceName: "FIDE"

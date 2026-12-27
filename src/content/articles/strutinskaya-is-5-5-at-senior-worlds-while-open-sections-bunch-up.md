@@ -1,5 +1,6 @@
 ---
 title: "Strutinskaya Perfect on 5/5 at Senior Worlds, Cramling Unbeaten in Women 50+"
+searchTitle: "World Senior Chess Championship 2026: Standings After Round 5"
 publishDate: "2026-11-09"
 publishedAt: "2026-11-09T08:08:14Z"
 sourceName: "FIDE"

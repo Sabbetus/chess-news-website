@@ -1,5 +1,6 @@
 ---
 title: "In Gukesh's India, School Nationals Draw a Record 1,909 Players"
+searchTitle: "National Schools Chess Championship 2026: Record 1,909 Players"
 publishDate: "2026-12-24"
 publishedAt: "2026-12-24T07:59:53Z"
 sourceName: "FIDE"

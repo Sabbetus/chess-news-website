@@ -1,5 +1,6 @@
 ---
 title: "Anand's Verdict on Sindarov and Gukesh in Geneva"
+searchTitle: "Anand on Sindarov vs Gukesh: World Championship 2026 Verdict"
 publishDate: "2026-12-16"
 publishedAt: "2026-12-16T08:10:16Z"
 sourceName: "ChessBase"

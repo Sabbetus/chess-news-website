@@ -2,10 +2,16 @@
 import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import '../../styles/hubs.css';
+import calendar from '../../../data/chess-calendar.json';
 import { eventPages, EVENT_CATEGORIES, dateRange } from '../../lib/hubs';
 
 const events = await eventPages();
-const upcoming = (e: (typeof events)[number]) => e.data.nextEdition?.start?.valueOf() ?? Infinity;
+const today = new Date(new Date().toISOString().slice(0, 10));
+const nextOf = (e: (typeof events)[number]) => {
+  const n = e.data.nextEdition;
+  return n && !(n.end && n.end < today) ? n : undefined;
+};
+const upcoming = (e: (typeof events)[number]) => nextOf(e)?.start?.valueOf() ?? Infinity;
 const groups = EVENT_CATEGORIES.map((c) => ({
   ...c,
   events: events.filter((e) => e.data.category === c.id).sort((a, b) => upcoming(a) - upcoming(b)),
@@ -24,6 +30,7 @@ const description =
       <h1>Major chess events</h1>
       <p class="hub-lede">
         The tournaments that shape each chess year, with their history, past winners, and when each one is played next.
+        For the whole year by month, see the <a href="/events/calendar/">chess calendar {calendar.year}</a>.
       </p>
       <div class="list-search" hidden>
         <label for="eventSearch" class="visually-hidden">Search events</label>
@@ -49,7 +56,7 @@ const description =
                   <a class="event-name" href={`/events/${e.slug}/`}>{e.data.name}</a>
                   <p class="event-summary">{e.data.summary}</p>
                   <p class="note">
-                    {e.data.nextEdition && <span class="note-line">Next: {dateRange(e.data.nextEdition.start, e.data.nextEdition.end)}</span>}
+                    {nextOf(e)?.start && <span class="note-line">{nextOf(e)!.start! <= today ? 'Now playing' : 'Next'}: {dateRange(nextOf(e)!.start, nextOf(e)!.end)}</span>}
                     {latest && <span class="note-line">Champion: {latest.names.join(', ')} ({latest.year})</span>}
                   </p>
                 </div>

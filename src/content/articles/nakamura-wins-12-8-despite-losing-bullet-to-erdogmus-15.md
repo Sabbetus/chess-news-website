@@ -1,5 +1,6 @@
 ---
 title: "Nakamura Wins 12-8 Despite Losing Bullet to Erdogmus, 15"
+searchTitle: "Nakamura vs Erdogmus: Speed Chess Championship 2026 Result"
 publishDate: "2026-11-17"
 publishedAt: "2026-11-17T08:45:47Z"
 sourceName: "Chess.com"

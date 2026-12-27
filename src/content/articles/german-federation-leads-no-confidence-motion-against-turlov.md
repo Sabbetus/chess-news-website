@@ -1,5 +1,6 @@
 ---
 title: "German Federation Leads No-Confidence Motion Against FIDE President Turlov"
+searchTitle: "German Chess Federation Seeks No-Confidence Vote on Turlov"
 publishDate: "2026-12-07"
 publishedAt: "2026-12-07T10:01:22Z"
 sourceName: "Der Spiegel"

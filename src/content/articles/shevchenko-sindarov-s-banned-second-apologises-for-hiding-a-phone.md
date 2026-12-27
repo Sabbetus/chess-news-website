@@ -1,5 +1,6 @@
 ---
 title: "Shevchenko, Sindarov's Banned Second, Apologises for Hiding a Phone"
+searchTitle: "Kirill Shevchenko Apologises for 2024 Cheating Case"
 publishDate: "2026-12-18"
 publishedAt: "2026-12-18T10:17:53Z"
 sourceName: "ChessBase"

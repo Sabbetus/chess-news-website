@@ -1,5 +1,6 @@
 ---
 title: "Chennai's CM Trophy Draws 1,935 Players, Asia's Biggest in September"
+searchTitle: "Chess Tournaments in Asia, September 2026: Chennai Leads"
 publishDate: "2026-10-03"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/asia/"

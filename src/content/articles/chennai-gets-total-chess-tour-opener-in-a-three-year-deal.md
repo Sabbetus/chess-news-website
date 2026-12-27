@@ -1,5 +1,6 @@
 ---
 title: "Anand's Chennai Gets the Total Chess Tour Opener in a Three-Year Deal"
+searchTitle: "Total Chess World Championship Tour 2027 Opens in Chennai"
 publishDate: "2026-12-24"
 publishedAt: "2026-12-24T07:59:53Z"
 sourceName: "FIDE"

@@ -1,5 +1,6 @@
 ---
 title: "How the World Press Is Framing Gukesh vs Sindarov in Geneva"
+searchTitle: "Gukesh vs Sindarov: How the World Press Covers the Match"
 publishDate: "2026-11-25"
 publishedAt: "2026-11-25T08:11:34Z"
 sourceName: "ChessBase"

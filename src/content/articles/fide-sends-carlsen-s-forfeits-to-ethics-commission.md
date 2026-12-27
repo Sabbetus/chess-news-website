@@ -1,5 +1,6 @@
 ---
 title: "FIDE Takes On Carlsen and the Arbiters, and the Chief Arbiter Hits Back"
+searchTitle: "FIDE Sends Carlsen's Forfeits to the Ethics Commission"
 publishDate: "2026-11-22"
 publishedAt: "2026-11-22T08:04:27Z"
 sourceName: "FIDE"

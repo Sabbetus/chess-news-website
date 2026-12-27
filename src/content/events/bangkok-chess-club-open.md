@@ -32,8 +32,15 @@ image:
   credit: "Aryan Sriram, CC0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ASriram_Jha_19th_Bangkok_Chess_Club_Open.jpg"
   caption: "Sriram Jha at the 19th edition"
+nextEdition:
+  label: "24th edition, 2027"
+  start: "2027-04-10"
+  end: "2027-04-18"
+  location: "Bangkok, Thailand"
+  sourceUrl: "https://bangkokchess.com"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-27"
 ---
 
 The Bangkok Chess Club Open is run by its founder, Kai Tuorila, and was first held at a resort in Pattaya. It has since moved between Bangkok and resort towns such as Hua Hin, usually timed to coincide with Songkran, the Thai new year.

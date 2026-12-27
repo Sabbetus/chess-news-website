@@ -1,5 +1,6 @@
 ---
 title: "Sixteen School Teams Will Play for World Title in Istanbul"
+searchTitle: "World Schools Team Chess Championship 2026: Istanbul Final"
 publishDate: "2026-12-02"
 publishedAt: "2026-12-02T08:03:53Z"
 sourceName: "FIDE"

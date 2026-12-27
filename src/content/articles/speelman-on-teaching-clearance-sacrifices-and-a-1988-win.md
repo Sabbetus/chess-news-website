@@ -1,5 +1,6 @@
 ---
 title: "Speelman on Teaching, a London Clearance Sacrifice and His 1988 Win"
+searchTitle: "Clearance Sacrifice in Chess: Jon Speelman's Examples"
 publishDate: "2026-12-17"
 publishedAt: "2026-12-17T07:56:47Z"
 sourceName: "ChessBase"

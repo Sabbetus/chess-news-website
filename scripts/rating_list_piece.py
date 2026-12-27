@@ -158,6 +158,7 @@ def write_piece(data: dict, today: str, client) -> Path:
         'reviewStatus: "draft"',
         f'socialCopy: "{q(piece["socialCopy"])}"',
         f'metaDescription: "{q(piece["metaDescription"])}"',
+        f'searchTitle: "FIDE Rating List {datetime.strptime(period, "%Y-%m"):%B %Y}: Top 10 and Biggest Movers"',
         f'ratingListPeriod: "{period}"',
     ]
     if photo:

@@ -1,5 +1,6 @@
 ---
 title: "Turlov and Iashvili Discuss 2027-28 Calendar, Tbilisi Palace and Miners"
+searchTitle: "FIDE and Georgia: Turlov and Iashvili on 2027-28 Events"
 publishDate: "2026-11-04"
 publishedAt: "2026-11-04T07:55:35Z"
 sourceName: "FIDE"

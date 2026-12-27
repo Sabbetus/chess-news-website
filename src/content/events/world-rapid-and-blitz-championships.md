@@ -34,8 +34,15 @@ image:
   credit: "Sam Sloan, CC BY 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3A2016_World_Blitz_Chess_Championship_%2831141736634%29.jpg"
   caption: "Women's blitz, Doha 2016"
+nextEdition:
+  label: "2026 edition"
+  start: "2026-12-26"
+  end: "2026-12-30"
+  location: "Istanbul, Türkiye"
+  sourceUrl: "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-27"
 ---
 
 FIDE has held world championships in rapid and blitz alongside each other since 2012, usually in the last week of December. They are open to a large field of top players, which makes them some of the strongest events of the year.

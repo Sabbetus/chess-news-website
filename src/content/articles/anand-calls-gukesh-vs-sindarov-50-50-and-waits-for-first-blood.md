@@ -1,5 +1,6 @@
 ---
 title: "Anand Calls Gukesh vs Sindarov 50-50 and Waits for First Blood"
+searchTitle: "Anand's Prediction for Gukesh vs Sindarov: 50-50"
 publishDate: "2026-11-24"
 publishedAt: "2026-11-24T08:04:07Z"
 sourceName: "Chess.com"

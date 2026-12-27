@@ -1,5 +1,6 @@
 ---
 title: "Mexico and Canada Led North America's Chess Calendar in August 2026"
+searchTitle: "Chess Tournaments in North America, August 2026"
 publishDate: "2026-09-05"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/north-america/"

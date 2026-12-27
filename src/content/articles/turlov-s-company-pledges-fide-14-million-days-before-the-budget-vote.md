@@ -1,5 +1,6 @@
 ---
 title: "Turlov's Company Pledges FIDE €14 Million Days Before the Budget Vote"
+searchTitle: "FIDE and Freedom Holding: €14 Million Pledge Before 2027 Budget"
 publishDate: "2026-12-26"
 publishedAt: "2026-12-26T09:59:14Z"
 sourceName: "FIDE"

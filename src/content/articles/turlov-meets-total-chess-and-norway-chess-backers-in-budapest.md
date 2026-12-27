@@ -1,5 +1,6 @@
 ---
 title: "Turlov Meets Total Chess and Norway Chess Backers in Budapest"
+searchTitle: "FIDE President Turlov Meets Total Chess Organisers in Budapest"
 publishDate: "2026-11-12"
 publishedAt: "2026-11-12T08:33:16Z"
 sourceName: "FIDE"

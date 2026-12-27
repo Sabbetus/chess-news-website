@@ -1,5 +1,6 @@
 ---
 title: "Gopal Beats Besou to Lead Bavarian Open, Piorun Among 12 Half a Point Behind"
+searchTitle: "Bavarian Chess Championship 2026, Round 6: Gopal Leads"
 publishDate: "2026-11-07"
 publishedAt: "2026-11-07T07:56:40Z"
 sourceName: "ChessBase"

@@ -1,5 +1,6 @@
 ---
 title: "Carlsen's Perfect Paris Run Shows Where Chess Money Is Actually Growing"
+searchTitle: "Chess Esports World Cup 2026: Carlsen Wins in Paris"
 publishDate: "2026-08-15"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/magnus-carlsen-wins-2026-esports-world-cup"

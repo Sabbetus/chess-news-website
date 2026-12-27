@@ -1,5 +1,6 @@
 ---
 title: "Duck Chess Pays in Bragging Rights More Than Dollars, and That's the Point"
+searchTitle: "Duck Chess Championship 2026: Edward Khachatryan Wins"
 publishDate: "2026-09-05"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-duck-chess-championship-khachatryan-wins"

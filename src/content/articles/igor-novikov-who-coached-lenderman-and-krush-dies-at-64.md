@@ -1,5 +1,6 @@
 ---
 title: "Igor Novikov, Who Coached Lenderman and Krush, Dies at 64"
+searchTitle: "Grandmaster Igor Novikov (1962-2026): Obituary"
 publishDate: "2026-12-10"
 publishedAt: "2026-12-10T08:02:10Z"
 sourceName: "ChessBase"

@@ -1,5 +1,6 @@
 ---
 title: "Eleven Teams Perfect After Round 3, Beer Sheva Slip Against Dunajska Streda"
+searchTitle: "European Chess Club Cup 2026, Round 3: Eleven Teams Perfect"
 publishDate: "2026-10-20"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/european-club-cup-2026-3"

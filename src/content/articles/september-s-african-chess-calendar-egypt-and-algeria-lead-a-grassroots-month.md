@@ -1,5 +1,6 @@
 ---
 title: "September's African Chess Calendar: Egypt and Algeria Lead a Grassroots Month"
+searchTitle: "African Chess Calendar for September 2026: Egypt and Algeria"
 publishDate: "2026-08-24"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/africa/"

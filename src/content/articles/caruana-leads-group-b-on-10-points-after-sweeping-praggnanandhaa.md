@@ -1,5 +1,6 @@
 ---
 title: "Caruana Leads Group B on 10 Points After Sweeping Praggnanandhaa"
+searchTitle: "Total Chess Pilot 2026, Day 3: Caruana Leads Group B"
 publishDate: "2026-11-13"
 publishedAt: "2026-11-13T07:54:41Z"
 sourceName: "Chess.com"

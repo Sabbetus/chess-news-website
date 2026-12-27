@@ -1,5 +1,6 @@
 ---
 title: "Fifteen Chess Tourists, Eight Days and One Bronze Medal for Monika"
+searchTitle: "A Chess Trip to the 2026 Olympiad: Bukhara to Tashkent"
 publishDate: "2026-10-11"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/eight-days-uzbekistan-axel-eger"

@@ -1,5 +1,6 @@
 ---
 title: "Perth Hosts International Field as Oceania's September Calendar Leans Local"
+searchTitle: "Chess Tournaments in Australia and Oceania, September 2026"
 publishDate: "2026-08-26"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/oceania/"

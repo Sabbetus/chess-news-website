@@ -1,5 +1,6 @@
 ---
 title: "Praggnanandhaa Erases a 5-Point Deficit to Beat So 12-11"
+searchTitle: "Praggnanandhaa vs So: Speed Chess Championship 2026 Result"
 publishDate: "2026-12-12"
 publishedAt: "2026-12-12T08:05:32Z"
 sourceName: "Chess.com"

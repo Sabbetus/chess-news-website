@@ -1,5 +1,6 @@
 ---
 title: "Anuj Shrivatri Becomes India's 100th GM, 38 Years After Anand"
+searchTitle: "India's 100th Chess Grandmaster: Anuj Shrivatri"
 publishDate: "2026-11-10"
 publishedAt: "2026-11-10T08:16:43Z"
 sourceName: "Chess.com"

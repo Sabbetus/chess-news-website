@@ -1,5 +1,6 @@
 ---
 title: "Gukesh Dommaraju Heads to Geneva to Defend His Title Against Sindarov"
+searchTitle: "Gukesh Before the 2026 World Championship: Rise and Slump"
 publishDate: "2026-11-20"
 publishedAt: "2026-11-20T08:05:44Z"
 sourceName: "ChessBase"

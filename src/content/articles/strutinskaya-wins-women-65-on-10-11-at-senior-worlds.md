@@ -1,5 +1,6 @@
 ---
 title: "Strutinskaya Wins Women 65+ While Pia Cramling Takes Women 50+"
+searchTitle: "World Senior Chess Championship 2026: All Four Winners"
 publishDate: "2026-11-15"
 publishedAt: "2026-11-15T07:58:58Z"
 sourceName: "FIDE"

@@ -1,5 +1,6 @@
 ---
 title: "Nakamura Scores 18.5 of 22 on Christmas Eve and Wins Neither Title"
+searchTitle: "3+0 Thursday, Dec 24: Sarana, Caruana and Zhigalko Win"
 publishDate: "2026-12-26"
 publishedAt: "2026-12-26T07:58:43Z"
 sourceName: "Chess.com"

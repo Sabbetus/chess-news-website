@@ -28,8 +28,12 @@ image:
   credit: "Eldar Azimov, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AGukesh_D_at_the_Candidates_2024_tournament_02.jpg"
   caption: "Gukesh Dommaraju at the 2024 Candidates, which he won"
+nextEdition:
+  label: "2028 Candidates (dates not yet announced)"
+  sourceUrl: "https://www.fide.com/fide-council-approves-qualification-paths-for-2028-candidates-tournaments/"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-10-03"
+updatedDate: "2026-12-27"
 ---
 
 FIDE has used a Candidates stage to find the world champion's challenger since 1950. It began as a round-robin tournament, switched to knockout matches from 1965, and has settled since 2013 on its current form: eight players, each meeting every other twice.

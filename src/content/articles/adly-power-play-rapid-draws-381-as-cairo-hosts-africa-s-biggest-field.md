@@ -1,5 +1,6 @@
 ---
 title: "Adly Power Play Rapid Draws 381 as Cairo Hosts Africa's Biggest Field"
+searchTitle: "Chess Tournaments in Africa, September 2026"
 publishDate: "2026-10-09"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/africa/"

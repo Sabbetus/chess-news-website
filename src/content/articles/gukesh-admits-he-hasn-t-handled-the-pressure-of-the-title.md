@@ -1,5 +1,6 @@
 ---
 title: "Gukesh Admits He Hasn't Handled the Pressure of the Title"
+searchTitle: "Gukesh on the Pressure of Being World Champion"
 publishDate: "2026-11-18"
 publishedAt: "2026-11-18T08:51:46Z"
 sourceName: "Chess.com"

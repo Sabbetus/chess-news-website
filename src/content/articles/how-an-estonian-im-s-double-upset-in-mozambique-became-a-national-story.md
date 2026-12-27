@@ -1,5 +1,6 @@
 ---
 title: "How an Estonian IM's Double Upset in Mozambique Became a National Story"
+searchTitle: "Mai Narva Beats Zhu Jiner Twice at the Women's Chess Tour"
 publishDate: "2026-08-23"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/narva-zhu-2026-wr-womens-chess-tour-africa"

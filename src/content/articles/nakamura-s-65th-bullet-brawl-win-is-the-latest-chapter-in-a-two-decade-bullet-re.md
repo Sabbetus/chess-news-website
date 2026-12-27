@@ -1,5 +1,6 @@
 ---
 title: "Nakamura's 65th Bullet Brawl Win Is the Latest Chapter in a Two-Decade Bullet Reign"
+searchTitle: "Nakamura Wins His 65th Bullet Brawl"
 publishDate: "2026-08-30"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-aug-29-2026"

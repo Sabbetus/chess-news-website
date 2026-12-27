@@ -1,5 +1,6 @@
 ---
 title: "Renato Terry's Bullet Arena Dominance Echoes Titled Tuesday's Nakamura Era"
+searchTitle: "3+0 Thursday: Renato Terry Wins His 18th Title"
 publishDate: "2026-09-04"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/lazavik-maghsoodloo-terry-3-0-thursday-09-03-2026"

@@ -1,5 +1,6 @@
 ---
 title: "Five Lead the Open in Al Ain, Roebers Half a Point Off in the Girls Section"
+searchTitle: "World Junior Rapid 2026 in Al Ain: Leaders After Round 3"
 publishDate: "2026-11-04"
 publishedAt: "2026-11-04T07:55:35Z"
 sourceName: "FIDE"

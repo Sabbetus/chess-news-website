@@ -33,8 +33,15 @@ image:
   credit: "Helgi Halldórsson from Reykjavík, Iceland, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AMP_Reykjav%C3%ADk_Open_2010_%284393179673%29.jpg"
   caption: "Igor-Alexandre Nataf vs Harika Dronavalli, 2010"
+nextEdition:
+  label: "2027 edition"
+  start: "2027-03-17"
+  end: "2027-03-23"
+  location: "Reykjavík, Iceland"
+  sourceUrl: "https://www.reykjavikopen.com"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-27"
 ---
 
 The first Reykjavík Open, in 1964, was won by Mikhail Tal with 12½/13. It was held every two years until 2008 and has been annual since; today it is a nine-round Swiss played at the Harpa concert hall.

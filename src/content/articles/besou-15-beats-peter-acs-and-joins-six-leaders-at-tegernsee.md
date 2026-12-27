@@ -1,5 +1,6 @@
 ---
 title: "Besou, 15, Joins the Tegernsee Leaders, Top Seed Svane Half a Point Back"
+searchTitle: "Bavarian Chess Championship 2026, Round 5: Besou Joins Lead"
 publishDate: "2026-11-05"
 publishedAt: "2026-11-05T08:00:19Z"
 sourceName: "ChessBase"

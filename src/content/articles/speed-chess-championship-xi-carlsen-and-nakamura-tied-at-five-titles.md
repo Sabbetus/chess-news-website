@@ -1,5 +1,6 @@
 ---
 title: "Speed Chess Championship XI: Carlsen and Nakamura Tied at Five Titles"
+searchTitle: "Speed Chess Championship 2026: Players, Prizes and Dates"
 publishDate: "2026-11-04"
 publishedAt: "2026-11-04T07:55:35Z"
 sourceName: "Chess.com"

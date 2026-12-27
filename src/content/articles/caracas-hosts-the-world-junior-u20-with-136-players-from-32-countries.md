@@ -1,5 +1,6 @@
 ---
 title: "FIDE President Timur Turlov Visits Caracas for World Junior Opening"
+searchTitle: "World Junior Chess Championship 2026 Opens in Caracas"
 publishDate: "2026-11-20"
 publishedAt: "2026-11-20T08:05:44Z"
 sourceName: "FIDE"

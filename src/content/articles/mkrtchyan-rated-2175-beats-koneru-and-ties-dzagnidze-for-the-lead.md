@@ -1,5 +1,6 @@
 ---
 title: "Mkrtchyan, Rated 2175, Beats Koneru and Ties Dzagnidze for the Lead"
+searchTitle: "Women's World Rapid 2026, Day 1: Mkrtchyan Beats Humpy Koneru"
 publishDate: "2026-12-27"
 publishedAt: "2026-12-27T07:57:05Z"
 sourceName: "ChessBase"

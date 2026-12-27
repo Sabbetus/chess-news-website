@@ -60,6 +60,11 @@ const articles = defineCollection({
     selectionScore: z.number(),
     reviewStatus: z.enum(['draft', 'approved', 'published']),
     socialCopy: z.string().optional(),
+    // The <title> tag for search results (user's call, 2026-12-27): names
+    // the event and year, which headlines often don't. The page's own
+    // headline, social cards and feeds keep `title`. Without it, the
+    // headline is used (lib/seoTitle.ts).
+    searchTitle: z.string().max(65).optional(),
     // Search-result summary (<=155 chars). Optional: older articles fall
     // back to an excerpt of the body.
     metaDescription: z.string().max(170).optional(),

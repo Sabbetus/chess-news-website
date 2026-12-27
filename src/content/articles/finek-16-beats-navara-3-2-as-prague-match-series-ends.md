@@ -1,5 +1,6 @@
 ---
 title: "Finek, 16, Beats Navara 3½-2½ as Prague Match Series Ends"
+searchTitle: "Finek vs Navara: 16-Year-Old Wins Prague Rapid Match 3½-2½"
 publishDate: "2026-12-21"
 publishedAt: "2026-12-21T07:55:42Z"
 sourceName: "ChessBase"

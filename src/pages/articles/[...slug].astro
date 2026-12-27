@@ -13,6 +13,7 @@ import TweetQuotes from '../../components/TweetQuotes.astro';
 import ShareButtons from '../../components/ShareButtons.astro';
 import { estimateReadMinutes } from '../../lib/reading';
 import { excerptFrom } from '../../lib/excerpt';
+import { PUBLISHER } from '../../lib/publisher';
 import { seoTitle } from '../../lib/seoTitle';
 import { CONTINENT_META } from '../../lib/continent';
 import { LENS_META, LENS_SLUGS } from '../../lib/lens';
@@ -53,6 +54,11 @@ const shortDateFmt = (d: Date) => d.toLocaleDateString('en-US', { day: 'numeric'
 // A drafted, search-facing summary when the article has one (the pipeline
 // writes it since 2026-09-29); older pieces fall back to the body excerpt.
 const description = article.data.metaDescription ?? excerptFrom(article.body, 155);
+// What search results show: the drafted search title, else the headline. A
+// recap's long headline would be cut mid-sentence, so it goes by its date.
+const searchTitle =
+  article.data.searchTitle ??
+  (article.data.type === 'recap' && article.data.title.length > 65 ? `Chess News Recap: The Week to ${dateFmt}` : article.data.title);
 const pageURL = new URL(Astro.url.pathname, Astro.site).toString();
 const correctionHref = `/contact/?${new URLSearchParams({
   topic: 'Article correction',
@@ -133,12 +139,8 @@ const jsonLd = [
     // where the AI drafting is disclosed. The visible byline is unchanged;
     // institutional authorship is standard for news, and Google retired
     // author rich results, so Person was not buying anything either.
-    author: { '@type': 'Organization', name: 'The Chess Herald' },
-    publisher: {
-      '@type': 'Organization',
-      name: 'The Chess Herald',
-      logo: { '@type': 'ImageObject', url: new URL('/favicon.png', Astro.site).toString() },
-    },
+    author: PUBLISHER,
+    publisher: PUBLISHER,
     ...(allSources.length > 0
       ? {
           isBasedOn: allSources.length === 1 ? allSources[0].sourceUrl : allSources.map((s) => s.sourceUrl),
@@ -193,7 +195,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
 ---
 
 <BaseLayout
-  title={seoTitle(article.data.title)}
+  title={seoTitle(searchTitle)}
   ogTitle={`${article.data.title} | The Chess Herald`}
   description={description}
   activeSection={activeSection}

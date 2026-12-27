@@ -1,5 +1,6 @@
 ---
 title: "Carlsen Eliminated in Group C as Caruana Nears Group B Win"
+searchTitle: "Total Chess Pilot 2026: Carlsen Out in Group C"
 publishDate: "2026-11-15"
 publishedAt: "2026-11-15T07:58:58Z"
 sourceName: "Chess.com"

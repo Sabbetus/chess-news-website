@@ -1,5 +1,6 @@
 ---
 title: "Turlov Rejects Rosenstein's Call to Resign Amid SEC Talks"
+searchTitle: "Timur Turlov on SEC Settlement Talks and Calls to Resign"
 publishDate: "2026-12-18"
 publishedAt: "2026-12-18T07:55:33Z"
 sourceName: "Chess.com"

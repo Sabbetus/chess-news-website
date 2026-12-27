@@ -1,5 +1,6 @@
 ---
 title: "Uzbekistan Pulls Two Matches Clear as Praggnanandhaa Delivers a Mating Net"
+searchTitle: "Chess Olympiad 2026, Round 7: Uzbekistan Beat China 3-1"
 publishDate: "2026-09-24"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/olympiad-day-7-two-nodirbeks-one-golden-mission/"

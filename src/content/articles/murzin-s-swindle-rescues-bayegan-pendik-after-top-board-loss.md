@@ -1,5 +1,6 @@
 ---
 title: "Murzin's Swindle Keeps Bayegan Pendik Clear After a Top-Board Loss"
+searchTitle: "European Chess Club Cup 2026, Round 2: Bayegan Pendik Win 5-1"
 publishDate: "2026-10-19"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-european-chess-club-cup-round-2"

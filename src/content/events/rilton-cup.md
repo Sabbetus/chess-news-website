@@ -32,8 +32,15 @@ image:
   credit: "Paweł Grochowalski, CC BY-SA 3.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AStockholm_Rilton_Cup_2009_2010.jpg"
   caption: "The Stockholm playing hall, 2009/10"
+nextEdition:
+  label: "2026/27 edition"
+  start: "2026-12-27"
+  end: "2027-01-05"
+  location: "Stockholm, Sweden"
+  sourceUrl: "https://chesstournamentcalendar.com/tournament/rilton-cup-20262027-1475608/"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-27"
 ---
 
 The Rilton Cup is named after Tore Rilton, a Swedish doctor and chess player who in 1971 donated money to the Stockholm Open with instructions to "organise a strong chess tournament". The first edition, over the New Year of 1971–72, was won by Jan Timman.

@@ -1,5 +1,6 @@
 ---
 title: "Favourites Sweep as Grandelius Falls on Day One of the European Club Cup"
+searchTitle: "European Chess Club Cup 2026, Round 1 Results"
 publishDate: "2026-10-18"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-european-chess-club-cup-round-1"

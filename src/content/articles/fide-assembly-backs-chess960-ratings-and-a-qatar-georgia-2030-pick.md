@@ -1,5 +1,6 @@
 ---
 title: "FIDE Assembly Backs Chess960 Ratings and a Qatar-Georgia 2030 Pick"
+searchTitle: "FIDE General Assembly 2026: Chess960 Ratings, 2030 Olympiad"
 publishDate: "2026-10-02"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/main-decisions-of-the-fide-general-assembly-2026/"

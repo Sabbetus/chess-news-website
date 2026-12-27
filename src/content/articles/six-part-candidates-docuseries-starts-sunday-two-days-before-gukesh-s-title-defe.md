@@ -1,5 +1,6 @@
 ---
 title: "Six-Part Candidates Docuseries Starts Sunday, Two Days Before Gukesh's Title Defense"
+searchTitle: "Candidates: India's Chess Story, a Six-Part Docuseries"
 publishDate: "2026-11-21"
 publishedAt: "2026-11-21T08:02:36Z"
 sourceName: "Chess.com"

@@ -1,5 +1,6 @@
 ---
 title: "Why Kasparov vs. Topalov in Chess960 Feels Like Unfinished Business"
+searchTitle: "Kasparov vs Topalov: Clutch Chess The Legends in Chess960"
 publishDate: "2026-08-29"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/kasparov-topalov-chess960-match-st-louis"

@@ -1,5 +1,6 @@
 ---
 title: "Lasker Memorial and Two Norm Invitationals Lead North America's December List"
+searchTitle: "Chess Tournaments in North America, December 2026"
 publishDate: "2026-11-18"
 publishedAt: "2026-11-18T08:51:46Z"
 sourceName: "Chess Tournament Calendar"

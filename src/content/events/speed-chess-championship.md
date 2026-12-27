@@ -27,8 +27,15 @@ winners:
   - { year: 2018, names: ["Hikaru Nakamura"] }
   - { year: 2017, names: ["Magnus Carlsen"] }
   - { year: 2016, names: ["Magnus Carlsen"] }
+nextEdition:
+  label: "2026 live finals"
+  start: "2027-02-05"
+  end: "2027-02-07"
+  location: "London, United Kingdom"
+  sourceUrl: "https://www.chess.com/events"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-27"
 ---
 
 The Speed Chess Championship is Chess.com's most prestigious online event. It began in 2016 with a $40,000 prize fund. Only two players have ever won it: Magnus Carlsen took the first two editions, Hikaru Nakamura held the title from 2018 to 2022, and Carlsen won it back in 2023 and kept it in 2024 and 2025. That leaves both on five titles.

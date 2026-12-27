@@ -5,6 +5,7 @@ import Portrait from '../../components/Portrait.astro';
 import CoverageList from '../../components/CoverageList.astro';
 import NcfBanner from '../../components/NcfBanner.astro';
 import '../../styles/hubs.css';
+import calendar from '../../../data/chess-calendar.json';
 import { fitDescription } from '../../lib/meta';
 import { eventPages, playerPages, articlesMentioning, dateRange, longDate, shortDate } from '../../lib/hubs';
 
@@ -38,10 +39,21 @@ const latest = d.winners.find((w) => w.names.length > 0);
 const ogImage = d.image
   ? new URL((await getImage({ src: d.image.src, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src, Astro.site).toString()
   : undefined;
-const next = d.nextEdition;
+// An edition that is over is not "next" any more; one being played says so.
+// The site is rebuilt at least daily, so the build date is close enough.
+const today = new Date(new Date().toISOString().slice(0, 10));
+const next = d.nextEdition && !(d.nextEdition.end && d.nextEdition.end < today) ? d.nextEdition : undefined;
+const underWay = !!(next?.start && next.start <= today);
+// "2026/27" for an event that runs over the new year.
+const editionYears = next?.start
+  ? next.end && next.end.getUTCFullYear() === next.start.getUTCFullYear() + 1 && next.end.valueOf() - next.start.valueOf() < 60 * 864e5
+    ? `${next.start.getUTCFullYear()}/${String(next.end.getUTCFullYear()).slice(2)}`
+    : String(next.start.getUTCFullYear())
+  : '';
+const calendarYear = calendar.year;
 const description = fitDescription(d.summary, [
   latest && `Latest winner: ${latest.names.join(' and ')} (${latest.year}).`,
-  next?.start && `Next edition: ${dateRange(next.start, next.end)}.`,
+  next?.start && `${underWay ? 'Now playing' : 'Next edition'}: ${dateRange(next.start, next.end)}.`,
   [d.winners.length > 1 && 'Full winners list and our coverage.', 'Winners and coverage.'],
 ]);
 
@@ -80,7 +92,7 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`${d.name}: History, Winners and ${next?.start ? next.start.getUTCFullYear() + ' Dates' : 'Next Edition'} | The Chess Herald`}
+  title={`${d.name}: History, Winners and ${next?.start ? editionYears + ' Dates' : 'Next Edition'} | The Chess Herald`}
   description={description}
   activeSection="events"
   ncfBanner="own"
@@ -97,13 +109,10 @@ const jsonLd = [
 
     {next && (
       <aside class="hub-section next">
-        <p class="next-label">Next: {next.label}</p>
-        <p class="next-dates">{dateRange(next.start, next.end)}</p>
+        <p class="next-label">{underWay ? 'Now playing' : 'Next'}: {next.label}</p>
+        {next.start && <p class="next-dates">{dateRange(next.start, next.end)}</p>}
         {next.location && <p class="next-where">{next.location}</p>}
-        <p class="note">
-          Dates from the <a href={next.sourceUrl} target="_blank" rel="noopener">organiser's site</a>, last checked
-          {longDate(next.checked)}.
-        </p>
+        <p class="note"><a href="/events/calendar/">Chess calendar {calendarYear}</a></p>
       </aside>
     )}
 

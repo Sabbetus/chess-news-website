@@ -1,5 +1,6 @@
 ---
 title: "September 2026 in North American Chess: Mexico's Independencia Circuit Leads a Packed Calendar"
+searchTitle: "Chess Tournaments in North America, September 2026"
 publishDate: "2026-08-20"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/north-america/"

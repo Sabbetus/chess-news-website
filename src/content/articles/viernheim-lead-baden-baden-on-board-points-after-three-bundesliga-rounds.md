@@ -1,5 +1,6 @@
 ---
 title: "Viernheim Lead Baden-Baden on Board Points After Three Bundesliga Rounds"
+searchTitle: "Chess Bundesliga 2026/27: Standings After Round 3"
 publishDate: "2026-10-12"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/bundesliga-2026-27-r3"

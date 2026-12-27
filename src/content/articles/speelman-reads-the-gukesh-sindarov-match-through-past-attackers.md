@@ -1,5 +1,6 @@
 ---
 title: "Speelman Reads the Gukesh-Sindarov Match Through Past Attackers"
+searchTitle: "Jon Speelman's Preview of Gukesh vs Sindarov"
 publishDate: "2026-11-03"
 publishedAt: "2026-11-03T09:50:27Z"
 sourceName: "ChessBase"

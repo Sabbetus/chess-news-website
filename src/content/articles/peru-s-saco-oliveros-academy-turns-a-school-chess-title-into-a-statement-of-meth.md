@@ -1,5 +1,6 @@
 ---
 title: "Peru's Saco Oliveros Academy Turns a School Chess Title Into a Statement of Method"
+searchTitle: "Saco Oliveros Wins the American World Schools Team Stage"
 publishDate: "2026-08-16"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/saco-oliveros-de-lince-takes-gold-as-san-jose-closes-with-emotion-and-a-tribute-to-mothers/"

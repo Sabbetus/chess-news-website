@@ -35,8 +35,12 @@ image:
   credit: "Eldar Azimov, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ALei_Tingjie_-_Vaishali%2C_Women%27s_Candidates_Tournament_2024.jpg"
   caption: "Lei Tingjie vs Vaishali, 2024"
+nextEdition:
+  label: "2028 Women's Candidates (dates not yet announced)"
+  sourceUrl: "https://www.fide.com/fide-council-approves-qualification-paths-for-2028-candidates-tournaments/"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-27"
 ---
 
 The Women's Candidates was first held in 1967 and ran until 1997, then disappeared while the women's title was decided by knockout events. It returned in 2019 and now uses the same eight-player, double round-robin format as the open Candidates.

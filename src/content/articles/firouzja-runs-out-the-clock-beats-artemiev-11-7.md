@@ -1,5 +1,6 @@
 ---
 title: "Firouzja Runs Out the Clock, Beats Artemiev 11-7"
+searchTitle: "Firouzja vs Artemiev: Speed Chess Championship 2026 Result"
 publishDate: "2026-11-28"
 publishedAt: "2026-11-28T08:02:22Z"
 sourceName: "Chess.com"

@@ -1,5 +1,6 @@
 ---
 title: "Wesley So and the German Federation Back Chief Arbiter Sorokina Against FIDE"
+searchTitle: "Wesley So Backs Chief Arbiter Sorokina in FIDE Dispute"
 publishDate: "2026-11-25"
 publishedAt: "2026-11-25T10:15:27Z"
 sourceName: "X"

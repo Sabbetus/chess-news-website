@@ -1,5 +1,6 @@
 ---
 title: "Caruana's Italian Job: An Old Opening Finds New Teeth in the Grand Chess Tour Finals"
+searchTitle: "Grand Chess Tour Finals 2026: Caruana Wins Game 1 of Title Match"
 publishDate: "2026-08-25"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-grand-chess-tour-finals-day-4"

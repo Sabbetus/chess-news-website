@@ -68,13 +68,13 @@ const pageTitle = page.currentPage === 1 ? 'All Articles | The Chess Herald' : `
     page.lastPage > 1 && (
       <nav class="pager" aria-label="Archive pages">
         {page.url.prev ? (
-          <a class="pager-link" href={page.url.prev}>&larr; Newer</a>
+          <a class="pager-link" href={page.url.prev.replace(/\/?$/, '/')}>&larr; Newer</a>
         ) : (
           <span class="pager-link disabled">&larr; Newer</span>
         )}
         <span class="pager-status">Page {page.currentPage} of {page.lastPage}</span>
         {page.url.next ? (
-          <a class="pager-link" href={page.url.next}>Older &rarr;</a>
+          <a class="pager-link" href={page.url.next.replace(/\/?$/, '/')}>Older &rarr;</a>
         ) : (
           <span class="pager-link disabled">Older &rarr;</span>
         )}

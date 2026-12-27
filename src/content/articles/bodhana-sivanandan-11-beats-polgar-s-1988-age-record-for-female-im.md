@@ -1,5 +1,6 @@
 ---
 title: "Bodhana Sivanandan, 11, Beats Polgar's 1988 Age Record for Female IM"
+searchTitle: "Bodhana Sivanandan, 11, Is the Youngest Female IM in History"
 publishDate: "2026-10-24"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/bodhana-sivanandan-youngest-female-international-master"

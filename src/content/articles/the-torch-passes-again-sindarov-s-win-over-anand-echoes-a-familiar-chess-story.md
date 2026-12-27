@@ -1,5 +1,6 @@
 ---
 title: "The Torch Passes Again: Sindarov's Win Over Anand Echoes a Familiar Chess Story"
+searchTitle: "Global Chess League 2026: Sindarov Beats Anand"
 publishDate: "2026-09-06"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-tech-mahindra-global-chess-league-day-1"

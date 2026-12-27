@@ -1,5 +1,6 @@
 ---
 title: "Vachier-Lagrave Takes Group D as Vaishali Beats Arjun, Faces Giri Next"
+searchTitle: "Total Chess Pilot 2026: Group Winners and Semifinal Pairings"
 publishDate: "2026-11-16"
 publishedAt: "2026-11-16T07:58:17Z"
 sourceName: "Chess.com"

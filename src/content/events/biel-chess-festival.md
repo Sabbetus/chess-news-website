@@ -44,8 +44,15 @@ image:
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ALevon_Aronian_in_2023.jpg"
   caption: "Levon Aronian, champion 2026"
+nextEdition:
+  label: "2027 edition"
+  start: "2027-07-10"
+  end: "2027-07-23"
+  location: "Biel, Switzerland"
+  sourceUrl: "https://en.chessbase.com/post/chess-calendar-2027"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-27"
 ---
 
 Biel has hosted a chess festival every summer since 1968, making it one of the longest-running events in the game. Its Grandmaster Tournament has attracted world champions and future champions alike, including Magnus Carlsen, who won it in 2007 and 2011.

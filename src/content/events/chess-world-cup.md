@@ -30,8 +30,12 @@ image:
   credit: "Husniddin Ato, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov_chess_player.jpg"
   caption: "Javokhir Sindarov, champion 2025"
+nextEdition:
+  label: "2027 edition, last quarter of 2027 (host not yet announced)"
+  sourceUrl: "https://www.fide.com/fide-council-approves-new-format-for-2027-world-cup-and-womens-world-cup/"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-10-03"
+updatedDate: "2026-12-27"
 ---
 
 The World Cup is chess's biggest knockout: over 200 players, drawn from continental championships and rating, play short matches over about three and a half weeks until one is left. Its top finishers qualify for the Candidates, which makes every late round a high-stakes affair.

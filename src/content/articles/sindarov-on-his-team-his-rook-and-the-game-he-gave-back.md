@@ -1,5 +1,6 @@
 ---
 title: "Sindarov on His Team, His Rook and the Game He Gave Back"
+searchTitle: "Javokhir Sindarov Interview After Winning the World Title"
 publishDate: "2026-12-12"
 publishedAt: "2026-12-12T08:05:32Z"
 sourceName: "FIDE"

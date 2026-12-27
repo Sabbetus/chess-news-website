@@ -31,8 +31,15 @@ image:
   credit: "Frans Peeters from Roosendaal, The Netherlands, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ARameshbabu_Praggnanandhaa_in_2023_%2852638384854%29.jpg"
   caption: "Rameshbabu Praggnanandhaa in 2023, who won the 2026 Grand Chess Tour"
+nextEdition:
+  label: "2027 Tour"
+  start: "2027-04-16"
+  end: "2027-10-04"
+  location: "Romania, Poland, Croatia, the United States and Brazil"
+  sourceUrl: "https://grandchesstour.org"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-25"
+updatedDate: "2026-12-27"
 ---
 
 The Grand Chess Tour was announced at the Saint Louis Chess Club in 2015 to link the world's top invitational events into one season with a single overall winner.

@@ -1,5 +1,6 @@
 ---
 title: "Sameh Meets Top Seed Kuandykuly After a 6/6 Start at the World U13"
+searchTitle: "World Youth Chess Championships 2026 (U7-U17): Standings"
 publishDate: "2026-10-17"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/one-move-can-change-everything-in-the-world-championships-u7-u17/"

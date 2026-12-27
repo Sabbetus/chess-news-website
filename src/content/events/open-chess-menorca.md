@@ -25,8 +25,15 @@ image:
   credit: "Frans Peeters from Roosendaal, The Netherlands, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ATataSteelMishra2023.jpg"
   caption: "Abhimanyu Mishra, champion 2026"
+nextEdition:
+  label: "6th edition, 2027"
+  start: "2027-03-30"
+  end: "2027-04-04"
+  location: "Menorca, Spain"
+  sourceUrl: "https://openchessmenorca.com/?lang=en"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-27"
 ---
 
 Open Chess Menorca was first held in 2022, when a 15-year-old Gukesh Dommaraju won it. He defended the title in 2023, and Indian players won each of the first three editions, with Arjun Erigaisi taking the third in 2024. It is played every April in Ciutadella, on the island of Menorca.

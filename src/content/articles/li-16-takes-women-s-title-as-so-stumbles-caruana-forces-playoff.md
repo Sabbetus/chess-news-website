@@ -1,5 +1,6 @@
 ---
 title: "Li, 16, Takes Women's Title as So Stumbles, Caruana Forces Playoff"
+searchTitle: "U.S. Chess Championship 2026: So-Caruana Playoff, Li Wins"
 publishDate: "2026-10-22"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/rachael-li-wins-2026-us-womens-chess-championship"

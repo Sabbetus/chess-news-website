@@ -1,5 +1,6 @@
 ---
 title: "Titled Field Heads to Monastir as the Sahel Festival Eyes Sousse 2027"
+searchTitle: "Sahel Chess Festival 2026 in Monastir, Tunisia"
 publishDate: "2026-10-05"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/sahel-chess-festival-2026-preview-2"

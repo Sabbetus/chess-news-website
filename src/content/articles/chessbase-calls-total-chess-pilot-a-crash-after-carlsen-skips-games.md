@@ -1,5 +1,6 @@
 ---
 title: "ChessBase Calls Total Chess Pilot a Crash After Carlsen Skips Games"
+searchTitle: "Total Chess Pilot Criticised After Carlsen Skips Games"
 publishDate: "2026-11-23"
 publishedAt: "2026-11-23T08:10:11Z"
 sourceName: "ChessBase"

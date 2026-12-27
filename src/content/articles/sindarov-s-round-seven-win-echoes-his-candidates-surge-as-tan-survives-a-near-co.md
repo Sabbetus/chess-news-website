@@ -1,5 +1,6 @@
 ---
 title: "Sindarov's Round-Seven Win Echoes His Candidates Surge as Tan Survives a Near-Collapse"
+searchTitle: "Sinquefield Cup and Cairns Cup 2026: Round 7 Results"
 publishDate: "2026-08-17"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-sinquefield-cairns-cup-round-7"

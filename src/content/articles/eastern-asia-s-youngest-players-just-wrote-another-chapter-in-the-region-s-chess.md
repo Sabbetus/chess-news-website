@@ -1,5 +1,6 @@
 ---
 title: "Eastern Asia's Youngest Players Just Wrote Another Chapter in the Region's Chess Pipeline"
+searchTitle: "Eastern Asia Youth Chess Championship 2026: Rapid Winners"
 publishDate: "2026-08-22"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/rapid-champions-crowned-at-eastern-asia-youth-chess-championship-2026/"

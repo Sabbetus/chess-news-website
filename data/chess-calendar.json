@@ -1,0 +1,236 @@
+{
+ "note": "Events without their own page (or single legs of one that has a page). The calendar page adds every event page's nextEdition itself, so don't repeat those here.",
+ "updated": "2026-12-27",
+ "year": 2027,
+ "events": [
+  {
+   "start": "2027-01-07",
+   "end": "2027-01-10",
+   "name": "Tata Steel Chess India (open and women)",
+   "place": "Kolkata, India"
+  },
+  {
+   "start": "2027-01-07",
+   "end": "2027-01-11",
+   "name": "European Women's Rapid and Blitz Championships",
+   "place": "Monte Carlo, Monaco"
+  },
+  {
+   "start": "2027-01-10",
+   "end": "2027-01-14",
+   "name": "European Senior Rapid and Blitz Championships",
+   "place": "Monte Carlo, Monaco"
+  },
+  {
+   "start": "2027-02-02",
+   "end": "2027-02-10",
+   "name": "European Chess Superleague",
+   "place": "Bucharest, Romania"
+  },
+  {
+   "start": "2027-03-05",
+   "end": "2027-03-14",
+   "name": "European Amateur Championship",
+   "place": "Bled, Slovenia"
+  },
+  {
+   "start": "2027-03-18",
+   "end": "2027-03-31",
+   "name": "European Women's Championship",
+   "place": "Hersonissos, Greece"
+  },
+  {
+   "start": "2027-03-31",
+   "end": "2027-04-11",
+   "name": "World Senior Team Championships",
+   "place": "Magdeburg, Germany"
+  },
+  {
+   "start": "2027-04-01",
+   "end": "2027-04-07",
+   "name": "World Cadet and Youth Rapid and Blitz Championships (U8-U18)",
+   "place": "Roquetas de Mar, Spain"
+  },
+  {
+   "start": "2027-04-02",
+   "end": "2027-04-04",
+   "name": "Chess Bundesliga, final three rounds",
+   "place": "Neuwied, Germany",
+   "event": "chess-bundesliga"
+  },
+  {
+   "start": "2027-04-16",
+   "end": "2027-04-28",
+   "name": "Super Chess Classic (Grand Chess Tour)",
+   "place": "Bucharest, Romania",
+   "event": "grand-chess-tour"
+  },
+  {
+   "start": "2027-04-23",
+   "end": "2027-05-03",
+   "name": "European Senior Team Championship",
+   "place": "Acqui Terme, Italy"
+  },
+  {
+   "start": "2027-05-03",
+   "end": "2027-05-10",
+   "name": "Super Rapid & Blitz Poland (Grand Chess Tour)",
+   "place": "Warsaw, Poland",
+   "event": "grand-chess-tour"
+  },
+  {
+   "start": "2027-06-01",
+   "end": "2027-06-08",
+   "name": "World Youth Team Championships (U8-U12)",
+   "place": "Batumi, Georgia"
+  },
+  {
+   "start": "2027-06-10",
+   "end": "2027-06-23",
+   "name": "European Individual Championship",
+   "place": "Batumi, Georgia"
+  },
+  {
+   "start": "2027-06-14",
+   "end": "2027-06-27",
+   "name": "World Youth Championships (U14-U18)",
+   "place": "Montesilvano, Italy"
+  },
+  {
+   "start": "2027-06-28",
+   "end": "2027-07-05",
+   "name": "Super Rapid & Blitz Croatia (Grand Chess Tour)",
+   "place": "Croatia",
+   "event": "grand-chess-tour"
+  },
+  {
+   "start": "2027-07-03",
+   "end": "2027-07-05",
+   "name": "Naroditsky Memorial, rapid and blitz",
+   "place": "Charlotte, United States"
+  },
+  {
+   "start": "2027-07-07",
+   "end": "2027-07-21",
+   "name": "FIDE World Cup U8-U12",
+   "place": "Host to be announced"
+  },
+  {
+   "start": "2027-08-01",
+   "end": "2027-08-11",
+   "name": "World Youth U16 Olympiad",
+   "place": "Shenzhen, China"
+  },
+  {
+   "start": "2027-08-07",
+   "end": "2027-08-15",
+   "name": "Saint Louis Rapid & Blitz (Grand Chess Tour)",
+   "place": "Saint Louis, United States",
+   "event": "grand-chess-tour"
+  },
+  {
+   "start": "2027-08-08",
+   "end": "2027-08-15",
+   "name": "Sparkassen Chess Trophy",
+   "place": "Dortmund, Germany"
+  },
+  {
+   "start": "2027-09-15",
+   "end": "2027-09-30",
+   "name": "World Junior Championships (U20)",
+   "place": "Fujairah, United Arab Emirates"
+  },
+  {
+   "start": "2027-09-26",
+   "end": "2027-10-04",
+   "name": "Grand Chess Tour Finals",
+   "place": "São Paulo, Brazil",
+   "event": "grand-chess-tour"
+  },
+  {
+   "start": "2027-09-30",
+   "end": "2027-10-08",
+   "name": "World Amateur Championships",
+   "place": "Hong Kong"
+  },
+  {
+   "start": "2027-10-01",
+   "end": "2027-10-14",
+   "name": "World Senior Championships",
+   "place": "Orosei, Italy"
+  },
+  {
+   "start": "2027-10-09",
+   "end": "2027-10-17",
+   "name": "World Youth Championships (U7-U11)",
+   "place": "Roquetas de Mar, Spain"
+  },
+  {
+   "start": "2027-10-20",
+   "end": "2027-11-05",
+   "name": "World Youth Championships (U13-U17)",
+   "place": "Antalya, Türkiye"
+  },
+  {
+   "start": "2027-11-01",
+   "end": "2027-11-12",
+   "name": "European Team Championship",
+   "place": "Lagos, Portugal"
+  },
+  {
+   "start": "2027-05-10",
+   "end": "2027-05-25",
+   "name": "Women's Grand Swiss",
+   "place": "Isle of Man"
+  }
+ ],
+ "undated": [
+  {
+   "name": "First leg of the Total Chess World Championship Tour",
+   "when": "March",
+   "place": "Chennai, India",
+   "event": "total-chess-world-championship-tour"
+  },
+  {
+   "name": "European Senior Championship",
+   "when": "July",
+   "place": "Chotowa, Poland"
+  },
+  {
+   "name": "European Chess Club Cup",
+   "when": "October",
+   "place": "Host to be announced",
+   "event": "european-chess-club-cup"
+  },
+  {
+   "name": "Women's World Cup",
+   "when": "November",
+   "place": "Host to be announced",
+   "event": "womens-world-cup"
+  },
+  {
+   "name": "World Rapid and Blitz Championships",
+   "when": "December",
+   "place": "Host to be announced",
+   "event": "world-rapid-and-blitz-championships"
+  },
+  {
+   "name": "Sunway Sitges",
+   "when": "December",
+   "place": "Sitges, Spain",
+   "event": "sunway-sitges-chess-festival"
+  },
+  {
+   "name": "FIDE World Cup",
+   "when": "Last quarter",
+   "place": "Host to be announced",
+   "event": "chess-world-cup"
+  },
+  {
+   "name": "Women's World Championship match: Ju Wenjun vs Vaishali Rameshbabu",
+   "when": "Not announced",
+   "place": "Host to be announced",
+   "event": "womens-world-chess-championship"
+  }
+ ]
+}

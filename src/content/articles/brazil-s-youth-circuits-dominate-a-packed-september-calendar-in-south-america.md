@@ -1,5 +1,6 @@
 ---
 title: "Brazil's Youth Circuits Dominate a Packed September Calendar in South America"
+searchTitle: "Chess Tournaments in South America, September 2026"
 publishDate: "2026-08-22"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/south-america/"

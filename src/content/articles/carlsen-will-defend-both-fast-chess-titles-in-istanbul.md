@@ -1,5 +1,6 @@
 ---
 title: "Carlsen Will Defend Both Fast-Chess Titles in Istanbul From December 26"
+searchTitle: "World Rapid & Blitz Championship 2026: Dates, Players, Format"
 publishDate: "2026-12-15"
 publishedAt: "2026-12-15T08:13:10Z"
 sourceName: "FIDE"

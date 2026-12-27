@@ -1,5 +1,6 @@
 ---
 title: "Gukesh Out-Prepares Sindarov in Game 3, but Sindarov Holds the Draw"
+searchTitle: "World Chess Championship 2026, Game 3: Gukesh-Sindarov Draw"
 publishDate: "2026-11-27"
 publishedAt: "2026-11-27T08:02:20Z"
 sourceName: "ChessBase"

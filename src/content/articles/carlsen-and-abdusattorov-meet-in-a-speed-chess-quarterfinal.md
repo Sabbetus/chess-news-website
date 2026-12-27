@@ -1,5 +1,6 @@
 ---
 title: "Carlsen and Abdusattorov Meet in a Speed Chess Quarterfinal"
+searchTitle: "Speed Chess Championship 2026: Carlsen and Abdusattorov Advance"
 publishDate: "2026-12-18"
 publishedAt: "2026-12-18T07:55:33Z"
 sourceName: "Chess.com"

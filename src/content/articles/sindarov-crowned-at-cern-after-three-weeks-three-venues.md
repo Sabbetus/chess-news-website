@@ -1,5 +1,6 @@
 ---
 title: "Sindarov Crowned at CERN After Three Weeks, Three Venues"
+searchTitle: "World Chess Championship 2026: Closing Ceremony at CERN"
 publishDate: "2026-12-13"
 publishedAt: "2026-12-13T08:08:49Z"
 sourceName: "FIDE"

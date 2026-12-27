@@ -1,5 +1,6 @@
 ---
 title: "Who Actually Profits From .chess? Unpacking the FIDE–World Chess Domain Deal"
+searchTitle: "The .chess Domain: The FIDE and World Chess Deal Explained"
 publishDate: "2026-09-03"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/chess-is-getting-its-own-home-on-the-internet-fide-and-world-chess-apply-for-the-chess-domain-extension/"

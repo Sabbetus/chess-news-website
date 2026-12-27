@@ -32,8 +32,15 @@ image:
   credit: "Pmehta8, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ASinquefieldCup2015.jpg"
   caption: "The playing hall, 2015"
+nextEdition:
+  label: "2027 edition"
+  start: "2027-08-13"
+  end: "2027-08-27"
+  location: "Saint Louis, United States"
+  sourceUrl: "https://grandchesstour.org"
+  checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-27"
 ---
 
 The Sinquefield Cup was created in 2013 by Rex Sinquefield, the founder of the Saint Louis Chess Club, to bring elite chess to the United States. It has been part of the Grand Chess Tour since 2015.

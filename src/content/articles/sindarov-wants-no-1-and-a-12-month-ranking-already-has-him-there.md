@@ -1,5 +1,6 @@
 ---
 title: "Sindarov Wants No. 1, and a 12-Month Ranking Already Has Him There"
+searchTitle: "Who Is the Best Chess Player Now? Sindarov and the 12-Month List"
 publishDate: "2026-12-15"
 publishedAt: "2026-12-15T08:13:10Z"
 sourceName: "ChessBase"

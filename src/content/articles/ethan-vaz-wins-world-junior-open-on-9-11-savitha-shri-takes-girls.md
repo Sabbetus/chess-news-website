@@ -1,5 +1,6 @@
 ---
 title: "Ethan Vaz Wins World Junior Open on 9/11, Savitha Shri Takes Girls"
+searchTitle: "World Junior Chess Championship 2026: Vaz and Savitha Shri Win"
 publishDate: "2026-11-29"
 publishedAt: "2026-11-29T08:12:13Z"
 sourceName: "FIDE"

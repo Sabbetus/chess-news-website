@@ -1,5 +1,6 @@
 ---
 title: "Behind FIDE's Dry Meeting Minutes: A Federation Wrestling With Its Own Politics"
+searchTitle: "What the FIDE Council Minutes Say About Its Politics"
 publishDate: "2026-08-28"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/2nd-fide-council-meeting-august-23-2026-list-of-decisions/"

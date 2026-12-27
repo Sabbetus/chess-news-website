@@ -1,0 +1,124 @@
+---
+// The year's chess calendar, one lasting URL that moves on to the next year
+// (user's call, 2026-12-27). Rows come from two places: every event page's
+// own nextEdition, and data/chess-calendar.json for events without a page.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/hubs.css';
+import calendar from '../../../data/chess-calendar.json';
+import { eventPages, dateRange, longDate } from '../../lib/hubs';
+
+const year = calendar.year;
+const pages = await eventPages();
+const day = (s: string) => new Date(`${s}T00:00:00Z`);
+type Row = { start: Date; end: Date; name: string; place: string; event?: string };
+
+// A tour or season with its legs listed in the data file isn't a row itself.
+const legsOf = new Set(calendar.events.map((e) => e.event).filter(Boolean));
+const rows: Row[] = [
+  ...pages
+    .filter((p) => p.data.nextEdition?.start && !legsOf.has(p.slug))
+    .map((p) => {
+      const n = p.data.nextEdition!;
+      return { start: n.start!, end: n.end ?? n.start!, name: p.data.name, place: n.location ?? '', event: p.slug };
+    }),
+  ...calendar.events.map((e) => ({ ...e, start: day(e.start), end: day(e.end) })),
+]
+  .filter((r) => r.end.getUTCFullYear() === year)
+  .sort((a, b) => a.start.valueOf() - b.start.valueOf() || a.end.valueOf() - b.end.valueOf());
+
+const months = Array.from({ length: 12 }, (_, m) => ({
+  name: new Date(Date.UTC(year, m, 1)).toLocaleDateString('en-US', { month: 'long', timeZone: 'UTC' }),
+  // An event running over the new year belongs to January.
+  rows: rows.filter((r) => (r.start.getUTCFullYear() < year ? 0 : r.start.getUTCMonth()) === m),
+})).filter((m) => m.rows.length > 0);
+
+// Dates without the year, which the page already names.
+const short = (r: Row) => dateRange(r.start, r.end).replace(/, \d{4}/g, '');
+const updated = [day(calendar.updated), ...pages.filter((p) => p.data.nextEdition).map((p) => p.data.updatedDate)].sort((a, b) => b.valueOf() - a.valueOf())[0];
+
+const pageURL = new URL('/events/calendar/', Astro.site).toString();
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'The Chess Herald', item: new URL('/', Astro.site).toString() },
+      { '@type': 'ListItem', position: 2, name: 'Events', item: new URL('/events/', Astro.site).toString() },
+      { '@type': 'ListItem', position: 3, name: `Chess calendar ${year}`, item: pageURL },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={`Chess Calendar ${year}: Major Tournaments and Dates | The Chess Herald`}
+  description={`All the major chess tournaments of ${year} by month, with dates and places: Tata Steel, the Grand Swiss, the World Cups, the Grand Chess Tour and more.`}
+  activeSection="events"
+  jsonLd={jsonLd}
+>
+  <div class="hub">
+    <header class="hub-head">
+      <h1>Chess calendar {year}</h1>
+      <p class="hub-lede">
+        The year's major tournaments by month: world championship events, elite invitationals, big opens, and the
+        European and youth championships. Looking for a tournament to play in yourself? See <a href="/lens/otb-tournaments/">where to play</a>.
+      </p>
+    </header>
+
+    {months.map((m) => (
+      <section class="hub-section">
+        <h2>{m.name}</h2>
+        <div class="table-wrap">
+          <table class="data-table cal">
+            <tbody>
+              {m.rows.map((r) => (
+                <tr>
+                  <td class="when">{short(r)}</td>
+                  <td>
+                    {r.event ? <a href={`/events/${r.event}/`}>{r.name}</a> : r.name}
+                    <span class="where">{r.place}</span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ))}
+
+    {calendar.undated.length > 0 && (
+      <section class="hub-section">
+        <h2>Exact dates still to come</h2>
+        <div class="table-wrap">
+          <table class="data-table cal">
+            <tbody>
+              {calendar.undated.map((r) => (
+                <tr>
+                  <td class="when">{r.when}</td>
+                  <td>
+                    {r.event ? <a href={`/events/${r.event}/`}>{r.name}</a> : r.name}
+                    <span class="where">{r.place}</span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    <section class="hub-section">
+      <p class="note">Dates from the organisers, FIDE and ChessBase. Updated {longDate(updated)}.</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .hub-lede a { color: var(--accent); }
+  .cal { width: 100%; table-layout: fixed; }
+  .cal .when { width: 13em; vertical-align: top; }
+  .cal .where { display: block; color: var(--ink-soft); font-size: 0.88em; }
+  @media (max-width: 560px) {
+    .cal .when { width: 7.5em; }
+  }
+</style>

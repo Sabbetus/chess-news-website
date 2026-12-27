@@ -1,5 +1,6 @@
 ---
 title: "Awatramani Beats Vazquez 3-0 for a Second Crazyhouse Title"
+searchTitle: "Crazyhouse Championship 2026: Awatramani Beats Vazquez"
 publishDate: "2026-11-08"
 publishedAt: "2026-11-08T07:55:41Z"
 sourceName: "Chess.com"

@@ -1,5 +1,6 @@
 ---
 title: "How Anna Muzychuk Went From Boycotting Saudi Arabia to Booking a Spot in Saint-Tropez"
+searchTitle: "Women's Chess Tour 2026: Muzychuk, Assaubayeva Reach Final"
 publishDate: "2026-08-27"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/assaubayeva-anna-muzychuk-2026-wr-womens-chess-tour-europe"

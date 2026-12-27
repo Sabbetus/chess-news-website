@@ -1,5 +1,6 @@
 ---
 title: "Carissa Yip Clinches Her Final GM Norm as Abdusattorov Retains London Title"
+searchTitle: "London Chess Classic 2026: Abdusattorov Wins, Yip's GM Norm"
 publishDate: "2026-12-05"
 publishedAt: "2026-12-05T08:16:02Z"
 sourceName: "Chess.com"

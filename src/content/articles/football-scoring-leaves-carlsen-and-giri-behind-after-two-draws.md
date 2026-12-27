@@ -1,5 +1,6 @@
 ---
 title: "Football Scoring Leaves Carlsen and Giri Behind After Two Draws"
+searchTitle: "Total Chess Pilot 2026, Day 2: Carlsen and Giri Trail"
 publishDate: "2026-11-12"
 publishedAt: "2026-11-12T08:33:16Z"
 sourceName: "Chess.com"

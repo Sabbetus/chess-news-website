@@ -575,6 +575,8 @@ Vary the actual construction, not just the words. Before settling on a title, ch
 A headline built as a direct statement ("Cuba Stays Perfect as the Field Nearly Doubles"), a plain declarative sentence naming who did what, or one anchored on a single concrete number, is often the more natural choice -- don't reach for a possessive-noun-plus-colon or a comparison-verb template purely out of habit. If you notice yourself writing "X's Y [verb]s Z" or "X: Y" for the second title in a row, deliberately write this one a different way.
 @@SOCIAL_COPY@@
 a single short social post of at most 220 characters, counting every character (it must fit on X with the link added) teasing the piece, no hashtags spam, at most one relevant hashtag -- never leave this empty. Write it in plain, everyday words a general reader knows: no sports-journalism slang ("side" for a team, "outfit", "skipper") and no uncommon words ("peering", "vaunted") -- say "team", "looking at" (user's rule, 2026-10-27).
+@@SEARCH_TITLE@@
+the page title shown in Google results, at most 60 characters, for someone who searches for the event and hasn't seen the headline: name the event, tournament or person first, with its year (and the round, game or day for a report), then the result or subject. Plain and factual, no wordplay, no "Chess Herald". Examples: "World Rapid Championship 2026, Day 1: Sarana Leads on 5/5", "Speed Chess Championship 2026: Nihal Sarin Beats Nakamura", "Chess Tournaments in Asia, January 2027". Only facts from the piece.
 @@META_DESCRIPTION@@
 a one- or two-sentence summary for search results, 120-155 characters: say plainly what happened and who it involves, as a searcher would want it -- no hashtags, no teaser phrasing ("you won't believe"), no quotes
 @@IMAGE_SUBJECTS@@
@@ -670,10 +672,21 @@ a clear, specific headline for this piece (not a generic restatement). Aim for 4
 Never use these words in a title, in any form -- already overused across the site and banned outright: "echoes"/"echoing", "dominates"/"dominance"/"dominant", "playbook", "packed" (as in "a packed calendar"), "leads"/"lead" used as the headline verb (as in "X Leads [Continent]'s Calendar"). Also avoid the "[Region] in [Month]: [Detail]" colon template and the "X's Y Leads/Dominates Z" template specifically -- both have already been used repeatedly for this same calendar-aggregate lens. Vary the construction: a direct statement naming who did what, or a headline anchored on a single concrete number (a player count, a record, a margin) reads fresher than reaching for the same leader-verb template every time. The headline and social copy are about events on the list, never about the continent's month or calendar as a whole: the list is a notability selection, so no "the classical calendar fills up", "a busy month", "the season runs long", "X ran on classical chess" (user's call, 2026-11-09, after "Medea Open Draws 201 as Africa's Classical Calendar Fills Up"). Anchor on the biggest event, a standout number, or a named place, e.g. "Medea Open Draws 201 to Top Africa's October List".
 @@SOCIAL_COPY@@
 a single short social post of at most 220 characters, counting every character (it must fit on X with the link added) teasing the piece, no hashtags spam, at most one relevant hashtag. Write it in plain, everyday words a general reader knows: no sports-journalism slang ("side" for a team, "outfit", "skipper") and no uncommon words ("peering", "vaunted") -- say "team", "looking at" (user's rule, 2026-10-27).
+@@SEARCH_TITLE@@
+the page title shown in Google results, at most 60 characters, for someone who searches for the event and hasn't seen the headline: name the event, tournament or person first, with its year (and the round, game or day for a report), then the result or subject. Plain and factual, no wordplay, no "Chess Herald". Examples: "World Rapid Championship 2026, Day 1: Sarana Leads on 5/5", "Speed Chess Championship 2026: Nihal Sarin Beats Nakamura", "Chess Tournaments in Asia, January 2027". Only facts from the piece.
 @@META_DESCRIPTION@@
 a one- or two-sentence summary for search results, 120-155 characters: say plainly what happened and who it involves, as a searcher would want it -- no hashtags, no teaser phrasing ("you won't believe"), no quotes
 @@BODY_MARKDOWN@@
 the full article body in Markdown, 300-600 words If you use section subheadings, write each as a bold line on its own (**Like this**), never a Markdown # heading -- that is the site's house style."""
+
+
+SEARCH_TITLE_MAX = 65  # config.ts and lib/seoTitle.ts
+
+
+def clean_search_title(value: str | None) -> str:
+    """The model's search title, or "" when it is missing or doesn't fit."""
+    text = no_semicolons(" ".join((value or "").split()).strip("\"' "))
+    return text if 15 <= len(text) <= SEARCH_TITLE_MAX else ""
 
 
 def slugify(title: str) -> str:
@@ -985,6 +998,7 @@ _FIELD_MARKERS = {
     "CONTINENT": "continent",
     "TITLE": "title",
     "SOCIAL_COPY": "socialCopy",
+    "SEARCH_TITLE": "searchTitle",
     "META_DESCRIPTION": "metaDescription",
     "IMAGE_SUBJECTS": "imageSubjects",
     "IMAGE_SUBJECT_ONLY": "imageSubjectOnly",
@@ -1703,9 +1717,9 @@ reports nothing from her, is fine. When the subject is an allegation, a crime, a
 someone's safety, remove any speculation or dot-connecting about named people beyond what \
 the source says, flagged or not.
 
-The input has four marked fields: @@TITLE@@, @@SOCIAL_COPY@@, @@META_DESCRIPTION@@ and \
-@@BODY_MARKDOWN@@. Check all four the same way -- the headline, social copy and meta \
-description must not claim more than the source supports either (a headline saying someone \
+The input has five marked fields: @@TITLE@@, @@SOCIAL_COPY@@, @@SEARCH_TITLE@@, \
+@@META_DESCRIPTION@@ and @@BODY_MARKDOWN@@. Check all five the same way -- the headline, \
+social copy, search title (at most 60 characters) and meta description must not claim more than the source supports either (a headline saying someone \
 was "named" in a case when the source says the opposite; an interview credited to the outlet \
 that only republished it). Check attribution too: every claim, opinion or bit of praise \
 must be credited to the person the source gives it to, and a headline must not state one \
@@ -1723,7 +1737,7 @@ a guess at what the missing text said.
 Leave everything else completely untouched: same words, same paragraph breaks, same Markdown \
 links and formatting, everywhere except the specific claims and details you're correcting.
 
-Respond with all four fields in the same marked format (@@TITLE@@ on its own line, then \
+Respond with all five fields in the same marked format (@@TITLE@@ on its own line, then \
 its text, and so on, ending with @@BODY_MARKDOWN@@ and the ENTIRE corrected body), and \
 nothing else -- no preamble, no explanation, no list of what you changed, no code fence."""
 
@@ -1816,7 +1830,7 @@ def verify_claims(client: anthropic.Anthropic, parsed: dict, item: dict) -> dict
 
     fields = "\n".join(
         f"@@{marker}@@\n{parsed.get(key) or ''}"
-        for marker, key in (("TITLE", "title"), ("SOCIAL_COPY", "socialCopy"), ("META_DESCRIPTION", "metaDescription"))
+        for marker, key in (("TITLE", "title"), ("SOCIAL_COPY", "socialCopy"), ("SEARCH_TITLE", "searchTitle"), ("META_DESCRIPTION", "metaDescription"))
     )
     article_text = f"{fields}\n@@BODY_MARKDOWN@@\n{body_markdown}"
     # The article publishes today; "today", "yesterday" and birthday or
@@ -1903,7 +1917,7 @@ def verify_claims(client: anthropic.Anthropic, parsed: dict, item: dict) -> dict
         return parsed
 
     result = {**parsed, "bodyMarkdown": corrected}
-    for key in ("title", "socialCopy", "metaDescription"):
+    for key in ("title", "socialCopy", "searchTitle", "metaDescription"):
         value = (checked.get(key) or "").strip()
         if value and parsed.get(key) and value != parsed[key].strip():
             print(f"  Claim verification: {key} corrected for '{item['title']}': {parsed[key]!r} -> {value!r}", file=sys.stderr)
@@ -2110,9 +2124,10 @@ Rewrite it as a report covering every round through the latest finished one:
 - Never mention the broadcast, the data, or that the source was late.
 - Keep the article's style, its bold subheads and paragraphs of at most 3 sentences.
 - Headline 30-80 characters, no semicolons, about the latest round. Social copy
-  under 280 characters. Meta description under 160 characters.
+  under 280 characters. Meta description under 160 characters. Search title (for Google)
+  at most 60 characters: event and year first, then the latest round and its news.
 
-Return JSON only: {"title": "...", "socialCopy": "...", "metaDescription": "...", "bodyMarkdown": "..."}"""
+Return JSON only: {"title": "...", "socialCopy": "...", "searchTitle": "...", "metaDescription": "...", "bodyMarkdown": "..."}"""
 
 
 ROUND_REPORT_LENSES = {"results", "drama"}
@@ -2268,6 +2283,10 @@ def draft_one(
     meta_description = " ".join((parsed.get("metaDescription") or "").split())
     if 50 <= len(meta_description) <= 170:
         frontmatter["metaDescription"] = meta_description
+    # Also optional: the page falls back to the headline.
+    search_title = clean_search_title(parsed.get("searchTitle"))
+    if search_title:
+        frontmatter["searchTitle"] = search_title
     if is_aggregate:
         # Extra context for reviewers -- not part of the content schema (unknown
         # frontmatter keys are stripped at build time), but visible in the raw
@@ -2669,6 +2688,11 @@ def draft_one(
             _set_fm(fm_lines, "title", no_semicolons(extended["title"]))
             _set_fm(fm_lines, "socialCopy", fit_for_x(strip_russia_labels(delink(extended["socialCopy"])))[0])
             _set_fm(fm_lines, "metaDescription", extended["metaDescription"])
+            # The old one named the earlier round; without a usable new one
+            # the page falls back to the headline.
+            fm_lines[:] = [ln for ln in fm_lines if not ln.startswith("searchTitle:")]
+            if clean_search_title(extended.get("searchTitle")):
+                _set_fm(fm_lines, "searchTitle", clean_search_title(extended["searchTitle"]))
             body_markdown = strip_russia_labels(bold_subheads(extended["bodyMarkdown"]))
             STALE_ROUND_NOTES.append((out_path.stem, f"source reported round {covered}; extended with {', '.join(later)} from the broadcast -- check every added result and the standings"))
             print(f"  later rounds: extended with {later} for '{item['title']}'", file=sys.stderr)

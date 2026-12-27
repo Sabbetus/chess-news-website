@@ -1,5 +1,6 @@
 ---
 title: "Caruana Joins Nakamura in Second as Carlsen Drops 19 on the December List"
+searchTitle: "FIDE Rating List, December 2026: Caruana Joint Second"
 publishDate: "2026-12-01"
 publishedAt: "2026-12-01T11:11:47Z"
 sourceName: "FIDE"

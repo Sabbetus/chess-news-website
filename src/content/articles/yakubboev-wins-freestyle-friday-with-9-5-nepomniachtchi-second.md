@@ -1,5 +1,6 @@
 ---
 title: "Yakubboev Wins Freestyle Friday With 9.5, Nepomniachtchi Second"
+searchTitle: "Freestyle Friday, November 6: Yakubboev Wins"
 publishDate: "2026-11-07"
 publishedAt: "2026-11-07T07:56:40Z"
 sourceName: "Chess.com"

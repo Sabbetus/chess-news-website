@@ -1,5 +1,6 @@
 ---
 title: "Firouzja Wins Total Chess Pilot After Drawing Armageddon With Black"
+searchTitle: "Total Chess Pilot 2026 Final: Firouzja Beats Giri"
 publishDate: "2026-11-21"
 publishedAt: "2026-11-21T08:02:36Z"
 sourceName: "Chess.com"

@@ -1,5 +1,6 @@
 ---
 title: "Lazavik Beats Andreikin 12-8 After Winning 3+1 by 5.5-1.5"
+searchTitle: "Lazavik vs Andreikin: Speed Chess Championship 2026 Result"
 publishDate: "2026-11-21"
 publishedAt: "2026-11-21T08:02:36Z"
 sourceName: "Chess.com"
