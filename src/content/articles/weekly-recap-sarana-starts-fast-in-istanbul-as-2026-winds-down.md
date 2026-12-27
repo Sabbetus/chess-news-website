@@ -2,6 +2,7 @@
 title: "Weekly Recap: Sarana Starts Fast in Istanbul as 2026 Winds Down"
 type: "recap"
 publishDate: "2026-12-27"
+publishedAt: "2026-12-27T07:59:49Z"
 continent: "global"
 selectionScore: 0
 reviewStatus: "published"
