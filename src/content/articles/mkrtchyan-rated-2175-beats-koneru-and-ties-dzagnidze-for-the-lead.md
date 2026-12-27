@@ -1,6 +1,7 @@
 ---
 title: "Mkrtchyan, Rated 2175, Beats Koneru and Ties Dzagnidze for the Lead"
 publishDate: "2026-12-27"
+publishedAt: "2026-12-27T07:57:05Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1"
 lens: "results"
