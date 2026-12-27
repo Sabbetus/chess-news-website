@@ -1,14 +1,1032 @@
 {
- "readAt": "2026-12-26T07:16:16Z",
+ "readAt": "2026-12-27T07:12:03Z",
  "accounts": {
-  "BruvschessMedia": [],
-  "chessbaseindia": [],
-  "chesscom": [],
-  "chessbase": [],
-  "TarjeiJS": [],
-  "davidllada": [],
-  "FIDE_chess": [],
-  "TotalChess": [],
+  "BruvschessMedia": [
+   {
+    "id": "2136931543079583939",
+    "url": "https://x.com/Isamaila007/status/2136931543079583939",
+    "handle": "Isamaila007",
+    "name": "Ishaku Samaila♟️",
+    "text": "@BruvschessMedia One thing i understand about chess is, sometimes, it humbles you.",
+    "ts": 1798319156,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136899816424653270",
+    "url": "https://x.com/_Ultr4/status/2136899816424653270",
+    "handle": "_Ultr4",
+    "name": "Ulchy✠",
+    "text": "Below 2k players how we feeling🤣",
+    "ts": 1798311592,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136888310622540118",
+    "url": "https://x.com/BruvschessMedia/status/2136888310622540118",
+    "handle": "BruvschessMedia",
+    "name": "BruvsChess Media",
+    "text": "JUST IN: Nigerian chess[.]com player Dan (Dan_Chess001), rated above 2000 in rapid, claimed on Christmas Day that no sub-1400 player could beat him, then lost twice to Akeeb (AkeebAtoba, rated ~1100) in a 10-minute rapid challenge.",
+    "ts": 1798308849,
+    "quotable": false,
+    "via": "_Ultr4"
+   },
+   {
+    "id": "2136902823304642590",
+    "url": "https://x.com/adekunle_sp/status/2136902823304642590",
+    "handle": "adekunle_sp",
+    "name": "Adekunle Emmanuel",
+    "text": "@BruvschessMedia @ThankGod1903 There is more to this story. That’s all\nI know",
+    "ts": 1798312309,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136902884944150638",
+    "url": "https://x.com/adekunle_sp/status/2136902884944150638",
+    "handle": "adekunle_sp",
+    "name": "Adekunle Emmanuel",
+    "text": "@Danny_Snr1 @BruvschessMedia Take heart bro",
+    "ts": 1798312324,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136904917537472616",
+    "url": "https://x.com/ChibuikeOz7/status/2136904917537472616",
+    "handle": "ChibuikeOz7",
+    "name": "Chibike",
+    "text": "A 1100 beat a 2000+ player twice? This has got to be a joke 🤣",
+    "ts": 1798312808,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136888310622540118",
+    "url": "https://x.com/BruvschessMedia/status/2136888310622540118",
+    "handle": "BruvschessMedia",
+    "name": "BruvsChess Media",
+    "text": "JUST IN: Nigerian chess[.]com player Dan (Dan_Chess001), rated above 2000 in rapid, claimed on Christmas Day that no sub-1400 player could beat him, then lost twice to Akeeb (AkeebAtoba, rated ~1100) in a 10-minute rapid challenge.",
+    "ts": 1798308849,
+    "quotable": false,
+    "via": "ChibuikeOz7"
+   },
+   {
+    "id": "2136898584507236758",
+    "url": "https://x.com/etimbukga/status/2136898584507236758",
+    "handle": "etimbukga",
+    "name": "imvr",
+    "text": "@BruvschessMedia Omo😭",
+    "ts": 1798311298,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136899988420542861",
+    "url": "https://x.com/uchiha_777777/status/2136899988420542861",
+    "handle": "uchiha_777777",
+    "name": "Jackson",
+    "text": "@BruvschessMedia Mans lost to an 1100 and thinks he will adopt a 1400.\nComplete delulu.\nNo significant knowledge gap.",
+    "ts": 1798311633,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136888789889077486",
+    "url": "https://x.com/ClintonAyodele/status/2136888789889077486",
+    "handle": "ClintonAyodele",
+    "name": "Clinton Akinrogunde",
+    "text": "@BruvschessMedia 😂😂😂",
+    "ts": 1798308963,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136893414218330518",
+    "url": "https://x.com/Stravix86/status/2136893414218330518",
+    "handle": "Stravix86",
+    "name": "Stravik",
+    "text": "@BruvschessMedia 😂😂😂😭",
+    "ts": 1798310066,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136896773616484475",
+    "url": "https://x.com/EmmansZero/status/2136896773616484475",
+    "handle": "EmmansZero",
+    "name": "🇳🇬",
+    "text": "@BruvschessMedia dem don open my oga nyash guy 😭",
+    "ts": 1798310867,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136895316834017688",
+    "url": "https://x.com/Danny_Snr1/status/2136895316834017688",
+    "handle": "Danny_Snr1",
+    "name": "Dan_Chess",
+    "text": "@BruvschessMedia Bruvschess, why me 🥲",
+    "ts": 1798310519,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136890946646118741",
+    "url": "https://x.com/itz_abdallah01/status/2136890946646118741",
+    "handle": "itz_abdallah01",
+    "name": "Engr Abdallah",
+    "text": "@BruvschessMedia Lmaoooo... E remain make e reach national group.",
+    "ts": 1798309477,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136888310622540118",
+    "url": "https://x.com/BruvschessMedia/status/2136888310622540118",
+    "handle": "BruvschessMedia",
+    "name": "BruvsChess Media",
+    "text": "JUST IN: Nigerian chess[.]com player Dan (Dan_Chess001), rated above 2000 in rapid, claimed on Christmas Day that no sub-1400 player could beat him, then lost twice to Akeeb (AkeebAtoba, rated ~1100) in a 10-minute rapid challenge.",
+    "ts": 1798308849,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136800213801062486",
+    "url": "https://x.com/ariplexapp/status/2136800213801062486",
+    "handle": "ariplexapp",
+    "name": "Ariplex | Competitive Gaming",
+    "text": "Tani Adewumi @TaniAdewumi had a winning position in the final round of the North American Junior Championship.\n\nHe offered a draw anyway.\n\nAt 16 he already knew a half-point locked the title + his third GM norm. No ego, no chasing the full point. Just cold calculation.\n\nThat’s the difference between talented kids and the ones who actually become GMs.\n\nMost people would have played on. Be honest — would you have taken the draw, or tried to finish him?\n\nReal skill games (chess, pool, etc.) reward this exact mindset. No bots, no luck, just your decisions against another human.\n\nPractice free or put money where your mouth is → http://ariplex.app",
+    "ts": 1798287845,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136732235462029705",
+    "url": "https://x.com/chess_insights/status/2136732235462029705",
+    "handle": "chess_insights",
+    "name": "Chess Numbers India",
+    "text": "Hi folks! Last weekend, built a tool for myself to watch World Rapid and Blitz! Tried to keep it very simple where you can watch evals, boards, streams and standings all at one place.\n\nThe first feature I wanted was to follow up to 5 players and track all their boards in one place.\n\nhttp://wrb-live.vercel.app",
+    "ts": 1798271638,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   },
+   {
+    "id": "2136378086673510780",
+    "url": "https://x.com/IMJackRudd/status/2136378086673510780",
+    "handle": "IMJackRudd",
+    "name": "Jack Rudd 🇹🇹 🏳️‍⚧️",
+    "text": "GM said a thing!\n\n(This is something that would not be of interest to the chess world if the person saying it were not a player of the stature of Gata Kamsky. Who, although part of the world's elite in his prime, is probably not an expert on anti-cheating protocols.)",
+    "ts": 1798187202,
+    "quotable": true,
+    "via": "BruvschessMedia"
+   }
+  ],
+  "chessbaseindia": [
+   {
+    "id": "2137074618175513014",
+    "url": "https://x.com/ChessbaseIndia/status/2137074618175513014",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Rated 1945 in rapid. Beat a 2411 Grandmaster.\n\n12-year-old Charvi scored 3/4 on day 1 of the World Rapid in Istanbul, beating WGM Anna Zhurova, IM Govhar Beydullayeva and GM Zhao Xue. That is +102 rating points in one day!",
+    "ts": 1798353268,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136920249928990939",
+    "url": "https://x.com/CGI_Istanbul/status/2136920249928990939",
+    "handle": "CGI_Istanbul",
+    "name": "India in Istanbul",
+    "text": "Başkonsolos Sayın Saswati Dey, bugün İstanbul'da 2026 FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası'nın açılış törenine katıldı.\n\n26-30 Aralık tarihleri arasında mücadele edecek Hintli büyükustalara ve şampiyonlara gönülden başarılar diliyoruz! 🇮🇳 Bazılarınızla yüz yüze tanışmak bizim için çok özeldi.\n\n@tsfresmi ve @enes_efendioglu 'na özel teşekkürlerimizi sunuyor, başarılı bir organizasyon diliyoruz.\n--\nConsul General Ms. Saswati Dey attended the inauguration of the FIDE World Rapid & Blitz Championships 2026 in Istanbul today.\n\nAll the very best! 🇮🇳 to the Indian Grandmasters and champions competing from 26 to 30 December. It was special meeting some you in person. \n\nSpecial thanks to @tsfresmi and @enes_efendioglu Wish you all the best for a successful event.\n\n@IndiaInTurkiye @MEAIndia @IndianDiplomacy @deysaswati",
+    "ts": 1798316464,
+    "quotable": true,
+    "via": "chessbaseindia"
+   },
+   {
+    "id": "2137058397757296865",
+    "url": "https://x.com/ChessbaseIndia/status/2137058397757296865",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Mother's understanding",
+    "ts": 1798349401,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136915673939112076",
+    "url": "https://x.com/ChessbaseIndia/status/2136915673939112076",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Magnus Carlsen to NRK after drawing his 5th round game against Aydin Suleymanli - \"It was kind of a typical last game of the day, a bit panicky...Overall, though, a good day. Four out of five is good. I'd have liked to win the last one, but I'm well placed, with every chance.\"",
+    "ts": 1798315373,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136912695555485773",
+    "url": "https://x.com/ChessbaseIndia/status/2136912695555485773",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Four Indians are just one point off the lead after Day 1 of the World Rapid 2026! 🇮🇳\n\nArjun Erigaisi, Praggnanandhaa, Aravindh Chithambaram and Raunak Sadhwani are all on 4/5. Arjun, Pragg and Raunak won in round 5, while Aravindh held Hans Niemann to a draw.\n\nAlexey Sarana leads alone on a perfect 5/5 after beating Fabiano Caruana. Aldiyar Ansat and Leon Livaic are half a point behind, and Magnus Carlsen is also on 4/5.\n\nRound 6 brings two all-Indian clashes:\n⚔️ Arjun vs Aravindh\n⚔️ Praggnanandhaa vs Raunak\n\nPlay resumes today at 4:30 pm IST. Who do you think will come out leading on Day 2?",
+    "ts": 1798314663,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136898402520911950",
+    "url": "https://x.com/ChessbaseIndia/status/2136898402520911950",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Aydin Suleymanli is one of the few Grandmasters in the World who can claim to have a plus score against Magnus Carlsen - Aydin beat Magnus in their first encounter in World Rapid and Blitz teams, and here in Istanbul at World Rapid he held Magnus to a draw in Round 5! As the round kicked off and Magnus was a little late to the board, Aydin patiently waited and only started the clock when Magnus sat down on his chair.",
+    "ts": 1798311255,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136893534024442111",
+    "url": "https://x.com/ChessbaseIndia/status/2136893534024442111",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Magnus Carlsen to NRK after drawing against Hans Niemann in Round 4 of World Rapid 2026 - \"I never felt I  had any problems. I could have probably played a bit more ambitiously at some points, but it was more important for me not to lose than to win, so that's how it turned out.\"",
+    "ts": 1798310094,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136880250768527529",
+    "url": "https://x.com/ChessbaseIndia/status/2136880250768527529",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Women's World Championship Challenger GM R. Vaishali and IM Vantika Agrawal are the leading Indians after day 1 of the Women's World Rapid! Both are unbeaten on 3.5/4, just half a point behind the four leaders - Nana Dzagnidze, Tan Zhongyi, Mariam Mkrtchyan and Yuxin Song.\n\nTomorrow at 4:30 pm IST, it will be Vantika vs Vaishali in round 5! Who do you think will win?",
+    "ts": 1798306927,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136859625299628352",
+    "url": "https://x.com/ChessbaseIndia/status/2136859625299628352",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "When the 4th round finally started, Hans Niemann was the first one to come on the board, and moments before the start of round Magnus Carlsen came in, shook hands, and the game started!",
+    "ts": 1798302010,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136857996307423502",
+    "url": "https://x.com/ChessbaseIndia/status/2136857996307423502",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Magnus Carlsen came in early to the board against Hans Niemann, waited a few minutes on the board, only to go back again after hearing that the start of Round 4 has been postponed in the World Rapid Championship 2026.",
+    "ts": 1798301621,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136855279673528331",
+    "url": "https://x.com/ChessbaseIndia/status/2136855279673528331",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Ediz Gurel beats Praggnanandhaa!",
+    "ts": 1798300974,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136849755691209161",
+    "url": "https://x.com/ChessbaseIndia/status/2136849755691209161",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "The love for @gmyagizkaan Erdogmus is incredible in Turkey - just see the amount of fans who want to meet the young superstar as he makes his way into the playing hall for the World Rapid Championship 2026 at Istanbul!",
+    "ts": 1798299657,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136846829035851840",
+    "url": "https://x.com/ChessbaseIndia/status/2136846829035851840",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "The standings after the first 3 rounds of World Rapid Championship 2026. Arjun Erigaisi is on a 6-way tie for the top spot with 3/3 points. It will be Hans Niemann vs Magnus Carlsen on the top board in Round 4!",
+    "ts": 1798298959,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136844436835545554",
+    "url": "https://x.com/ChessbaseIndia/status/2136844436835545554",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Arjun Erigaisi is on a roll - he has scored 3 wins in a row to kick off the World Rapid Championship 2026! In the Open section, Arjun is the only Indian player with a perfect score - thanks to a great win over Ediz Gurel with the Black pieces in Round 3.",
+    "ts": 1798298389,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136831723824660916",
+    "url": "https://x.com/ChessbaseIndia/status/2136831723824660916",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "After just three rounds of play at the 6th Athens of the East International Grandmaster Open Chess Tournament – Category A (2100+), only three players remain on a perfect 3/3 score. FM Kaivalya Sandip Nagare defeated GM Vladimir Burmakin in the third round to reach the perfect score, joining GM Srihari L R and GM Tran Tuan Minh at the top of the leaderboard. The tournament is taking place at Amika Hotel, Madurai, from December 22 to 31. The total prize fund is ₹20,00,000 with top 3 prizes of ₹4,00,000, ₹3,00,000, and ₹1,50,000. Photos: IA R Anantharam.\n\nFull report: https://chessbase.in/news/6th-athens-of-the-east-r1-3-report",
+    "ts": 1798295358,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136814468873240788",
+    "url": "https://x.com/ChessbaseIndia/status/2136814468873240788",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Home favorite Ediz Gurel 🇹🇷 plays a fantastic game with the Black pieces to defeat R. Praggnanandhaa in Round 2 of the World Rapid Championship at Istanbul!",
+    "ts": 1798291244,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136808879585714345",
+    "url": "https://x.com/ChessbaseIndia/status/2136808879585714345",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Anish Giri drew against Mukhiddin Madaminov in Round 1 of the World Rapid Championship 2026. Here he is coming in for Round 2 - he is up against Frederik Svane!",
+    "ts": 1798289911,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136805834361622813",
+    "url": "https://x.com/ChessbaseIndia/status/2136805834361622813",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Maxime Vachier-Lagrave did not disappoint his fans, signing many autographs and giving selfies as he came in for the World Rapid and Blitz Championships!",
+    "ts": 1798289185,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136801319143002138",
+    "url": "https://x.com/ChessbaseIndia/status/2136801319143002138",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "2-time World Blitz Champion Alexander \"Sasha\" Grischuk started off with a win over Mitrabha Guha in Round 1 of the World Rapid Championship 2026. Here's Grischuk speaking with Raunak Sadhwani and Daniel Dardha before the round!",
+    "ts": 1798288108,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136799596118786155",
+    "url": "https://x.com/ChessbaseIndia/status/2136799596118786155",
+    "handle": "ChessbaseIndia",
+    "name": "ChessBase India",
+    "text": "Ian Nepomniachtchi's beautiful Queen sacrifice to Checkmate Andrei Volokitin in just 24 moves on the first round of World Rapid and Blitz Championship 2026!",
+    "ts": 1798287698,
+    "quotable": false,
+    "via": null
+   }
+  ],
+  "chesscom": [
+   {
+    "id": "2136901239069605971",
+    "url": "https://x.com/chesscom/status/2136901239069605971",
+    "handle": "chesscom",
+    "name": "Chess.com",
+    "text": "have you played chess today? 🥰🎁",
+    "ts": 1798311931,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136515099732943145",
+    "url": "https://x.com/chesscom/status/2136515099732943145",
+    "handle": "chesscom",
+    "name": "Chess.com",
+    "text": "Chess 🤝 Checkers?! And who’s the new game on the block??? 👀",
+    "ts": 1798219868,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136469716474515863",
+    "url": "https://x.com/chesscom/status/2136469716474515863",
+    "handle": "chesscom",
+    "name": "Chess.com",
+    "text": "It's the FINAL DAY of 12 Days of Checkmate!! 💚 Can you find CHECKMATE IN 12 MOVES with Zach?!",
+    "ts": 1798209048,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136462781922644166",
+    "url": "https://x.com/chesscom/status/2136462781922644166",
+    "handle": "chesscom",
+    "name": "Chess.com",
+    "text": "MERRY CHRISTMAS EVERYONE!! 🎄",
+    "ts": 1798207395,
+    "quotable": false,
+    "via": null
+   }
+  ],
+  "chessbase": [
+   {
+    "id": "2136780730206191630",
+    "url": "https://x.com/ChessBase/status/2136780730206191630",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "World Rapid Championship - Live! #WorldRapid #Chess #ChessNews https://en.chessbase.com/post/world-rapid-blitz-2026-live?utm_source=twitter&utm_medium=social",
+    "ts": 1798283200,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136727762694029420",
+    "url": "https://x.com/ChessBase/status/2136727762694029420",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "Learning strategy from Boris Spassky #Chess #Schach #ChessNews https://en.chessbase.com/post/learning-strategy-from-boris-spassky?utm_source=twitter&utm_medium=social",
+    "ts": 1798270571,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136720155841319112",
+    "url": "https://x.com/ChessBase/status/2136720155841319112",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "FIDE and Freedom Holding Corp. sign memorandum outlining €14 million in support for chess in 2027 #FIDE #Chess #ChessNews https://en.chessbase.com/post/fide-freedom-holding-corp-memorandum-2027?utm_source=twitter&utm_medium=social",
+    "ts": 1798268758,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136544022470565928",
+    "url": "https://x.com/ChessBase/status/2136544022470565928",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "Chess calendar 2027 #Chess #Schach #ChessNews https://en.chessbase.com/post/chess-calendar-2027?utm_source=twitter&utm_medium=social",
+    "ts": 1798226764,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136419321748320568",
+    "url": "https://x.com/ChessBase/status/2136419321748320568",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "ChessBase Christmas Puzzles 1 #Puzzle #Chess #ChessNews https://en.chessbase.com/post/chessbase-christmas-puzzles-3?utm_source=twitter&utm_medium=social",
+    "ts": 1798197033,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136373943892148417",
+    "url": "https://x.com/ChessBase/status/2136373943892148417",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "Finale à la Chigorin #Chess #Schach #ChessNews https://en.chessbase.com/post/Finale_a_la_Chigorin_52KW?utm_source=twitter&utm_medium=social",
+    "ts": 1798186214,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136366350935163028",
+    "url": "https://x.com/ChessBase/status/2136366350935163028",
+    "handle": "ChessBase",
+    "name": "ChessBase",
+    "text": "Calabria - the cradle of modern chess #Chess #Schach #ChessNews https://en.chessbase.com/post/calabria-cradle-of-modern-chess?utm_source=twitter&utm_medium=social",
+    "ts": 1798184404,
+    "quotable": false,
+    "via": null
+   }
+  ],
+  "TarjeiJS": [
+   {
+    "id": "2136896850355462268",
+    "url": "https://x.com/RadarChess_Live/status/2136896850355462268",
+    "handle": "RadarChess_Live",
+    "name": "RadarChess",
+    "text": "The biggest upsets from day 1 of the World Rapid open:\n\nPreshaan Thavarajah doesn't even have a rapid rating yet, but he beat Leonardo Vincenti (2346) in round 5.\n\nAaron Reeve Mendes (2235) has two of the four biggest, beating Daniel Dardha (2631) and Evgeny Romanov (2517).",
+    "ts": 1798310885,
+    "quotable": true,
+    "via": "TarjeiJS"
+   },
+   {
+    "id": "2136860401828868143",
+    "url": "https://x.com/TarjeiJS/status/2136860401828868143",
+    "handle": "TarjeiJS",
+    "name": "Tarjei J. Svensen",
+    "text": "Carlsen tells NRK that he could've played more ambitiously, but this was a game that was more important for him not to lose than to win.",
+    "ts": 1798302195,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136859749916266790",
+    "url": "https://x.com/ChesscomNews/status/2136859749916266790",
+    "handle": "ChesscomNews",
+    "name": "Chess.com News",
+    "text": "A draw in Niemann-Carlsen leaves both players on 3.5/4!\nhttps://www.chess.com/events/2026-fide-world-rapid-championships-open/04/Niemann_Hans_Moke-Carlsen_Magnus\n#RapidBlitz",
+    "ts": 1798302039,
+    "quotable": false,
+    "via": "TarjeiJS"
+   },
+   {
+    "id": "2136856438198927521",
+    "url": "https://x.com/TarjeiJS/status/2136856438198927521",
+    "handle": "TarjeiJS",
+    "name": "Tarjei J. Svensen",
+    "text": "Carlsen's domination in the World Rapid & Blitz Championship is insane. He has 15 titles, five times more than anyone else.",
+    "ts": 1798301250,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136845249318113640",
+    "url": "https://x.com/TarjeiJS/status/2136845249318113640",
+    "handle": "TarjeiJS",
+    "name": "Tarjei J. Svensen",
+    "text": "And now it's popcorn time with Niemann vs Carlsen in R4!",
+    "ts": 1798298582,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136844354975158561",
+    "url": "https://x.com/ChesscomNews/status/2136844354975158561",
+    "handle": "ChesscomNews",
+    "name": "Chess.com News",
+    "text": "Six players on a perfect 3/3 in the World Rapid Championship, with Magnus Carlsen and Hans Niemann at the top!\n\n#RapidBlitz",
+    "ts": 1798298369,
+    "quotable": false,
+    "via": "TarjeiJS"
+   },
+   {
+    "id": "2136484851612086424",
+    "url": "https://x.com/euronews/status/2136484851612086424",
+    "handle": "euronews",
+    "name": "euronews",
+    "text": "President Shavkat Mirziyoyev used Javokhir Sindarov's world chess title to highlight the achievements of a new generation of Uzbeks and the importance of education.\n➡️ https://l.euronews.com/2EIy",
+    "ts": 1798212657,
+    "quotable": true,
+    "via": "TarjeiJS"
+   }
+  ],
+  "davidllada": [
+   {
+    "id": "2137060194408698029",
+    "url": "https://x.com/BroccoliChess/status/2137060194408698029",
+    "handle": "BroccoliChess",
+    "name": "Broccoli",
+    "text": "Irina Krush threw the king when she lost on time 😭\n\nAnna Zatonskih and Irina Krush tied after the playoff games. \nThis was the Armageddon match that decided the title for US Women's Chess Championship 2008",
+    "ts": 1798349829,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136955169292042511",
+    "url": "https://x.com/MarcaTMF/status/2136955169292042511",
+    "handle": "MarcaTMF",
+    "name": "MARCA Polideportivo",
+    "text": "Mundial de Rápidas: Carlsen, por su séptimo título y una partida con morbo... https://www.marca.com/ajedrez/2026/12/26/carlsen-septimo-titulo-mundial-rapidas.html",
+    "ts": 1798324789,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136724627049087412",
+    "url": "https://x.com/ariplexapp/status/2136724627049087412",
+    "handle": "ariplexapp",
+    "name": "Ariplex | Competitive Gaming",
+    "text": "African chess is exploding and the energy is different. Street games, club culture, and kids who just want the next game.\n\nSame board, same rules, completely different vibe from a quiet European club or a late-night American blitz session.\n\nWhere are you playing from today?",
+    "ts": 1798269824,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136946909201752535",
+    "url": "https://x.com/chesscoach13/status/2136946909201752535",
+    "handle": "chesscoach13",
+    "name": "上原慎平@初心者専門のチェス講師",
+    "text": "「多くの人が\n\n　チェスの \"マスター\"にはなったが、\n\n　チェスそのものを \"極めた者\" はいない。」\n\n（ジークベルト・タラッシュ）\n“Many have become Chess Masters, no one has become the Master of Chess” (Siegbert Tarrasch)",
+    "ts": 1798322820,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136944422315061522",
+    "url": "https://x.com/CorvusCrypto/status/2136944422315061522",
+    "handle": "CorvusCrypto",
+    "name": "Clifford Richardson",
+    "text": "Chess is a useful tool in life for literally the worst reason. You spend all your life learning simple rules, structures, tactics, etc. Then you get good enough you can breathe certain openings or systems. But at the peak levels what do you do? You intentionally blend \"mistakes\" into positions to throw off an opponent that also has studied these extensively in hopes that you push into an area of the game only you can navigate confidently.\n\nVery many real life examples of this in many fields where you spend all your life learning the \"right way\" just to know when to break out of the \"right way.\" Interesting.",
+    "ts": 1798322227,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136982784715710803",
+    "url": "https://x.com/ForwardChess/status/2136982784715710803",
+    "handle": "ForwardChess",
+    "name": "Forward Chess",
+    "text": "How did Capablanca make chess look so effortless?\n\nExplore 156 annotated games in Capablanca the Great Minimalist, Volume I: 1901–1918 by Cyrus Lakdawala.\n\nGet it for just $8.99 as part of our Holiday Sale, featuring 100+ interactive ebooks at 50% OFF!\nhttps://forwardchess.com/product/capablanca-the-great-minimalist-volume-i1901-1918",
+    "ts": 1798331373,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136896850355462268",
+    "url": "https://x.com/RadarChess_Live/status/2136896850355462268",
+    "handle": "RadarChess_Live",
+    "name": "RadarChess",
+    "text": "The biggest upsets from day 1 of the World Rapid open:\n\nPreshaan Thavarajah doesn't even have a rapid rating yet, but he beat Leonardo Vincenti (2346) in round 5.\n\nAaron Reeve Mendes (2235) has two of the four biggest, beating Daniel Dardha (2631) and Evgeny Romanov (2517).",
+    "ts": 1798310885,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136979818751172694",
+    "url": "https://x.com/vladardeleanu/status/2136979818751172694",
+    "handle": "vladardeleanu",
+    "name": "Vlad Ardeleanu",
+    "text": "Can you actually make a living from chess?\n\nIn 2026, the World Champion earned over $2M in prize money.\n#100 earned $18,000 ($1,500 gross/month).\nOnly 27 players crossed $100K.\n\nChess does not have a problem at the top. It has a middle-class problem.\n\nFull analysis below 👇",
+    "ts": 1798330666,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136982599994056833",
+    "url": "https://x.com/davidllada/status/2136982599994056833",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "Move of the day at the World Rapid Championship: Ian Nepomniachtchi vs Andrei Volokitin. What did White play here?",
+    "ts": 1798331329,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136944120618992050",
+    "url": "https://x.com/davidllada/status/2136944120618992050",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "#TBT Christmas 1981.",
+    "ts": 1798322155,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136796156328100252",
+    "url": "https://x.com/ChesscomNews/status/2136796156328100252",
+    "handle": "ChesscomNews",
+    "name": "Chess.com News",
+    "text": "Brandon Jacobson, who won the 2026 Sunway Sitges International Chess Festival with 9/10 a few days ago, upsets Maxime Vachier-Lagrave in round one!\nhttps://www.chess.com/events/2026-fide-world-rapid-championships-open/01/Jacobson_Brandon-Vachier_Lagrave_Maxime\n#RapidBlitz",
+    "ts": 1798286878,
+    "quotable": false,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136885075837161733",
+    "url": "https://x.com/winexviv/status/2136885075837161733",
+    "handle": "winexviv",
+    "name": "Alex Onyia",
+    "text": "I played chess for the first time today, and now I see why we need to build a chess culture in the South East.\n\nIt will help strengthen our children’s cognitive development.",
+    "ts": 1798308078,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136880196376805769",
+    "url": "https://x.com/dgriffinchess/status/2136880196376805769",
+    "handle": "dgriffinchess",
+    "name": "Douglas Griffin",
+    "text": "Linares, 2001. An unusual cross-table: winner @Kasparov63 finished on '+5', everyone else - on '-1'.\nApparently, Yasser Seirawan quipped that for the first time in his career, Kasparov had finished second last! #chess",
+    "ts": 1798306914,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136906377318527026",
+    "url": "https://x.com/davidllada/status/2136906377318527026",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "Find out if your federaton voted for this mafia, and hold them accountable.",
+    "ts": 1798313156,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136905183082992093",
+    "url": "https://x.com/esquivelgolcher/status/2136905183082992093",
+    "handle": "esquivelgolcher",
+    "name": "Luis Esquivel Golcher",
+    "text": "National federation representatives gathered privately in Bangkok. As I entered the elevator, I noticed FIDE official Berik Balgabaev watching me.\n\nCoincidence or an official assignment? I believe this question deserves a public answer.\n\n@FIDE_chess @TurlovforChess — Can you clarify?\n\nCC: @iocmedia",
+    "ts": 1798312872,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136883756631810532",
+    "url": "https://x.com/ChessTopics/status/2136883756631810532",
+    "handle": "ChessTopics",
+    "name": "Chess Topics",
+    "text": "Kazakhstan gets the fast track. Paraguay gets the door slammed in its face. \n\nOne bid backed by Freedom Holding, whose CEO is @FIDE_chess President Timur Turlov; another asking for nothing more than a fair chance to compete. \n\nIs this how a global sports federation is supposed to work?\n\n@riquelmeandres @esquivelgolcher @davidllada @GMastrokoukos @OlanderAleksi \n\nhttps://chesstopics.com/backroom-deals-and-broken-rules-paraguay-challenges-fides-fast-tracked-kazakhstan-bid-for-the-2030-olympiad/",
+    "ts": 1798307763,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136828479022805143",
+    "url": "https://x.com/ChessProblem/status/2136828479022805143",
+    "handle": "ChessProblem",
+    "name": "MrDodgy (not charged with fraud)",
+    "text": "just so there is no confusion - turlov is trying to buy the 2030 election, not the olympiad. that is why he wants it in kazakhstan\n\nit is an extremely obvious power grab from an unscrupulous liar - the only question is, who has already sold out to support it?",
+    "ts": 1798294584,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136810502873346203",
+    "url": "https://x.com/Bodenseeperlen/status/2136810502873346203",
+    "handle": "Bodenseeperlen",
+    "name": "Perlen vom Bodensee",
+    "text": "Katar war dran und fiel aus. Georgien war dran und bekommt jetzt eine WM. Paraguay wollte und kam zu spät.\n\nKasachstan kam auch zu spät. Aber dort heißt der Verbandschef Timur Turlov.\n\nMorgen wird abgestimmt.\nhttps://perlenvombodensee.de/2026/12/26/einer-blieb-uebrig-wie-timur-turlovs-kasachstan-im-rennen-um-die-schacholympiade-2030-die-konkurrenz-abhandenkam/",
+    "ts": 1798290298,
+    "quotable": true,
+    "via": "ChessProblem"
+   },
+   {
+    "id": "2136835780077335014",
+    "url": "https://x.com/davidllada/status/2136835780077335014",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "Happens to everyone who visits Paris for the first time. I believe it is a way for the locals to troll tourists.",
+    "ts": 1798296325,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136528871298318581",
+    "url": "https://x.com/burkov/status/2136528871298318581",
+    "handle": "burkov",
+    "name": "BURKOV",
+    "text": "An absolutely idiotic subway ticket system in Paris. They say you can no longer buy tickets on the station and you need the app IDF mobilité to buy tickets.\n\nYou install the app, buy three tickets through it, and you receive a receipt by email but no tickets.\n\nYou google a solution and it says that the ticket is supposed to be stored on your phone but it wasn't because you didn't install a companion app My Navigo Tickets.\n\nYou install this companion app and its empty because you installed it after you bought the tickets.\n\nNow you have two fucking useless apps, a useless receipt, and you are waiting for Uber.",
+    "ts": 1798223152,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136726463558643926",
+    "url": "https://x.com/vladardeleanu/status/2136726463558643926",
+    "handle": "vladardeleanu",
+    "name": "Vlad Ardeleanu",
+    "text": "How much do chess players actually earn in 2026?\n\n#1: $2.04M (level with darts, ahead of snooker).\n#100: $18K (vs $986K ATP tennis, $45K darts, $29K snooker).\n\nOnly 27 of 3,328 players crossed $100K.\n\nChess doesn't have a top problem. It has a middle-class problem.",
+    "ts": 1798270262,
+    "quotable": true,
+    "via": "davidllada"
+   },
+   {
+    "id": "2136821879822528825",
+    "url": "https://x.com/davidllada/status/2136821879822528825",
+    "handle": "davidllada",
+    "name": "David Llada ♞",
+    "text": "If the elections were to be held alongside the World Cup, then Georgia would have been given the Olympiad. And the World Cup would be held at… well, you can guess it.",
+    "ts": 1798293011,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136810502873346203",
+    "url": "https://x.com/Bodenseeperlen/status/2136810502873346203",
+    "handle": "Bodenseeperlen",
+    "name": "Perlen vom Bodensee",
+    "text": "Katar war dran und fiel aus. Georgien war dran und bekommt jetzt eine WM. Paraguay wollte und kam zu spät.\n\nKasachstan kam auch zu spät. Aber dort heißt der Verbandschef Timur Turlov.\n\nMorgen wird abgestimmt.\nhttps://perlenvombodensee.de/2026/12/26/einer-blieb-uebrig-wie-timur-turlovs-kasachstan-im-rennen-um-die-schacholympiade-2030-die-konkurrenz-abhandenkam/",
+    "ts": 1798290298,
+    "quotable": true,
+    "via": "davidllada"
+   }
+  ],
+  "FIDE_chess": [
+   {
+    "id": "2136949038524080596",
+    "url": "https://x.com/FIDE_chess/status/2136949038524080596",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "♟️ FIDE World Rapid Championship 2026 Day 1: Sarana leads Open, 4-way tie in Women\n\n🇷🇸 Alexey Sarana and 🇨🇳 Song Yuxin, selected players of the day\n\n🤩 The 2026 FIDE World Rapid Championships got underway in Istanbul today, bringing together an outstanding field of the world’s leading chess players for what promises to be an exciting battle over the coming days. With 13 rounds in the Open section and 11 in the Women’s competition, consistency, stamina and the ability to make the right decisions under increasing time pressure will be essential.\n\nRead more: https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/\n\n📷 Michal Walusza, Rafal Oleksiewicz/FIDE\n\n#RapidBlitz",
+    "ts": 1798323328,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136914919173824942",
+    "url": "https://x.com/FIDE_chess/status/2136914919173824942",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🔥 Day 1 is in the books! Who's leading the FIDE World Rapid Championship? 🇳🇴 🇺🇸 🇭🇷 🇰🇿 🇷🇸\n\n#RapidBlitz",
+    "ts": 1798315193,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136910100992233704",
+    "url": "https://x.com/FIDE_chess/status/2136910100992233704",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "♟️ The Grand Final of the FIDE ISCF World Schools Team Championship 2026 has begun in Istanbul! 🇹🇷\n\nSixteen school teams from 15 countries and four continents are competing for the world title. After the opening round, three teams secured perfect 4-0 victories. The group stage continues tomorrow, with the quarterfinalists to be decided! \n\n🔗 Read the full report: https://www.fide.com/sixteen-schools-meet-in-istanbul-world-schools-team-championship-2026-grand-final-begins/\n\n📷 Arlan Olzhabai",
+    "ts": 1798314044,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136906727643611185",
+    "url": "https://x.com/FIDE_chess/status/2136906727643611185",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🇺🇸 Hans Niemann vs. 🇳🇴 Magnus Carlsen in Under a Minute! | FIDE World Rapid Championship 2026\n\n#RapidBlitz",
+    "ts": 1798313240,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136898380538253725",
+    "url": "https://x.com/FIDE_chess/status/2136898380538253725",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Standings | After Day 1 | FIDE World Rapid Championship 2026\n\n#RapidBlitz",
+    "ts": 1798311250,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136893744439853089",
+    "url": "https://x.com/FIDE_chess/status/2136893744439853089",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Players of the Day – Rapid Day 1🏅\nCommentators’ pick: 🇷🇸 Alexey Sarana & Song Yuxin 🇨🇳 \n\n🇷🇸 Alexey Sarana is in the sole lead in the Open section with 5/5, while 🇨🇳 Song Yuxin is in the joint lead in the Women's section with 4/4! \n\n #RapidBlitz",
+    "ts": 1798310144,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136868475905683546",
+    "url": "https://x.com/FIDE_chess/status/2136868475905683546",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🇺🇸 Hans Niemann and 🇳🇴 Magnus Carlsen end their Round 4 game in a draw at the FIDE World Rapid Championship 2026 🤝\n\n#RapidBlitz",
+    "ts": 1798304120,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136853576991613040",
+    "url": "https://x.com/FIDE_chess/status/2136853576991613040",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🇺🇸 Hans Niemann 🆚 Magnus Carlsen 🇳🇴\n\n🎥 Watch live commentary: https://youtu.be/WOWxRM3y0bs\n\n♟ FIDE World Rapid Championships 2026, Round 4\n📍 Istanbul, Türkiye 🇹🇷\n\n#RapidBlitz",
+    "ts": 1798300568,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136842255491105132",
+    "url": "https://x.com/FIDE_chess/status/2136842255491105132",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "😅 Thank you, Peter! All players should follow this advice.\n\n#RapidBlitz",
+    "ts": 1798297868,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136831770439868465",
+    "url": "https://x.com/FIDE_chess/status/2136831770439868465",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Michael Stöttinger, President of the Austrian Chess Federation and Honorary Vice President of FIDE, made the ceremonial first move to mark the start of Round 3 of the FIDE World Rapid Championship 2026. ♟️ \n\n#RapidBlitz",
+    "ts": 1798295369,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136825593496797396",
+    "url": "https://x.com/FIDE_chess/status/2136825593496797396",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🇳🇴 Magnus Carlsen wins Round 1 of the FIDE World Rapid Championship 2026! \n\n#RapidBlitz",
+    "ts": 1798293896,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136824648394305557",
+    "url": "https://x.com/FIDE_chess/status/2136824648394305557",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Two big upsets by young Turkish talents in Round 2 of the FIDE World Rapid Championship 2026! 🔥\n\nPraggnanandhaa R 🇮🇳 0 - 1 🇹🇷 Ediz Gurel \nNodirbek Abdusattorov 🇺🇿 0 - 1 🇹🇷 Vahap Sanal\n\n#RapidBlitz",
+    "ts": 1798293671,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136809952174121311",
+    "url": "https://x.com/FIDE_chess/status/2136809952174121311",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Will Magnus castle his king? 👀\n\n#RapidBlitz",
+    "ts": 1798290167,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136790446948966661",
+    "url": "https://x.com/FIDE_chess/status/2136790446948966661",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "♟️ Prof. Dr. Veli Ozan Çakır, President of the Turkish National Olympic Committee, and Dr. Enes Efendioğlu, President of the Turkish Chess Federation, made the ceremonial first move for Round 1 of the FIDE World Rapid Championship 2026 in Istanbul! 🇹🇷\n\n#RapidBlitz",
+    "ts": 1798285516,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136785065531072799",
+    "url": "https://x.com/FIDE_chess/status/2136785065531072799",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Round 1 of the FIDE World Rapid & Blitz Championships 2026 is on 🔥\n\nDon’t miss any of the action and join us live!👇\nhttps://www.youtube.com/live/WOWxRM3y0bs\n\n#RapidBlitz",
+    "ts": 1798284233,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136774281996488741",
+    "url": "https://x.com/FIDE_chess/status/2136774281996488741",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🇹🇷 Ediz Gürel has a message for all the fans! \n\n📍 Istanbul, Türkiye 🇹🇷\n🗓 December 26–30, 2026\n\n#RapidBlitz",
+    "ts": 1798281662,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136764051090718857",
+    "url": "https://x.com/FIDE_chess/status/2136764051090718857",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🔥 Round 1 of the FIDE World Rapid & Blitz Championships 2026 kicks off at 14:00 (UTC+3) #RapidBlitz\n\n🎥 Watch live commentary: https://youtube.com/live/WOWxRM3y0bs",
+    "ts": 1798279223,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136758124245553178",
+    "url": "https://x.com/FIDE_chess/status/2136758124245553178",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Let’s take a look at the format of the FIDE World Rapid & Blitz Championships 2026!\n\n✨ RAPID\nTime control: 15 minutes + 10 seconds increment\nOpen: 13 rounds\nWomen: 11 rounds\n\n⚡️ BLITZ – A two-stage format!\nTime control:  3 minutes + 2 seconds increment\n1️⃣ Swiss Tournament\nOpen: 19 rounds\nWomen: 15 rounds\n\n2️⃣ Knockout Stage\nTop 4 players advance to 4-game matches.\nIf tied 2-2, players will battle it out in a sudden-death game.\n\nGet ready for intense action and nail-biting finishes! 🏆\n\n❗️ Buy your tickets now 👇\n🔗 http://worldrapidandblitz.fide.com\n#RapidBlitz",
+    "ts": 1798277810,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136753615649882411",
+    "url": "https://x.com/FIDE_chess/status/2136753615649882411",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "🤩 A total of €1,050,000 will be awarded across the Open and Women’s Rapid and Blitz Championships.\n\n#RapidBlitz",
+    "ts": 1798276735,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136748775351685253",
+    "url": "https://x.com/FIDE_chess/status/2136748775351685253",
+    "handle": "FIDE_chess",
+    "name": "International Chess Federation",
+    "text": "Rapid or Blitz? ♟⚡️\n\nThe FIDE World Rapid Championship kicks off today at 14:00 local time in Istanbul! 🇹🇷\nDon't miss the action!\n\n#RapidBlitz",
+    "ts": 1798275581,
+    "quotable": false,
+    "via": null
+   }
+  ],
+  "TotalChess": [
+   {
+    "id": "2136763966043169173",
+    "url": "https://x.com/TotalChess/status/2136763966043169173",
+    "handle": "TotalChess",
+    "name": "Total Chess",
+    "text": "The café where it all started ☕\n\nBudapest's New York Café, the home of the Total Chess Pilot ♟️\n\n#TotalChess #Budapest",
+    "ts": 1798279203,
+    "quotable": false,
+    "via": null
+   },
+   {
+    "id": "2136469513377882129",
+    "url": "https://x.com/TotalChess/status/2136469513377882129",
+    "handle": "TotalChess",
+    "name": "Total Chess",
+    "text": "If you’re on time, you’re already late 🤷‍♂️\n\n#TotalChess",
+    "ts": 1798209000,
+    "quotable": false,
+    "via": null
+   }
+  ],
   "NorwayChess": [],
   "lichess": [],
   "MagnusCarlsen": [],
@@ -24,90 +1042,8 @@
   "rpraggnachess": [],
   "vishy64theking": [],
   "humpy_koneru": [],
-  "GMJuditPolgar": [
-   {
-    "id": "2136111972982874184",
-    "url": "https://x.com/GMJuditPolgar/status/2136111972982874184",
-    "handle": "GMJuditPolgar",
-    "name": "Judit Polgar",
-    "text": "Peaceful and Happy Holidays to all of us!❤✨🙏 \n#ChessConnectsUs",
-    "ts": 1798123756,
-    "quotable": true,
-    "via": null
-   }
-  ],
-  "PHChess": [
-   {
-    "id": "2136154964686762474",
-    "url": "https://x.com/Kasparov63/status/2136154964686762474",
-    "handle": "Kasparov63",
-    "name": "Garry Kasparov",
-    "text": "In other words, a traditional Russian ceasefire.",
-    "ts": 1798134006,
-    "quotable": true,
-    "via": "PHChess"
-   },
-   {
-    "id": "2136103023877439737",
-    "url": "https://x.com/FNCGlobalNews/status/2136103023877439737",
-    "handle": "FNCGlobalNews",
-    "name": "Fox News World",
-    "text": "Ukrainian President Volodymyr Zelenskyy said people have been killed and wounded as the Trump-brokered Christmas ceasefire takes effect in Ukraine.\n\n\"There have been FPV drone strikes, artillery shelling, munitions dropped from drones, and the use of small arms,\" Zelenskyy said.\n\nhttps://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect",
-    "ts": 1798121622,
-    "quotable": true,
-    "via": "Kasparov63"
-   },
-   {
-    "id": "2136061386153132520",
-    "url": "https://x.com/teotsorb/status/2136061386153132520",
-    "handle": "teotsorb",
-    "name": "Τheodoros Tsorbatzoglou",
-    "text": "It is likely that the CAS decision has been violated in several cases. This is why any entity or person criticizes today's FIDE's open pro-Russia policy shall be attacked by the loyal followers who close their eyes and enjoy their benefits and agreements. \n\nSame time every day several civilians are killed daily in Kiev and elsewhere in Ukraine. There is no way to balance the blood of innocent people and war crimes. \n\nThere is no any Justise for @Ukraine @UkraineAbove",
-    "ts": 1798111695,
-    "quotable": true,
-    "via": "PHChess"
-   },
-   {
-    "id": "2136029874900931007",
-    "url": "https://x.com/PHChess/status/2136029874900931007",
-    "handle": "PHChess",
-    "name": "Peter Heine Nielsen",
-    "text": "Why should the Kurchatov school be denied entry to the FIDE World Schools Teams Championship in Istanbul 🇹🇷 ?\n\n1) Russia🇷🇺 is suspended by FIDE\n2) The School engages in pro-war activities\n3) The team has played against teams from illegally occupied parts pf Ukraine🇺🇦\n\n1/4 🧵",
-    "ts": 1798104182,
-    "quotable": true,
-    "via": "teotsorb"
-   },
-   {
-    "id": "2136029874900931007",
-    "url": "https://x.com/PHChess/status/2136029874900931007",
-    "handle": "PHChess",
-    "name": "Peter Heine Nielsen",
-    "text": "Why should the Kurchatov school be denied entry to the FIDE World Schools Teams Championship in Istanbul 🇹🇷 ?\n\n1) Russia🇷🇺 is suspended by FIDE\n2) The School engages in pro-war activities\n3) The team has played against teams from illegally occupied parts pf Ukraine🇺🇦\n\n1/4 🧵",
-    "ts": 1798104182,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2136029882606121006",
-    "url": "https://x.com/PHChess/status/2136029882606121006",
-    "handle": "PHChess",
-    "name": "Peter Heine Nielsen",
-    "text": "The Kurchatov🇷🇺 School has numerous activities and social media posts supporting Russia´s 🇷🇺 war against Ukraine🇺🇦:\n\nThis breaches the rules for \"neutral\" participation in sporting events. \n\nIt is @FIDE_chess role to verify such, which they choose not to.",
-    "ts": 1798104184,
-    "quotable": true,
-    "via": null
-   },
-   {
-    "id": "2136029885973815470",
-    "url": "https://x.com/PHChess/status/2136029885973815470",
-    "handle": "PHChess",
-    "name": "Peter Heine Nielsen",
-    "text": "The Kurchatov🇷🇺 School as recently as June 2026 played against Sevastopol🇺🇦 , an illegally occupied part of Ukraine, in a Russian🇷🇺 Children's team championship. \n\nThis breaches the FIDE Charter, and an FIDE Ethics verdict.\n\n@TurlovforChess \n@FIDE_chess \n\nhttps://s2.chess-results.com/tnr1420756.aspx?lan=11&art=3&rd=1&turdet=YES&flag=30&SNode=S0",
-    "ts": 1798104184,
-    "quotable": true,
-    "via": null
-   }
-  ],
+  "GMJuditPolgar": [],
+  "PHChess": [],
   "GothamChess": [],
   "SorokinaChess": [],
   "WadimRosenstein": [],

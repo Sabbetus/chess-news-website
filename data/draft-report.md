@@ -1,1 +1,16 @@
 Drafted 2 of 2 selected item(s).
+
+**Reactions from followed X accounts** (ADDED: check each sentence against its post and that the author is a party to the story; leads and opinions were not added -- add one by hand if it deserves it):
+
+- Sarana Beats Erigaisi and Caruana to Start 5/5 — lead, not quoted `@ChessbaseIndia`: Carlsen told NRK, as reported by ChessBase India, that the Suleymanli game was "a bit panicky" but that 4/5 was a good day and he is well placed. The article has no reaction from him. -- https://x.com/ChessbaseIndia/status/2136915673939112076
+- Sarana Beats Erigaisi and Caruana to Start 5/5 — lead, not quoted `@ChessbaseIndia`: Carlsen's reported NRK comment on the Niemann draw: he never felt he had problems, and not losing mattered more to him than winning. -- https://x.com/ChessbaseIndia/status/2136893534024442111
+- Sarana Beats Erigaisi and Caruana to Start 5/5 — lead, not quoted `@ChessbaseIndia`: Reports that the start of round 4, which included Niemann-Carlsen, was postponed. The article does not mention this, and the reason is not given. -- https://x.com/ChessbaseIndia/status/2136857996307423502
+- Sarana Beats Erigaisi and Caruana to Start 5/5 — lead, not quoted `@ChessbaseIndia`: Vaishali and Vantika Agrawal are unbeaten on 3.5/4, half a point behind the Women's leaders, and meet in round 5. Vaishali is described as the world championship challenger and is missing from the article. -- https://x.com/ChessbaseIndia/status/2136880250768527529
+- Sarana Beats Erigaisi and Caruana to Start 5/5 — lead, not quoted `@ChessbaseIndia`: Gives round 6 pairings the article lacks: Erigaisi-Aravindh and Praggnanandhaa-Raunak Sadhwani. -- https://x.com/ChessbaseIndia/status/2136912695555485773
+- Mkrtchyan Beats Humpy Koneru to Join Rapid Leaders on 4/4 — lead, not quoted `@ChessbaseIndia`: ChessBase India reports that Vantika Agrawal meets Vaishali Rameshbabu in round five, a pairing between two of the 3.5/4 players that the article lacks. Check it against the official pairings. -- https://x.com/ChessbaseIndia/status/2136880250768527529
+- Mkrtchyan Beats Humpy Koneru to Join Rapid Leaders on 4/4 — lead, not quoted `@ChessbaseIndia`: ChessBase India reports that 12-year-old Charvi, rated 1945 in rapid, scored 3/4 on day one, including a win over a 2411-rated GM, for a gain of 102 rating points. It could be a line in the women's event coverage. -- https://x.com/ChessbaseIndia/status/2137074618175513014
+- Mkrtchyan Beats Humpy Koneru to Join Rapid Leaders on 4/4 — lead, not quoted `@FIDE_chess`: FIDE says Song Yuxin, one of the four co-leaders, was the commentators' pick as a player of the day. This is a minor detail. -- https://x.com/FIDE_chess/status/2136893744439853089
+
+**New on X about recent controversy pieces** (judge whether a follow-up piece is due):
+
+- turlov-s-company-pledges-fide-14-million-days-before-the-budget-vote -- `@esquivelgolcher`: Luis Esquivel Golcher, who proposed postponing the Olympiad vote, alleges that FIDE official Berik Balgabaev was watching him at a private federation gathering and publicly asks FIDE and Turlov to clarify. The article does not mention this unverified claim. https://x.com/esquivelgolcher/status/2136905183082992093
