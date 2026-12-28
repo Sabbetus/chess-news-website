@@ -1813,3 +1813,21 @@ Body.
     rows = ew.table_rows("<tr><td>Date</td><td>x</td></tr><tr><td>Bo.</td><td>a</td><td>b</td><td>c</td><td>d</td></tr>"
                          "<tr><td>1</td><td>GM</td><td>Xu</td><td>1 - 0</td><td>Aarav</td></tr>")
     assert rows[1] == ["1", "GM", "Xu", "1 - 0", "Aarav"]
+
+
+def test_recap_prefers_a_photo_no_recent_recap_has(monkeypatch):
+    """2026-12-28: /recaps/ is a photo grid, and two pairs repeated."""
+    import weekly_recap as wr
+
+    used = {"src": "a", "credit": "", "sourceUrl": "File:Javokhir_Sindarov_a.jpg", "inRecap": True}
+    also = {**used, "inRecap": False}
+    free = {"src": "b", "credit": "", "sourceUrl": "File:Javokhir_Sindarov_b.jpg", "inRecap": False}
+    monkeypatch.setattr(wr, "_real_photo_dates", lambda urls: {used["sourceUrl"]: "2026-09-01", free["sourceUrl"]: "2024-01-01"})
+    monkeypatch.setattr(wr, "all_published_images", lambda: [used, also, free])
+    assert wr.pick_recap_image("Javokhir Sindarov")["src"] == "b"
+    monkeypatch.setattr(wr, "all_published_images", lambda: [used, also])
+    assert wr.pick_recap_image("Javokhir Sindarov")["src"] == "a"
+    from datetime import datetime, timedelta, timezone
+
+    day = lambda n: (datetime.now(timezone.utc) - timedelta(days=n)).strftime('publishDate: "%Y-%m-%d"')
+    assert wr._recent(day(14)) and not wr._recent(day(70))

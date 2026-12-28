@@ -257,7 +257,9 @@
   not the same photo as another article on the front page, not a tight
   "(cropped)" face crop. Weekly recaps are exempt from the front-page
   duplicate check (user's call, 2026-11-22): the front page shows a
-  recap only as a text block, never its photo. (Added 2026-10-02 after a repeated Turlov photo
+  recap only as a text block, never its photo. But /recaps/ is a photo
+  grid (user's call, 2026-12-28), so recaps less than
+  eight weeks apart don't share a photo; after that, reuse is fine. (Added 2026-10-02 after a repeated Turlov photo
   slipped through a review that only read file names.)
 
 - **Russia: skip only what represents Russia** (user's rule, clarified

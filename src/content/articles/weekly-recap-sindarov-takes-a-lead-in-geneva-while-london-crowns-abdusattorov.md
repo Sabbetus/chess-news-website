@@ -8,9 +8,10 @@ selectionScore: 0
 reviewStatus: "published"
 socialCopy: "Sindarov leads Gukesh 5.5-3.5 in Geneva, Abdusattorov retains London, Carissa Yip gets her final GM norm, and the SEC charges FIDE's president. Our weekly recap has all 19 stories."
 image:
-  src: "./_images/Javokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad__1___v2.webp"
-  credit: "TheBoburshokh, CC BY 4.0, via Wikimedia Commons"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov_at_the_46th_FIDE_Chess_Olympiad_%281%29_%28v2%29.jpg"
+  src: "./_images/Nodirbek_Abdusattorov_in_2025.webp"
+  credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANodirbek_Abdusattorov_in_2025.jpg"
+  caption: "Nodirbek Abdusattorov in 2025"
 ---
 
 The World Championship match in Geneva ran through the week, with Javokhir Sindarov building a lead over Gukesh Dommaraju. The London Chess Classic produced its own winners, and a legal case landed on FIDE's doorstep on Friday. Around those, we logged big weekend fields, youth titles and a new rating list.

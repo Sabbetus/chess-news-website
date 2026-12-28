@@ -210,6 +210,17 @@ def recent_published_articles(days: int) -> list[dict]:
     return entries
 
 
+# A recap may reuse another recap's photo after this gap (user's call,
+# 2026-12-28): eight weeks is four rows down the /recaps/ grid.
+RECAP_PHOTO_GAP_DAYS = 56
+
+
+def _recent(text: str) -> bool:
+    m = re.search(r'^publishDate:\s*"(\d{4}-\d{2}-\d{2})"', text, re.M)
+    since = datetime.now(timezone.utc) - timedelta(days=RECAP_PHOTO_GAP_DAYS)
+    return bool(m) and m.group(1) > since.strftime("%Y-%m-%d")
+
+
 def all_published_images() -> list[dict]:
     """Every photo already downloaded across the site's entire published
     history (not just this week) -- used to find every existing photo of a
@@ -217,9 +228,10 @@ def all_published_images() -> list[dict]:
 
     Unlike draft.py's RECENT_IMAGE_COOLDOWN (which exists so the homepage
     grid doesn't show the same photo twice to a visitor at once), the
-    recap's hero image has no such neighbor to duplicate -- it doesn't
-    even appear on the homepage, just its own article page -- so recency
-    of use elsewhere is deliberately not a factor here."""
+    recap's photo doesn't appear on the homepage, so use by an ordinary
+    article doesn't count. /recaps/ shows the recaps' own photos in a grid
+    (2026-12-28), so "inRecap" marks the ones a recap of the last
+    RECAP_PHOTO_GAP_DAYS has."""
     images = []
     for path in ARTICLES_DIR.glob("*.md"):
         text = path.read_text(encoding="utf-8")
@@ -231,6 +243,7 @@ def all_published_images() -> list[dict]:
                 "src": image_match.group("src"),
                 "credit": image_match.group("credit"),
                 "sourceUrl": image_match.group("sourceUrl"),
+                "inRecap": bool(re.search(r'^type:\s*"recap"', text, re.M)) and _recent(text),
             }
         )
     return images
@@ -319,6 +332,10 @@ def pick_recap_image(subject: str) -> dict | None:
             found = [img for img in candidates if matches(img, last_word)]
     if not found:
         return None
+    # A photo no recent recap has, when there is one: they sit side by side
+    # on /recaps/ (two pairs did repeat; 2026-12-28).
+    in_recaps = {img["src"] for img in found if img.get("inRecap")}
+    found = [img for img in found if img["src"] not in in_recaps] or found
     if len(found) == 1:
         best = found[0]
     else:

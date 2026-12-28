@@ -7,9 +7,10 @@ selectionScore: 0
 reviewStatus: "published"
 socialCopy: "Weekly Recap: Wesley So alone in front at the U.S. Championship, Yu Yangyi over Ding Liren in Armageddon, an 11-year-old chasing Mishra's record, and a Youth Worlds in Spain with 721 players."
 image:
-  src: "./_images/caruana-s-italian-job-an-old-opening-finds-new-teeth-in-the-grand-chess-tour-fin.webp"
-  credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File%3AFabiano_Caruana_in_2025.jpg"
+  src: "./_images/AndyWoodward2026.webp"
+  credit: "Vysotsky, CC BY-SA 4.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File%3AAndyWoodward2026.jpg"
+  caption: "Andy Woodward in 2026"
 ---
 
 Eighteen stories this week, and the biggest share came from Saint Louis, where the U.S. Championships went from a two-man lead to a four-way tie and back to a single leader. Around that, a Chinese final went to Armageddon, an 11-year-old moved closer to a record, and two big youth and tournament-calendar stories rounded things out.

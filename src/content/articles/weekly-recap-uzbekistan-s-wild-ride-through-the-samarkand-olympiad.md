@@ -7,9 +7,10 @@ selectionScore: 0
 reviewStatus: "published"
 socialCopy: "Uzbekistan led, lost the lead, and took it back again in Samarkand this week. Plus new events, a re-election, and a Carlsen bullet debut. #chess"
 image:
-  src: "./_images/3rd_disability_chess_olympiad_Germany_team.webp"
+  src: "./_images/Nodirbek_Yakubboev_46th_fide_chess_olympiad.webp"
   credit: "TheBoburshokh, CC BY 4.0, via Wikimedia Commons"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File%3A3rd_disability_chess_olympiad_Germany_team.jpg"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANodirbek_Yakubboev_46th_fide_chess_olympiad.jpg"
+  caption: "Nodirbek Yakubboev of Uzbekistan at the 2026 Olympiad"
 ---
 
 No single week this year has been shaped by one tournament quite like this one. The 46th Chess Olympiad in Samarkand produced five separate storylines on its own, from a home team's near-perfect run to the upset that briefly ended it, while the rest of the chess world kept moving with new events, an election, and a record-setting field.
