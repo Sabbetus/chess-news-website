@@ -6,9 +6,12 @@ messages.create. MODEL_ROUTE (the GitHub variable DRAFTER_ROUTE) picks:
 - "api": the Anthropic API, billed per token. Also when the variable is unset.
 - "subscription": Claude Code (`claude -p`) on the owner's Claude plan, with
   the API as backup for a call that fails.
-- "auto": like "subscription", but the rest of the run moves to the API once
-  the plan's weekly window is WEEKLY_LIMIT_PERCENT used (default 80) or its
-  five-hour window 90%. Claude Code reports both with every reply.
+- "auto": like "subscription", but the rest of the run moves to the API when
+  the plan's weekly quota is heading for WEEKLY_LIMIT_PERCENT (default 100) or
+  more by its reset at the week's pace so far, or is 95% used already, or when
+  the five-hour quota is 90% used. The week goes by trend because 80% used is
+  fine hours before the reset and 50% after two days is not (user's call,
+  2026-12-28). Claude Code reports both quotas with every reply.
 
 Both subscription routes leave the plan as soon as it starts charging extra
 usage. Calls with tools (the web-search finder) always use the API. The state
@@ -21,6 +24,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from types import SimpleNamespace
 
 from api_usage import track
@@ -28,6 +32,10 @@ from api_usage import track
 CLI_TIMEOUT_SECONDS = 300
 MAX_CLI_FAILURES = 2  # then the rest of the run uses the API
 FIVE_HOUR_LIMIT = 0.90
+WEEKLY_HARD_LIMIT = 0.95
+WEEK_SECONDS = 7 * 24 * 3600
+# Before this much of the week has passed, one busy evening looks like a trend.
+TREND_FROM_SECONDS = 24 * 3600
 DEFAULT_SYSTEM = "Follow the user's instructions exactly and reply with only what they ask for."
 _EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 # The key must not reach the CLI: with it set, `claude -p` bills the API.
@@ -48,9 +56,9 @@ def available() -> bool:
 
 def weekly_limit() -> float:
     try:
-        percent = float(os.environ.get("WEEKLY_LIMIT_PERCENT") or 80)
+        percent = float(os.environ.get("WEEKLY_LIMIT_PERCENT") or 100)
     except ValueError:
-        percent = 80
+        percent = 100
     return percent / 100
 
 
@@ -67,6 +75,18 @@ def load_state() -> dict:
         return {}
 
 
+def weekly_projection(window: dict) -> float | None:
+    """Share of the weekly quota used by the reset at the pace so far, or None
+    on the week's first day or without a reset time."""
+    used, resets = window.get("utilization"), window.get("resetsAt")
+    if used is None or not resets:
+        return None
+    elapsed = WEEK_SECONDS - (resets - time.time())
+    if not TREND_FROM_SECONDS <= elapsed <= WEEK_SECONDS:
+        return None
+    return used * WEEK_SECONDS / elapsed
+
+
 def limit_reason(info: dict, mode: str) -> str:
     """Why the run should leave the plan, from a rate_limit_event; "" if not."""
     if info.get("isUsingOverage"):
@@ -76,7 +96,11 @@ def limit_reason(info: dict, mode: str) -> str:
     if mode != "auto":
         return ""
     windows = info.get("unifiedWindows") or {}
-    for key, name, limit in (("seven_day", "weekly", weekly_limit()), ("five_hour", "five-hour", FIVE_HOUR_LIMIT)):
+    week = windows.get("seven_day") or {}
+    projected = weekly_projection(week)
+    if projected is not None and projected >= weekly_limit():
+        return f"{week['utilization']:.0%} of the weekly quota is used, heading for {projected:.0%} by the reset"
+    for key, name, limit in (("seven_day", "weekly", WEEKLY_HARD_LIMIT), ("five_hour", "five-hour", FIVE_HOUR_LIMIT)):
         used = (windows.get(key) or {}).get("utilization") or 0
         if used >= limit:
             return f"{used:.0%} of the {name} quota is used (limit {limit:.0%})"
@@ -175,6 +199,7 @@ class RoutedMessages:
         if any(v is not None for v in used.values()):
             self.state.setdefault("first", used)
             self.state["last"] = used
+            self.state["projected"] = weekly_projection(windows.get("seven_day") or {})
         reason = limit_reason(info, self.mode)
         if reason and not self.state.get("switched"):
             self._leave_plan(reason)
@@ -238,6 +263,8 @@ def route_summary() -> str:
             f" Plan used before and after: weekly {pct(first['seven_day'])} -> {pct(last['seven_day'])},"
             f" five-hour {pct(first['five_hour'])} -> {pct(last['five_hour'])}."
         )
+        if state.get("projected") is not None:
+            line += f" Weekly quota heading for {pct(state['projected'])} by the reset."
     if state.get("switched"):
         line += f" **Moved to the API during the run: {state['switched']}.**"
     return line

@@ -2,6 +2,7 @@
 
 import json
 import sys
+import time
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -16,9 +17,10 @@ KWARGS = dict(model="claude-sonnet-5-6", max_tokens=100, system="s", output_conf
               messages=[{"role": "user", "content": "hello"}])
 
 
-def windows(weekly, five=0.1, **extra):
+def windows(weekly, five=0.1, days_left=None, **extra):
+    resets = None if days_left is None else time.time() + days_left * 86400
     return {"status": "allowed", "unifiedWindows": {
-        "seven_day": {"utilization": weekly}, "five_hour": {"utilization": five}}, **extra}
+        "seven_day": {"utilization": weekly, "resetsAt": resets}, "five_hour": {"utilization": five}}, **extra}
 
 
 def reply(text="ok", **extra):
@@ -68,7 +70,7 @@ def test_the_api_is_the_default(monkeypatch):
 
 def test_auto_moves_to_the_api_when_the_week_fills_up(setup):
     client, calls = setup
-    c = client("auto", (reply(), windows(0.5)), (reply(), windows(0.81)))
+    c = client("auto", (reply(), windows(0.5)), (reply(), windows(0.5, days_left=5)))
     assert [text(c.messages.create(**KWARGS)) for _ in range(3)] == ["ok", "ok", "api"]
     assert calls == {"cli": 2, "api": 1}
     # A later script of the same run stays on the API.
@@ -83,9 +85,28 @@ def test_subscription_mode_ignores_the_threshold_but_not_extra_charges(setup):
 
 
 def test_weekly_limit_can_be_set(setup, monkeypatch):
-    monkeypatch.setenv("WEEKLY_LIMIT_PERCENT", "60")
-    assert model_client.limit_reason(windows(0.6), "auto")
-    assert not model_client.limit_reason(windows(0.59), "auto")
+    halfway = windows(0.4, days_left=3.5)  # heading for 80%
+    assert not model_client.limit_reason(halfway, "auto")
+    monkeypatch.setenv("WEEKLY_LIMIT_PERCENT", "75")
+    assert model_client.limit_reason(halfway, "auto")
+
+
+@pytest.mark.parametrize("used, days_left, leaves", [
+    (0.80, 0.25, False),  # nearly over: fine
+    (0.50, 5, True),      # half gone after two days
+    (0.40, 0.46, False),
+    (0.20, 6.5, False),   # first day: too early for a trend
+    (0.96, 0.1, True),    # practically full whatever the trend
+    (0.96, None, True),   # no reset time reported
+    (0.80, None, False),
+])
+def test_the_week_goes_by_trend(used, days_left, leaves):
+    assert bool(model_client.limit_reason(windows(used, days_left=days_left), "auto")) is leaves
+
+
+def test_the_five_hour_quota_goes_by_what_is_used_now():
+    assert model_client.limit_reason(windows(0.1, five=0.91), "auto")
+    assert not model_client.limit_reason(windows(0.1, five=0.89), "auto")
 
 
 @pytest.mark.parametrize("bad", [

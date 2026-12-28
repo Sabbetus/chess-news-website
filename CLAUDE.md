@@ -458,8 +458,10 @@
   unset), "subscription" or "auto"; scripts/model_client.py does the work and
   needs the secret CLAUDE_CODE_OAUTH_TOKEN (lasts a year). The API is always
   the backup for a failed call and as soon as the plan starts charging extra
-  usage; "auto" also moves the run to the API at 80% of the weekly quota
-  (variable WEEKLY_LIMIT_PERCENT) or 90% of the five-hour one. The web-search
+  usage; "auto" also moves the run to the API when the weekly quota is
+  heading for 100% by its reset at the pace so far (variable
+  WEEKLY_LIMIT_PERCENT; the user's call: the week goes by trend), is 95%
+  used, or the five-hour one is 90% used. The web-search
   finder always uses the API. The PR's usage table says which route ran, how
   full the plan is and what the API billed: the morning recap reports a move
   to the API and any failed subscription calls.
