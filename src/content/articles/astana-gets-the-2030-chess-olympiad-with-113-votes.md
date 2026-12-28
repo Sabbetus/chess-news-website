@@ -1,16 +1,18 @@
 ---
 title: "Astana Gets the 2030 Chess Olympiad as Rosenstein Thanks the 48 Who Voted No"
-searchTitle: "2030 Chess Olympiad: Astana Wins FIDE Vote, 113 in Favour"
+searchTitle: "2030 Chess Olympiad: Astana Wins FIDE Vote 113 to 48"
 publishDate: "2026-12-28"
-sourceName: "The Astana Times"
-sourceUrl: "https://astanatimes.com/2026/12/astana-to-host-48th-world-chess-olympiad-in-2030/"
+sourceName: "FIDE"
+sourceUrl: "https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/"
 lens: "drama"
 continent: "asia"
 selectionScore: 85
-reviewStatus: "draft"
-socialCopy: "Astana will host the 2030 Chess Olympiad: 113 federations said yes in a secret ballot. It was the only bid they could vote on, and Wadim Rosenstein wants to know why Paraguay's was not."
-metaDescription: "FIDE's federations chose Astana to host the 2030 Chess Olympiad with 113 votes. Critics ask why Paraguay's offer was not put to the vote."
+reviewStatus: "published"
+socialCopy: "Astana will host the 2030 Chess Olympiad: 113 votes to 48 in a secret ballot. It was the only bid they could vote on, and Wadim Rosenstein wants to know why Paraguay's was not."
+metaDescription: "FIDE's federations chose Astana to host the 2030 Chess Olympiad by 113 votes to 48. Critics ask why Paraguay's offer was not put to the vote."
 additionalSources:
+  - sourceName: "The Astana Times"
+    sourceUrl: "https://astanatimes.com/2026/12/astana-to-host-48th-world-chess-olympiad-in-2030/"
   - sourceName: "El.kz"
     sourceUrl: "https://el.kz/en/kazakhstan-to-host-the-world-chess-olympiad-for-the-first-time_400057624/"
   - sourceName: "FIDE"
@@ -29,13 +31,13 @@ tweetEmbeds:
     date: "2026-12-27"
 ---
 
-Astana will host the 2030 Chess Olympiad. National federations approved Kazakhstan's bid at FIDE's online Extraordinary General Assembly on Sunday, [with 113 votes in a secret ballot](https://astanatimes.com/2026/12/astana-to-host-48th-world-chess-olympiad-in-2030/), more than 70% of those cast.
+Astana will host the 2030 Chess Olympiad. National federations approved Kazakhstan's bid at FIDE's online Extraordinary General Assembly on Sunday, [by 113 votes to 48 in a secret ballot](https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/).
 
-It will be the first Olympiad in Kazakhstan. The capital is due to stage it in September 2030, together with the Olympiad for People with Disabilities and the FIDE Congress.
+It will be the first Olympiad in Kazakhstan. The capital is due to stage it [in September 2030](https://astanatimes.com/2026/12/astana-to-host-48th-world-chess-olympiad-in-2030/), together with the Olympiad for People with Disabilities and the FIDE Congress. Astana has hosted big chess before, including the 2023 World Championship match.
 
 **One bid on the ballot**
 
-Delegates voted for or against a single candidate. Wadim Rosenstein, the founder of WR Chess, [thanked the 48 federations](https://x.com/WadimRosenstein/status/2137237787971866903) he says voted no, and asked why they could not choose between Kazakhstan and Paraguay.
+Delegates voted for or against a single candidate. Wadim Rosenstein, the founder of WR Chess, [thanked the 48 federations](https://x.com/WadimRosenstein/status/2137237787971866903) that voted no, and asked why they could not choose between Kazakhstan and Paraguay.
 
 "The right to vote and the right to choose are two entirely different things," he wrote. He urged Paraguay to keep preparing.
 
@@ -57,4 +59,4 @@ The congress that comes with the Olympiad is where federations elect FIDE's pres
 
 On the boards, Kazakhstan has earned its place among the strong nations. Its women's team won silver at the last two Olympiads, in 2024 and 2026.
 
-The Assembly was also due to vote on FIDE's budget for 2027. FIDE had not published the results by Monday morning.
+The Assembly also approved FIDE's budget for 2027. The draft put to delegates was €28.4 million, up from €18.9 million this year.

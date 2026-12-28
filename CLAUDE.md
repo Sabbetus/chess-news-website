@@ -764,8 +764,10 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   and the women's section (ChessBase, 90). Written by hand from
   Chess-Results: Rilton Cup round 1 (15). First daily guide published (title
   cycle). Not considered: the World Schools Team quarterfinals and
-  ChessBase's Sparkassen Chess Trophy (both 0). Held as a draft: Astana
-  chosen as 2030 Olympiad host (from Kazakh press and Rosenstein's post).
+  ChessBase's Sparkassen Chess Trophy (both 0). Astana
+  chosen as 2030 Olympiad host: held as a draft, then published the same day
+  (user's call) with FIDE's official 113-48 result; an official decision
+  reported with both sides needs no hold.
   Minor: headline "Shares Open World Rapid Lead", the women's section retold
   at length in the open piece, 41.b7 not linked to the board, Lagno "among
   four" co-leaders overnight, "representing Russia since 2014" (Russia
