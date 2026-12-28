@@ -2191,6 +2191,14 @@ def _set_fm(fm_lines: list[str], key: str, value: str) -> None:
     fm_lines.insert(len(fm_lines) - 1, line)
 
 
+# Both World Rapid days (27 and 28 December 2026) the open report retold the
+# women's section at length next to our separate report on it.
+WOMENS_REPORT_NOTE = (
+    "\n\nThe women's section of this event has its own article today. Mention it in "
+    "at most one short paragraph (who leads and the score); write about the open section."
+)
+
+
 def draft_one(
     client: anthropic.Anthropic, item: dict, publish_date: str | None = None
 ) -> tuple[Path, list[tuple[int, int]]]:
@@ -2203,6 +2211,8 @@ def draft_one(
     day = publish_date or datetime.now(timezone.utc).strftime("%Y-%m-%d")
     if not is_aggregate and history_lens_used_on(day):
         user_prompt += HISTORY_CAP_NOTE
+    if item.get("womensReportInBatch"):
+        user_prompt += WOMENS_REPORT_NOTE
 
     create_kwargs = dict(
         model=MODEL,

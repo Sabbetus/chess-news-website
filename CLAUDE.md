@@ -462,6 +462,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-25 | low | 2 | 3,411 | 2,808 | $0.34 | 0 | 3 |
 | 2026-12-26 | low | 2 | 3,870 | 3,219 | $0.30 | 0 | 5 |
 | 2026-12-27 | low | 2 | 3,893 | 4,162 | $0.44 | 0 | 3 |
+| 2026-12-28 | low | 2 | 4,095 | 4,622 | $0.49 | 0 | 5 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -487,8 +488,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 0.**
-- 2026-12-27: pending (morning batch and weekly recap below).
+- **Current review-acceptance streak: 1.**
+- 2026-12-28: pending.
+- 2026-12-27: accepted (no correction to the review, 0 -> 1); the Learn
+  guides, event watch, layout, About and recaps-page work were new requests.
 - 2026-12-26: user found a missed problem (2 -> 0): the hand-written FIDE
   EUR 14 million piece went out with no X posts (as on 12-18); Meyer-Dunker's
   and Golcher's added. The ban on "edged", the event-page length, the puzzle
@@ -754,7 +757,24 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 3 consecutive clean batches.**
+- **Current streak: 4 consecutive clean batches.**
+- 2026-12-28: drafts/2026-12-28 clean (streak 3 -> 4). Run started by the
+  morning check (07:52; 13 minutes, Lichess rate limits); X watch 28/29. Two
+  pieces: World Rapid day two (FIDE, Chess.com and ChessBase merged, 165)
+  and the women's section (ChessBase, 90). Written by hand from
+  Chess-Results: Rilton Cup round 1 (15). First daily guide published (title
+  cycle). Not considered: the World Schools Team quarterfinals and
+  ChessBase's Sparkassen Chess Trophy (both 0). Held as a draft: Astana
+  chosen as 2030 Olympiad host (from Kazakh press and Rosenstein's post).
+  Minor: headline "Shares Open World Rapid Lead", the women's section retold
+  at length in the open piece, 41.b7 not linked to the board, Lagno "among
+  four" co-leaders overnight, "representing Russia since 2014" (Russia
+  rule; she plays under the FIDE flag), Lagno photo year. Added: Carlsen's
+  "brain fart" remark with its post, Sarayu Velpula's unbeaten run. Checked:
+  every claim against the three sources, every leader's results against both
+  Lichess broadcasts, both boards, photos, 14-day phrases, the built pages'
+  automatic links. Fixed at the source: when the women's section has its own
+  report in the batch, the open piece gives it one short paragraph.
 - 2026-12-27: weekly recap clean (streak stays at 3). Started by hand right
   after the morning push; first one on Sonnet 5.6. Minor: "Our 18 stories"
   and "at the time of our story" (lines about ourselves), "Sarin won" (now

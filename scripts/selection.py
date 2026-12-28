@@ -1139,6 +1139,8 @@ def rank_open_section_first(scored: list[dict]) -> list[dict]:
         if not opens:
             continue
         lead = max(opens, key=lambda i: i["selectionScore"])
+        # draft.py then keeps the women's results to one paragraph here.
+        lead["womensReportInBatch"] = True
         if womens["selectionScore"] <= lead["selectionScore"] - OPEN_SECTION_LEAD:
             continue
         # Never below the quality floor: then the open report moves up.
