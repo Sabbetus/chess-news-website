@@ -33,7 +33,7 @@ from social_text import delink, fit_for_x  # noqa: E402
 
 import anthropic
 
-from api_usage import track
+from model_client import make_client
 
 from chess_results_standings import (
     KNOWN_TOURNAMENTS,
@@ -2898,7 +2898,7 @@ def main() -> None:
         print("No items selected -- nothing to draft.")
         return
 
-    client = track(anthropic.Anthropic(max_retries=BATCH_MAX_RETRIES))
+    client = make_client(BATCH_MAX_RETRIES)
     global _batch_size
     _batch_size = len(selected)
 

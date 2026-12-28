@@ -453,6 +453,19 @@
   developments in the morning recap, since a later one may warrant a
   new piece.
 
+- **Model calls can run on the user's Claude plan or the API** (user's
+  call, 2026-12-28). The GitHub variable DRAFTER_ROUTE picks "api" (also when
+  unset), "subscription" or "auto"; scripts/model_client.py does the work and
+  needs the secret CLAUDE_CODE_OAUTH_TOKEN (lasts a year). The API is always
+  the backup for a failed call and as soon as the plan starts charging extra
+  usage; "auto" also moves the run to the API when the weekly quota is
+  heading for 100% by its reset at the pace so far (variable
+  WEEKLY_LIMIT_PERCENT; the user's call: the week goes by trend), is 95%
+  used, or the five-hour one is 90% used. The web-search
+  finder always uses the API. The PR's usage table says which route ran, how
+  full the plan is and what the API billed: the morning recap reports a move
+  to the API and any failed subscription calls.
+
 ## Clean-review streak tracker
 
 The user's long-term plan: once a full week of daily batches goes by with

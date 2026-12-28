@@ -63,6 +63,7 @@ def _record(response, step: str = "?") -> None:
         "cache_read": getattr(usage, "cache_read_input_tokens", 0) or 0,
         "script": os.path.basename(sys.argv[0]),
         "step": step,
+        "route": getattr(response, "route", "api"),
     }
     try:
         with open(path, "a", encoding="utf-8") as f:
@@ -138,6 +139,15 @@ def summary(path: str) -> str:
     lines += ["", "</details>"]
     lines.append("")
     lines.append("Output tokens include thinking. Prices: Sonnet 5.6 list rates, see scripts/api_usage.py.")
+    plan = sum(_cost(r) for r in rows if r.get("route") == "subscription")
+    if plan:
+        lines.append(
+            f"On the subscription: ${plan:.2f} of the cost above (what it would be at API prices). "
+            f"Billed by the API: ${total - plan:.2f}."
+        )
+    from model_client import route_summary
+
+    lines.append(route_summary())
     return "\n".join(lines)
 
 
