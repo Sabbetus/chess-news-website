@@ -24,9 +24,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-import anthropic  # noqa: E402
 
-from api_usage import track  # noqa: E402
+from model_client import make_client  # noqa: E402
 from draft import ARTICLES_DIR, MODEL, RUN_REPORT_PATH, slugify, used_image_source_urls  # noqa: E402
 from wording import clean_article  # noqa: E402
 from images import fallback_image  # noqa: E402
@@ -184,7 +183,7 @@ def main() -> None:
     if covered:
         print(f"Rating-list piece: {period_now} already covered by {covered}.")
         return
-    client = track(anthropic.Anthropic())
+    client = make_client()
     dest = write_piece(data, now.strftime("%Y-%m-%d"), client)
     print(f"Rating-list piece: wrote {dest.name} from our own data.")
     with RUN_REPORT_PATH.open("a", encoding="utf-8") as f:

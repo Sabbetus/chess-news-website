@@ -26,6 +26,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from coverage import drop_already_covered, drop_superseded_previews
+from model_client import available as model_client_available, make_client
 
 DATA_DIR = Path(__file__).parent.parent / "data"
 CANDIDATES_PATH = DATA_DIR / "candidates.json"
@@ -1767,15 +1768,9 @@ def main() -> None:
 
     scored.sort(key=lambda x: x["selectionScore"], reverse=True)
     scored = dedupe_by_topic(scored)
-    # Needs ANTHROPIC_API_KEY (set on the pipeline's select step); without
-    # one -- a local run -- the model checks are skipped rather than failing.
-    client = None
-    if os.environ.get("ANTHROPIC_API_KEY"):
-        import anthropic
-
-        from api_usage import track
-
-        client = track(anthropic.Anthropic())
+    # Without an API key or the subscription route -- a local run -- the model
+    # checks are skipped rather than failing.
+    client = make_client() if model_client_available() else None
     scored = merge_duplicate_stories(scored, client)
     scored = drop_already_covered(client, scored)
     scored = drop_superseded_previews(client, scored)

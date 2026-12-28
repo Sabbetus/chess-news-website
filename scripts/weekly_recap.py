@@ -20,9 +20,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from social_text import delink, fit_for_x  # noqa: E402
 
-import anthropic
 
-from api_usage import track
+from model_client import make_client
 
 from draft import (
     no_github_mentions,
@@ -448,7 +447,7 @@ def main() -> None:
         print(f"No articles published in the last {RECAP_WINDOW_DAYS} days -- skipping this week's recap.")
         return
 
-    client = track(anthropic.Anthropic(max_retries=BATCH_MAX_RETRIES))
+    client = make_client(BATCH_MAX_RETRIES)
     user_prompt = build_user_prompt(entries)
 
     response = client.messages.create(

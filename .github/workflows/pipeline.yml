@@ -71,6 +71,10 @@ jobs:
     env:
       # Per-run token log for the PR description (scripts/api_usage.py).
       API_USAGE_LOG: /tmp/api-usage.jsonl
+      # Who pays for the model calls: "api" (also when unset), "subscription"
+      # or "auto" (scripts/model_client.py). Set under repository variables.
+      MODEL_ROUTE: ${{ vars.DRAFTER_ROUTE }}
+      WEEKLY_LIMIT_PERCENT: ${{ vars.WEEKLY_LIMIT_PERCENT }}
       # Chess.com through our Cloudflare Worker (scripts/fetch_proxy.py).
       FETCH_PROXY_URL: ${{ secrets.FETCH_PROXY_URL }}
       FETCH_PROXY_KEY: ${{ secrets.FETCH_PROXY_KEY }}
@@ -88,17 +92,25 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
+      # Only for the subscription routes; if it fails, the API is used.
+      - name: Install Claude Code
+        if: vars.DRAFTER_ROUTE != '' && vars.DRAFTER_ROUTE != 'api'
+        continue-on-error: true
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+
       - name: Ingest candidate stories
         run: python scripts/ingest.py
 
       - name: Select today's stories
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python scripts/selection.py
 
       - name: Draft articles with Claude
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python scripts/draft.py
 
       - name: Release one queued explainer
@@ -110,6 +122,7 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python scripts/rating_list_piece.py
 
       # Never blocks the batch: without it a new photo gets the usual crop.
