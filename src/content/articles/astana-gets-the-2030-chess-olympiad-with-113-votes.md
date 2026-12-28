@@ -2,6 +2,7 @@
 title: "Astana Gets the 2030 Chess Olympiad as Rosenstein Thanks the 48 Who Voted No"
 searchTitle: "2030 Chess Olympiad: Astana Wins FIDE Vote 113 to 48"
 publishDate: "2026-12-28"
+publishedAt: "2026-12-28T11:26:52Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/astana-to-host-the-2030-fide-chess-olympiad/"
 lens: "drama"
