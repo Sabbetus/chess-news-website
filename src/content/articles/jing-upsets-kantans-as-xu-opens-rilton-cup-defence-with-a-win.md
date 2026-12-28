@@ -16,11 +16,14 @@ image:
   credit: "Yunfan Zhao / Lichess, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AXu_Xiangyu_WTRBCC2026_R11_%28cropped%29.jpg"
   caption: "Xu Xiangyu in 2026"
+gameEmbed:
+  url: "https://lichess.org/embed/broadcast/54th-rilton-cup-rilton-cup/round-1/23E0grbl/jB0ZmiN5"
+gameCaption: "Round 1: Jing - Kantans, 1-0"
 ---
 
 Xu Xiangyu began the defence of his Rilton Cup title with a win in Stockholm on Sunday. The Chinese grandmaster, top seed at 2628, [beat India's Sarbalia Aarav with White](https://chess-results.com/tnr1475608.aspx?lan=1&art=2&rd=1).
 
-The day's biggest upset came on board six. Andrew Jing, an American FIDE master rated 2297, had White and beat sixth seed Toms Kantans of Latvia, a grandmaster rated 2547.
+The day's biggest upset came on board six. Andrew Jing, an American FIDE master rated 2297, had White and [beat sixth seed Toms Kantans](#game-embed) of Latvia, a grandmaster rated 2547, in 56 moves.
 
 **Two of the top six slip**
 

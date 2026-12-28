@@ -156,6 +156,9 @@ def main() -> None:
         try:
             if event["tnr"]:
                 found = chess_results(event["tnr"])
+                if found and event["tour"]:
+                    # Chess-Results has every result, the broadcast the moves.
+                    found += f"\nMoves (for a board): https://lichess.org/api/broadcast/{event['tour']}.pgn"
             if not found:
                 found = lichess(event, today)
         except Exception as exc:  # noqa: BLE001 -- one event never stops the rest
