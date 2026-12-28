@@ -13,7 +13,7 @@ nextEdition:
   end: "2027-01-31"
   location: "Wijk aan Zee, Netherlands"
   sourceUrl: "https://tatasteelchess.com/en"
-  checked: "2026-09-29"
+  checked: "2026-12-28"
 organizer: { name: "Tata Steel Chess Tournament", url: "https://tatasteelchess.com/en" }
 aliases:
   - "Tata Steel Chess"

@@ -1869,3 +1869,18 @@ def test_every_event_page_is_on_the_calendar():
         if 'reviewStatus: "published"' in text and page.stem not in listed and not (start and int(start[1]) == data["year"]):
             missing.append(page.stem)
     assert not missing
+
+
+def test_event_dates_lists_what_to_look_up(tmp_path):
+    """User's call, 2026-12-28: calendar dates are filled in once announced."""
+    from datetime import date
+
+    from event_dates import to_check
+
+    head = 'name: "{}"\nreviewStatus: "published"\n'
+    (tmp_path / "over.md").write_text("---\n" + head.format("Over") + 'nextEdition:\n  start: "2027-01-02"\n  end: "2027-01-05"\n  checked: "2026-12-01"\n---\n\nText')
+    (tmp_path / "far.md").write_text("---\n" + head.format("Far") + 'nextEdition:\n  start: "2027-09-02"\n  end: "2027-09-05"\n  checked: "2026-12-01"\n---\n\nText')
+    calendar = {"year": 2027, "undated": [{"name": "Cup", "when": "Autumn", "place": "Rome"}],
+                "events": [{"start": "2027-10-05", "end": "2027-10-21", "name": "Champs", "place": "Saint Louis (tentative dates)"}]}
+    names = [n for n, _ in to_check(date(2027, 2, 1), tmp_path, calendar)]
+    assert names == ["Cup", "Champs", "Over"]

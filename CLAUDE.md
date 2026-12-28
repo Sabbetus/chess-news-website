@@ -220,6 +220,17 @@
   year is listed in the month and year it starts (Rilton Cup: December).
   Every event page is always on the calendar (user's rule, 2026-12-28; a
   test checks it), under "Exact dates still to come" while there is no date.
+- **Calendar dates are looked up every Monday** (user's call, 2026-12-28:
+  dates must be filled in by themselves once published). The Monday morning
+  check runs `python3 scripts/event_dates.py`, which lists events with no
+  dates or host, tentative dates, finished editions with no next one, and
+  events within 60 days not confirmed for a month. Look each one up at the
+  organiser, FIDE, the European Chess Union or ChessBase; update the event
+  page (`nextEdition`: dates, place, `sourceUrl`, `checked`) or
+  data/chess-calendar.json, move a dated event out of `undated`, and push it
+  with the batch. Only an announced date goes in, never a guess from last
+  year; "tentative" stays in the place text until confirmed. The recap names
+  what changed. From mid-November it also collects next year's dates.
 
 - **We follow every event that has a page** (user's call, 2026-12-27, after
   the Rilton Cup's first round was in none of our feeds). Every morning

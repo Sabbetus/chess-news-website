@@ -19,9 +19,12 @@ aliases:
   - "Bavarian Open"
   - "Offene Internationale Bayerische Schachmeister"
 nextEdition:
-  label: "30th edition, autumn 2027 (dates not yet announced)"
-  sourceUrl: "https://en.chessbase.com/post/tegernsee-open-2026-r9"
-  checked: 2026-11-09
+  label: "30th edition"
+  start: "2027-10-30"
+  end: "2027-11-07"
+  location: "Gut Kaltenbrunn, Gmund am Tegernsee, Germany"
+  sourceUrl: "https://www.schach-tegernsee.de/"
+  checked: "2026-12-28"
 winnersSource:
   label: "chess-results.com"
   url: "https://chess-results.com/tnr1434293.aspx?lan=1"
