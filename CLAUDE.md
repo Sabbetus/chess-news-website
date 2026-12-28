@@ -235,6 +235,11 @@
   with the batch. Only an announced date goes in, never a guess from last
   year; "tentative" stays in the place text until confirmed. The recap names
   what changed. From mid-November it also collects next year's dates.
+- **Calendar updates may be pushed without asking** (user's call,
+  2026-12-28): dates, hosts and entries on the calendar and in event pages'
+  `nextEdition`, and upkeep of the weekly lookup, on any day, once the tests
+  and the site build pass; tell the user what changed. New event pages, page
+  design and everything else still need the go-ahead.
 
 - **We follow every event that has a page** (user's call, 2026-12-27, after
   the Rilton Cup's first round was in none of our feeds). Every morning
