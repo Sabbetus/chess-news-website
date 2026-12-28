@@ -8,12 +8,16 @@ looks each listed event up, and updates its page or data/chess-calendar.json.
 from __future__ import annotations
 
 import json
+import re
 import sys
+from html import unescape
 from datetime import date, timedelta
 from pathlib import Path
 
+import requests
 import yaml
 
+FIDE_CALENDAR = "https://calendar.fide.com/calendar_server.php"
 ROOT = Path(__file__).resolve().parent.parent
 SOON = timedelta(days=60)  # dates and venue confirmed once more
 RESULTS = timedelta(days=14)  # results page needed for event_watch.py
@@ -59,6 +63,23 @@ def to_check(today: date, events_dir: Path, calendar: dict) -> list[tuple[str, s
     return out
 
 
+def fide_calendar(year: int) -> list[str]:
+    """FIDE's main events for the year as text lines. The page loads its list
+    with this request, so reading the page itself gives nothing (2026-12-28).
+    Official, but not always current: an organiser's newer notice wins."""
+    reply = requests.post(
+        FIDE_CALENDAR,
+        data={"country": "all", "name_filter": "", "event_type": "all", "time_control": "all",
+              "page": year, "cat_cont[]": 0, "id": "", "show": "showYear"},
+        headers={"User-Agent": "Mozilla/5.0", "X-Requested-With": "XMLHttpRequest"},
+        timeout=40,
+    )
+    reply.raise_for_status()
+    text = unescape(re.sub(r"<[^>]+>", "\n", re.sub(r"(?s)<(script|style).*?</\1>", "", reply.text)))
+    lines = [" ".join(line.split()) for line in text.splitlines()]
+    return [line for line in lines if line]
+
+
 def main() -> None:
     today = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else date.today()
     calendar = json.loads((ROOT / "data" / "chess-calendar.json").read_text(encoding="utf-8"))
@@ -66,6 +87,13 @@ def main() -> None:
     print(f"{len(items)} calendar item(s) to look up on {today}:")
     for name, what in items:
         print(f"  {name}: {what}")
+    try:
+        lines = fide_calendar(calendar["year"])
+    except requests.RequestException as exc:
+        print(f"FIDE's calendar couldn't be read ({exc}); open it in a browser.")
+        return
+    print(f"\nFIDE's main events calendar {calendar['year']}, to compare with ours:")
+    print("\n".join(lines))
 
 
 if __name__ == "__main__":

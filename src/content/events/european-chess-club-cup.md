@@ -64,9 +64,10 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ADavid_Navara_Chessolympiad_2022.jpg"
   caption: "David Navara of 1. Nový Bor, winners 2013, 2022, 2024"
 nextEdition:
-  label: "2027 edition, October 2027 (host not yet announced)"
-  sourceUrl: "https://en.chessbase.com/post/chess-calendar-2027"
-  checked: "2026-12-27"
+  label: "2027 edition, October 2027"
+  sourceUrl: "https://calendar.fide.com/majorcalendar.php?show=showYear&page=2027"
+  checked: "2026-12-28"
+  location: "Romania"
 reviewStatus: "published"
 updatedDate: "2026-12-27"
 ---

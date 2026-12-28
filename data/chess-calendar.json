@@ -121,7 +121,7 @@
    "start": "2027-07-07",
    "end": "2027-07-21",
    "name": "FIDE World Cup U8-U12",
-   "place": "Host to be announced"
+   "place": "Cali, Colombia"
   },
   {
    "start": "2027-08-01",
@@ -190,12 +190,12 @@
   {
    "name": "European Chess Club Cup",
    "when": "October",
-   "place": "Host to be announced",
+   "place": "Romania",
    "event": "european-chess-club-cup"
   },
   {
    "name": "FIDE World Cup",
-   "when": "Last quarter",
+   "when": "November",
    "place": "Host to be announced",
    "event": "chess-world-cup"
   },

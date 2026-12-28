@@ -224,8 +224,12 @@
   dates must be filled in by themselves once published). The Monday morning
   check runs `python3 scripts/event_dates.py`, which lists events with no
   dates or host, tentative dates, finished editions with no next one, and
-  events within 60 days not confirmed for a month. Look each one up at the
-  organiser, FIDE, the European Chess Union or ChessBase; update the event
+  events within 60 days not confirmed for a month. It also prints
+  FIDE's own events calendar, which is official (user's call): take its dates
+  and hosts unless the organiser or the European Chess Union has announced a
+  later change (FIDE still listed the 2027 European Women's in Malta after it
+  moved to Crete). Look the rest up at the organiser, the European Chess
+  Union or ChessBase; update the event
   page (`nextEdition`: dates, place, `sourceUrl`, `checked`) or
   data/chess-calendar.json, move a dated event out of `undated`, and push it
   with the batch. Only an announced date goes in, never a guess from last

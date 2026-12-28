@@ -31,9 +31,9 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJavokhir_Sindarov_chess_player.jpg"
   caption: "Javokhir Sindarov, champion 2025"
 nextEdition:
-  label: "2027 edition, last quarter of 2027 (host not yet announced)"
-  sourceUrl: "https://www.fide.com/fide-council-approves-new-format-for-2027-world-cup-and-womens-world-cup/"
-  checked: "2026-12-27"
+  label: "2027 edition, November 2027 (host not yet announced)"
+  sourceUrl: "https://calendar.fide.com/majorcalendar.php?show=showYear&page=2027"
+  checked: "2026-12-28"
 reviewStatus: "published"
 updatedDate: "2026-12-27"
 ---
