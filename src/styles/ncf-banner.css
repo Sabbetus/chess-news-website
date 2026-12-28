@@ -100,8 +100,13 @@
 
 /* Placement (user's call, 2026-12-03): front page after the lead row,
    inside articles at a section break, at the top elsewhere. */
-.ncf-home .ncf-wrap, .ncf-home .ncf-rotator:not(.ncf-filled)::before { margin: 8px 0 24px; }
-.ncf-article .ncf-wrap, .ncf-article .ncf-rotator:not(.ncf-filled)::before { margin: 28px 0; }
+.ncf-home .ncf-wrap, .ncf-home .ncf-rotator:not(.ncf-filled)::before { margin: 10px 0 0; }
+/* The space is on the outer element, not on the banner: there it merges with
+   the paragraph's own margin instead of adding to it, so it is the same above
+   and below (user's call, 2026-12-28). */
+.ncf-article { margin: 28px 0; }
+.ncf-hidden .ncf-article { margin: 0; }
+.ncf-article .ncf-wrap, .ncf-article .ncf-rotator:not(.ncf-filled)::before { margin: 0; }
 .story-body .ncf-slot:empty { display: none; }
 /* The article column is too narrow for four photos beside the text: two
    there, as on phones. */
@@ -113,6 +118,7 @@
 }
 
 /* Player and event pages: in the content column, before our coverage. */
-.ncf-hub { max-width: var(--content-width); margin: 0 auto; }
-.ncf-hub .ncf-wrap, .ncf-hub .ncf-rotator:not(.ncf-filled)::before { margin: 28px 0 0; }
+.ncf-hub { max-width: var(--content-width); margin: 28px auto 0; }
+.ncf-hidden .ncf-hub { margin-top: 0; }
+.ncf-hub .ncf-wrap, .ncf-hub .ncf-rotator:not(.ncf-filled)::before { margin: 0; }
 :is(#main-content, body) .ncf-hub .ncf-face:nth-child(n+3) { display: none; }
