@@ -2,6 +2,7 @@
 title: "How the World Chess Championship Cycle Works"
 searchTitle: "How the World Chess Championship Works: Road to the Title"
 publishDate: "2026-12-28"
+publishedAt: "2026-12-28T08:13:24Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/fide-council-approves-qualification-paths-for-2028-candidates-tournaments/"
 additionalSources:

@@ -2,6 +2,7 @@
 title: "Jing Upsets Kantans in Stockholm as Xu Opens His Rilton Cup Defence With a Win"
 searchTitle: "Rilton Cup 2026/27 Round 1: Results, Upsets and Pairings"
 publishDate: "2026-12-28"
+publishedAt: "2026-12-28T08:13:24Z"
 sourceName: "Chess-Results"
 sourceUrl: "https://chess-results.com/tnr1475608.aspx?lan=1&art=2&rd=1"
 lens: "results"

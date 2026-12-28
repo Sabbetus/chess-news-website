@@ -1,6 +1,7 @@
 ---
 title: "Lagno Wins Four on Her Birthday to Lead the Women's World Rapid"
 publishDate: "2026-12-28"
+publishedAt: "2026-12-28T08:13:24Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/world-rapid-blitz-2026-women-2"
 lens: "results"

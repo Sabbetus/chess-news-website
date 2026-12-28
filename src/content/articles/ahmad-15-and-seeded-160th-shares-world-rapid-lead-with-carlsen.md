@@ -1,6 +1,7 @@
 ---
 title: "Ahmad, 15 and Seeded 160th, Shares World Rapid Lead With Carlsen"
 publishDate: "2026-12-28"
+publishedAt: "2026-12-28T08:13:24Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/"
 lens: "results"
