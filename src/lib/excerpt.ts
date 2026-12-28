@@ -3,6 +3,9 @@
 // drafting pipeline doesn't need to produce yet another string.
 export function excerptFrom(bodyMarkdown: string, maxLen = 200): string {
   const plain = bodyMarkdown
+    // HTML tags in the body (a guide's short-answer box) are markup, not text:
+    // the front page showed '<div class="short-answer"' (2026-12-28).
+    .replace(/<\/?[a-z][^>]*>/gi, ' ')
     .replace(/^#.*$/gm, '')
     // A bold line of its own is a sub-heading: run into the next sentence it
     // read "The new champion Viswanathan Anand reviewed..." (2026-12-23).

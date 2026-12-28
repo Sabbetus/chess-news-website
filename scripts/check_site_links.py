@@ -22,6 +22,11 @@ _ATTR_RE = re.compile(r'\b(?:href|src)\s*=\s*"([^"]*)"', re.I)
 _SRCSET_RE = re.compile(r'\bsrcset\s*=\s*"([^"]*)"', re.I)
 
 
+# HTML from an article body shown as text: a guide's '<div class="short-answer"'
+# stood on the front page and in the RSS feed (2026-12-28).
+_LEAKED_TAG_RE = re.compile(r"(?:&lt;|&#60;|&#x3c;)/?(?:div|span|table|p|br|a|img)\b|div class=(?:&quot;|&#34;)", re.I)
+
+
 def targets(html: str) -> list[str]:
     out = [unescape(u) for u in _ATTR_RE.findall(html)]
     for srcset in _SRCSET_RE.findall(html):
@@ -63,12 +68,21 @@ def main() -> int:
             target = resolve(url, page)
             if target is not None and not target.exists():
                 broken.setdefault(url, set()).add(str(page.relative_to(DIST)))
+    leaked = [
+        str(f.relative_to(DIST))
+        for f in [*pages, *DIST.glob("*.xml")]
+        if _LEAKED_TAG_RE.search(f.read_text(encoding="utf-8", errors="replace"))
+    ]
+    if leaked:
+        print(f"HTML tags shown as text on {len(leaked)} page(s): {', '.join(leaked[:5])}")
     if broken:
         print(f"{len(broken)} broken internal link(s):")
         for url, where in sorted(broken.items()):
             shown = sorted(where)
             more = f" (+{len(shown) - 3} more)" if len(shown) > 3 else ""
             print(f"  {url}  <- {', '.join(shown[:3])}{more}")
+        return 1
+    if leaked:
         return 1
     print(f"Checked {len(pages)} pages: no broken internal links.")
     return 0
