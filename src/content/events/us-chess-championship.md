@@ -6,6 +6,11 @@ frequency: "Every year"
 founded: 1845
 location: "Saint Louis, United States"
 format: "12-player single round robin, 11 rounds at classical time control; a tie for first is settled by a playoff"
+nextEdition:
+  label: "2027 edition, October 5–21 (tentative)"
+  location: "Saint Louis, United States"
+  sourceUrl: "https://www.financialcontent.com/article/bizwire-2026-11-13-saint-louis-chess-club-announces-highly-anticipated-2027-invitational-tournament-schedule"
+  checked: "2026-12-28"
 organizer: { name: "Saint Louis Chess Club", url: "https://saintlouischessclub.org/" }
 aliases:
   - "U.S. Championship"

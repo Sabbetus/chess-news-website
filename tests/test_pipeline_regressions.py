@@ -1850,3 +1850,22 @@ def test_every_published_photo_was_checked_for_a_face():
         if photo and 'reviewStatus: "published"' in text and photo[1] not in faces:
             missing.add(photo[1])
     assert not missing
+
+
+def test_every_event_page_is_on_the_calendar():
+    """User's rule, 2026-12-28: five featured events were missing."""
+    import json
+    import re
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    data = json.loads((root / "data" / "chess-calendar.json").read_text(encoding="utf-8"))
+    listed = {r.get("event") for r in data["events"] + data["undated"]}
+    listed |= {slug for slug, year in data["laterThisCycle"].items() if year > data["year"]}
+    missing = []
+    for page in (root / "src/content/events").glob("*.md"):
+        text = page.read_text(encoding="utf-8")
+        start = re.search(r'^  start: "?(\d{4})', text, re.M)
+        if 'reviewStatus: "published"' in text and page.stem not in listed and not (start and int(start[1]) == data["year"]):
+            missing.append(page.stem)
+    assert not missing

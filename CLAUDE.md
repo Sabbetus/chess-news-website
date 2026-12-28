@@ -218,6 +218,8 @@
   morning review adds or corrects a date when a source we cover announces
   one; a past edition stops showing by itself. An event over the new
   year is listed in the month and year it starts (Rilton Cup: December).
+  Every event page is always on the calendar (user's rule, 2026-12-28; a
+  test checks it), under "Exact dates still to come" while there is no date.
 
 - **We follow every event that has a page** (user's call, 2026-12-27, after
   the Rilton Cup's first round was in none of our feeds). Every morning
