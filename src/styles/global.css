@@ -3,6 +3,9 @@
    so an explicit light choice wins) and again via [data-theme="dark"] so the
    switch also wins. See ThemeSwitch.astro for the toggle itself. */
 :root {
+  /* Space between the main menu and a page's content, the same on every
+     page (user's call, 2026-12-28). */
+  --page-top: 22px;
   --paper: #efeee8;
   --paper-raised: #e6e4da;
   --surface: #e4e1d3;

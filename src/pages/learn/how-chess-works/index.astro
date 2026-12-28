@@ -52,12 +52,13 @@ const groups = GUIDE_GROUPS.map((g) => ({
 </BaseLayout>
 
 <style>
-  .section-head { padding: 34px 0 14px; }
+  .section-head { padding: var(--page-top) 0 14px; }
   .section-head h1 {
     margin: 0;
     font-family: 'Fraunces', Georgia, serif;
     font-weight: 540;
     font-size: clamp(30px, 4.5vw, 44px);
+    line-height: 1.08;
   }
   .hub { padding-top: 0; }
   .hub-lede { margin: 0 0 10px; }

@@ -79,14 +79,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <style>
   .section-head {
-    padding: 34px 0 10px;
+    padding: var(--page-top) 0 10px;
     border-bottom: 1px solid var(--rule);
   }
   .section-head h1 {
-    margin: 0 0 6px;
+    margin: 0 0 14px;
     font-family: 'Fraunces', Georgia, serif;
     font-weight: 540;
     font-size: clamp(30px, 4.5vw, 44px);
+    line-height: 1.08;
   }
   .section-head p {
     margin: 0 0 20px;

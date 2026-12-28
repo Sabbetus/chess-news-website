@@ -303,7 +303,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
 
 <style>
   .story {
-    padding: 34px 0 60px;
+    padding: var(--page-top) 0 60px;
     /* A single shared width, rather than 68ch repeated on several
        elements -- ch resolves against each element's own font-size, and
        .story-body sets an explicit 18px while .story-head/.thumb don't

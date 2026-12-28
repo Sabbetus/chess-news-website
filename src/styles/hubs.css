@@ -6,7 +6,7 @@
 }
 .hub {
   --content-width: 760px;
-  padding: 34px 0 60px;
+  padding: var(--page-top) 0 60px;
 }
 .hub-head {
   max-width: var(--content-width);
