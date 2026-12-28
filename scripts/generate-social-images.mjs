@@ -26,6 +26,7 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { photoName, sliceTop } from '../src/lib/photoCrop.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const ARTICLES_DIR = path.join(ROOT, 'src/content/articles');
@@ -34,6 +35,8 @@ const OUT_WIDTH = 1200;
 const OUT_HEIGHT = 630;
 const TOP_BIAS = 0.3;
 const MAX_TOP_OFFSET = 0.3;
+// Face height as a share of the card when the photo is shown smaller.
+const FACE_SHARE = 0.68;
 
 function parseFrontmatter(raw) {
   const match = raw.match(/^---\n([\s\S]*?)\n---/);
@@ -79,11 +82,30 @@ export default async function generateSocialImages(outDirUrl) {
       // vertical room instead of starting right at the hairline.
       // Capped: for a very tall source (Ohanyan's 1:2 photo, 2026-10-22) a
       // share of the slack alone started the window below the head.
-      const offset = Math.min(Math.round((scaledHeight - OUT_HEIGHT) * TOP_BIAS), Math.round(OUT_HEIGHT * MAX_TOP_OFFSET));
-      pipeline = sharp(sourcePath)
-        .rotate()
-        .resize({ width: OUT_WIDTH })
-        .extract({ left: 0, top: offset, width: OUT_WIDTH, height: OUT_HEIGHT });
+      const usual = Math.min(Math.round((scaledHeight - OUT_HEIGHT) * TOP_BIAS), Math.round(OUT_HEIGHT * MAX_TOP_OFFSET));
+      const slice = sliceTop(photoName(sourcePath), scaledHeight, usual, OUT_HEIGHT);
+      if (slice.fits) {
+        pipeline = sharp(sourcePath)
+          .rotate()
+          .resize({ width: OUT_WIDTH })
+          .extract({ left: 0, top: Math.floor(slice.top), width: OUT_WIDTH, height: OUT_HEIGHT });
+      } else {
+        // The face alone is as tall as the card: show the photo smaller,
+        // over a blurred copy of itself, instead of cutting the face.
+        const [faceTop, faceBottom] = slice.face;
+        const height = Math.min(scaledHeight, Math.round((faceBottom - faceTop) / FACE_SHARE));
+        const spare = height - (faceBottom - faceTop);
+        const top = Math.round(Math.min(Math.max(faceTop - spare * 0.6, 0), scaledHeight - height));
+        const cut = await sharp(sourcePath)
+          .rotate()
+          .resize({ width: OUT_WIDTH })
+          .extract({ left: 0, top, width: OUT_WIDTH, height })
+          .toBuffer();
+        const front = await sharp(cut).resize({ height: OUT_HEIGHT }).toBuffer();
+        const { width: frontWidth } = await sharp(front).metadata();
+        const back = await sharp(cut).resize(OUT_WIDTH, OUT_HEIGHT, { fit: 'cover' }).blur(40).modulate({ brightness: 0.8 }).toBuffer();
+        pipeline = sharp(back).composite([{ input: front, left: Math.round((OUT_WIDTH - frontWidth) / 2), top: 0 }]);
+      }
     } else {
       // Source is wider than the card ratio: crop width instead, from the
       // center -- there's no headroom axis to protect on this side, and a

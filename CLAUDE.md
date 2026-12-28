@@ -262,6 +262,16 @@
   eight weeks apart don't share a photo; after that, reuse is fine. (Added 2026-10-02 after a repeated Turlov photo
   slipped through a review that only read file names.)
 
+- **Crops keep the whole face** (user's call, 2026-12-28: Khagan Ahmad's
+  chin was cut off). The usual crop stays as it is for every photo it
+  suits; src/lib/photoCrop.mjs moves it only when it would cut the main
+  face, and a share card shows the photo smaller over a blurred copy when
+  the face is too tall for it. Face positions are in data/photo-faces.json:
+  the pipeline fills it, and after adding a photo by hand run
+  `python3 scripts/photo_faces.py` (a test fails when one is missing).
+  Reviews look at the photo as it appears on the built front page, and at
+  the cards' text there too, not only at the article page.
+
 - **Russia: skip only what represents Russia** (user's rule, clarified
   2026-10-19). Leave out content where a player, team, tournament or
   anything else clearly represents Russia (Russian national teams, Russian

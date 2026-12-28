@@ -1831,3 +1831,22 @@ def test_recap_prefers_a_photo_no_recent_recap_has(monkeypatch):
 
     day = lambda n: (datetime.now(timezone.utc) - timedelta(days=n)).strftime('publishDate: "%Y-%m-%d"')
     assert wr._recent(day(14)) and not wr._recent(day(70))
+
+
+def test_every_published_photo_was_checked_for_a_face():
+    """2026-12-28: Khagan Ahmad's chin was cut off. The crops read
+    data/photo-faces.json; for a photo added by hand, run
+    scripts/photo_faces.py (needs opencv-python-headless)."""
+    import json
+    import re
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    faces = json.loads((root / "data" / "photo-faces.json").read_text())
+    missing = set()
+    for f in (root / "src/content/articles").glob("*.md"):
+        text = f.read_text()
+        photo = re.search(r'^  src: "\./_images/([^"]+\.webp)"', text, re.M)
+        if photo and 'reviewStatus: "published"' in text and photo[1] not in faces:
+            missing.add(photo[1])
+    assert not missing

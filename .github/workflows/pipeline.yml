@@ -112,6 +112,13 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/rating_list_piece.py
 
+      # Never blocks the batch: without it a new photo gets the usual crop.
+      - name: Find faces in new photos (for the crops)
+        continue-on-error: true
+        run: |
+          pip install -q opencv-python-headless==5.1.0.95
+          python scripts/photo_faces.py
+
       - name: Open review PR
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
