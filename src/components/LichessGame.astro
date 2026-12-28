@@ -36,7 +36,13 @@ const initialSrc = `${url}?bg=system`;
     if (!frames.length) return;
     var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
     var bg = isDark ? 'dark' : 'light';
+    // Beside-the-board layout (same breakpoint as the CSS below): Lichess only
+    // turns its page's own scrolling off from 800px wide, so in our narrower
+    // frame a few spare pixels could be scrolled (user's call, 2026-12-28).
+    // The move list still scrolls. On phones the stacked layout needs it.
+    var wide = window.matchMedia('(min-width: 641px)').matches;
     frames.forEach(function (frame) {
+      if (wide) frame.setAttribute('scrolling', 'no');
       frame.src = frame.getAttribute('data-embed-base') + '?bg=' + bg;
     });
     // Clicks inside Lichess's frame can't be seen from here, but the page
