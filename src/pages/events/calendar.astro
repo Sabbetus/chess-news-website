@@ -40,6 +40,12 @@ const brief = (s: string) => s.replace(/, \d{4}/g, '').replace(/\b(January|Febru
 const short = (r: Row) => brief(dateRange(r.start, r.end));
 const updated = [day(calendar.updated), ...pages.filter((p) => p.data.nextEdition).map((p) => p.data.updatedDate)].sort((a, b) => b.valueOf() - a.valueOf())[0];
 
+// What the search box matches: name, the event page's other names, place.
+const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const aliases = new Map(pages.map((p) => [p.slug as string, p.data.aliases ?? []]));
+const searchText = (r: { name: string; place: string; event?: string }) =>
+  fold([r.name, r.place, ...(aliases.get(r.event ?? '') ?? [])].join(' '));
+
 const pageURL = new URL('/events/calendar/', Astro.site).toString();
 const jsonLd = [
   {
@@ -65,8 +71,13 @@ const jsonLd = [
     <header class="hub-head">
       <h1>Chess calendar {year}</h1>
       <p class="hub-lede">
-        The year's major tournaments, month by month. Want to play yourself? See <a href="/lens/otb-tournaments/">where to play</a>.
+        The year's major tournaments, month by month. For more open tournaments, see <a href="/lens/otb-tournaments/">where to play</a>.
       </p>
+      <div class="list-search" hidden>
+        <label for="calendarSearch" class="visually-hidden">Search the calendar</label>
+        <input id="calendarSearch" type="search" placeholder="Search by event or place" autocomplete="off" spellcheck="false" />
+        <p class="no-match" hidden>No event matches that search.</p>
+      </div>
     </header>
 
     {months.map((m) => (
@@ -76,7 +87,7 @@ const jsonLd = [
           <table class="data-table cal">
             <tbody>
               {m.rows.map((r) => (
-                <tr>
+                <tr data-names={searchText(r)}>
                   <td class="when">{short(r)}</td>
                   <td>
                     {r.event ? <a href={`/events/${r.event}/`}>{r.name}</a> : r.name}
@@ -97,7 +108,7 @@ const jsonLd = [
           <table class="data-table cal">
             <tbody>
               {calendar.undated.map((r) => (
-                <tr>
+                <tr data-names={searchText(r)}>
                   <td class="when">{brief(r.when)}</td>
                   <td>
                     {r.event ? <a href={`/events/${r.event}/`}>{r.name}</a> : r.name}
@@ -117,7 +128,60 @@ const jsonLd = [
   </div>
 </BaseLayout>
 
+<script>
+  // Same matching as the search on /events/: every word typed must start a
+  // word of the event's name, its other names or its place, accents ignored.
+  const box = document.querySelector<HTMLElement>('.list-search');
+  const input = document.querySelector<HTMLInputElement>('#calendarSearch');
+  if (box && input) {
+    box.hidden = false;
+    const split = (s: string) =>
+      s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[\s,.'()&-]+/).filter(Boolean);
+    const rows = [...document.querySelectorAll<HTMLElement>('tr[data-names]')].map((row) => ({
+      row,
+      words: split(row.dataset.names ?? ''),
+    }));
+    const sections = [...document.querySelectorAll<HTMLElement>('.hub-section')].filter((s) => s.querySelector('tr[data-names]'));
+    const none = box.querySelector<HTMLElement>('.no-match');
+    input.addEventListener('input', () => {
+      const terms = split(input.value);
+      let shown = 0;
+      for (const { row, words } of rows) {
+        const hit = terms.every((t) => words.some((w) => w.startsWith(t)));
+        row.hidden = !hit;
+        if (hit) shown++;
+      }
+      for (const s of sections) s.hidden = !s.querySelector('tr[data-names]:not([hidden])');
+      if (none) none.hidden = shown > 0;
+    });
+  }
+</script>
+
 <style>
+  .hub-section[hidden],
+  .cal tr[hidden] { display: none; }
+  .list-search { margin: 18px 0 0; }
+  .list-search input {
+    width: 100%;
+    max-width: 420px;
+    padding: 10px 12px;
+    font: inherit;
+    font-size: 16px;
+    color: var(--ink);
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+  }
+  .list-search input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .no-match { margin: 14px 0 0; color: var(--ink-soft); }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
   .hub-lede a { color: var(--accent); }
   .cal { width: 100%; table-layout: fixed; }
   .cal .when { width: 9.5em; vertical-align: top; white-space: nowrap; }
