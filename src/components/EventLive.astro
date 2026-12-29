@@ -1,0 +1,158 @@
+---
+// The top of an event page while the event is being played (user's call,
+// 2026-12-29): what is on, the current top 10 and our newest reports.
+import type { CollectionEntry } from 'astro:content';
+import ArticleThumb from './ArticleThumb.astro';
+import { dateRange, shortDate, federationName } from '../lib/hubs';
+import type { StandingsTable } from '../lib/liveStandings';
+
+interface Props {
+  label: string;
+  start: Date;
+  end?: Date;
+  location?: string;
+  tables: StandingsTable[];
+  articles: CollectionEntry<'articles'>[];
+  players: { slug: string; names: string[] }[];
+}
+const { label, start, end, location, tables, articles, players } = Astro.props;
+
+// "Evgeny Postny" and "Postny, Evgeny" are the same words in another order.
+const key = (name: string) =>
+  name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z]+/).filter(Boolean).sort().join(' ');
+const pageOf = new Map(players.flatMap((p) => p.names.map((n) => [key(n), { slug: p.slug, name: p.names[0] }] as const)));
+const when = (iso: string) =>
+  new Date(iso).toLocaleString('en-GB', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' });
+// Sections still being played come first; finished ones fold up under them.
+const ordered = [...tables].sort((a, b) => Number(a.final) - Number(b.final));
+const someOpen = tables.some((t) => !t.final);
+---
+
+<section class="live hub-section" aria-label="Being played now">
+  <div class="live-head">
+    <p class="live-flag"><span class="dot" aria-hidden="true"></span>On now</p>
+    <p class="live-what">{label} · {dateRange(start, end)}{location && ` · ${location}`}</p>
+  </div>
+
+  {ordered.length > 0 && (
+    <div class={`live-tables${ordered.length > 1 ? ' many' : ''}`}>
+      {ordered.map((t) => {
+        const folded = t.final && someOpen;
+        const Box = folded ? 'details' : 'div';
+        return (
+        <Box>
+          {folded ? <summary>{t.label}: final standings</summary> : <h2>{t.label || 'Standings'}</h2>}
+          <p class="after">{t.final ? `Final standings, ${t.round} rounds` : `After round ${t.round}`}</p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th class="num">#</th><th>Player</th><th class="num rating">Rating</th><th class="num">Points</th></tr></thead>
+              <tbody>
+                {t.rows.map((r) => {
+                  const page = pageOf.get(key(r.name));
+                  return (
+                    <tr>
+                      <td class="num">{r.rank}</td>
+                      <td>
+                        {r.title && <span class="title">{r.title}</span>}{' '}
+                        {page ? <a href={`/players/${page.slug}/`}>{page.name}</a> : r.name}{' '}
+                        <abbr class="fed" title={federationName(r.fed)}>{r.fed}</abbr>
+                      </td>
+                      <td class="num rating">{r.rating}</td>
+                      <td class="num points">{r.points}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p class="note"><a href={t.url} target="_blank" rel="noopener">Full standings on Chess-Results</a>. Updated {when(t.updatedAt)} UTC.</p>
+        </Box>
+        );
+      })}
+    </div>
+  )}
+
+  {articles.length > 0 && (
+    <div class="live-news">
+      <h2>Latest reports</h2>
+      <ul>
+        {articles.map((a, i) => (
+          <li>
+            <ArticleThumb size="card" lens={a.data.lens} seed={i} image={a.data.image} alt={a.data.title} href={`/articles/${a.slug}/`} />
+            <div>
+              <time datetime={a.data.publishDate.toISOString()}>{shortDate(a.data.publishDate)}</time>
+              <a href={`/articles/${a.slug}/`}>{a.data.title}</a>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
+</section>
+
+<style>
+  .live {
+    border-top: 4px solid var(--accent);
+    background: var(--paper-raised);
+    padding: 18px 20px 20px;
+    border-radius: 3px;
+    margin-bottom: 28px;
+  }
+  .live-head p { margin: 0; }
+  .live-flag {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    width: fit-content;
+    padding: 5px 13px;
+    border-radius: 3px;
+    background: var(--accent);
+    color: var(--paper);
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: currentColor;
+    animation: pulse 1.8s ease-in-out infinite;
+  }
+  @keyframes pulse { 50% { opacity: 0.3; } }
+  @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+  .live-what { margin-top: 10px !important; color: var(--ink-soft); }
+  .live h2 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 540;
+    font-size: 23px;
+    margin: 20px 0 0;
+  }
+  .after { margin: 2px 0 8px; color: var(--ink-soft); font-size: 15px; }
+  .live-tables.many { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 0 28px; }
+  .live-tables > * { min-width: 0; }
+  .live-tables summary { cursor: pointer; padding: 14px 0 6px; font-weight: 600; }
+  .title, .fed { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink-soft); text-decoration: none; }
+  .points { font-weight: 600; }
+  .live .data-table td { padding-top: 5px; padding-bottom: 5px; line-height: 1.3; }
+  .live .data-table td:nth-child(2) { width: 100%; }
+  /* Two sections side by side, and phones: no rating, so names stay on one line. */
+  .many .rating { display: none; }
+  @media (max-width: 640px) {
+    .live { padding: 16px 14px 18px; }
+    .rating { display: none; }
+  }
+  .live-news ul {
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 16px 24px;
+  }
+  .live-news li { display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: start; }
+  .live-news time { display: block; font-size: 13px; color: var(--ink-soft); }
+  .live-news li div a { font-family: 'Fraunces', Georgia, serif; font-size: 17px; line-height: 1.25; color: var(--ink); }
+</style>

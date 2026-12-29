@@ -53,6 +53,7 @@ def live_events(today: date, events: Path = EVENTS) -> list[dict]:
                 "slug": path.stem, "name": page["name"], "start": start, "end": end,
                 "names": [page["name"], *(page.get("aliases") or [])],
                 "tnr": chess_results_id(edition), "tour": lichess_tour_id(edition),
+                "listed": bool(edition.get("standings")),
             })
     return out
 
@@ -164,6 +165,8 @@ def main() -> None:
         except Exception as exc:  # noqa: BLE001 -- one event never stops the rest
             print(f"Results lookup failed: {exc}")
         print(found or "No results found: look them up by hand.")
+        if not (event["tnr"] or event["listed"]):
+            print("NO STANDINGS ON THE EVENT PAGE: add nextEdition.standings (label, Chess-Results url).")
         ours = our_articles(event, today)
         print("Our articles naming it, last three days:" if ours else "NOT COVERED by us in the last three days.")
         for line in ours:

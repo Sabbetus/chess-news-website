@@ -97,6 +97,11 @@ jobs:
           git push
           echo "refreshed=true" >> "$GITHUB_OUTPUT"
 
+      # The top 10 of events being played, for their pages. Not committed.
+      - name: Live event standings
+        continue-on-error: true
+        run: timeout 180 python scripts/live_standings.py
+
       # Records when each newly published article went live, so structured
       # data, the RSS feed and the news sitemap carry a real time instead of
       # midnight UTC (scripts/stamp_publish_times.py). Idempotent, and a

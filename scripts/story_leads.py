@@ -32,14 +32,28 @@ MIN_CHARS = 60
 MAX_TEXT = 420
 MAX_PER_ACCOUNT = 6
 MAX_X_POSTS = 170
+X_MINUTES = 10  # a slow mirror must not cost the posts already read
 
 
-def x_posts(handles: list[str], fetch=x_watch._fetch, pause: float = x_watch.PAUSE_SECONDS) -> tuple[list[dict], list[str]]:
+def fetch_once(handle: str) -> list[dict]:
+    """One short try: x_watch's waits between retries are for a short list."""
+    try:
+        r = requests.get(x_watch.STATUSES_URL.format(handle=handle), headers={"User-Agent": x_watch.USER_AGENT}, timeout=10)
+        return (r.json().get("results") or []) if r.status_code == 200 else []
+    except (requests.RequestException, ValueError):
+        return []
+
+
+def x_posts(handles: list[str], fetch=fetch_once, pause: float = x_watch.PAUSE_SECONDS) -> tuple[list[dict], list[str]]:
     """The window's posts, own, reposted and quoted, most liked first, and the
     accounts that returned nothing at all."""
     cutoff = time.time() - WINDOW_HOURS * 3600
     best, silent = {}, []
+    stop = time.time() + X_MINUTES * 60
     for i, handle in enumerate(handles):
+        if time.time() > stop:
+            print(f"Stopped after {X_MINUTES} minutes: {len(handles) - i} account(s) not read.")
+            break
         if i:
             time.sleep(pause)
         raw = fetch(handle)

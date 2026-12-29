@@ -1,0 +1,73 @@
+---
+// "This month's movers" above a rankings table (user's call, 2026-12-29):
+// the biggest gains and losses, and who is new on the list.
+import type { RankedPlayer } from '../lib/hubs';
+
+interface Props { rows: RankedPlayer[]; pageById: Map<string, { slug: string; data: { name: string } }> }
+const { rows, pageById } = Astro.props;
+type Row = RankedPlayer & { change: number | null; previousRank: number | null };
+const all = rows as Row[];
+const up = all.filter((p) => (p.change ?? 0) > 0).sort((a, b) => b.change! - a.change!).slice(0, 3);
+const down = all.filter((p) => (p.change ?? 0) < 0).sort((a, b) => a.change! - b.change!).slice(0, 3);
+const fresh = all.filter((p) => p.previousRank == null || p.previousRank > rows.length).sort((a, b) => a.rank - b.rank).slice(0, 3);
+const groups = [
+  { label: 'Biggest gains', list: up, value: (p: Row) => `+${p.change}` },
+  { label: 'Biggest drops', list: down, value: (p: Row) => `−${-p.change!}` },
+  // On a list where everyone looks new the previous month is missing.
+  { label: `New in the top ${rows.length}`, list: fresh.length && all.some((p) => p.previousRank != null) ? fresh : [], value: (p: Row) => `No. ${p.rank}` },
+].filter((g) => g.list.length > 0);
+---
+
+{groups.length > 0 && (
+  <section class="movers" aria-label="This month's movers">
+    {groups.map((g) => (
+      <div>
+        <h2>{g.label}</h2>
+        <ul>
+          {g.list.map((p) => {
+            const page = pageById.get(p.fideId);
+            return (
+              <li>
+                {page ? <a href={`/players/${page.slug}/`}>{page.data.name}</a> : <span>{p.name}</span>}
+                <b>{g.value(p)}</b>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    ))}
+  </section>
+)}
+
+<style>
+  .movers {
+    max-width: var(--content-width);
+    margin: 14px auto 18px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    gap: 14px 28px;
+    padding: 14px 18px 16px;
+    background: var(--paper-raised);
+    border: 1px solid var(--rule);
+    border-radius: 3px;
+  }
+  h2 {
+    margin: 0 0 6px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { font-size: 16px; display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; }
+  li a { color: var(--ink); }
+  /* Phones: the first name of each group, so the list itself stays close. */
+  @media (max-width: 640px) {
+    .movers { gap: 8px; padding: 12px 14px; }
+    h2 { margin-bottom: 0; }
+    li:nth-child(n + 2) { display: none; }
+  }
+  b { font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+</style>

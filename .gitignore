@@ -6,3 +6,4 @@ dist/
 __pycache__/
 *.pyc
 .venv/
+data/live-standings.json

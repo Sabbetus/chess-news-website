@@ -3,8 +3,10 @@ import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Portrait from '../../components/Portrait.astro';
 import CoverageList from '../../components/CoverageList.astro';
+import EventLive from '../../components/EventLive.astro';
 import NcfBanner from '../../components/NcfBanner.astro';
 import '../../styles/hubs.css';
+import { LIVE_STANDINGS } from '../../lib/liveStandings';
 import calendar from '../../../data/chess-calendar.json';
 import { fitDescription } from '../../lib/meta';
 import { eventPages, playerPages, articlesMentioning, dateRange, longDate, shortDate } from '../../lib/hubs';
@@ -20,8 +22,9 @@ const coverage = await articlesMentioning([d.name, ...d.aliases]);
 const pageURL = new URL(`/events/${event.slug}/`, Astro.site).toString();
 
 // Winner names that have a player page become links.
+const players = await playerPages();
 const playerSlug = new Map<string, string>();
-for (const p of await playerPages()) for (const n of [p.data.name, ...p.data.aliases]) playerSlug.set(n, p.slug);
+for (const p of players) for (const n of [p.data.name, ...p.data.aliases]) playerSlug.set(n, p.slug);
 
 // Most titles, counting shared wins.
 const tally = new Map<string, number>();
@@ -44,6 +47,9 @@ const ogImage = d.image
 const today = new Date(new Date().toISOString().slice(0, 10));
 const next = d.nextEdition && !(d.nextEdition.end && d.nextEdition.end < today) ? d.nextEdition : undefined;
 const underWay = !!(next?.start && next.start <= today);
+const liveArticles = underWay
+  ? coverage.filter((a) => a.data.publishDate.valueOf() >= next!.start!.valueOf() - 2 * 864e5).slice(0, 4)
+  : [];
 // "2026/27" for an event that runs over the new year.
 const editionYears = next?.start
   ? next.end && next.end.getUTCFullYear() === next.start.getUTCFullYear() + 1 && next.end.valueOf() - next.start.valueOf() < 60 * 864e5
@@ -92,7 +98,11 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`${d.name}: History, Winners and ${next?.start ? editionYears + ' Dates' : 'Next Edition'} | The Chess Herald`}
+  title={
+    underWay
+      ? `${d.name} ${editionYears}: ${LIVE_STANDINGS[event.slug] ? 'Standings, ' : ''}Results and News | The Chess Herald`
+      : `${d.name}: History, Winners and ${next?.start ? editionYears + ' Dates' : 'Next Edition'} | The Chess Herald`
+  }
   description={description}
   activeSection="events"
   ncfBanner="own"
@@ -105,11 +115,23 @@ const jsonLd = [
       <p class="hub-lede">{d.summary}</p>
     </header>
 
+    {underWay && (
+      <EventLive
+        label={next!.label}
+        start={next!.start!}
+        end={next!.end}
+        location={next!.location}
+        tables={LIVE_STANDINGS[event.slug] ?? []}
+        articles={liveArticles}
+        players={players.map((p) => ({ slug: p.slug, names: [p.data.name, ...p.data.aliases] }))}
+      />
+    )}
+
     <div class="hub-body"><Portrait name={d.name} image={d.image} alt={d.image?.caption ?? d.name} /></div>
 
-    {next && (
+    {next && !underWay && (
       <aside class="hub-section next">
-        <p class="next-label">{underWay ? 'Now playing' : 'Next'}: {next.label}</p>
+        <p class="next-label">Next: {next.label}</p>
         {next.start && <p class="next-dates">{dateRange(next.start, next.end)}</p>}
         {next.location && <p class="next-where">{next.location}</p>}
         <p class="note"><a href="/events/calendar/">Chess calendar {calendarYear}</a></p>
@@ -180,14 +202,14 @@ const jsonLd = [
           <p class="note">Source: <a href={d.winnersSource.url} target="_blank" rel="noopener">{d.winnersSource.label}</a>.</p>
         )}
 
+      </section>
+    )}
+
     {/* Nordic Chess Festival banner, between the reference content and our
         coverage (user's call, 2026-12-03). */}
     <div class="ncf-hub"><NcfBanner /></div>
 
     <CoverageList name={d.name} articles={coverage} />
-
-      </section>
-    )}
 
     <section class="hub-section">
       <p class="note">Page last reviewed {longDate(d.updatedDate)}.</p>

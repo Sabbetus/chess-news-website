@@ -195,6 +195,9 @@ const events = defineCollection({
           start: z.coerce.date().optional(),
           end: z.coerce.date().optional(),
           location: z.string().optional(),
+          // Chess-Results tables shown on the page while it is played, when
+          // there are several sections (scripts/live_standings.py).
+          standings: z.array(z.object({ label: z.string(), url: z.string().url() })).optional(),
           // Confirmed players only (a set match); feeds the SportsEvent
           // "performer" field. Leave out until the field is actually known.
           players: z.array(z.string()).optional(),

@@ -491,6 +491,20 @@
   eight matched, among them Gukesh's two interviews after the match (0 -> 20)
   and those with Vidonyak and Vitiugov (15 -> 35).
 
+- **Event pages change while the event is on** (user's call, 2026-12-29):
+  "On now", the current top 10 and our four newest reports come first
+  (src/components/EventLive.astro). deploy.yml reads the standings from
+  Chess-Results before every build (scripts/live_standings.py). An event with
+  one tournament needs only its `resultsUrl`; one with sections gets
+  `nextEdition.standings` ({label, url}, main section first) from the morning
+  review when it starts -- event_watch.py says when it is missing. Team
+  events have no player table yet.
+- **Search titles that ask for the click** (user's call, 2026-12-29: we want
+  visitors, not impressions). Player pages are "<Name>: Latest News, Results
+  and Career"; don't add one-line answers (rating, rank, age, who is No. 1)
+  that a search engine or AI can show without a visit. Headlines lead with
+  the person and the surprise when the story has both, within the facts.
+
 ## Clean-review streak tracker
 
 The user's long-term plan: once a full week of daily batches goes by with

@@ -5,6 +5,7 @@
 // this layout, table and tab row (user's call, 2026-11-18).
 import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/hubs.css';
+import ListMovers from './ListMovers.astro';
 import RankingTable from './RankingTable.astro';
 import { seoTitle } from '../lib/seoTitle';
 import { TOP100, periodLabel, playerPages, longDate, type RankedPlayer } from '../lib/hubs';
@@ -132,6 +133,8 @@ const jsonLd = [
         </a>
       ))}
     </nav>
+
+    <ListMovers rows={rows} pageById={pageById} />
 
     <div class="list-search" hidden>
       <label for="rankSearch" class="visually-hidden">Search this list</label>

@@ -99,7 +99,12 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`${d.name}: Profile, Rating and News | The Chess Herald`}
+  title={
+    // Promise what a search result can't answer by itself (user's call, 2026-12-29).
+    coverage.length > 0
+      ? `${d.name}: Latest News, Results and Career | The Chess Herald`
+      : `${d.name}: Profile, Rating and Career | The Chess Herald`
+  }
   description={description}
   activeSection="players"
   ncfBanner="own"

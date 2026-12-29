@@ -39,6 +39,11 @@ nextEdition:
   start: "2026-12-26"
   end: "2026-12-30"
   location: "Istanbul, Türkiye"
+  standings:
+    - { label: "Blitz, Open", url: "https://chess-results.com/tnr1562609.aspx" }
+    - { label: "Blitz, Women", url: "https://chess-results.com/tnr1562612.aspx" }
+    - { label: "Rapid, Open", url: "https://chess-results.com/tnr1562607.aspx" }
+    - { label: "Rapid, Women", url: "https://chess-results.com/tnr1562611.aspx" }
   sourceUrl: "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/"
   checked: "2026-12-27"
 reviewStatus: "published"
