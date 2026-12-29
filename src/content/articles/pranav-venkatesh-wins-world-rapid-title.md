@@ -1,6 +1,7 @@
 ---
 title: "Pranav Venkatesh Wins the World Rapid as Carlsen Lets a Playoff Slip"
 publishDate: "2026-12-29"
+publishedAt: "2026-12-29T08:08:35Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships"
 lens: "results"
