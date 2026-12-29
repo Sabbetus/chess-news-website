@@ -204,6 +204,13 @@ button:focus-visible {
   margin: 0 auto;
   padding: 0 32px;
 }
+/* Phones: narrow side margins on every page, so text and lists get the
+   width (user's call, 2026-12-29; was 32px). */
+@media (max-width: 640px) {
+  .wrap {
+    padding: 0 14px;
+  }
+}
 
 /* ---- thumbnail art: css checkerboard + piece mark, tinted per lens ---- */
 .thumb {

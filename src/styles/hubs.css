@@ -186,19 +186,16 @@
   text-transform: uppercase;
   color: var(--accent);
 }
-/* The narrowest phones: a step down, so no table needs sideways scrolling. */
-/* The long lists (rankings, calendar) use more of a phone's width, so that
+/* The long lists (rankings, calendar) drop the side padding on phones, so that
    names stay on one line (user's call, 2026-12-29). */
 @media (max-width: 640px) {
-  .wide-phone {
-    margin-inline: -18px;
-  }
   .wide-phone .data-table td,
   .wide-phone .data-table th {
     padding-left: 0;
     padding-right: 0;
   }
 }
+/* The narrowest phones: a step down, so no table needs sideways scrolling. */
 @media (max-width: 350px) {
   .data-table {
     font-size: 16px;
