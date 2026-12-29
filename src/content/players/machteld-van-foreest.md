@@ -1,5 +1,6 @@
 ---
 name: "Machteld van Foreest"
+sortName: "Van Foreest, Machteld"
 fideId: "1051563"
 born: "2007-08-22"
 federation: "NED"

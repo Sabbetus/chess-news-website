@@ -1,5 +1,6 @@
 ---
 name: "Ashley Alexandra Castillo Beitia"
+sortName: "Castillo Beitia, Ashley Alexandra"
 fideId: "6606687"
 federation: "PAN"
 title: "IM"

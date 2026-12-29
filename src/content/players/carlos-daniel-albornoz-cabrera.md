@@ -1,5 +1,6 @@
 ---
 name: "Carlos Daniel Albornoz Cabrera"
+sortName: "Albornoz Cabrera, Carlos Daniel"
 fideId: "3518736"
 born: "2000-12-26"
 federation: "CUB"

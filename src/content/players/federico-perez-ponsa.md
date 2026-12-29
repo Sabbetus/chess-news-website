@@ -1,5 +1,6 @@
 ---
 name: "Federico Perez Ponsa"
+sortName: "Perez Ponsa, Federico"
 fideId: "117927"
 born: "1993-10-22"
 birthplace: "Buenos Aires, Argentina"

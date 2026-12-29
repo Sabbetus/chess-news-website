@@ -1,5 +1,6 @@
 ---
 name: "Julio Granda Zúñiga"
+sortName: "Granda Zúñiga, Julio"
 fideId: "3800024"
 born: "1967-02-25"
 birthplace: "Camaná, Peru"

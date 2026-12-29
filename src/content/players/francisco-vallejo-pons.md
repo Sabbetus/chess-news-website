@@ -1,5 +1,6 @@
 ---
 name: "Francisco Vallejo Pons"
+sortName: "Vallejo Pons, Francisco"
 fideId: "2205530"
 born: "1982-08-21"
 birthplace: "Mahón, Menorca, Spain"

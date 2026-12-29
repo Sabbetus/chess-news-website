@@ -1,5 +1,6 @@
 ---
 name: "Jaime Santos Latasa"
+sortName: "Santos Latasa, Jaime"
 fideId: "2293307"
 born: "1996-07-03"
 birthplace: "San Sebastián, Spain"
