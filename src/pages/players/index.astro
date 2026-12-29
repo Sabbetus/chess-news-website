@@ -154,10 +154,10 @@ const description = `Profiles of ${pages.length} of the world's leading chess pl
   .letters {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px 10px;
+    gap: 6px 14px;
     margin: 16px 0 0;
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 13px;
+    font-size: 16px;
   }
   .letters a {
     color: var(--accent);
@@ -168,20 +168,20 @@ const description = `Profiles of ${pages.length} of the world's leading chess pl
     margin: 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
     gap: 10px 18px;
   }
   .directory a {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
     padding: 6px 0;
     text-decoration: none;
     color: var(--ink);
   }
   .directory :global(.portrait) {
-    flex: 0 0 52px;
-    width: 52px;
+    flex: 0 0 68px;
+    width: 68px;
   }
   .who {
     display: flex;
@@ -189,7 +189,8 @@ const description = `Profiles of ${pages.length} of the world's leading chess pl
   }
   .name {
     font-family: 'Fraunces', Georgia, serif;
-    font-size: 16px;
+    /* The article text's size, like the other lists (user's call, 2026-12-29). */
+    font-size: 18px;
     line-height: 1.2;
   }
   .directory a:hover .name {
@@ -197,8 +198,9 @@ const description = `Profiles of ${pages.length} of the world's leading chess pl
   }
   .meta {
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px;
+    font-size: 13px;
+    line-height: 1.4;
     color: var(--ink-soft);
-    margin-top: 2px;
+    margin-top: 4px;
   }
 </style>

@@ -16,7 +16,7 @@ interface Props {
   alt?: string;
 }
 const { name, image, size = 'hero', shape = 'landscape', alt } = Astro.props;
-const width = size === 'hero' ? 960 : 160;
+const width = size === 'hero' ? 960 : 208;
 ---
 
 <figure class={`portrait ${size} ${shape === "portrait" ? "tall" : ""}`}>
@@ -87,7 +87,7 @@ const width = size === 'hero' ? 960 : 160;
     letter-spacing: 0.02em;
   }
   .small .monogram {
-    font-size: 22px;
+    font-size: 27px;
   }
   figcaption {
     margin-top: 8px;
