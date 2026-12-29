@@ -2,6 +2,7 @@
 title: "Xu Escapes With a Draw Two Pawns Down as Van Wely Joins the Rilton Leaders"
 searchTitle: "Rilton Cup 2026/27 Round 2: Results, Standings and Pairings"
 publishDate: "2026-12-29"
+publishedAt: "2026-12-29T11:34:36Z"
 sourceName: "Chess-Results"
 sourceUrl: "https://chess-results.com/tnr1475608.aspx?lan=1&art=2&rd=2"
 lens: "results"
