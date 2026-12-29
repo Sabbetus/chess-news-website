@@ -32,11 +32,7 @@ The final had 277 draws and 223 wins, and all 223 went to White. Black didn't wi
 
 So the match was decided in pairs, with two games from the same opening and the colours switched. If White wins both, the pair is level. To gain ground, an engine has to win with White and then hold the draw with Black.
 
-| Pairs of games | |
-|:---|---:|
-| Won by Torch | 28 |
-| Won by Stockfish | 13 |
-| Level | 209 |
+Torch won 28 of those pairs and Stockfish 13. The other 209 were level.
 
 Torch took the lead for good after 25 games. The time control was 10 minutes plus 3 seconds a move.
 
