@@ -112,9 +112,16 @@ const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').t
      and the rank movement tucked under the rank, instead of extra columns
      that make names wrap unevenly. */
   @media (max-width: 640px) {
-    .rank {
-      width: 2.6em;
+    .data-table .rank {
+      width: 38px;
       line-height: 1.2;
+    }
+    .data-table .rank,
+    .data-table th:first-child {
+      text-align: left;
+    }
+    .data-table .num:not(.rank, :first-child) {
+      padding-left: 10px;
     }
     .move-mobile {
       display: block;

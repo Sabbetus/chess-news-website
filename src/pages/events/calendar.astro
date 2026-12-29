@@ -66,7 +66,7 @@ const jsonLd = [
   activeSection="events"
   jsonLd={jsonLd}
 >
-  <div class="hub">
+  <div class="hub wide-phone">
     <EventTabs on="calendar" />
     <header class="hub-head">
       <h1>Chess calendar {year}</h1>
@@ -91,7 +91,7 @@ const jsonLd = [
                   <td class="when">{short(r)}</td>
                   <td>
                     {r.event ? <a href={`/events/${r.event}/`}>{r.name}</a> : r.name}
-                    <span class="where">{r.place}</span>
+                    <span class="where"><span class="when-phone">{short(r)}{r.place && ' · '}</span>{r.place}</span>
                   </td>
                 </tr>
               ))}
@@ -112,7 +112,7 @@ const jsonLd = [
                   <td class="when">{brief(r.when)}</td>
                   <td>
                     {r.event ? <a href={`/events/${r.event}/`}>{r.name}</a> : r.name}
-                    <span class="where">{r.place}</span>
+                    <span class="where"><span class="when-phone">{brief(r.when)}{r.place && ' · '}</span>{r.place}</span>
                   </td>
                 </tr>
               ))}
@@ -186,7 +186,11 @@ const jsonLd = [
   .cal { width: 100%; table-layout: fixed; }
   .cal .when { width: 9.5em; vertical-align: top; white-space: nowrap; }
   .cal .where { display: block; color: var(--ink-soft); font-size: 0.88em; }
+  .cal .when-phone { display: none; }
+  /* Phones: the name gets the whole width, with date and place on one line
+     under it (user's call, 2026-12-29: too many names took two lines). */
   @media (max-width: 640px) {
-    .cal .when { width: 6.4em; white-space: normal; }
+    .cal .when { display: none; }
+    .cal .when-phone { display: inline; color: var(--ink); }
   }
 </style>
