@@ -486,6 +486,14 @@
   the Nordic Chess Festival: Reddit stops at $4 used, Threads at $3).
   12 January 2027: compare its clicks with the other articles and let the
   user decide.
+- **Thin leads go into story files** (user's call, 2026-12-29). A lead is
+  written up right away only when there is enough substance for a
+  decent-length article. One too thin for that, but part of a larger story,
+  is saved in docs/story-files/ (one file per story, format in its README;
+  the first is the FIDE / Turlov / Freedom saga). The morning check reads
+  the files, adds new notes, uses them in the next article on that story and
+  suggests one when the notes add up. The recap names what was added. The
+  repository is public, so notes are neutral, attributed and linked.
 - **People stories get +20** (user's call, 2026-12-29): interviews and
   personal stories (selection.PEOPLE_TITLE_RE), but never lifted past 50, so
   big results stay above them. Replayed on 203 candidates since mid-November:

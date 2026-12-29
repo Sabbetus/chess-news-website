@@ -1,0 +1,37 @@
+# FIDE, Turlov and Freedom Holding
+
+**Published so far (newest first):** astana-gets-the-2030-chess-olympiad-with-113-votes,
+turlov-s-company-pledges-fide-14-million-days-before-the-budget-vote,
+turlov-says-sec-settlement-talks-have-begun-rejects-calls-to-quit,
+german-federation-leads-no-confidence-motion-against-turlov,
+sec-charges-turlov-and-freedom-fide-s-biggest-backer.
+
+**A new article is due when** there is a decision or a document (the SEC case,
+an ethics case, the no-confidence motion, a Freedom Holding contract), or when
+several notes below add up to one clear story, with FIDE's side.
+
+## Notes not used yet
+
+- **2026-12-27, own claim.** Panama's Luis Esquivel Golcher (quoted in our budget
+  article) writes of keeping a hand raised throughout the Extraordinary General Assembly and never being given the floor,
+  while federations supporting Turlov were given time to praise the president.
+  https://x.com/esquivelgolcher/status/2137301611601154492
+  Needed: FIDE's answer, another delegate or the minutes.
+- **2026-12-28, own claim.** Turlov: the Assembly lasted more than five hours;
+  the 2027 budget will be EUR 28.4 million, 51% more than this year.
+  https://x.com/TurlovforChess/status/2137524640033452070
+  Needed: the vote count on the budget.
+- **2026-12-27, second-hand.** The German federation's president is reported to
+  say the FIDE Council pressed Georgia to drop its Olympiad bid in exchange for
+  the World Rapid & Blitz.
+  https://x.com/ChessProblem/status/2137229623259726315
+  Needed: the president's own words, and FIDE's and Georgia's answers. FIDE's
+  position: the earlier bidders' documents did not arrive in time, and Georgia
+  then backed Kazakhstan.
+- **2026-12-27, confirmed (own announcement).** Rosenstein's WR Chess commits
+  EUR 1 million to African chess, led by Tshepiso Lopang.
+  https://x.com/WadimRosenstein/status/2137159646326493385
+- **2026-12-26, own claim.** Rosenstein answers the president of the
+  Confederation of Chess for Americas, denying that he invented Paraguay's bid
+  and pointing to its federation's letter to FIDE.
+  https://x.com/WadimRosenstein/status/2136781196600234290
