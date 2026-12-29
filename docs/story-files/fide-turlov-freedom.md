@@ -21,6 +21,9 @@ several notes below add up to one clear story, with FIDE's side.
   the 2027 budget will be EUR 28.4 million, 51% more than this year.
   https://x.com/TurlovforChess/status/2137524640033452070
   Needed: the vote count on the budget.
+- **2026-12-27, opinion.** David Llada writes that Kazakhstan deserves an Olympiad "but not this way", and that the
+  issue is how FIDE handles conflicts of interest.
+  https://x.com/davidllada/status/2137190726748279292
 - **2026-12-27, second-hand.** The German federation's president is reported to
   say the FIDE Council pressed Georgia to drop its Olympiad bid in exchange for
   the World Rapid & Blitz.

@@ -556,6 +556,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-26 | low | 2 | 3,870 | 3,219 | $0.30 | 0 | 5 |
 | 2026-12-27 | low | 2 | 3,893 | 4,162 | $0.44 | 0 | 3 |
 | 2026-12-28 | low | 2 | 4,095 | 4,622 | $0.49 | 0 | 5 |
+| 2026-12-29 | low | 1 | 4,779 | 4,923 | $0.37 (on the plan) | 0 | 4 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -581,8 +582,12 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 1.**
-- 2026-12-28: pending.
+- **Current review-acceptance streak: 0.**
+- 2026-12-29: pending.
+- 2026-12-28: user found missed problems (1 -> 0): the guide's HTML showed on
+  the front page and Khagan Ahmad's chin was cut off. Everything else that
+  day and night (calendar, event pages, story leads, story files, font sizes,
+  phone margins, player list) was new requests.
 - 2026-12-27: accepted (no correction to the review, 0 -> 1); the Learn
   guides, event watch, layout, About and recaps-page work were new requests.
 - 2026-12-26: user found a missed problem (2 -> 0): the hand-written FIDE
@@ -850,7 +855,25 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 4 consecutive clean batches.**
+- **Current streak: 5 consecutive clean batches.**
+- 2026-12-29: drafts/2026-12-29 clean (streak 4 -> 5). Run started by the
+  morning check (07:51); X watch 27/29; first batch on the Claude plan (no API
+  bill, weekly quota 5%). One piece: World Rapid final day (Chess.com, FIDE
+  and ChessBase merged, 115). Our own story, the first of the trial and found
+  by the user: The Chess Nerd's Rilton Cup forfeit and appeal (35), from the
+  appeal, the posts and Chess-Results. Guide: tournament rules. Dropped as
+  covered: FIDE's Astana report. Not considered: Torch ending Stockfish's
+  run in Chess.com's engine championship (0), the World Schools Team final
+  (Russia rule). No Rilton round 2 report: the event had its article for the
+  day. Minor: the headline used the same formula as Monday's ("Ahmad, 15 and
+  Seeded 160th"), Giri's equipment complaint sat in the middle of the
+  standings, "WACA" unexplained, a clumsy odds line, photo and board
+  captions. Added: Carlsen's NRK reaction with its post. Player pages:
+  Pranav, Lei, Carlsen (no longer rapid champion), Caruana ("reigning U.S.
+  champion", wrong since So's title in October). Event page winners wait for
+  the blitz on 30 December. Checked: every claim against the three sources,
+  every Pranav and Lei result against Chess-Results, the board, the photo,
+  14-day phrases, the built pages' automatic links.
 - 2026-12-28: drafts/2026-12-28 clean (streak 3 -> 4). Run started by the
   morning check (07:52; 13 minutes, Lichess rate limits); X watch 28/29. Two
   pieces: World Rapid day two (FIDE, Chess.com and ChessBase merged, 165)

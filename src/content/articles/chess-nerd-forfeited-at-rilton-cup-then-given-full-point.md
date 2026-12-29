@@ -7,7 +7,7 @@ sourceUrl: "https://x.com/thechessnerd/status/2137331399594279151"
 lens: "drama"
 continent: "europe"
 selectionScore: 35
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "He refreshed the pairings every two minutes from his hotel room, waiting for a mistake to be fixed. The round had started without him. What the appeals committee did next gave both players a full point."
 metaDescription: "Streamer Zachary Saine lost his first Rilton Cup game by default while waiting for corrected pairings. After an appeal, he and his opponent both got a point."
 image:
@@ -40,15 +40,19 @@ The pairings were up about ten minutes before the 14:30 start. Saine had Black a
 
 Saine sent a picture of it to one of the organisers at 14:25 with the words "error and pairing redo?"
 
-He went down to the playing area at about 14:55. Many players were still standing around talking and the pairings had not changed, so he assumed the round was waiting for a new list. He went back to his hotel room, in the same building, and refreshed the page every two minutes. He also had an AI assistant checking it every five.
+He went down to the playing area at about 14:55. Many players were still standing around talking and the pairings had not changed, so he assumed the round was waiting for a new list.
+
+He went back to his hotel room, in the same building, and refreshed the page every two minutes. He also had an AI assistant checking it every five.
 
 **The round had started without him**
 
-At about 15:50 he went down again and found the games under way, with the old pairings still on the wall. His own game had been lost by default, because the tournament allows players to be at most 30 minutes late.
+At about 15:50 he went down again and found the games under way, with the old pairings still on the wall. His own game had been lost by default, because the tournament allows players to be at most 30 minutes late, one of the [rules that surprise online players](/articles/over-the-board-rules/).
 
 By his record, the corrected pairings appeared online at 16:13. Zhukenov was gone from the list and Saine had moved from board 12 to board 11. Zhukenov is in the main Rilton Cup, where the results show him losing his first-round game.
 
-The chief arbiter, Jonas Sandbom, upheld the default and told Saine he could appeal. [FIDE's Laws of Chess](https://handbook.fide.com/chapter/E012023) say a player who arrives after the default time "shall lose the game unless the arbiter decides otherwise", and Saine built his case on those last five words. He also admitted that it "would have been prudent" to ask an arbiter before going back upstairs.
+The chief arbiter, Jonas Sandbom, upheld the default and told Saine he could appeal.
+
+[FIDE's Laws of Chess](https://handbook.fide.com/chapter/E012023) say a player who arrives after the default time "shall lose the game unless the arbiter decides otherwise", and Saine built his case on those last five words. He also admitted that it "would have been prudent" to ask an arbiter before going back upstairs.
 
 **One game, two full points**
 
@@ -56,7 +60,9 @@ An appeals committee of three met the same evening. According to Saine, it first
 
 That is more than a game can normally give: a win is worth one point, and a draw half a point each. Here two players share two points from a game nobody played.
 
-Saine calls it "maybe one of a kind", but the same results page has a similar case. Peter Mittelberger of Austria and Alif Mikhael Azmir of Malaysia were due to meet on board 7, according to the pairing sheet in Saine's appeal. They too are listed as not paired, with a full point each. The page gives no reason.
+Saine calls it "maybe one of a kind", but the same results page has a similar case. Peter Mittelberger of Austria and Alif Mikhael Azmir of Malaysia were due to meet on board 7, according to the pairing sheet in Saine's appeal.
+
+They too are listed as not paired, with a full point each. The page gives no reason.
 
 **What the point is worth**
 

@@ -14,6 +14,7 @@ aliases:
   - "V Pranav"
   - "Pranav V"
 highlights:
+  - "2026 World Rapid Champion"
   - "2025 World Junior Champion"
   - "Double gold at the 2024 World Youth Rapid and Blitz (under-18)"
   - "Won the 2024 Chennai Grand Masters Challengers"
@@ -28,10 +29,12 @@ image:
   credit: "Kreymer, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3APranavVenkatesh_2022.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2026-12-29"
 ---
 
-The 2025 World Junior Champion. Pranav won the title in Montenegro with 9/11, becoming only the fourth Indian to do so, after Viswanathan Anand, Pentala Harikrishna and Abhijeet Gupta.
+The 2026 World Rapid Champion. Seeded 45th in Istanbul, Pranav went unbeaten with 10/13 and beat Praggnanandhaa Rameshbabu in the last round, becoming the second Indian to win the title after Viswanathan Anand.
+
+He was already the 2025 World Junior Champion, having won that title in Montenegro with 9/11, becoming only the fourth Indian to do so, after Viswanathan Anand, Pentala Harikrishna and Abhijeet Gupta.
 
 The Bengaluru grandmaster, born in 2006, earned the title in 2022. In December 2024 he won both the under-18 rapid and blitz world youth titles, dropping just two blitz games, and he won the 2024 Chennai Grand Masters Challengers to earn a place in the main event.
 

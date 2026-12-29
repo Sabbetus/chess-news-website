@@ -34,4 +34,4 @@ One of the strongest classical players of the modern era. Caruana's peak rating 
 
 Born in Miami to Italian parents and raised in Brooklyn, he became a grandmaster at 14 and played for Italy for a decade, winning four Italian titles, before returning to the U.S. federation in 2015. His 3098 performance at the 2014 Sinquefield Cup is still the best ever recorded at elite level.
 
-He won the 2018 Candidates and drew all twelve classical games of the title match against Carlsen, losing only in rapid tiebreaks. He has qualified for every Candidates since, including 2026, and is the reigning U.S. champion.
+He won the 2018 Candidates and drew all twelve classical games of the title match against Carlsen, losing only in rapid tiebreaks. He has qualified for every Candidates since, including 2026, and won the U.S. Championship four years in a row, from 2022 to 2025.
