@@ -2,6 +2,7 @@
 title: "Torch Beats Stockfish in 500-Game Final, Ending a Six-Year Winning Run"
 searchTitle: "Torch Beats Stockfish: Computer Chess Championship 2026 Final"
 publishDate: "2026-12-29"
+publishedAt: "2026-12-29T12:10:15Z"
 sourceName: "Attacking Chess"
 sourceUrl: "https://www.attackingchess.com/torch-overtakes-stockfish-ccc-26-rapid/"
 additionalSources:
