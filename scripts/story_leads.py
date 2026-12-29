@@ -6,8 +6,7 @@ pipeline and prints the posts to its log; the morning review picks at most
 one story a day, checks it against the person's own words or a second source,
 and writes it by hand (rule in CLAUDE.md). Nothing here writes an article.
 
-X: the followed accounts plus the wider list in data/story-sources.json,
-through fxtwitter (it answers GitHub's runners, not our sessions). Reddit and
+X: the wider list in data/story-sources.json, half of it each day, through fxtwitter (it answers GitHub's runners, not our sessions). Reddit and
 Threads: Apify, whose free plan is shared with another project, so each run
 has a cost cap and nothing starts once the month's usage passes a limit, or
 when the usage can't be read. Every source is best effort.
@@ -32,7 +31,11 @@ MIN_CHARS = 60
 MAX_TEXT = 420
 MAX_PER_ACCOUNT = 6
 MAX_X_POSTS = 170
-X_MINUTES = 10  # a slow mirror must not cost the posts already read
+X_MINUTES = 15
+# The mirror answers only some requests when there are many (2026-12-29: 19 of
+# 96 accounts, FIDE's own among the silent), so silent accounts are asked again
+# in later passes until the time is up.
+X_PAUSE = 6
 
 
 def fetch_once(handle: str) -> list[dict]:
@@ -44,34 +47,44 @@ def fetch_once(handle: str) -> list[dict]:
         return []
 
 
-def x_posts(handles: list[str], fetch=fetch_once, pause: float = x_watch.PAUSE_SECONDS) -> tuple[list[dict], list[str]]:
+def todays_handles(wide: list[str], day: int) -> list[str]:
+    """Half of the wide list, the other half tomorrow. The accounts of
+    data/x-accounts.json are not read here: the daily pipeline reads them and
+    saves their posts in data/x-posts.json."""
+    known = {a["handle"].lower() for a in x_watch.load_accounts()}
+    return [h for i, h in enumerate(h for h in wide if h.lower() not in known) if i % 2 == day % 2]
+
+
+def x_posts(handles: list[str], fetch=fetch_once, pause: float = X_PAUSE, minutes: float = X_MINUTES,
+            passes: int = 6) -> tuple[list[dict], list[str]]:
     """The window's posts, own, reposted and quoted, most liked first, and the
-    accounts that returned nothing at all."""
+    accounts that never answered."""
     cutoff = time.time() - WINDOW_HOURS * 3600
-    best, silent = {}, []
-    stop = time.time() + X_MINUTES * 60
-    for i, handle in enumerate(handles):
-        if time.time() > stop:
-            print(f"Stopped after {X_MINUTES} minutes: {len(handles) - i} account(s) not read.")
+    stop = time.time() + minutes * 60
+    best, waiting = {}, list(handles)
+    for _ in range(passes):
+        silent = []
+        for handle in waiting:
+            raw = fetch(handle) if time.time() < stop else []
+            if not raw:
+                silent.append(handle)
+            likes = {}
+            for item in raw:
+                for post in (item, item.get("quote")):
+                    if isinstance(post, dict) and post.get("id"):
+                        likes[str(post["id"])] = int(post.get("likes") or 0) + 2 * int(post.get("replies") or 0)
+            posts = [p for p in x_watch.normalize(raw, {"handle": handle, "kind": "person"})
+                     if p["ts"] >= cutoff and len(p["text"]) >= MIN_CHARS]
+            for p in posts:
+                p["heat"] = likes.get(p["id"], 0)
+            for p in sorted(posts, key=lambda p: -p["heat"])[:MAX_PER_ACCOUNT]:
+                best.setdefault(p["id"], p)
+            if time.time() < stop:
+                time.sleep(pause)
+        waiting = silent
+        if not waiting or time.time() >= stop:
             break
-        if i:
-            time.sleep(pause)
-        raw = fetch(handle)
-        if not raw:
-            silent.append(handle)
-            continue
-        likes = {}
-        for r in raw:
-            for post in (r, r.get("quote")):
-                if isinstance(post, dict) and post.get("id"):
-                    likes[str(post["id"])] = int(post.get("likes") or 0) + 2 * int(post.get("replies") or 0)
-        posts = [p for p in x_watch.normalize(raw, {"handle": handle, "kind": "person"})
-                 if p["ts"] >= cutoff and len(p["text"]) >= MIN_CHARS]
-        for p in posts:
-            p["heat"] = likes.get(p["id"], 0)
-        for p in sorted(posts, key=lambda p: -p["heat"])[:MAX_PER_ACCOUNT]:
-            best.setdefault(p["id"], p)
-    return sorted(best.values(), key=lambda p: -p["heat"])[:MAX_X_POSTS], silent
+    return sorted(best.values(), key=lambda p: -p["heat"])[:MAX_X_POSTS], waiting
 
 
 def month_usage(token: str) -> float | None:
@@ -128,9 +141,10 @@ def line(item: dict) -> str | None:
 
 def main() -> None:
     sources = json.loads(SOURCES_PATH.read_text())
-    handles = list(dict.fromkeys([a["handle"] for a in x_watch.load_accounts()] + sources["x"]))
+    now = datetime.now(timezone.utc)
+    handles = todays_handles(sources["x"], now.toordinal())
     token = os.environ.get("APIFY_TOKEN", "").strip()
-    weekday = datetime.now(timezone.utc).weekday()
+    weekday = now.weekday()
     used = month_usage(token) if token else None
     for name in ("reddit", "threads"):
         print(f"\n=== {name.upper()} ===")

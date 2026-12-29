@@ -470,9 +470,9 @@
   call: visitors matter, not impressions, and People articles bring 1.7
   Google clicks each against 0.3 for results reports). The morning check
   starts "Story leads" (story-leads.yml) together with the daily pipeline
-  and reads its log: posts from X (the reaction list plus the wider list in
-  data/story-sources.json, which is never used for reactions or quotes in the
-  drafts), r/chess (daily) and a few chess accounts on Threads (Mon, Wed, Fri)
+  and reads its log together with data/x-posts.json from the batch: posts
+  from X (the wide list in data/story-sources.json, half each day, never used
+  for reactions or quotes in the drafts), r/chess (daily) and a few chess accounts on Threads (Mon, Wed, Fri)
   through Apify. Pick at
   most one story the news sites haven't covered -- people, disputes, money,
   the odd and surprising -- and none on a day without a good one. Check it

@@ -31,8 +31,20 @@ def test_blocked_names_never_reach_the_leads():
 
 def test_x_posts_come_most_liked_first_and_name_silent_accounts():
     data = {"a": [raw("1", "one", 5, "a"), raw("2", "two", 50, "a")], "b": []}
-    posts, silent = sl.x_posts(["a", "b"], fetch=data.get, pause=0)
+    posts, silent = sl.x_posts(["a", "b"], fetch=data.get, pause=0, passes=2)
     assert [p["id"] for p in posts] == ["2", "1"] and silent == ["b"]
+
+
+def test_silent_accounts_are_asked_again():
+    answers = {"a": [[], [raw("1", "one", 5, "a")]]}
+    posts, silent = sl.x_posts(["a"], fetch=lambda h: answers[h].pop(0), pause=0)
+    assert [p["id"] for p in posts] == ["1"] and silent == []
+
+
+def test_each_wide_account_is_read_every_second_day_and_no_followed_one(monkeypatch):
+    monkeypatch.setattr(sl.x_watch, "load_accounts", lambda: [{"handle": "fide_chess"}])
+    wide = ["a", "b", "c", "FIDE_chess"]
+    assert sl.todays_handles(wide, 0) == ["a", "c"] and sl.todays_handles(wide, 1) == ["b"]
 
 
 def score(title):
