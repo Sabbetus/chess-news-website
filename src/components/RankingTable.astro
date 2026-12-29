@@ -147,4 +147,14 @@ const fold = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').t
       color: var(--ink-soft);
     }
   }
+  /* No underlines in the list (user's call, 2026-12-29): every name links. */
+  .data-table .player a {
+    text-decoration: none;
+    border-bottom: 0;
+  }
+  .data-table .player a:hover,
+  .data-table .player a:focus-visible {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+  }
 </style>
