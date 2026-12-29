@@ -2,6 +2,7 @@
 title: "The Chess Nerd Was Forfeited at the Rilton Cup, Then Got a Full Point on Appeal"
 searchTitle: "The Chess Nerd's Rilton Cup Forfeit and Appeal, Explained"
 publishDate: "2026-12-29"
+publishedAt: "2026-12-29T08:08:35Z"
 sourceName: "Zachary Saine on X"
 sourceUrl: "https://x.com/thechessnerd/status/2137331399594279151"
 lens: "drama"

@@ -2,6 +2,7 @@
 title: "Chess Tournament Rules Every Online Player Should Know"
 searchTitle: "Chess Tournament Rules Every Online Player Should Know"
 publishDate: "2026-12-29"
+publishedAt: "2026-12-29T08:08:35Z"
 sourceName: "FIDE Laws of Chess"
 sourceUrl: "https://handbook.fide.com/chapter/E012023"
 continent: "global"
