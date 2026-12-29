@@ -71,9 +71,9 @@ def month_usage(token: str) -> float | None:
         return None
 
 
-def due(source: dict, used: float | None, weekday: int) -> str:
+def due(source: dict, used: float | None, weekday: int, any_day: bool = False) -> str:
     """Why a paid source is skipped today; "" when it runs."""
-    if weekday not in source["days"]:
+    if weekday not in source["days"] and not any_day:
         return "not one of its days"
     if used is None:
         return "month's usage unknown"
@@ -120,7 +120,7 @@ def main() -> None:
     used = month_usage(token) if token else None
     for name in ("reddit", "threads"):
         print(f"\n=== {name.upper()} ===")
-        reason = "no APIFY_TOKEN" if not token else due(sources[name], used, weekday)
+        reason = "no APIFY_TOKEN" if not token else due(sources[name], used, weekday, os.environ.get("EVERY_SOURCE") == "true")
         if reason:
             print(f"Skipped: {reason}.")
             continue
@@ -136,6 +136,8 @@ def main() -> None:
     if token and used is not None:
         print(f"\nApify used this month before today's runs: ${used:.2f}")
 
+    if os.environ.get("SKIP_X") == "true":
+        return
     print("\n=== X ===", flush=True)
     posts, silent = x_posts(handles)
     print(f"{len(posts)} post(s) from {len(handles) - len(silent)}/{len(handles)} account(s). Silent: {', '.join(silent) or 'none'}")

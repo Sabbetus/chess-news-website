@@ -20,6 +20,7 @@ def raw(id_, text, likes=0, author="someone"):
 def test_paid_sources_stop_at_the_month_limit_or_when_usage_is_unknown():
     assert sl.due(SOURCE, 1.0, 0) == ""
     assert sl.due(SOURCE, 4.0, 0) and sl.due(SOURCE, None, 0) and sl.due(SOURCE, 1.0, 1)
+    assert sl.due(SOURCE, 1.0, 1, any_day=True) == "" and sl.due(SOURCE, 4.0, 1, any_day=True)
 
 
 def test_blocked_names_never_reach_the_leads():

@@ -5,6 +5,15 @@ name: Story leads (X, Reddit, Threads)
 # the log. No schedule: Apify's credit is only spent when someone reads it.
 on:
   workflow_dispatch:
+    inputs:
+      every_source:
+        description: Read every source today, also one that isn't due (spending limits still apply)
+        type: boolean
+        default: false
+      skip_x:
+        description: Leave out X (a quick test of Reddit and Threads)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -28,4 +37,6 @@ jobs:
       - name: Read the posts
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          EVERY_SOURCE: ${{ inputs.every_source }}
+          SKIP_X: ${{ inputs.skip_x }}
         run: python scripts/story_leads.py
