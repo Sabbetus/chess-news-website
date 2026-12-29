@@ -1,5 +1,6 @@
 """Standings on the pages of events being played (scripts/live_standings.py)."""
 
+import re
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -50,3 +51,33 @@ def test_every_listed_standings_link_is_a_chess_results_tournament():
         for s in ls.wanted(path.stem, None):
             assert "chess-results.com/tnr" in s["url"], path.name
     assert event_watch.live_events(date(2026, 12, 29))
+
+
+PAIRS = ("Bo.", "No.", "", "Name", "Rtg", "Pts.", "Result", "Pts.", "", "Name", "Rtg", "No.")
+DONE = ("1", "1", "GM", "A, B", "2600", "1", "½ - ½", "1", "GM", "C, D", "2500", "2")
+PLAYING = ("2", "3", "GM", "E, F", "2600", "1", "", "1", "GM", "G, H", "2500", "4")
+BYE = ("3", "5", "", "I, J", "2000", "0", "", "", "", "bye", "", "")
+UNPAIRED = ("4", "6", "", "K, L", "2000", "0", "", "", "", "not paired", "", "")
+
+
+def test_a_round_is_open_until_every_game_has_a_result():
+    assert ls.round_open(page("Round 3", DONE, PLAYING, BYE, head=PAIRS))
+    assert not ls.round_open(page("Round 3", DONE, BYE, UNPAIRED, head=PAIRS))
+
+
+def test_the_table_stays_on_the_last_completed_round(monkeypatch):
+    def site(pairings, latest):
+        row = ("1", "1", "", "GM", "A, B", "NOR", "2800", "2")
+
+        def get(url, **_):
+            rd = re.search(r"rd=(\d+)", url)
+            text = page("Round", *pairings, head=PAIRS) if "art=2" in url else page(f"Rank after Round {rd.group(1) if rd else latest}", row)
+            return type("R", (), {"text": text, "raise_for_status": lambda self: None})()
+        monkeypatch.setattr(ls.requests, "get", get)
+
+    site([DONE, PLAYING], 3)
+    assert ls.read("https://chess-results.com/tnr1.aspx")["round"] == 2
+    site([DONE, BYE], 3)
+    assert ls.read("https://chess-results.com/tnr1.aspx")["round"] == 3
+    site([DONE, PLAYING], 1)
+    assert ls.read("https://chess-results.com/tnr1.aspx") is None

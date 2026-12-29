@@ -5,7 +5,7 @@ top 10 and our newest reports. Runs in deploy.yml before every build (the site
 rebuilds every hour or two) and writes data/live-standings.json, which is not
 committed. The tables are Chess-Results' own, in its tiebreak order: those
 listed in the page's `nextEdition.standings` ({label, url}), else the event's
-one tournament. A table that can't be read is taken from the published site
+one tournament, after the last round whose games all have a result. A table that can't be read is taken from the published site
 when that copy is under MAX_AGE_HOURS old; with nothing at all the page simply
 shows no table. Never fails a build.
 """
@@ -64,14 +64,42 @@ def parse(page: str) -> dict | None:
     return {"round": int(m.group(2)), "final": m.group(1) == "Final Ranking", "rows": out}
 
 
+def round_open(page: str) -> bool:
+    """True while a pairings page has a game without a result. A bye or an
+    unpaired player has none either, and doesn't count."""
+    rows = event_watch.table_rows(page)
+    head = next((r for r in rows if "Result" in r and r.count("Pts.") == 2), None)
+    if not head:
+        return False
+    result = head.index("Result")
+    for r in rows[rows.index(head) + 1:]:
+        if len(r) != len(head) or not r[0].isdigit():
+            continue
+        if not r[result] and any(c.isalpha() for c in "".join(r[result + 1:])) \
+                and not {"bye", "not paired"} & set(r):
+            return True
+    return False
+
+
 def read(url: str) -> dict | None:
+    """The table after the last completed round: Chess-Results ranks a round
+    while its games are still going (user's call, 2026-12-29)."""
     tnr = re.search(r"tnr(\d+)", url)
     if not tnr:
         return None
-    r = requests.get(f"https://chess-results.com/tnr{tnr.group(1)}.aspx?lan=1&art=1&zeilen=99999",
-                     headers=event_watch.HEADERS, timeout=30)
-    r.raise_for_status()
-    return parse(r.text)
+
+    def get(query: str) -> str:
+        r = requests.get(f"https://chess-results.com/tnr{tnr.group(1)}.aspx?lan=1&{query}&zeilen=99999",
+                         headers=event_watch.HEADERS, timeout=30)
+        r.raise_for_status()
+        return r.text
+
+    table = parse(get("art=1"))
+    if not table or not round_open(get(f"art=2&rd={table['round']}")):
+        return table
+    last = table["round"] - 1
+    earlier = parse(get(f"art=1&rd={last}")) if last else None
+    return earlier if earlier and earlier["round"] == last else None
 
 
 def published(now: datetime) -> dict:

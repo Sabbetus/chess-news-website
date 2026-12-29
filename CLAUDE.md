@@ -505,7 +505,9 @@
 - **Event pages change while the event is on** (user's call, 2026-12-29):
   "On now", the current top 10 and our four newest reports come first
   (src/components/EventLive.astro). deploy.yml reads the standings from
-  Chess-Results before every build (scripts/live_standings.py). An event with
+  Chess-Results before every build (scripts/live_standings.py), always after
+  the last round with every result in, never a round still being played
+  (user's call, 2026-12-29). An event with
   one tournament needs only its `resultsUrl`; one with sections gets
   `nextEdition.standings` ({label, url}, main section first) from the morning
   review when it starts -- event_watch.py says when it is missing. Team
