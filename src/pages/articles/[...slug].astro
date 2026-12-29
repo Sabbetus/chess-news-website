@@ -361,9 +361,15 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
     text-decoration-color: var(--rule);
     text-underline-offset: 3px;
   }
-  /* Guides' tables hold words, not standings: every column reads left. */
+  /* Guides' tables hold words, not standings: every column reads left, and
+     the text wraps instead of running off a phone's screen. */
+  .guide .story-body :global(table) {
+    display: table;
+  }
   .guide .story-body :global(td),
   .guide .story-body :global(th) {
+    white-space: normal;
+    vertical-align: top;
     text-align: left !important;
   }
   /* The answer up front in our How chess works guides (user's call,
@@ -409,7 +415,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
     width: 100%;
     margin: 1.6em 0;
     border-collapse: collapse;
-    font-size: 15.5px;
+    font-size: 18px;
     font-variant-numeric: tabular-nums;
   }
   .story-body :global(th),
@@ -420,7 +426,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
   }
   .story-body :global(th) {
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 11.5px;
+    font-size: 12px;
     letter-spacing: 0.03em;
     text-transform: uppercase;
     color: var(--ink-soft);
@@ -443,7 +449,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
   }
   @media (max-width: 480px) {
     .story-body :global(table) {
-      font-size: 14px;
+      font-size: 17px;
     }
     .story-body :global(th),
     .story-body :global(td) {

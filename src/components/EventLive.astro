@@ -54,8 +54,7 @@ const someOpen = tables.some((t) => !t.final);
                       <td class="num">{r.rank}</td>
                       <td>
                         {r.title && <span class="title">{r.title}</span>}{' '}
-                        {page ? <a href={`/players/${page.slug}/`}>{page.name}</a> : r.name}{' '}
-                        <abbr class="fed" title={federationName(r.fed)}>{r.fed}</abbr>
+                        {page ? <a href={`/players/${page.slug}/`}>{page.name}</a> : r.name}{'\u00a0'}<abbr class="fed" title={federationName(r.fed)}>{r.fed}</abbr>
                       </td>
                       <td class="num rating">{r.rating}</td>
                       <td class="num points">{r.points}</td>
@@ -130,11 +129,11 @@ const someOpen = tables.some((t) => !t.final);
     font-size: 23px;
     margin: 20px 0 0;
   }
-  .after { margin: 2px 0 8px; color: var(--ink-soft); font-size: 15px; }
+  .after { margin: 2px 0 8px; color: var(--ink-soft); }
   .live-tables.many { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 0 28px; }
   .live-tables > * { min-width: 0; }
   .live-tables summary { cursor: pointer; padding: 14px 0 6px; font-weight: 600; }
-  .title, .fed { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--ink-soft); text-decoration: none; }
+  .title, .fed { font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ink-soft); text-decoration: none; }
   .points { font-weight: 600; }
   /* No underlines (user's call, 2026-12-29): green names have a page, black ones don't. */
   .live .data-table td a { text-decoration: none; }
@@ -146,7 +145,8 @@ const someOpen = tables.some((t) => !t.final);
   .many .rating { display: none; }
   @media (max-width: 640px) {
     .live { padding: 16px 14px 18px; }
-    .rating { display: none; }
+    /* No title either, so the country code stays beside the name. */
+    .rating, .title { display: none; }
   }
   .live-news ul {
     list-style: none;

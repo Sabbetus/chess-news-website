@@ -32,7 +32,7 @@
   margin: 0 0 12px;
 }
 .hub-lede {
-  font-size: 15.5px;
+  font-size: 17px;
   line-height: 1.55;
   color: var(--ink-soft);
   margin: 0;
@@ -70,7 +70,7 @@
   padding: 18px 20px;
   background: var(--paper-raised);
   border-radius: 3px;
-  font-size: 16px;
+  font-size: 17px;
 }
 .facts dt {
   font-family: 'IBM Plex Mono', monospace;
@@ -98,7 +98,7 @@
 .highlights {
   margin: 0;
   padding-left: 1.2em;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.6;
 }
 .highlights li {
@@ -134,12 +134,13 @@
 .data-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 15px;
+  /* Same as the article text, on phones too (user's call, 2026-12-29). */
+  font-size: 18px;
 }
 .data-table th {
   text-align: left;
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-soft);
@@ -159,9 +160,6 @@
   overflow-x: auto;
 }
 @media (max-width: 640px) {
-  .data-table {
-    font-size: 14px;
-  }
   .data-table td,
   .data-table th {
     padding: 7px 6px;
@@ -173,7 +171,6 @@
   .facts {
     gap: 6px 12px;
     padding: 12px 12px;
-    font-size: 15px;
   }
   .facts dt {
     font-size: 11px;
@@ -188,4 +185,10 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--accent);
+}
+/* The narrowest phones: a step down, so no table needs sideways scrolling. */
+@media (max-width: 350px) {
+  .data-table {
+    font-size: 16px;
+  }
 }
