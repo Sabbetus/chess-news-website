@@ -957,6 +957,28 @@ def _top_player_in(title: str) -> bool:
     return any(tokens & words for tokens in _elite_name_tokens())
 
 
+# Interviews and personal stories (user's call, 2026-12-29: in Google's
+# numbers a People article got 1.7 clicks, a results report 0.3). It never
+# lifts a story past PEOPLE_CEILING, so an interview still sits below the
+# day's big results (user's call, 2026-12-17).
+PEOPLE_BONUS = 20
+PEOPLE_CEILING = 50
+PEOPLE_TITLE_RE = re.compile(
+    r"\binterview\b|\bopens? up\b|\bin conversation\b|\bportrait\b|\bmemoir\b|\bautobiography\b"
+    r"|['\u2019]s (?:former )?(?:coach|trainer|father|mother|parents|family)\b"
+    # "Sindarov's second", not "Sindarov's second consecutive win"
+    r"|['\u2019]s (?:former )?seconds?(?=\s*$|[,:;.?!]|\s(?:on|at|in|and|says|tells|reveals|explains)\b)"
+    r"|, \d{2}, on\b|\bon (?:quitting|leaving|losing|coaching|life)\b"
+    r"|: ?[\"\u201c]|\brefugees?\b",
+    re.IGNORECASE)
+
+
+def is_people_story(item: dict) -> bool:
+    title = item.get("title") or ""
+    return bool(PEOPLE_TITLE_RE.search(title)) and not (
+        FEATURE_EXCLUDE_TITLE_RE.search(title) or PRESS_ROUNDUP_RE.search(title))
+
+
 def score_item(item: dict) -> tuple[int, dict]:
     breakdown = {}
     # No base points for the source or the summary's length any more (user's
@@ -1074,6 +1096,11 @@ def score_item(item: dict) -> tuple[int, dict]:
         bonus = AGE_GROUP_FAST_WORLDS_BONUS if _FAST_RE.search(item.get("title") or "") else AGE_GROUP_WORLDS_BONUS
         if breakdown["keywords"] < bonus:
             breakdown["ageGroupWorlds"] = bonus
+
+    if not governance and is_people_story(item):
+        room = PEOPLE_CEILING - sum(breakdown.values())
+        if room > 0:
+            breakdown["people"] = min(PEOPLE_BONUS, room)
 
     raw_total = sum(breakdown.values())
     total = raw_total if anniversary else _apply_priority_band(raw_total, breakdown, governance)

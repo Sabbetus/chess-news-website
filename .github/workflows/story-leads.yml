@@ -1,0 +1,31 @@
+name: Story leads (X, Reddit, Threads)
+
+# Posts to find stories of our own in (scripts/story_leads.py; user's call,
+# 2026-12-29). The morning check starts it with the daily pipeline and reads
+# the log. No schedule: Apify's credit is only spent when someone reads it.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: story-leads
+  cancel-in-progress: false
+
+jobs:
+  leads:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.6.0
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: scripts/requirements.txt
+      - run: pip install -q -r scripts/requirements.txt
+      - name: Read the posts
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python scripts/story_leads.py

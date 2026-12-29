@@ -466,6 +466,31 @@
   full the plan is and what the API billed: the morning recap reports a move
   to the API and any failed subscription calls.
 
+- **One story of our own a day: two-week trial from 2026-12-29** (user's
+  call: visitors matter, not impressions, and People articles bring 1.7
+  Google clicks each against 0.3 for results reports). The morning check
+  starts "Story leads" (story-leads.yml) together with the daily pipeline
+  and reads its log: posts from X (the reaction list plus the wider list in
+  data/story-sources.json, which is never used for reactions or quotes in the
+  drafts), r/chess (daily) and Threads (Mon, Wed, Fri) through Apify. Pick at
+  most one story the news sites haven't covered -- people, disputes, money,
+  the odd and surprising -- and none on a day without a good one. Check it
+  against the person's own words or a second source, quote the original post,
+  give it a searchTitle and a photo, and score it by the usual rules, never
+  under the floor. A Reddit or Threads user's claim alone is never a source.
+  Private lives stay out (e.g. the Gukesh relationship talk); unproven
+  accusations go to the user first; the Karjakin block and the Russia rule
+  apply. It is published with the morning batch; the recap names it, the
+  leads passed over, and Apify's use this month (free plan, $5, shared with
+  the Nordic Chess Festival: Reddit stops at $4 used, Threads at $3).
+  12 January 2027: compare its clicks with the other articles and let the
+  user decide.
+- **People stories get +20** (user's call, 2026-12-29): interviews and
+  personal stories (selection.PEOPLE_TITLE_RE), but never lifted past 50, so
+  big results stay above them. Replayed on 203 candidates since mid-November:
+  eight matched, among them Gukesh's two interviews after the match (0 -> 20)
+  and those with Vidonyak and Vitiugov (15 -> 35).
+
 ## Clean-review streak tracker
 
 The user's long-term plan: once a full week of daily batches goes by with
