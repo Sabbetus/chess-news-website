@@ -446,7 +446,7 @@ nav.sections {
   flex-wrap: wrap;
   padding: 12px 0;
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 0.07em;
   text-transform: uppercase;
 }
@@ -513,7 +513,7 @@ nav.sub-sections {
   gap: 22px;
   padding: 0 0 12px;
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -624,7 +624,7 @@ nav.sub-sections a.on {
   }
   nav.sections .sub-menu a {
     padding: 9px 2px;
-    font-size: 11px;
+    font-size: 12px;
   }
   nav.sections .sub-menu a.on {
     border-bottom: 2px solid var(--accent);
