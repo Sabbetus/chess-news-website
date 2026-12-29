@@ -472,7 +472,8 @@
   starts "Story leads" (story-leads.yml) together with the daily pipeline
   and reads its log: posts from X (the reaction list plus the wider list in
   data/story-sources.json, which is never used for reactions or quotes in the
-  drafts), r/chess (daily) and Threads (Mon, Wed, Fri) through Apify. Pick at
+  drafts), r/chess (daily) and a few chess accounts on Threads (Mon, Wed, Fri)
+  through Apify. Pick at
   most one story the news sites haven't covered -- people, disputes, money,
   the odd and surprising -- and none on a day without a good one. Check it
   against the person's own words or a second source, quote the original post,

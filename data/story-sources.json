@@ -102,14 +102,24 @@
   "stopAtMonthlyUsd": 3.0,
   "maxRunUsd": 0.1,
   "input": {
-   "mode": "search",
-   "searchQueries": [
-    "chess"
+   "mode": "posts",
+   "usernames": [
+    "chesscom",
+    "gothamchess",
+    "annacramling",
+    "fide_chess",
+    "chessbaseindia",
+    "gmhikaru",
+    "magnus_carlsen",
+    "alexandrabotez",
+    "dinabelenkaya",
+    "susanpolgar"
    ],
-   "searchSort": "top",
-   "maxPosts": 30,
+   "maxPosts": 3,
    "postedAfter": "2 days",
+   "includeProfile": false,
    "includeViews": false
-  }
+  },
+  "_note": "Accounts, not the word 'chess': the first test (2026-12-29) returned crafts, memes and politics, no story."
  }
 }
