@@ -249,8 +249,10 @@
   source gave us a report, the review writes one itself from those results:
   always for the first round and the final result, and on the days between
   when there is a story (a new leader, an upset, a change at the top); a day
-  skipped is named in the recap with the reason. One article per event a
-  day. It says only what the results show (who beat whom, colours, ratings,
+  skipped is named in the recap with the reason. One round report per event a
+  day; a side story from the event (a dispute, a profile) doesn't count as
+  it, and a top seed held by a much lower-rated player is a story (user's
+  call, 2026-12-29, after Rilton round 2 was skipped). It says only what the results show (who beat whom, colours, ratings,
   scores, next pairings), nothing about how a game went unless we have its
   moves; source is the results page. Scored by the usual rules, never under
   the floor. The final result updates the event page (`eventResult`). Keep
@@ -583,7 +585,9 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 0.**
-- 2026-12-29: pending.
+- 2026-12-29: user found a missed problem (stays 0): no Rilton Cup round 2
+  report. I counted the Chess Nerd story as the event's article and passed
+  over the champion's draw with a 2388. Report added the same day.
 - 2026-12-28: user found missed problems (1 -> 0): the guide's HTML showed on
   the front page and Khagan Ahmad's chin was cut off. Everything else that
   day and night (calendar, event pages, story leads, story files, font sizes,
@@ -864,8 +868,8 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   appeal, the posts and Chess-Results. Guide: tournament rules. Dropped as
   covered: FIDE's Astana report. Not considered: Torch ending Stockfish's
   run in Chess.com's engine championship (0), the World Schools Team final
-  (Russia rule). No Rilton round 2 report: the event had its article for the
-  day. Minor: the headline used the same formula as Monday's ("Ahmad, 15 and
+  (Russia rule). Rilton round 2 was skipped at first, then written the same day
+  (25; user caught it). Minor: the headline used the same formula as Monday's ("Ahmad, 15 and
   Seeded 160th"), Giri's equipment complaint sat in the middle of the
   standings, "WACA" unexplained, a clumsy odds line, photo and board
   captions. Added: Carlsen's NRK reaction with its post. Player pages:
