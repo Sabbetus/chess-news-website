@@ -378,6 +378,10 @@ button:focus-visible {
   background: var(--teal-tint);
   color: var(--teal);
 }
+.lens-tag.learn {
+  background: var(--green-tint);
+  color: var(--green);
+}
 .lens-tag.people {
   background: var(--crimson-tint);
   color: var(--crimson);

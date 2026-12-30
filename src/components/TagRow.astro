@@ -1,17 +1,23 @@
 ---
 import { LENS_META, LENS_SLUGS, type Lens } from '../lib/lens';
 import { CONTINENT_META, type Continent } from '../lib/continent';
+import { GUIDES } from '../lib/guides';
 
 interface Props {
+  slug: string;
   lens?: Lens;
   continent: Continent;
 }
-const { lens, continent } = Astro.props;
-const lensMeta = lens ? LENS_META[lens] : null;
+const { slug, lens, continent } = Astro.props;
+// Learn guides have no lens: their tag leads to the list of all guides
+// (user's call, 2026-12-30).
+const isGuide = GUIDES.includes(slug);
+const lensMeta = lens && !isGuide ? LENS_META[lens] : null;
 const continentMeta = CONTINENT_META[continent];
 ---
 
 <div class="tag-row">
+  {isGuide && <a class="lens-tag learn" href="/learn/how-chess-works/">Learn</a>}
   {lensMeta && lens && (
     <a class={`lens-tag ${lensMeta.className}`} href={`/lens/${LENS_SLUGS[lens]}/`}>{lensMeta.label}</a>
   )}

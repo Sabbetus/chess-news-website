@@ -52,7 +52,7 @@ const pageTitle = page.currentPage === 1 ? 'All Articles | The Chess Herald' : `
               <a href={`/articles/${a.slug}/`}>{a.data.title}</a>
             </h2>
             <p>{excerptFrom(a.body, 160)}</p>
-            <TagRow lens={a.data.lens} continent={a.data.continent} />
+            <TagRow slug={a.slug} lens={a.data.lens} continent={a.data.continent} />
             <div class="byline">
               <span>{estimateReadMinutes(a.body)} min read</span>
               <span class="dot">&bull;</span>

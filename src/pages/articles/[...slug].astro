@@ -218,7 +218,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
 
     <div class="story-head">
       <h1>{article.data.title}</h1>
-      <TagRow lens={article.data.lens} continent={article.data.continent} />
+      <TagRow slug={article.slug} lens={article.data.lens} continent={article.data.continent} />
       <div class="byline">
         {allSources.length > 0 ? (
           <>
@@ -288,7 +288,7 @@ const endTweets = (article.data.tweetEmbeds ?? []).filter(
                 <h3>
                   <a href={`/articles/${a.slug}/`}>{a.data.title}</a>
                 </h3>
-                <TagRow lens={a.data.lens} continent={a.data.continent} />
+                <TagRow slug={a.slug} lens={a.data.lens} continent={a.data.continent} />
                 <div class="byline">
                   <span>{shortDateFmt(a.data.publishDate)}</span>
                 </div>

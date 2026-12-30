@@ -75,7 +75,7 @@ const dateFmt = (d: Date) => d.toLocaleDateString('en-US', { day: 'numeric', mon
               <a href={`/articles/${a.slug}/`}>{a.data.title}</a>
             </h2>
             <p>{excerptFrom(a.body, 160)}</p>
-            <TagRow lens={a.data.lens} continent={a.data.continent} />
+            <TagRow slug={a.slug} lens={a.data.lens} continent={a.data.continent} />
             <div class="byline">
               <span class="src">{sourceLabel(a.data)}</span>
               <span class="dot">&bull;</span>
