@@ -2,6 +2,7 @@
 title: "Xu Wins, Miezis Lets One Slip After a Queen Sacrifice in Stockholm"
 searchTitle: "Rilton Cup 2026/27 Round 3: Results, Standings and Pairings"
 publishDate: "2026-12-30"
+publishedAt: "2026-12-30T08:36:29Z"
 sourceName: "Chess-Results"
 sourceUrl: "https://chess-results.com/tnr1475608.aspx?lan=1&art=2&rd=3"
 lens: "results"
