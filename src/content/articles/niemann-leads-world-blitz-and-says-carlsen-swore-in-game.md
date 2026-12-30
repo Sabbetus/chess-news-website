@@ -1,6 +1,7 @@
 ---
 title: "Niemann Leads World Blitz and Says Carlsen Swore During Their Game"
 publishDate: "2026-12-30"
+publishedAt: "2026-12-30T08:33:12Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
 lens: "drama"

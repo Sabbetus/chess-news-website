@@ -1,6 +1,7 @@
 ---
 title: "Sindarov Got the Repetition Rule Wrong in His Title Match"
 publishDate: "2026-12-30"
+publishedAt: "2026-12-30T08:33:12Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/chess-rules-in-practice-part-1"
 lens: "historical-parallel"

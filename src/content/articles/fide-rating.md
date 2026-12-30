@@ -2,6 +2,7 @@
 title: "How to Get a FIDE Rating, Step by Step"
 searchTitle: "How to Get a FIDE Rating: Steps, Games Needed and Rules"
 publishDate: "2026-12-30"
+publishedAt: "2026-12-30T08:33:12Z"
 sourceName: "FIDE Rating Regulations"
 sourceUrl: "https://handbook.fide.com/chapter/B022024"
 additionalSources:
