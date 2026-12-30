@@ -2,6 +2,7 @@
 title: "Ivanchuk Wore a Haaland Shirt to the World Blitz and Got a Warning"
 searchTitle: "Vasyl Ivanchuk Warned Over Haaland Shirt at World Blitz 2026"
 publishDate: "2026-12-30"
+publishedAt: "2026-12-30T08:33:12Z"
 sourceName: "NRK"
 sourceUrl: "https://www.nrk.no/sport/mener-erling-braut-haaland-drakt-er-ulovlig_-_-veldig-uvanlig-1.18098901"
 additionalSources:
