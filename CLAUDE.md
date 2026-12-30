@@ -873,6 +873,7 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   World Blitz day one (Chess.com, FIDE and ChessBase merged, 90),
   ChessBase's repetition-rule column (80, rescored 15). Our own story:
   Ivanchuk's Haaland shirt (35, from NRK). By hand: Rilton Cup round 3 (25).
+  Rilton photo is Xu (Wikimedia refused Horvath's all morning).
   Guide: FIDE rating (FIDE's Assembly decided nothing on time controls).
   Dropped too: FIDE's World Schools Team final (Russia rule: Kurchatov
   School; FIDE's report never says the team is Russian, and Nielsen's
