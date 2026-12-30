@@ -1884,3 +1884,37 @@ def test_event_dates_lists_what_to_look_up(tmp_path):
                 "events": [{"start": "2027-10-05", "end": "2027-10-21", "name": "Champs", "place": "Saint Louis (tentative dates)"}]}
     names = [n for n, _ in to_check(date(2027, 2, 1), tmp_path, calendar)]
     assert names == ["Cup", "Champs", "Over"]
+
+
+def test_titled_tuesday_takes_no_points_from_a_passing_major_event():
+    import selection
+    score, parts = selection.score_item({
+        "sourceName": "Chess.com", "title": "Firouzja Final Titled Tuesday Victor Of 2026",
+        "summary": "Most of the world's top players spent December 29 at the FIDE World Blitz Championships, but the "
+                   "final Titled Tuesday was also on the menu. GM Alireza Firouzja scored 10/11 to win outright."})
+    assert parts["majorTournament"] == 0 and score < selection.MIN_PUBLISH_SCORE
+
+
+def test_a_teaching_series_is_a_column_not_a_live_event():
+    import selection
+    score, parts = selection.score_item({
+        "sourceName": "ChessBase", "title": "Chess rules in practice: Learning from common mistakes \u2013 Part 1",
+        "summary": "When breaches of the rules occur during the World Chess Championship match between Javokhir "
+                   "Sindarov and Gukesh Dommaraju, they are perhaps worth a closer look."})
+    assert parts["liveEvent"] == parts["eventPage"] == parts["followUp"] == 0
+    assert score == selection.FEATURE_BONUS
+
+
+def test_lichess_search_stops_for_the_run_when_still_refused(monkeypatch):
+    import lichess_game
+    from datetime import datetime, timezone
+    calls = []
+    refused = type("R", (), {"status_code": 429})()
+    monkeypatch.setattr(lichess_game.requests, "get", lambda *a, **k: calls.append(1) or refused)
+    monkeypatch.setattr(lichess_game.time, "sleep", lambda s: None)
+    monkeypatch.setattr(lichess_game, "_sibling_tours", lambda *a: [])
+    monkeypatch.setattr(lichess_game, "_search_blocked", False)
+    now = datetime.now(timezone.utc)
+    assert lichess_game._search_tours("Rilton Cup 2026", now) == []
+    assert lichess_game._search_tours("Gashimov Memorial 2026", now) == []
+    assert len(calls) == 2

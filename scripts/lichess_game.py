@@ -286,6 +286,7 @@ def find_game_near_round(rounds_newest_first: list[dict], index: int, player1: s
 
 # Lichess's documented pause after a 429.
 _RATE_LIMIT_WAIT = 60
+_search_blocked = False
 
 # Set by _pair_games: when a list, find_game_in_round only collects the
 # round's matching games into it.
@@ -621,10 +622,11 @@ def _sibling_tours(event: str, around: datetime) -> list[dict]:
 
 def _search_tours(event: str, around: datetime) -> list[dict]:
     """Broadcasts matching the event name and date, best name match first."""
+    global _search_blocked
     tours: list[dict] = []
     seen: set[str] = set()
     waited = False
-    for query in _search_queries(event):
+    for query in [] if _search_blocked else _search_queries(event):
         try:
             for _ in range(2):
                 response = requests.get(
@@ -641,6 +643,13 @@ def _search_tours(event: str, around: datetime) -> list[dict]:
                 waited = True
                 print(f"    lichess lookup: search rate-limited, waiting {_RATE_LIMIT_WAIT}s", file=sys.stderr)
                 time.sleep(_RATE_LIMIT_WAIT)
+            if getattr(response, "status_code", 200) == 429:
+                # Still refused after the pause: leave the search alone for
+                # the rest of the run and use the broadcasts already known
+                # (2026-12-30: the same refusal cost a minute eight times).
+                print("    lichess lookup: search still rate-limited, not searching again this run", file=sys.stderr)
+                _search_blocked = True
+                break
             response.raise_for_status()
             results = response.json().get("currentPageResults", [])
         except (requests.RequestException, ValueError) as exc:

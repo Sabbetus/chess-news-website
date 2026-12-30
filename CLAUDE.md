@@ -561,6 +561,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-27 | low | 2 | 3,893 | 4,162 | $0.44 | 0 | 3 |
 | 2026-12-28 | low | 2 | 4,095 | 4,622 | $0.49 | 0 | 5 |
 | 2026-12-29 | low | 1 | 4,779 | 4,923 | $0.37 (on the plan) | 0 | 4 |
+| 2026-12-30 | low | 4 | 4,458 | 4,598 | $0.84 (on the plan) | 0 | 5 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -587,6 +588,8 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 0.**
+- 2026-12-30: pending. The completed-rounds standings change was a new
+  request (29 December, after the review).
 - 2026-12-29: user found a missed problem (stays 0): no Rilton Cup round 2
   report. I counted the Chess Nerd story as the event's article and passed
   over the champion's draw with a 2388. Report added the same day.
@@ -861,7 +864,28 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 5 consecutive clean batches.**
+- **Current streak: 0 consecutive clean batches.**
+- 2026-12-30: drafts/2026-12-30 reset (streak 5 -> 0; user may rule it
+  minor). Cron run at 07:45, 41 minutes long (rate limits); X watch 6/29
+  (the story-leads run read 33/34). Reset: a scoring
+  bug drafted Titled Tuesday at 90, level with the World Blitz, on a passing
+  mention of that event (really 5, under the floor; dropped). Published:
+  World Blitz day one (Chess.com, FIDE and ChessBase merged, 90),
+  ChessBase's repetition-rule column (80, rescored 15). Our own story:
+  Ivanchuk's Haaland shirt (35, from NRK). By hand: Rilton Cup round 3 (25).
+  Guide: FIDE rating (FIDE's Assembly decided nothing on time controls).
+  Dropped too: FIDE's World Schools Team final (Russia rule: Kurchatov
+  School; FIDE's report never says the team is Russian, and Nielsen's
+  complaint about its federation uniforms went into the story file).
+  Minor: "in Game" headline, NRK's own check of the Carlsen footage and its
+  request for his side added, "I like this suit" (a shirt), board captions,
+  a muddled opening line. Checked: every claim against the sources, every
+  Ivanchuk and Rilton result against Chess-Results, the boards, photos,
+  14-day phrases, the built pages' automatic links. Fixed at the source: a
+  weekly online headline takes no major-event points; a teaching series
+  ("... Part 1") is a column; Lichess's search is left alone for the run
+  once it refuses after the pause; the X watch stops waiting for silent
+  accounts after four minutes.
 - 2026-12-29: drafts/2026-12-29 clean (streak 4 -> 5). Run started by the
   morning check (07:51); X watch 27/29; first batch on the Claude plan (no API
   bill, weekly quota 5%). One piece: World Rapid final day (Chess.com, FIDE

@@ -31,7 +31,9 @@ Haaland isn't a stranger to the chess world. The Norwegian striker is an [invest
 
 **"It is a football shirt"**
 
-The chief arbiter had no complaint about the design, only about where it was worn. "T-shirts and polo shirts are not allowed here. Only ordinary shirts are permitted," Ivan Syrovy told NRK. "It is a world championship. We are only giving him a warning now, and he won't come like this tomorrow."
+The chief arbiter had no complaint about the design, only about where it was worn. "T-shirts and polo shirts are not allowed here. Only ordinary shirts are permitted," Ivan Syrovy told NRK.
+
+"It is a world championship. We are only giving him a warning now, and he won't come like this tomorrow."
 
 When the reporter suggested that it was a very nice shirt, Syrovy agreed. "But it is a football shirt. And it doesn't fit our dress code here."
 

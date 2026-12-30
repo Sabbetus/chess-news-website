@@ -56,6 +56,20 @@ def load_accounts() -> list[dict]:
         return []
 
 
+# Reading every account takes about two minutes when they answer. Past this,
+# each silent account gets one try and no pause (2026-12-30: 23 of 29 silent
+# accounts took over ten minutes of the morning run).
+TIME_BUDGET_SECONDS = 240
+_started: float | None = None
+
+
+def _over_budget() -> bool:
+    global _started
+    if _started is None:
+        _started = time.monotonic()
+    return time.monotonic() - _started > TIME_BUDGET_SECONDS
+
+
 def _fetch(handle: str) -> list[dict]:
     for attempt in range(2):
         try:
@@ -66,6 +80,8 @@ def _fetch(handle: str) -> list[dict]:
                 return resp.json().get("results") or []
         except (requests.RequestException, ValueError):
             pass
+        if _over_budget():
+            break
         time.sleep(8 * (attempt + 1))
     return []
 

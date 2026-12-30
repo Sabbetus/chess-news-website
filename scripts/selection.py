@@ -298,6 +298,7 @@ PRESS_ROUNDUP_RE = re.compile(
     r"\b(press (review|round-?up)|media (review|round-?up)|look at the (international |world )?(press|media)"
     r"|what the (press|papers|media) (say|said|wrote)|in the (world )?press|press coverage|media coverage)\b",
     re.IGNORECASE)
+COLUMN_PART_RE = re.compile(r"[\u2013\u2014:,(-]\s*part (?:\d+|one|two|three|four|five)\)?\s*$", re.IGNORECASE)
 FEATURE_EXCLUDE_TITLE_RE = re.compile(r"\bR\d{1,2}\b|\bround \d+|\bday \d+", re.IGNORECASE)
 
 
@@ -314,6 +315,12 @@ def is_feature_story(item: dict) -> bool:
     title = item.get("title") or ""
     if FEATURE_EXCLUDE_TITLE_RE.search(title):
         return False
+    # An instalment of a teaching series is a column, whatever event its
+    # example comes from (2026-12-30: "Chess rules in practice ... Part 1"
+    # took the event-page, follow-up and live-event points of the title
+    # match that ended on 11 December, 80 in all).
+    if COLUMN_PART_RE.search(title):
+        return True
     # "US Championships: So and Liang remain perfect" has the profile shape
     # but names an event, not a person (caught live 2026-10-11).
     if _mentions_major_event(title.split(":", 1)[0].lower()):
@@ -1032,6 +1039,11 @@ def score_item(item: dict) -> tuple[int, dict]:
         # A passing mention of another event (2026-12-12: "covered the last
         # game of the World Chess Championship") is not this event's page.
         breakdown["eventPage"] = 0
+        # Nor is it a result of that event (2026-12-30: "most of the top
+        # players spent December 29 at the World Blitz" gave Titled Tuesday
+        # the major-event result and 90 points).
+        if WEEKLY_ONLINE_RE.search(item.get("title") or ""):
+            breakdown["majorTournament"] = 0
         breakdown["weeklyOnline"] = WEEKLY_ONLINE_PENALTY
     live = (
         not (feature or governance or weekly)
