@@ -378,9 +378,10 @@ button:focus-visible {
   background: var(--teal-tint);
   color: var(--teal);
 }
+/* Solid, not tinted: pale green sat too close to the Money tag's teal. */
 .lens-tag.learn {
-  background: var(--green-tint);
-  color: var(--green);
+  background: var(--green);
+  color: var(--paper);
 }
 .lens-tag.people {
   background: var(--crimson-tint);
