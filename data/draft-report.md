@@ -1,12 +1,11 @@
-Drafted 1 of 1 selected item(s).
+Drafted 4 of 4 selected item(s).
+
+**Quoted moves not in the game's main line** (side lines are expected; anything else is a typo to check):
+
+- sindarov-got-the-repetition-rule-wrong-in-his-title-match — 54.Kc3, 26.Nb5, 22.Nb5
 
 **Reactions from followed X accounts** (ADDED: check each sentence against its post and that the author is a party to the story; leads and opinions were not added -- add one by hand if it deserves it):
 
-- Pranav Venkatesh, 20 and Seeded 45th, Wins World Rapid Title — ADDED `@vishy64theking`: Anand is a former world champion (TOP NAME) and the predecessor the article compares Pranav with. The post goes beyond congratulations: it gives a verdict on the decisive game and adds two facts the article lacks, the WACA mentorship and the 4.5/5 finish. -- https://x.com/vishy64theking/status/2137592232421237089
-- Pranav Venkatesh, 20 and Seeded 45th, Wins World Rapid Title — ADDED `@anishgiri`: Giri is a TOP NAME and a player in the event, named in the standings. His complaint about the playing equipment is a pointed, reasoned view that the article does not cover. -- https://x.com/anishgiri/status/2137607983592784007
-- Pranav Venkatesh, 20 and Seeded 45th, Wins World Rapid Title — opinion, not added `@GMJacobAagaard`: GM Jacob Aagaard questions FIDE's cut from 15 to 13 rounds and says the winner played only one of the top 10 finishers, which weakens the title's credibility. -- https://x.com/GMJacobAagaard/status/2137781612867989963
-- Pranav Venkatesh, 20 and Seeded 45th, Wins World Rapid Title — opinion, not added `@leontxogarcia`: Journalist Leontxo García argues in El País that failing to retain the title counts as a failure for Carlsen, though it would be a success for anyone else. -- https://x.com/leontxogarcia/status/2137639718061830149
-
-**New on X about recent controversy pieces** (judge whether a follow-up piece is due):
-
-- astana-gets-the-2030-chess-olympiad-with-113-votes -- `@davidllada`: David Llada takes a side against the way Kazakhstan got the bid, citing conflicts of interest and electoral and safety concerns about a 2030 election there; the article does not include his position (marked lead only). https://x.com/davidllada/status/2137190726748279292
+- Niemann Leads World Blitz and Says Carlsen Swore in Game — lead, not quoted `@ChesscomNews`: Lei Tingjie won the Women's World Rapid title with a last-round win. The article mentions the new Open Rapid champion but not the women's champion, so it may be worth a line of background. It is not about the blitz or the Niemann complaint. -- https://x.com/ChesscomNews/status/2137573083657503210
+- Roman Shogdzhiev, 11, Helps Kurchatov Win World Schools Title — opinion, not added `@PHChess`: Peter Heine Nielsen asks FIDE's president why Kurchatov was allowed to play, alleging the school actively promotes Russia's war against Ukraine and that its team played a team from Sevastopol, in breach of the FIDE Charter. He is not a party or marked TOP NAME, so it can't be added, and the claims are unverified. The editor may want to check them and seek a response from FIDE and the school. -- https://x.com/PHChess/status/2137831009584594973
+- Roman Shogdzhiev, 11, Helps Kurchatov Win World Schools Title — opinion, not added `@PHChess`: Nielsen says the winners played in Chess Federation of Russia uniforms and logo while that federation is suspended, which he says breaches a CAS ruling and the FIDE Charter. This is a potentially significant eligibility controversy that the article doesn't mention and that is worth verifying independently. -- https://x.com/PHChess/status/2137861339783540822
