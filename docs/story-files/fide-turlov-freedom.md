@@ -12,6 +12,22 @@ several notes below add up to one clear story, with FIDE's side.
 
 ## Notes not used yet
 
+- **2026-12-29, own claim.** Peter Heine Nielsen writes that Kurchatov School, winner of
+  the FIDE World Schools Team Championship, played in the uniforms and logo of the
+  Chess Federation of Russia, which is suspended from FIDE, and that this breaches a
+  CAS verdict and the FIDE Charter. George Mastrokoukos adds that the sponsor's logo
+  (Freedom Holding) was displayed at the event.
+  https://x.com/PHChess/status/2137861339783540822
+  https://x.com/GMastrokoukos/status/2137867819912159298
+  FIDE's report names Freedom Holding as supporter; it doesn't name the
+  school's country or mention the suspension:
+  https://www.fide.com/kurchatov-school-wins-the-world-schools-team-championship-in-istanbul/
+  Needed: the CAS ruling's text on Russian teams, and FIDE's answer. The players
+  are children: the question is about FIDE, not about them.
+- **2026-12-29, confirmed (document).** FIDE's list of the Assembly's decisions: the
+  2027 budget and the 2030 Olympiad award were approved, and the Nordic Chess
+  Federation was admitted as an affiliated organisation. No vote counts are given.
+  https://www.fide.com/fide-extraordinary-general-assembly-2026-list-of-decisions/
 - **2026-12-27, own claim.** Panama's Luis Esquivel Golcher (quoted in our budget
   article) writes of keeping a hand raised throughout the Extraordinary General Assembly and never being given the floor,
   while federations supporting Turlov were given time to praise the president.
