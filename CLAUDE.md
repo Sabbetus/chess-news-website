@@ -273,7 +273,9 @@
 
 - **Plain words in headlines** (user's call, 2026-12-31, after "Mars
   Bodhana's Final"): no newspaper shorthand a non-native reader may not
-  know ("mars", "nixes", "woes", "vies"). "Spoils" instead of "mars".
+  know ("mars", "nixes", "woes", "vies"). "Mars" is banned
+  everywhere on the site (user's rule): scripts/wording.py turns it into
+  "spoils" and a test fails on any page that has it.
 
 - **Reviews check the built page's automatic player/event links too**
   (2026-11-17: "Magnus Carlsen Sanico", a namesake, linked to Carlsen's

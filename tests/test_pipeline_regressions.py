@@ -1692,6 +1692,16 @@ def test_edged_never_appears_on_the_site():
     assert not bad
 
 
+def test_mars_is_replaced_by_a_plain_word():
+    # User's rule, 2026-12-31. test_edged_never_appears checks every page.
+    import wording
+
+    assert wording.no_edged("Draw Claim Mars Bodhana's Final") == "Draw Claim Spoils Bodhana's Final"
+    assert wording.no_edged("a final marred by a dispute") == "a final spoiled by a dispute"
+    for ok in ("Dr Mehmet Mars Seven", "from Rosario to Mar del Plata", "mehmet.mars.seven@kcl.ac.uk"):
+        assert wording.no_edged(ok) == ok
+
+
 def test_undated_photo_from_commons_first_years_counts_as_old():
     # 2026-12-27: a 2000s photo of Humpy Koneru led a current story.
     assert images.player_page_photo("Humpy Koneru", set()) is None

@@ -48,7 +48,14 @@ def _bare(m: re.Match) -> str:
     return (m.group("to") or "") + ("Narrowly Beat" if w[0].isupper() else "narrowly beat")
 
 
+# "Mars" for spoils (user's rule, 2026-12-31: never anywhere). A person's
+# middle name (Mehmet Mars Seven) stays; so do place names (Mar del Plata).
+_MAR = {"mars": "spoils", "marred": "spoiled", "marring": "spoiling", "mar": "spoil"}
+_MAR_RE = re.compile(r"(?<![-/.@\w])(?<!Mehmet )(?:[Mm]ars|[Mm]arred|[Mm]arring|(?<=to )mar)(?![-@\w]|\.\w)")
+
+
 def _replace(text: str) -> str:
+    text = _MAR_RE.sub(lambda m: _case(_MAR[m.group(0).lower()], m.group(0)), text)
     return _BARE.sub(_bare, _VERB.sub(_verb, text))
 
 
