@@ -271,6 +271,10 @@
   rewrites it in every draft and a test fails on any page that has it;
   other people's quotes are left alone.
 
+- **Plain words in headlines** (user's call, 2026-12-31, after "Mars
+  Bodhana's Final"): no newspaper shorthand a non-native reader may not
+  know ("mars", "nixes", "woes", "vies"). "Spoils" instead of "mars".
+
 - **Reviews check the built page's automatic player/event links too**
   (2026-11-17: "Magnus Carlsen Sanico", a namesake, linked to Carlsen's
   page). The build links full names to our player and event pages; each
