@@ -12,6 +12,11 @@ several notes below add up to one clear story, with FIDE's side.
 
 ## Notes not used yet
 
+- **2026-12-30, own claim.** Peter Heine Nielsen writes that the president of the suspended
+  Chess Federation of Russia met the Kurchatov School team at the airport. He says FIDE
+  had let the team play on the basis that it had no connection with the federation.
+  https://x.com/PHChess/status/2138345300624585176
+  Needed: a photo or report of the airport meeting, and FIDE's answer.
 - **2026-12-29, own claim.** Peter Heine Nielsen writes that Kurchatov School, winner of
   the FIDE World Schools Team Championship, played in the uniforms and logo of the
   Chess Federation of Russia, which is suspended from FIDE, and that this breaches a

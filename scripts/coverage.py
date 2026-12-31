@@ -194,9 +194,13 @@ PREVIEW or announcement of an event (looking ahead: "returns on", "starts \
 tomorrow", "who is playing") when ANOTHER story in the same list already \
 reports that same event's RESULT -- a final result OR any round report of the \
 event (round 1 included). Once a round has been played, a preview or \
-"kicks off" piece is stale and should be dropped. A preview of a different \
+"kicks off" piece is stale and should be dropped. Also flag a report on an EARLIER \
+day or round of an event when another story in the list reports a LATER day or \
+round, or the final result, of the same event and covers the same section; a \
+joint report on the open and women's events covers both. A different \
 edition or a different event does not count. When unsure, do not flag it. \
-(Caught 2026-10-18: ChessBase's European Club Cup preview was kept alongside \
+(Caught 2026-12-31: the women's World Blitz day one report was drafted next to \
+the final result. Caught 2026-10-18: ChessBase's European Club Cup preview was kept alongside \
 Chess.com's round 1 report.)
 
 Answer with only a JSON object: {"stale_previews": [{"candidate": <number>, \
@@ -236,7 +240,7 @@ def drop_superseded_previews(client, scored: list[dict]) -> list[dict]:
         n, r = entry.get("candidate"), entry.get("result_candidate")
         if isinstance(n, int) and 1 <= n <= len(checked) and n != r:
             item = checked[n - 1]
-            print(f"  Dropping stale preview: {item['sourceName']}: {item['title']}")
+            print(f"  Dropping stale preview or earlier report: {item['sourceName']}: {item['title']}")
             print(f"      result already in today's batch: {entry.get('reason', '')}")
             drop_ids.add(id(item))
     return [item for item in scored if id(item) not in drop_ids]

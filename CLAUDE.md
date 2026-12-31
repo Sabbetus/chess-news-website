@@ -562,6 +562,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-28 | low | 2 | 4,095 | 4,622 | $0.49 | 0 | 5 |
 | 2026-12-29 | low | 1 | 4,779 | 4,923 | $0.37 (on the plan) | 0 | 4 |
 | 2026-12-30 | low | 4 | 4,458 | 4,598 | $0.84 (on the plan) | 0 | 5 |
+| 2026-12-31 | low | 2 | 4,234 | 5,146 | $0.47 (on the plan) | 1 | 4 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -587,9 +588,10 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 0.**
-- 2026-12-30: pending. The completed-rounds standings change was a new
-  request (29 December, after the review).
+- **Current review-acceptance streak: 1.**
+- 2026-12-31: pending.
+- 2026-12-30: accepted (no correction to the review, 0 -> 1). The Kurchatov
+  complaint was judged too thin for a piece; the Learn tag was a new request.
 - 2026-12-29: user found a missed problem (stays 0): no Rilton Cup round 2
   report. I counted the Chess Nerd story as the event's article and passed
   over the champion's draw with a 2388. Report added the same day.
@@ -865,6 +867,21 @@ clearly corrects the review, the streak moves on as proposed in the recap.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
 - **Current streak: 0 consecutive clean batches.**
+- 2026-12-31: drafts/2026-12-31 reset (streak stays at 0). Cron run at 07:47,
+  11 minutes; X watch 1/29 (fxtwitter silent). Resets: the World Blitz final
+  piece said Tsolakidou would have qualified "had Zhu lost" (had Tan lost); and
+  the women's day-one report was drafted next to the final result (dropped).
+  Published: World Blitz final (Chess.com, FIDE and ChessBase merged, 165).
+  By hand: Rilton Cup round 4 (25). Guide: first tournament. Minor: the
+  headline and opening left out Carlsen's tenth title, the board was game two
+  (now game three, the one with the draw claim), "converted nothing", "The
+  score flatters him". Added: Bodhana was winning when game one was drawn.
+  Event page: 2026 winners. Player pages: Carlsen, Zhu, Bodhana, Gurel,
+  Assaubayeva. Checked: every claim against the three sources, the finals and
+  all Rilton results against Lichess and Chess-Results, the boards, photos,
+  14-day phrases, the built pages' automatic links. Fixed at the source: the
+  same-batch check also drops an earlier day's report when a later one is in;
+  article text is read to 30,000 characters (Chess.com's was cut at 20,000).
 - 2026-12-30: drafts/2026-12-30 reset (streak 5 -> 0; user may rule it
   minor). Cron run at 07:45, 41 minutes long (rate limits); X watch 6/29
   (the story-leads run read 33/34). Reset: a scoring

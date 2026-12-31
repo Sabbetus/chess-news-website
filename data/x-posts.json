@@ -1,120 +1,9 @@
 {
- "readAt": "2026-12-30T08:00:46Z",
+ "readAt": "2026-12-31T07:56:15Z",
  "accounts": {
   "BruvschessMedia": [],
   "chessbaseindia": [],
-  "chesscom": [
-   {
-    "id": "2137961486006042827",
-    "url": "https://x.com/ChesscomNews/status/2137961486006042827",
-    "handle": "ChesscomNews",
-    "name": "Chess.com News",
-    "text": "Hans Niemann leads after day one, but Ediz Gurel and Jeffery Xiong are just a half-point behind! The top four players after 19 rounds will qualify for the knockout.\n\n#RapidBlitz",
-    "ts": 1798564714,
-    "quotable": false,
-    "via": "chesscom"
-   },
-   {
-    "id": "2137943353303982503",
-    "url": "https://x.com/chesscom/status/2137943353303982503",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "is it a strong pawn structure? no. but does it look cool? yes.",
-    "ts": 1798560391,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2137587666439057541",
-    "url": "https://x.com/ChesscomNews/status/2137587666439057541",
-    "handle": "ChesscomNews",
-    "name": "Chess.com News",
-    "text": "Congratulations to Pranav V, 2026 World Rapid Champion! He defeated Praggnanandhaa in the final round to finish on 10/13 and win €70,000!\n\n#RapidBlitz",
-    "ts": 1798475588,
-    "quotable": false,
-    "via": "chesscom"
-   },
-   {
-    "id": "2137570690073334269",
-    "url": "https://x.com/OnTheQueenside/status/2137570690073334269",
-    "handle": "OnTheQueenside",
-    "name": "Women's Chess Coverage",
-    "text": "Did that really just happen?! 🤯\n\nLei Tingjie is finally a World Champion!!! 🇨🇳🤩\n\nThe former World Championship runner-up in all formats is now the 2026 World Rapid Champion! 🏆🥇🥳🥳🥳\n\n📷: M Walusza",
-    "ts": 1798471541,
-    "quotable": true,
-    "via": "chesscom"
-   },
-   {
-    "id": "2137573083657503210",
-    "url": "https://x.com/ChesscomNews/status/2137573083657503210",
-    "handle": "ChesscomNews",
-    "name": "Chess.com News",
-    "text": "Congratulations to 2026 FIDE Women's World Rapid Chess Champion Lei Tingjie! After delivering on a must-win final game, she earns €40,000 and her first individual world title!\n\n#RapidBlitz",
-    "ts": 1798472111,
-    "quotable": false,
-    "via": "chesscom"
-   },
-   {
-    "id": "2137571982862364978",
-    "url": "https://x.com/chesscom/status/2137571982862364978",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "What is the RAREST move in chess?!",
-    "ts": 1798471849,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2137567218024263784",
-    "url": "https://x.com/ChesscomNews/status/2137567218024263784",
-    "handle": "ChesscomNews",
-    "name": "Chess.com News",
-    "text": "Lei Tingjie defeats Kateryna Lagno on demand and is the 2026 Women's Rapid World Champion! An incredibly tense final game!\n\n#RapidBlitz",
-    "ts": 1798470713,
-    "quotable": false,
-    "via": "chesscom"
-   },
-   {
-    "id": "2137528606825791516",
-    "url": "https://x.com/chesscom/status/2137528606825791516",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "Turkish legend and former Barcelona and Atleti player Arda Turan meets Real Madrid fan Magnus Carlsen 😭🐐",
-    "ts": 1798461507,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2137524389507670121",
-    "url": "https://x.com/chesscom/status/2137524389507670121",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "Khagan Ahmad is an International Master who leads the World Rapid Championship with an UNBEATEN RECORD! 🔥🔥\n\nThe 15-year-old started the tournament as the 160th highest-rated player, but has already defeated FIVE grandmasters.🤯",
-    "ts": 1798460502,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2137504619651547470",
-    "url": "https://x.com/chesscom/status/2137504619651547470",
-    "handle": "chesscom",
-    "name": "Chess.com",
-    "text": "The Queen has returned 🔥♟️",
-    "ts": 1798455788,
-    "quotable": false,
-    "via": null
-   },
-   {
-    "id": "2137488737491878108",
-    "url": "https://x.com/ChesscomNews/status/2137488737491878108",
-    "handle": "ChesscomNews",
-    "name": "Chess.com News",
-    "text": "Today will decide the 2026 Rapid World Champion! Games begin about one hour.\n\n#RapidBlitz",
-    "ts": 1798452002,
-    "quotable": false,
-    "via": "chesscom"
-   }
-  ],
+  "chesscom": [],
   "chessbase": [],
   "TarjeiJS": [],
   "davidllada": [],
@@ -137,6 +26,16 @@
   "humpy_koneru": [],
   "GMJuditPolgar": [],
   "PHChess": [
+   {
+    "id": "2138345300624585176",
+    "url": "https://x.com/PHChess/status/2138345300624585176",
+    "handle": "PHChess",
+    "name": "Peter Heine Nielsen",
+    "text": "The Russian 🇷🇺 school team, which FIDE allowed to play in the World School Championship, claiming it had no relation to the suspended Chess Federation of Russia 🇷🇺, was met by the Federation President at the airport.....  \n\n@FIDE_chess is a theatrical farce, respecting no rules.",
+    "ts": 1798656222,
+    "quotable": true,
+    "via": null
+   },
    {
     "id": "2138015185763799225",
     "url": "https://x.com/PHChess/status/2138015185763799225",
@@ -176,16 +75,6 @@
     "ts": 1798533606,
     "quotable": true,
     "via": null
-   },
-   {
-    "id": "2137639179182047280",
-    "url": "https://x.com/FIDE_chess/status/2137639179182047280",
-    "handle": "FIDE_chess",
-    "name": "International Chess Federation",
-    "text": "♟️🌍 WSTC Grand Final: Kurchatov and Wisdom to play for the world title\n\n🤩 A place in the final of the FIDE ISCF World Schools Team Championship 2026 came down to four games of blitz. Coaches and spectators gathered around the boards, and on the top board, FM Abdumajid Botiraliev delivered a checkmate with just 16 seconds remaining on his clock and four seconds on his opponent’s. His team, Wisdom School of Uzbekistan, defeated Gymnasium No. 50 of Minsk 3–1 in the tiebreak and will play for the world title tomorrow.\n\nRead more: https://www.fide.com/wstc-grand-final-kurchatov-and-wisdom-to-play-for-the-world-title/\n\n📷 Arlan Olzhabai",
-    "ts": 1798487870,
-    "quotable": false,
-    "via": "PHChess"
    }
   ],
   "GothamChess": [],
