@@ -2,6 +2,7 @@
 title: "Your First Chess Tournament: What to Bring and What to Expect"
 searchTitle: "Your First Chess Tournament: What to Bring and Expect"
 publishDate: "2026-12-31"
+publishedAt: "2026-12-31T08:03:30Z"
 sourceName: "FIDE Laws of Chess"
 sourceUrl: "https://handbook.fide.com/chapter/E012023"
 additionalSources:

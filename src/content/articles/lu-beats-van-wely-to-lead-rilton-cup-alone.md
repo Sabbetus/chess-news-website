@@ -2,6 +2,7 @@
 title: "Maximillian Lu Beats Van Wely to Lead the Rilton Cup Alone"
 searchTitle: "Rilton Cup 2026/27 Round 4: Results, Standings and Pairings"
 publishDate: "2026-12-31"
+publishedAt: "2026-12-31T08:03:30Z"
 sourceName: "Chess-Results"
 sourceUrl: "https://chess-results.com/tnr1475608.aspx?lan=1&art=2&rd=4"
 lens: "results"
