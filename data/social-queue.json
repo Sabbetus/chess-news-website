@@ -3319,5 +3319,32 @@
     "selectionScore": 35,
     "postedFacebookAt": "2026-12-30T10:34:04.968050+00:00",
     "postedThreadsAt": "2026-12-30T10:34:04.968050+00:00"
+  },
+  {
+    "slug": "first-chess-tournament",
+    "title": "Your First Chess Tournament: What to Bring and What to Expect",
+    "socialCopy": "Bring a pen, switch off the phone and don't leave when you lose. What to expect at your first chess tournament, round by round.",
+    "publishDate": "2026-12-31",
+    "selectionScore": 0,
+    "postedFacebookAt": null,
+    "postedThreadsAt": null
+  },
+  {
+    "slug": "carlsen-wins-tenth-world-blitz-as-faulty-draw-claim-mars-bodhana-final",
+    "title": "Carlsen Wins a Tenth World Blitz, Faulty Draw Claim Spoils Bodhana's Final",
+    "socialCopy": "An 11-year-old in a world final, and a draw claim that FIDE's own delegate says shouldn't have been accepted. Bodhana Sivanandan took silver in Istanbul, and Magnus Carlsen has ten World Blitz titles.",
+    "publishDate": "2026-12-31",
+    "selectionScore": 165,
+    "postedFacebookAt": "2026-12-31T09:18:12.548174+00:00",
+    "postedThreadsAt": "2026-12-31T09:18:12.548174+00:00"
+  },
+  {
+    "slug": "lu-beats-van-wely-to-lead-rilton-cup-alone",
+    "title": "Maximillian Lu Beats Van Wely to Lead the Rilton Cup Alone",
+    "socialCopy": "Maximillian Lu had half a minute left and Loek van Wely's king on the run. The American won, and he's the only player at the Rilton Cup with a perfect score.",
+    "publishDate": "2026-12-31",
+    "selectionScore": 25,
+    "postedFacebookAt": null,
+    "postedThreadsAt": null
   }
 ]
