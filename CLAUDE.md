@@ -875,7 +875,9 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   By hand: Rilton Cup round 4 (25). Guide: first tournament. Minor: the
   headline and opening left out Carlsen's tenth title, the board was game two
   (now game three, the one with the draw claim), "converted nothing", "The
-  score flatters him". Added: Bodhana was winning when game one was drawn.
+  score flatters him". Added: Bodhana was winning when game one was drawn, and FIDE's delegate
+  telling Reuters the claim should not have been accepted (from the leads run,
+  X 34/34). No own story: no lead was good enough.
   Event page: 2026 winners. Player pages: Carlsen, Zhu, Bodhana, Gurel,
   Assaubayeva. Checked: every claim against the three sources, the finals and
   all Rilton results against Lichess and Chess-Results, the boards, photos,

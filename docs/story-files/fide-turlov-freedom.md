@@ -12,6 +12,12 @@ several notes below add up to one clear story, with FIDE's side.
 
 ## Notes not used yet
 
+- **2026-12-31, reported.** The Chess Wire reports that FIDE rejected a protest by the
+  Ukrainian Chess Federation over Kurchatov School's entry, citing a post by Nielsen of
+  23 December. Nielsen is the Ukrainian federation's deputy for international affairs.
+  It found no public answer from FIDE, and has not checked the uniforms or the airport video.
+  https://thechesswire.com/news/kurchatov-school-world-schools-team-nielsen-russia/
+  Needed: the protest itself, FIDE's reply, and the CAS ruling.
 - **2026-12-30, own claim.** Peter Heine Nielsen writes that the president of the suspended
   Chess Federation of Russia met the Kurchatov School team at the airport. He says FIDE
   had let the team play on the basis that it had no connection with the federation.
