@@ -1,6 +1,7 @@
 ---
 title: "Carlsen Wins a Tenth World Blitz, Faulty Draw Claim Mars Bodhana's Final"
 publishDate: "2026-12-31"
+publishedAt: "2026-12-31T08:03:30Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships"
 lens: "drama"
