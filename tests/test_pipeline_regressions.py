@@ -1918,3 +1918,23 @@ def test_lichess_search_stops_for_the_run_when_still_refused(monkeypatch):
     assert lichess_game._search_tours("Rilton Cup 2026", now) == []
     assert lichess_game._search_tours("Gashimov Memorial 2026", now) == []
     assert len(calls) == 2
+
+
+def test_festival_banner_stays_out_of_the_short_answer_box():
+    # 2026-12-31: a guide's third paragraph was inside its short answer box.
+    import subprocess
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parent.parent
+    code = """
+import slot from './scripts/ncf-slot.mjs';
+const el=(tagName,...children)=>({type:'element',tagName,properties:{},children});
+const t=(value)=>({type:'text',value}); const p=()=>el('p',t('x'));
+const kids=[{type:'raw',value:'<div class="short-answer">'},el('p',el('strong',t('The short answer'))),
+  p(),p(),p(),p(),{type:'raw',value:'</div>'},p(),el('h2',t('A')),p(),el('h2',t('B')),p()];
+const tree={type:'root',children:kids}; slot()(tree,{path:'/src/content/articles/a.md'});
+const i=kids.findIndex(n=>n.properties?.className?.[0]==='ncf-slot');
+console.log(i>kids.findIndex(n=>n.value==='</div>'));
+"""
+    out = subprocess.run(["node", "--input-type=module", "-e", code], cwd=root, capture_output=True, text=True)
+    assert out.stdout.strip() == "true", out.stderr

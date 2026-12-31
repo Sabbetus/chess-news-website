@@ -6,7 +6,10 @@
 // a post or the board. The article page moves the banner into the slot.
 const MIN_PARAGRAPHS = 6;
 
+// Learn guides use real headings (h2) instead of bold lines, and open with a
+// "short answer" box the banner must stay out of (user's catch, 2026-12-31).
 function isHeading(n) {
+  if (n.type === 'element' && n.tagName === 'h2') return true;
   return n.type === 'element' && n.tagName === 'p' &&
     n.children?.filter((c) => !(c.type === 'text' && !c.value.trim())).length === 1 &&
     n.children.find((c) => c.type === 'element')?.tagName === 'strong';
