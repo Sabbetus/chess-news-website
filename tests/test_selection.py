@@ -148,6 +148,10 @@ def test_late_rating_list_source_dropped_when_we_covered_the_month():
     kept = selection.drop_covered_rating_lists([late, other, next_month], covered={"2026-12"})
     assert kept == [other, next_month]
     assert "2026-12" in selection.covered_rating_list_periods()
+    # Chess.com's January story went up late on 31 December (2027-01-01).
+    early = {"sourceName": "Chess.com", "title": "Carlsen Starts 18th Year As World No. 1: January 2027 FIDE Rating List", "summary": "", "publishedAt": "2026-12-31T22:08:00+00:00"}
+    assert selection.drop_covered_rating_lists([early], covered={"2026-12"}) == [early]
+    assert selection.drop_covered_rating_lists([early], covered={"2027-01"}) == []
 
 
 def test_lichess_search_drops_a_leading_sponsor():

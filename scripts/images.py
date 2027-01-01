@@ -1153,6 +1153,14 @@ def _download_bytes(url: str, retries: int = 3) -> bytes:
         # localize this way). Round-trip through unquote first so the
         # re-encoding starts from the real filename, not its escaped form.
         filename = urllib.parse.quote(urllib.parse.unquote(match.group(1)))
+        # Commons serves its standard thumbnail sizes even while it refuses
+        # the original and Special:FilePath (caught 2027-01-01).
+        original = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/(\w/\w\w)/[^/]+$", url.split("?")[0])
+        if original:
+            try:
+                return _fetch_bytes(f"{original[1]}/thumb/{original[2]}/{filename}/1280px-{filename}", retries=0)
+            except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError):
+                pass
         fallback_url = f"https://commons.wikimedia.org/wiki/Special:FilePath/{filename}?width={MASTER_MAX_WIDTH}"
         return _fetch_bytes(fallback_url, retries)
 

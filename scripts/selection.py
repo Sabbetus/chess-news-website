@@ -111,6 +111,22 @@ def covered_rating_list_periods() -> set[str]:
     return periods
 
 
+_LIST_MONTH_RE = re.compile(
+    r"\b(january|february|march|april|may|june|july|august|september|october|november|december)\s+(20\d{2})\b",
+    re.IGNORECASE,
+)
+
+
+def _rating_list_month(item: dict) -> str:
+    """The month of the list a story is about: the one its headline names,
+    else the month it came out. Chess.com's January 2027 story went up late
+    on 31 December and was dropped as December's (caught 2027-01-01)."""
+    m = _LIST_MONTH_RE.search(item.get("title") or "")
+    if m:
+        return datetime.strptime(f"{m.group(1).title()} {m.group(2)}", "%B %Y").strftime("%Y-%m")
+    return str(item.get("publishedAt") or "")[:7] or datetime.now(timezone.utc).strftime("%Y-%m")
+
+
 def drop_covered_rating_lists(items: list[dict], covered: set[str] | None = None) -> list[dict]:
     """A late source on a month's list we already wrote up is stale: dropped
     before drafting, not left to the model's duplicate check (user's call,
@@ -118,7 +134,7 @@ def drop_covered_rating_lists(items: list[dict], covered: set[str] | None = None
     covered = covered_rating_list_periods() if covered is None else covered
     kept = []
     for item in items:
-        month = str(item.get("publishedAt") or "")[:7] or datetime.now(timezone.utc).strftime("%Y-%m")
+        month = _rating_list_month(item)
         if is_rating_list_story(item) and month in covered:
             print(f"  Rating list already covered ({month}): {item['sourceName']}: {item['title']}")
             continue

@@ -1,12 +1,12 @@
 ---
-title: "Rilton Cup Draws 193 Players, El Llobregat Open A 186"
+title: "Rilton Cup Tops Europe's December List With 193 Players"
 publishDate: "2027-01-01"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/europe/"
 lens: "tournament-db"
 continent: "europe"
 selectionScore: 0
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "Europe's chess tournaments in December: Stockholm's Rilton Cup drew 193 players, Sant Boi's El Llobregat Open A 186, plus opens from Hastings to Skopje."
 metaDescription: "Europe's December 2026 chess tournaments: the Rilton Cup in Stockholm, El Llobregat Open, Hastings Masters, Skopje, Groningen and holiday opens."
 searchTitle: "Chess Tournaments in Europe, December 2026: Rilton Cup"
@@ -20,11 +20,11 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ASchachfiguren%2C_Bauern_--_2022_--_0022.jpg"
 ---
 
-Stockholm's [Rilton Cup 2026/2027](https://chesstournamentcalendar.com/tournament/rilton-cup-20262027-1475608/) drew 193 registered players, the biggest field among the December events picked out here. The classical tournament began on 27 December at the Scandic Continental and runs until 5 January.
+Stockholm's [Rilton Cup 2026/2027](https://chesstournamentcalendar.com/tournament/rilton-cup-20262027-1475608/) drew 193 registered players, the biggest field among the December events picked out here. The classical tournament began on 27 December at the Scandic Continental and runs until 5 January. [Three players share the lead](/articles/horvath-beats-lu-as-three-share-rilton-cup-lead/) after five rounds.
 
-At 10 days, it is also the longest on this list.
+At 10 days, the Rilton Cup is also the longest on this list.
 
-England's [Hastings Masters 2026-27](https://chesstournamentcalendar.com/tournament/hastings-masters-2026-27-1557340/) is still in progress too. It started on 28 December with 140 players and finishes on 5 January.
+England's [Hastings Masters 2026-27](https://chesstournamentcalendar.com/tournament/hastings-masters-2026-27-1557340/) is still in progress too. It started on 28 December with 140 players and finishes on 5 January. After four of the nine rounds, English grandmaster Shreyas Royal leads alone on 4/4, [half a point ahead of three players](https://chess-results.com/tnr1557340.aspx?lan=1&art=1&rd=4).
 
 **Earlier in the month**
 

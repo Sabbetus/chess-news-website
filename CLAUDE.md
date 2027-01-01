@@ -569,6 +569,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-29 | low | 1 | 4,779 | 4,923 | $0.37 (on the plan) | 0 | 4 |
 | 2026-12-30 | low | 4 | 4,458 | 4,598 | $0.84 (on the plan) | 0 | 5 |
 | 2026-12-31 | low | 2 | 4,234 | 5,146 | $0.47 (on the plan) | 1 | 4 |
+| 2027-01-01 | low | 1 | 2,687 | 3,120 | $0.18 (on the plan) | 0 | 1 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -580,6 +581,7 @@ The hand-run backfill logs no usage.
 | Date | Pipeline | Output tokens | Cost | Wrong facts | Text fixes |
 |---|---|---:|---:|---:|---:|
 | 2026-12-27 | Weekly recap | 2,840 | $0.041 | 0 | 4 |
+| 2027-01-01 | Rating-list piece | 3,135 | $0.040 | 0 | 3 |
 
 ### Review-acceptance streak (separate, user's rule 2026-10-06)
 
@@ -594,8 +596,11 @@ user approves the fixes themselves (user's rule, 2026-11-09).
 Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
-- **Current review-acceptance streak: 1.**
-- 2026-12-31: pending.
+- **Current review-acceptance streak: 0.**
+- 2027-01-01: pending.
+- 2026-12-31: user found missed problems (1 -> 0): "Mars" in a headline (now
+  banned) and, in the new guide, the festival banner inside the short-answer
+  box (fixed).
 - 2026-12-30: accepted (no correction to the review, 0 -> 1). The Kurchatov
   complaint was judged too thin for a piece; the Learn tag was a new request.
 - 2026-12-29: user found a missed problem (stays 0): no Rilton Cup round 2
@@ -872,7 +877,23 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 0 consecutive clean batches.**
+- **Current streak: 1 consecutive clean batch.**
+- 2027-01-01: drafts/2027-01-01 clean (streak 0 -> 1). Run started by the
+  morning check (07:52; 8 minutes; the cron came six minutes later and was
+  skipped). X watch 0/29 (the story-leads run read 33/34). Drafted: our own
+  January rating-list piece (100) and Europe's December calendar. By hand:
+  Rilton Cup round 5 (25). Our own story: FIDE's chief executive apologises for
+  the Bodhana ruling (52, from NRK and his post). Guide: online vs FIDE
+  ratings. Dropped as covered: ChessBase's Women's Blitz final. Minor: the
+  rating piece got the year's story, London and ranking links, plus Lu
+  Miaoyi's +246 in blitz; headline names Carlsen's 18th year; the Hastings
+  leader added to the calendar. Checked: every rating, change and rank against
+  the data file, every calendar entry, every Rilton result against
+  Chess-Results and the Lichess moves, photos, 14-day phrases, the built pages'
+  links. Fixed at the source: Chess.com's January list story, posted late on
+  31 December, was dropped as December's (the month now comes from the
+  headline); photos fall back to Commons' standard thumbnail when the original
+  is refused.
 - 2026-12-31: drafts/2026-12-31 reset (streak stays at 0). Cron run at 07:47,
   11 minutes; X watch 1/29 (fxtwitter silent). Resets: the World Blitz final
   piece said Tsolakidou would have qualified "had Zhu lost" (had Tan lost); and
