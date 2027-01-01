@@ -2,6 +2,7 @@
 title: "Why Your Online Chess Rating Isn't Your FIDE Rating"
 searchTitle: "Chess.com and Lichess Ratings vs FIDE: How They Compare"
 publishDate: "2027-01-01"
+publishedAt: "2027-01-01T08:10:54Z"
 sourceName: "ChessGoals rating comparison"
 sourceUrl: "https://chessgoals.com/rating-comparison/"
 additionalSources:

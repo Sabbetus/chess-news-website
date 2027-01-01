@@ -1,6 +1,7 @@
 ---
 title: "Abdusattorov Returns to the Top Five as Carlsen Begins 18th Year at No. 1"
 publishDate: "2027-01-01"
+publishedAt: "2027-01-01T08:10:54Z"
 sourceName: "FIDE"
 sourceUrl: "https://ratings.fide.com/"
 additionalSources:
