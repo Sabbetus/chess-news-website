@@ -1948,3 +1948,17 @@ console.log(i>kids.findIndex(n=>n.value==='</div>'));
 """
     out = subprocess.run(["node", "--input-type=module", "-e", code], cwd=root, capture_output=True, text=True)
     assert out.stdout.strip() == "true", out.stderr
+
+
+def test_social_copies_name_no_other_web_address():
+    """"Chess.com" in the ratings guide's copy became a link on X (2027-01-01)."""
+    import re
+    from pathlib import Path
+    from social_text import delink
+    assert delink("lichess.org and Chess.com, 7.5 of 9. In May") == "lichessorg and Chesscom, 7.5 of 9. In May"
+    assert delink("See chessherald.com") == "See chessherald.com"
+    files = [*Path("src/content/articles").glob("*.md"), *Path("guides-queue").glob("*.md")]
+    for path in files:
+        m = re.search(r'^socialCopy: (.*)$', path.read_text(encoding="utf-8"), re.M)
+        if m:
+            assert delink(m.group(1)) == m.group(1), path.name

@@ -24,7 +24,7 @@ const continentMeta = CONTINENT_META[continent];
 
 <div class="tag-row">
   {isGuide && <a class="lens-tag learn" href="/learn/how-chess-works/">Learn</a>}
-  {ratingMonth && <a class="lens-tag ratings" href="/rankings/">Monthly Ratings: {ratingMonth}</a>}
+  {ratingMonth && <a class="lens-tag ratings" href="/rankings/">Ratings: {ratingMonth}</a>}
   {lensMeta && lens && (
     <a class={`lens-tag ${lensMeta.className}`} href={`/lens/${LENS_SLUGS[lens]}/`}>{lensMeta.label}</a>
   )}

@@ -88,7 +88,7 @@
   change and rank against the data file. A source's rating-list story
   for a month we already covered is dropped as stale in selection
   (drop_covered_rating_lists). Every rating-list piece has
-  `ratingListPeriod`, which puts a "Monthly Ratings: <month>" tag on its
+  `ratingListPeriod`, which puts a "Ratings: <month>" tag on its
   cards, and links the main /rankings/ page in its opening; a test checks the
   link (user's call, 2027-01-01).
 
@@ -267,6 +267,12 @@
   readers remember them. draft.py rewrites a headline or social copy
   sharing a run of 4+ ordinary words (not names or scores) with any
   headline / social copy of the last 14 days; reviews check the same.
+
+- **Social copies name no web address but ours** (user's rule, 2027-01-01:
+  "Chess.com" in a copy became a link on X). Write "Chesscom". Facebook and
+  Threads posts are cleaned in code (scripts/social_text.py), but X copies are
+  pasted by hand from the recap, so a test fails on any article or queued
+  guide whose copy has an address.
 
 - **Never "edged" for a narrow win** (user's rule, 2026-12-26: it has a
   double meaning). Not in headlines, social copies, body text or event and

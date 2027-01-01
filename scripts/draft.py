@@ -2489,7 +2489,7 @@ def draft_one(
         ):
             EVENT_PAGE_NOTES.append(f"{out_path.stem} -- {player_note}")
             print(f"  player page: {player_note}", file=sys.stderr)
-    # Gives the card its "Monthly Ratings" tag and marks the month covered.
+    # Gives the card its "Ratings" tag and marks the month covered.
     if not is_aggregate and is_rating_list_story(item):
         fm_lines.append(f'ratingListPeriod: "{_rating_list_month(item)}"')
     fm_lines.append("---")

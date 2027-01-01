@@ -4,7 +4,10 @@ ours (user's call, 2026-10-07). Written as "Chesscom" instead."""
 
 import re
 
-_DOMAIN_RE = re.compile(r"\bchess\.com\b", re.IGNORECASE)
+# Any web address but our own (user's rule, 2027-01-01).
+_DOMAIN_RE = re.compile(
+    r"(?<![\w@.-])(?!(?:www\.)?chessherald\.com\b)(?:[a-z0-9-]+\.)+(?:com|org|net|tv|io|eu|info|gg|fi|de|uk|in)\b(?!\.\w)",
+    re.IGNORECASE)
 
 
 def delink(text: str) -> str:

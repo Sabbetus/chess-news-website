@@ -12,7 +12,7 @@ continent: "global"
 selectionScore: 0
 reviewStatus: "published"
 metaDescription: "How Chess.com and Lichess ratings compare with FIDE ratings, with a table from a survey of thousands of players, and why the numbers differ."
-socialCopy: "1500 on Chess.com, 1750 on Lichess, 1740 FIDE: that can be the same player. Why online and official chess ratings don't match."
+socialCopy: "1500 on Chesscom, 1750 on Lichess, 1740 FIDE: that can be the same player. Why online and official chess ratings don't match."
 image:
   src: "./_images/Hikaru_Nakamura_at_the_2026_Naroditsky_Memorial_Rapid_and_Blitz__v2.webp"
   credit: "ChessKelly, CC BY 4.0, via Wikimedia Commons"
