@@ -383,6 +383,11 @@ button:focus-visible {
   background: var(--green);
   color: var(--paper);
 }
+/* Solid like Learn: the monthly rating list, next to its Results tag. */
+.lens-tag.ratings {
+  background: var(--blue);
+  color: var(--paper);
+}
 .lens-tag.people {
   background: var(--crimson-tint);
   color: var(--crimson);

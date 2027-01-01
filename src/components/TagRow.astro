@@ -7,17 +7,24 @@ interface Props {
   slug: string;
   lens?: Lens;
   continent: Continent;
+  ratingListPeriod?: string;
 }
-const { slug, lens, continent } = Astro.props;
+const { slug, lens, continent, ratingListPeriod } = Astro.props;
 // Learn guides have no lens: their tag leads to the list of all guides
 // (user's call, 2026-12-30).
 const isGuide = GUIDES.includes(slug);
+// The monthly rating-list piece says so on every card, and the tag leads to
+// our rankings (user's call, 2027-01-01).
+const ratingMonth = ratingListPeriod
+  ? new Date(`${ratingListPeriod}-01T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' })
+  : null;
 const lensMeta = lens && !isGuide ? LENS_META[lens] : null;
 const continentMeta = CONTINENT_META[continent];
 ---
 
 <div class="tag-row">
   {isGuide && <a class="lens-tag learn" href="/learn/how-chess-works/">Learn</a>}
+  {ratingMonth && <a class="lens-tag ratings" href="/rankings/">Monthly Ratings: {ratingMonth}</a>}
   {lensMeta && lens && (
     <a class={`lens-tag ${lensMeta.className}`} href={`/lens/${LENS_SLUGS[lens]}/`}>{lensMeta.label}</a>
   )}

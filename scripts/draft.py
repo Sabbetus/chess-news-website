@@ -58,7 +58,7 @@ from lichess_game import (
     find_player_game,
     recheck_game_lookup,
 )
-from selection import _has_result_signal, is_rating_list_story, tournament_has_round_context
+from selection import _has_result_signal, _rating_list_month, is_rating_list_story, tournament_has_round_context
 from tweets import tweet_quotes_for_item
 import x_watch
 
@@ -2489,6 +2489,9 @@ def draft_one(
         ):
             EVENT_PAGE_NOTES.append(f"{out_path.stem} -- {player_note}")
             print(f"  player page: {player_note}", file=sys.stderr)
+    # Gives the card its "Monthly Ratings" tag and marks the month covered.
+    if not is_aggregate and is_rating_list_story(item):
+        fm_lines.append(f'ratingListPeriod: "{_rating_list_month(item)}"')
     fm_lines.append("---")
 
     body_markdown = bold_subheads(parsed["bodyMarkdown"])
@@ -2499,7 +2502,7 @@ def draft_one(
     # A rating-list story always points readers at our own tables (user's
     # rule, 2026-10-02). The prompt asks for it in the text; this backstop
     # adds a closing line if the draft still left it out.
-    if not is_aggregate and is_rating_list_story(item) and "/rankings/" not in body_markdown:
+    if not is_aggregate and is_rating_list_story(item) and "](/rankings/)" not in body_markdown:
         body_markdown = body_markdown.rstrip() + "\n\n" + RANKINGS_LINE
     bad_links = check_article_links(body_markdown)
     bad_lines = illegal_lines(body_markdown)

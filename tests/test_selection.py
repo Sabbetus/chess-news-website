@@ -251,3 +251,14 @@ def test_otb_invitational_with_top100_field_gets_live_bonus():
 def test_late_entries_statement_is_a_notice():
     import selection as S
     assert S.is_promotional({"title": "FIDE Statement on late entries for the World Rapid and Blitz Championships 2026 in Istanbul", "summary": ""})
+
+
+def test_rating_list_pieces_link_the_main_rankings_page():
+    import rating_list_piece as r
+    from pathlib import Path
+    assert "](/rankings/)" in r.with_rankings_link("Hou leads the [women's list](/rankings/women/).")
+    assert r.with_rankings_link("See [the list](/rankings/).").count("/rankings/") == 1
+    for p in Path("src/content/articles").glob("*.md"):
+        text = p.read_text(encoding="utf-8")
+        if "\nratingListPeriod:" in text:
+            assert "](/rankings/)" in text, p.name

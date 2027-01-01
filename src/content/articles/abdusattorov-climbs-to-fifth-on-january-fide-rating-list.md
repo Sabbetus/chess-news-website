@@ -21,7 +21,7 @@ image:
   caption: "Nodirbek Abdusattorov (right)"
 ---
 
-Nodirbek Abdusattorov is back in the world's top five. The Uzbek gained nine points by [winning the London Chess Classic](/articles/abdusattorov-wins-london-again-yip-misses-outright-challengers-win/), and is up from joint ninth to fifth on 2760 on FIDE's January rating list. Nobody else in the top 10 gained anything.
+Nodirbek Abdusattorov is back in the world's top five. The Uzbek gained nine points by [winning the London Chess Classic](/articles/abdusattorov-wins-london-again-yip-misses-outright-challengers-win/), and is up from joint ninth to fifth on 2760 on [FIDE's January rating list](/rankings/). Nobody else in the top 10 gained anything.
 
 **Carlsen's lead is down to 12 points**
 
@@ -76,3 +76,5 @@ Carlsen is first in [blitz](/rankings/blitz/) too, on 2849. He won his [tenth Wo
 Nakamura is second on 2800. Erigaisi moved up to third on 2792, Firouzja is fourth on 2789 and Abdusattorov stays fifth on 2758 after a 29-point fall.
 
 The most striking jump is in women's blitz. Lu Miaoyi, 16, gained 246 points in one list and is on 2443, [third in the world](/rankings/blitz/women/).
+
+All our rankings, with each player's monthly change, are on the [rankings pages](/rankings/).

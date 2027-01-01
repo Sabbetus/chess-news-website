@@ -99,7 +99,7 @@ import PuzzleBlock from '../components/PuzzleBlock.astro';
               <a href={`/articles/${lead.slug}/`}>{lead.data.title}</a>
             </h2>
             <p class="dek">{excerptFrom(lead.body, 280)}</p>
-            <TagRow slug={lead.slug} lens={lead.data.lens} continent={lead.data.continent} />
+            <TagRow slug={lead.slug} lens={lead.data.lens} continent={lead.data.continent} ratingListPeriod={lead.data.ratingListPeriod} />
             <div class="byline">
               <span>{estimateReadMinutes(lead.body)} min read</span>
               <span class="dot">&bull;</span>
@@ -145,7 +145,7 @@ import PuzzleBlock from '../components/PuzzleBlock.astro';
               <a href={`/articles/${a.slug}/`}>{a.data.title}</a>
             </h3>
             <p>{excerptFrom(a.body, 160)}</p>
-            <TagRow slug={a.slug} lens={a.data.lens} continent={a.data.continent} />
+            <TagRow slug={a.slug} lens={a.data.lens} continent={a.data.continent} ratingListPeriod={a.data.ratingListPeriod} />
             <div class="byline">
               <span>{estimateReadMinutes(a.body)} min read</span>
               <span class="dot">&bull;</span>
@@ -218,7 +218,7 @@ import PuzzleBlock from '../components/PuzzleBlock.astro';
               <a href={`/articles/${a.slug}/`}>{a.data.title}</a>
             </h3>
             <p>{excerptFrom(a.body, 160)}</p>
-            <TagRow slug={a.slug} lens={a.data.lens} continent={a.data.continent} />
+            <TagRow slug={a.slug} lens={a.data.lens} continent={a.data.continent} ratingListPeriod={a.data.ratingListPeriod} />
             <div class="byline">
               <span>{estimateReadMinutes(a.body)} min read</span>
               <span class="dot">&bull;</span>

@@ -87,7 +87,10 @@
   headline's player from our player pages). Reviews check every rating,
   change and rank against the data file. A source's rating-list story
   for a month we already covered is dropped as stale in selection
-  (drop_covered_rating_lists).
+  (drop_covered_rating_lists). Every rating-list piece has
+  `ratingListPeriod`, which puts a "Monthly Ratings: <month>" tag on its
+  cards, and links the main /rankings/ page in its opening; a test checks the
+  link (user's call, 2027-01-01).
 
 - **A game named in the headline is the board** (user's call,
   2026-11-08: the Bullet Grandpa piece showed one of Dubov's 99 wins, not

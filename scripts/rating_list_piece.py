@@ -26,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 
 from model_client import make_client  # noqa: E402
-from draft import ARTICLES_DIR, MODEL, RUN_REPORT_PATH, slugify, used_image_source_urls  # noqa: E402
+from draft import ARTICLES_DIR, MODEL, RANKINGS_LINE, RUN_REPORT_PATH, slugify, used_image_source_urls  # noqa: E402
 from wording import clean_article  # noqa: E402
 from images import fallback_image  # noqa: E402
 
@@ -122,6 +122,13 @@ def _month_name(period: str) -> str:
     return datetime.strptime(period + "-01", "%Y-%m-%d").strftime("%B")
 
 
+def with_rankings_link(body: str) -> str:
+    """The piece always links our main rankings page, not only the women's or
+    rapid tables (user's call, 2027-01-01)."""
+    body = body.strip()
+    return body if "](/rankings/)" in body else f"{body}\n\n{RANKINGS_LINE}"
+
+
 def write_piece(data: dict, today: str, client) -> Path:
     period = data["period"]
     resp = client.messages.create(
@@ -166,7 +173,7 @@ def write_piece(data: dict, today: str, client) -> Path:
             fm.append(f'  caption: "{q(photo["caption"])}"')
     fm.append("---")
     dest = ARTICLES_DIR / f"{slugify(piece['title'])}.md"
-    dest.write_text(clean_article("\n".join(fm) + "\n\n" + piece["body"].strip() + "\n"), encoding="utf-8")
+    dest.write_text(clean_article("\n".join(fm) + "\n\n" + with_rankings_link(piece["body"]) + "\n"), encoding="utf-8")
     return dest
 
 
