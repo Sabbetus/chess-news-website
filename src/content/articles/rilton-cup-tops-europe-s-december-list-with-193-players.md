@@ -1,6 +1,7 @@
 ---
 title: "Rilton Cup Tops Europe's December List With 193 Players"
 publishDate: "2027-01-01"
+publishedAt: "2027-01-01T08:10:54Z"
 sourceName: "Chess Tournament Calendar"
 sourceUrl: "https://chesstournamentcalendar.com/continent/europe/"
 lens: "tournament-db"

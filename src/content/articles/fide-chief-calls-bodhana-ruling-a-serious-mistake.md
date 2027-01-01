@@ -2,6 +2,7 @@
 title: "FIDE Chief Calls Bodhana Ruling a Serious Mistake, but the Result Stands"
 searchTitle: "Bodhana Sivanandan Draw Claim: FIDE Apologises, Appeal Too Late"
 publishDate: "2027-01-01"
+publishedAt: "2027-01-01T08:10:54Z"
 sourceName: "NRK"
 sourceUrl: "https://www.nrk.no/artikkel/brak-i-vm-finalen-det-er-en-kjempeskandale-1537275"
 additionalSources:

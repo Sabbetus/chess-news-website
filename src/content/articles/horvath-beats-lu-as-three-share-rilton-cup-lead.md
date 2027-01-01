@@ -2,6 +2,7 @@
 title: "Dominik Horvath Ends Lu's Winning Run, Three Share the Rilton Cup Lead"
 searchTitle: "Rilton Cup 2026/27 Round 5: Results, Standings and Pairings"
 publishDate: "2027-01-01"
+publishedAt: "2027-01-01T08:10:54Z"
 sourceName: "Chess-Results"
 sourceUrl: "https://chess-results.com/tnr1475608.aspx?lan=1&art=2&rd=5"
 lens: "results"
