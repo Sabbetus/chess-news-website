@@ -2,6 +2,7 @@
 title: "Faustino Oro Won Argentina at 13, Nathaniel Manyeki Wins Kenya at 11"
 searchTitle: "Nathaniel Manyeki, 11, Is Kenya's 2026 National Chess Champion"
 publishDate: "2027-01-02"
+publishedAt: "2027-01-02T08:01:57Z"
 sourceName: "FIDE"
 sourceUrl: "https://www.fide.com/11-year-old-nathaniel-manyeki-and-elizabeth-cassidy-crowned-2026-kenya-national-chess-champions/"
 lens: "results"

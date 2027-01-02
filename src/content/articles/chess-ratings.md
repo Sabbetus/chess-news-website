@@ -2,6 +2,7 @@
 title: "How Chess Ratings Work"
 searchTitle: "How Chess Ratings Work: Elo, Expected Scores and K-Factor"
 publishDate: "2027-01-02"
+publishedAt: "2027-01-02T08:01:57Z"
 sourceName: "FIDE Rating Regulations"
 sourceUrl: "https://handbook.fide.com/chapter/B022024"
 additionalSources:
