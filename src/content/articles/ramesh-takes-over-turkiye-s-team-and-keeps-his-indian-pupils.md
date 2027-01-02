@@ -1,6 +1,7 @@
 ---
 title: "Ramesh Takes Over Türkiye's Team and Keeps His Indian Pupils"
 publishDate: "2027-01-02"
+publishedAt: "2027-01-02T08:01:57Z"
 sourceName: "ChessBase"
 sourceUrl: "https://en.chessbase.com/post/ramesh-interview-turkish-team"
 lens: "people"

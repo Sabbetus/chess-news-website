@@ -1,6 +1,7 @@
 ---
 title: "Magnus Carlsen and Wife Ella Are Expecting Their Second Child"
 publishDate: "2027-01-02"
+publishedAt: "2027-01-02T08:01:57Z"
 sourceName: "Chess.com"
 sourceUrl: "https://www.chess.com/news/view/magnus-carlsen-wife-ella-victoria-expecting-second-child"
 lens: "people"
