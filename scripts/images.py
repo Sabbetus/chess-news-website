@@ -45,7 +45,9 @@ USER_AGENT = "Chess-Herald-ImagePicker/1.0 (https://chessherald.com; contact: ht
 # (with attribution where the license requires it). Anything else -- most
 # notably plain "All rights reserved" press photos some uploaders mislabel
 # -- is skipped.
-ACCEPTED_LICENSE_PREFIXES = ("cc0", "cc by", "public domain")
+# GODL: India's Government Open Data License allows commercial reuse with
+# credit (2027-01-02: the only photos of R.B. Ramesh are under it).
+ACCEPTED_LICENSE_PREFIXES = ("cc0", "cc by", "public domain", "godl")
 
 # Wikimedia Commons throttles unauthenticated/shared-IP traffic; keep a
 # small gap between requests so a run of several articles doesn't trip it.
@@ -1046,6 +1048,12 @@ def pick_image_for_item(
         title_words = set(re.findall(r"\w+", drafted_title.lower()))
         rest = sorted((image_subjects or [])[1:], key=lambda s: not (set(re.findall(r"\w+", s.lower())) & title_words))
         for subject in rest:
+            # Our own pages first, as for every other story (2027-01-02: the
+            # Ramesh interview got chess pieces while Erdogmus, Gurel and
+            # Praggnanandhaa, all in it, have photos on their pages).
+            result = player_page_photo(subject, exclude_source_urls, historical)
+            if result:
+                return result
             for query, strict, prefer_relevance, require_known_date in build_query_cascade(
                 item, drafted_title, [subject], True
             ):

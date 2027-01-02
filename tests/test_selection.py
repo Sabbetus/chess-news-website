@@ -262,3 +262,24 @@ def test_rating_list_pieces_link_the_main_rankings_page():
         text = p.read_text(encoding="utf-8")
         if "\nratingListPeriod:" in text:
             assert "](/rankings/)" in text, p.name
+
+
+def test_kenyan_prodigy_and_national_champions_score():
+    """2027-01-02: this FIDE headline scored 15 and missed the batch."""
+    from selection import score_item, PRODIGY_BONUS, NATIONAL_TITLE_BONUS
+    b = score_item({"title": "11-year-old Nathaniel Manyeki and Elizabeth Cassidy crowned 2026 Kenya National Chess Champions",
+                    "summary": "Kenyan chess has witnessed another defining moment. Eleven-year-old Candidate Master."})[1]
+    assert b.get("prodigy") == PRODIGY_BONUS
+    assert b.get("nationalTitle") == NATIONAL_TITLE_BONUS
+
+
+def test_person_story_uses_page_photos_of_others_before_the_pool(monkeypatch):
+    """2027-01-02: the Ramesh interview got a generic photo of pieces though
+    the players it names have photos on their pages."""
+    import images
+    monkeypatch.setattr(images, "search_image", lambda *a, **k: None)
+    monkeypatch.setattr(images, "player_page_photo",
+                        lambda s, *a, **k: {"src": "x"} if s == "Ediz Gurel" else None)
+    photo = images.pick_image_for_item({"title": "t", "lens": "people", "kind": "news", "summary": "", "source": "ChessBase"}, "Ramesh Takes Over",
+                                       ["R.B. Ramesh", "Ediz Gurel"], set(), prefer_neutral=True)
+    assert photo == {"src": "x"}

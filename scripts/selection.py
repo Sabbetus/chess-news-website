@@ -887,7 +887,7 @@ _PRODIGY_AGE_RE = re.compile(
     r"|\bat\s+(?:just|only)\s+(\d{1,2})\b", re.IGNORECASE)
 _PRODIGY_TITLE_AGE_RE = re.compile(r"\bat\s+(\d{1,2})\s*$|\bat\s+(\d{1,2})\b(?!\s*[:.%/-])|,\s+(\d{1,2}),", re.IGNORECASE)
 PRODIGY_FEAT_RE = re.compile(
-    r"\b(youngest|record|champion|wins?|won|titles?|norms?|grandmaster|GM|IM|beats?|stuns?)\b",
+    r"\b(youngest|record|champion|crowned|wins?|won|titles?|norms?|grandmaster|GM|IM|beats?|stuns?)\b",
     re.IGNORECASE)
 
 
@@ -906,7 +906,10 @@ def is_prodigy_story(item: dict) -> bool:
 # "Indian National Championship 2026: Abhijeet Gupta and Rakshitta Ravi win
 # titles" scored 0 once the generic "championship" keyword was gone).
 # Slow days only on its own, like obituaries; age-group events excluded.
-NATIONAL_TITLE_RE = re.compile(r"\bnational\s+(?:\w+\s+){0,2}?championships?\b|\bnational\s+(?:champions?|titles?|crowns?)\b", re.IGNORECASE)
+NATIONAL_TITLE_RE = re.compile(r"\bnational\s+(?:\w+\s+){0,2}?championships?\b|\bnational\s+(?:(?:open|women's|chess)\s+){0,2}(?:champions?|titles?|crowns?)\b", re.IGNORECASE)
+# "National Chess Champions" and "crowned" added 2027-01-02: FIDE's
+# "11-year-old Nathaniel Manyeki ... crowned 2026 Kenya National Chess
+# Champions" scored 15 and was left out.
 # "Turkish Championship", "Italian Chess Championship" in the headline
 # (2026-12-15: FIDE's "Adar Tarhan wins 2026 Turkish Championship" never
 # says "national"). Continental and multi-nation events are not national.

@@ -6,25 +6,26 @@ sourceUrl: "https://en.chessbase.com/post/ramesh-interview-turkish-team"
 lens: "people"
 continent: "europe"
 selectionScore: 20
-reviewStatus: "draft"
+reviewStatus: "published"
 socialCopy: "R.B. Ramesh now coaches Türkiye's national team. \"It is not about what I want to achieve. It is what I can give,\" he says. His work with students in India goes on."
 metaDescription: "GM R.B. Ramesh is Türkiye's head chess coach from 2027. He explains why he took the job, how he will work and what stays unchanged in India."
 searchTitle: "R.B. Ramesh 2027: Türkiye's New Head Coach on His Plans"
 image:
-  src: "./_images/Chess_pieces_from_Samarkand_700s.webp"
-  credit: "LAS30a, CC0, via Wikimedia Commons"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File%3AChess_pieces_from_Samarkand_700s.jpg"
+  src: "./_images/R__B__Ramesh_in_January_2024.webp"
+  credit: "President's Secretariat, GODL-India, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File%3AR._B._Ramesh_in_January_2024.jpg"
+  caption: "R.B. Ramesh receiving the Dronacharya Award in January 2024"
 ---
 
 GM R.B. Ramesh started a new job yesterday. The Indian trainer [is now head coach of the Turkish national team](https://en.chessbase.com/post/ramesh-interview-turkish-team), on a two-year contract with the Turkish Chess Federation that began on 1 January 2027.
 
-It is a notable hire. Ramesh's students have included Praggnanandhaa, Vaishali, Aravindh and Karthikeyan. In an interview with ChessBase's Sagar Shah, he made clear that he is going to Türkiye to test himself as well as to teach.
+It is a notable hire. Ramesh's students have included Rameshbabu Praggnanandhaa, Vaishali Rameshbabu, Aravindh Chithambaram and Karthikeyan Murali. In an interview with ChessBase's Sagar Shah, he made clear that he is going to Türkiye to test himself as well as to teach.
 
 **An offer he once turned down**
 
 The federation first wanted a long-term trainer to prepare its team for the 2026 Olympiad. Ramesh ran a training camp and was offered the role, but says he could not accept it then.
 
-The Turks came back after the Olympiad. This time he agreed, and the deal went ahead just before the World Rapid and Blitz.
+The federation came back after the Olympiad. This time he agreed, and the deal went ahead just before the World Rapid and Blitz.
 
 His reasons were the young talent and his own curiosity. "Are my methods of teaching suitable only for the Indian mindset, or also for people from other cultures?" he asked.
 
@@ -40,7 +41,7 @@ Ramesh calls both juniors "extremely talented". He wants all five players to per
 
 The training squad is due to be chosen within days, and he declined to name other candidates. The stated dream is a medal at the 2028 Olympiad, which falls within his two years.
 
-Before that comes the [European Team Championship](/events/european-team-chess-championship/#how-it-works) in the second half of 2027.
+Before that comes the [European Team Championship](/events/european-team-chess-championship/) in the second half of 2027.
 
 **Camps, calls and private worries**
 

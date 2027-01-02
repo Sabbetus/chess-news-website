@@ -1,6 +1,8 @@
 # Kenya's youngest champions
 
-**Published so far:** nothing.
+**Published so far:** nathaniel-manyeki-11-wins-kenya-national-chess-title
+(2 January 2027; earlier champions aged 18 in 2024 and 13 in 2025, prize a
+Nissan Note).
 
 - **2026-12-31, confirmed (federation's post).** CM Nathaniel Manyeki, 11, won
   Kenya's 2026 National Open Championship unbeaten, with six wins and four draws.

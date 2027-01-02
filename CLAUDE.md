@@ -179,6 +179,10 @@
   open, cup, masters, festival, tournament, round N; not the title
   match); nothing online. Replayed on 265 candidates since mid-September:
   only the Gashimov piece changed (15 -> 35).
+  2027-01-02 (pipeline fix after FIDE's "11-year-old Nathaniel Manyeki ...
+  crowned 2026 Kenya National Chess Champions" scored 15): "crowned" counts
+  as a prodigy's feat and "National Chess Champions" as a national title
+  (15 -> 80; no other candidate since mid-November changed).
   2026-12-15 (pipeline fix after FIDE's "Adar Tarhan wins 2026 Turkish
   Championship" scored 0): a "<Nationality> (Chess) Championship"
   headline counts for the national signal too; continental and
@@ -579,6 +583,7 @@ text (one of them borderline), and a fifth had a wrong-game link.
 | 2026-12-30 | low | 4 | 4,458 | 4,598 | $0.84 (on the plan) | 0 | 5 |
 | 2026-12-31 | low | 2 | 4,234 | 5,146 | $0.47 (on the plan) | 1 | 4 |
 | 2027-01-01 | low | 1 | 2,687 | 3,120 | $0.18 (on the plan) | 0 | 1 |
+| 2027-01-02 | low | 2 | 2,950 | 3,311 | $0.30 (on the plan) | 0 | 3 |
 
 The other pipelines stay at medium (user's call, 2026-12-22) and get a row
 here after each run, reported on their own in that day's recap: the weekly
@@ -606,7 +611,10 @@ Silence counts as acceptance (user's rule, 2026-11-19): unless the user
 clearly corrects the review, the streak moves on as proposed in the recap.
 
 - **Current review-acceptance streak: 0.**
-- 2027-01-01: pending.
+- 2027-01-02: pending.
+- 2027-01-01: user found missed problems (stays 0): the rating piece didn't
+  link the main rankings page and a social copy named Chess.com, which X turned
+  into a link (both now automated). The ratings tag was a new request.
 - 2026-12-31: user found missed problems (1 -> 0): "Mars" in a headline (now
   banned) and, in the new guide, the festival banner inside the short-answer
   box (fixed).
@@ -886,7 +894,21 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   move commentary at the move the source attaches it to.
 - 2026-10-06: PR #58 review accepted as proposed (1).
 
-- **Current streak: 1 consecutive clean batch.**
+- **Current streak: 0 consecutive clean batches.**
+- 2027-01-02: drafts/2027-01-02 reset (streak 1 -> 0). Cron run at 07:37; X
+  watch 0/29 (fxtwitter silent). Resets: FIDE's Kenyan championship, won by an
+  11-year-old, scored 15 and was left out (two scoring faults; written by hand,
+  80); and the Ramesh interview had a photo of chess pieces although he and
+  four players in it have photos. Published: Ramesh on coaching Turkiye (20),
+  Carlsen's second child (15). Guide: chess ratings. Dropped as covered:
+  FIDE's January rating list. No Rilton report: 1 January was a rest day.
+  Minor: "The Turks", pupils without first names, two filler lines. Kenya has
+  no free photo of its champion, so the piece shows Faustino Oro, whom the
+  headline names. Checked: every claim against Chess.com, ChessBase, FIDE and
+  Mozzart Sport, photos, 14-day phrases, the built pages' automatic links.
+  Fixed at the source: the scoring; person stories try the page photos of the
+  others in the story before the neutral pool; India's GODL licence is
+  accepted.
 - 2027-01-01: drafts/2027-01-01 clean (streak 0 -> 1). Run started by the
   morning check (07:52; 8 minutes; the cron came six minutes later and was
   skipped). X watch 0/29 (the story-leads run read 33/34). Drafted: our own
