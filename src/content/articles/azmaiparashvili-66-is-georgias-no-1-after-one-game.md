@@ -2,6 +2,7 @@
 title: "Azmaiparashvili, 66, Is Georgia's No. 1 After One Game in 15 Years"
 searchTitle: "Zurab Azmaiparashvili Is Georgia's No. 1 in January 2027"
 publishDate: "2027-01-02"
+publishedAt: "2027-01-02T08:25:56Z"
 sourceName: "FIDE Ratings"
 sourceUrl: "https://ratings.fide.com/profile/13601326"
 additionalSources:
