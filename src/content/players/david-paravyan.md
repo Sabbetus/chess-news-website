@@ -19,10 +19,10 @@ links:
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/David_Paravyan"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 A grandmaster, born in 1998, who plays under the FIDE flag. He became a grandmaster in 2017, finished tenth at the 2019 Grand Swiss with a 2774 performance, and won the 2020 Gibraltar Masters in a four-way playoff.
 
 At the 2021 World Cup he reached the third round, where Maxime Vachier-Lagrave knocked him out.
 
-On FIDE's December 2026 list: 78th in the blitz top 100.
+On FIDE's January 2027 list: 76th in the blitz top 100.

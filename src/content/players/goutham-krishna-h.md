@@ -22,10 +22,10 @@ links:
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Goutham_Krishna_H"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 An Indian international master from Ernakulam, born in 2010. He tied for first with P. Iniyan at the 2025 Indian Championship and lost the title on tiebreak, and at the 2025 World Rapid he beat Aravindh Chithambaram and Teimour Radjabov.
 
 In 2026 he won the Commonwealth under-16 title and took silver in both the Asian Rapid and Blitz Championships, missing gold on tiebreak each time.
 
-On FIDE's December 2026 list: 25th in the rapid junior top 25, 19th in the blitz junior top 25.
+On FIDE's January 2027 list: 15th in the rapid junior top 25, 9th in the blitz junior top 25.

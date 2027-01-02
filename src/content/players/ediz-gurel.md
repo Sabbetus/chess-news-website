@@ -7,8 +7,8 @@ federation: "TUR"
 title: "GM"
 titleYear: 2024
 peakRating:
-  rating: 2652
-  month: "July 2025"
+  rating: 2660
+  month: "January 2027"
 aliases:
   - "Ediz Gürel"
   - "Ediz Gurel"
@@ -17,7 +17,7 @@ highlights:
   - "Beat reigning world champion Gukesh at the 2025 Grand Swiss, aged 16"
   - "Olympiad individual bronze in 2024 (9/11)"
   - "Won the 2024 Prague Challengers"
-  - "Peak rating 2652 (July 2025)"
+  - "Peak rating 2660 (January 2027)"
 links:
   - label: "FIDE profile"
     url: "https://ratings.fide.com/profile/44507356"
@@ -28,7 +28,7 @@ image:
   credit: "Stefan64, CC BY-SA 3.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AEdizGurel23.jpg"
 reviewStatus: "published"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-02"
 ---
 
 A Turkish grandmaster, born in 2008, who completed the title by winning the Challengers at the 2024 Prague Chess Festival. That July he became Türkiye's highest-ranked active player.

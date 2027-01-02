@@ -40,11 +40,11 @@ ACCOUNTS_PATH = ROOT / "data" / "x-accounts.json"
 ARTICLES_DIR = ROOT / "src" / "content" / "articles"
 STATUSES_URL = "https://api.fxtwitter.com/2/profile/{handle}/statuses"
 USER_AGENT = "chess-herald-ingest/0.1 (+https://github.com/Sabbetus/chess-news-website)"
-REQUEST_TIMEOUT = 20
+REQUEST_TIMEOUT = 10
 WINDOW_HOURS = 48
 MAX_ADDS = 3
 MAX_CANDIDATES = 25
-PAUSE_SECONDS = 3  # between accounts: fxtwitter answers bursts with 404s
+PAUSE_SECONDS = 6  # between accounts: fxtwitter answers bursts with 404s
 
 _cache: dict[str, list[dict]] | None = None
 
@@ -56,33 +56,23 @@ def load_accounts() -> list[dict]:
         return []
 
 
-# Reading every account takes about two minutes when they answer. Past this,
-# each silent account gets one try and no pause (2026-12-30: 23 of 29 silent
-# accounts took over ten minutes of the morning run).
-TIME_BUDGET_SECONDS = 240
-_started: float | None = None
-
-
-def _over_budget() -> bool:
-    global _started
-    if _started is None:
-        _started = time.monotonic()
-    return time.monotonic() - _started > TIME_BUDGET_SECONDS
+# One short try per account and pass; the silent ones get another turn after
+# all the others, up to the budget. Retrying the same account at once read
+# 0-6 of 29 accounts a day from 30 December to 2 January, while
+# scripts/story_leads.py, which takes turns like this, read 33 of 34.
+TIME_BUDGET_SECONDS = 540
+MAX_PASSES = 5
 
 
 def _fetch(handle: str) -> list[dict]:
-    for attempt in range(2):
-        try:
-            resp = requests.get(
-                STATUSES_URL.format(handle=handle), headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT
-            )
-            if resp.status_code == 200:
-                return resp.json().get("results") or []
-        except (requests.RequestException, ValueError):
-            pass
-        if _over_budget():
-            break
-        time.sleep(8 * (attempt + 1))
+    try:
+        resp = requests.get(
+            STATUSES_URL.format(handle=handle), headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT
+        )
+        if resp.status_code == 200:
+            return resp.json().get("results") or []
+    except (requests.RequestException, ValueError):
+        pass
     return []
 
 
@@ -180,10 +170,24 @@ def all_recent_posts(now: datetime | None = None) -> list[dict]:
     global _cache
     if _cache is None:
         _cache = {}
-        for i, account in enumerate(load_accounts()):
-            if i:
-                time.sleep(PAUSE_SECONDS)
-            _cache[account["handle"]] = normalize(_fetch(account["handle"]), account)
+        waiting = load_accounts()
+        _cache = {account["handle"]: [] for account in waiting}
+        stop = time.monotonic() + TIME_BUDGET_SECONDS
+        for _ in range(MAX_PASSES):
+            silent = []
+            for account in waiting:
+                raw = _fetch(account["handle"]) if time.monotonic() < stop else []
+                if raw:
+                    _cache[account["handle"]] = normalize(raw, account)
+                else:
+                    silent.append(account)
+                if time.monotonic() < stop:
+                    time.sleep(PAUSE_SECONDS)
+            waiting = silent
+            if not waiting or time.monotonic() >= stop:
+                break
+        if waiting:
+            print(f"  x watch: no answer from {', '.join(a['handle'] for a in waiting)}", file=sys.stderr)
         fetched = sum(1 for v in _cache.values() if v)
         print(f"  x watch: posts from {fetched}/{len(_cache)} followed account(s)", file=sys.stderr)
         _save_posts(now)

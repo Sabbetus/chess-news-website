@@ -25,10 +25,10 @@ image:
   credit: "Yunfan Zhao / lichess.org, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ATeodora_Injac_2026_Olympiad.jpg"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 A Serbian international master from Belgrade, born in 2000. She won the Serbian women's title three years running from 2018, the youngest player ever to win it, and took board-one gold at the 2023 European Team Championship, earning her first GM norm, the first by a Serbian woman.
 
 At the 2023 Women's World Cup she knocked out the 2021 winner Alexandra Kosteniuk. In 2025 she became European women's champion.
 
-On FIDE's December 2026 list: 2nd in the blitz women's top 25.
+On FIDE's January 2027 list: 11th in the blitz women's top 25.

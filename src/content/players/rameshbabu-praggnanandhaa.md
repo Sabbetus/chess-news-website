@@ -31,10 +31,10 @@ image:
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANZ9_0066_t.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
-Known to fans as Pragg, the Chennai grandmaster is having his biggest year yet. In 2026 he became the first Indian to win Norway Chess, beating Magnus Carlsen in both of their classical games, and then won the Grand Chess Tour, coming back against Fabiano Caruana in the final.
+Known to fans as Pragg, the Chennai grandmaster had his biggest year yet in 2026. He became the first Indian to win Norway Chess, beating Magnus Carlsen in both of their classical games, and then won the Grand Chess Tour, coming back against Fabiano Caruana in the final.
 
 He was a prodigy even by modern standards: the youngest international master in history at 10, and a grandmaster at 12. He and his older sister Vaishali are the first brother and sister to both earn the grandmaster title, and the first to both reach the Candidates.
 

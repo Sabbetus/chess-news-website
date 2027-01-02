@@ -27,10 +27,10 @@ image:
   credit: "ChessKelly, CC BY 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AHikaru_Nakamura_Waits_at_the_2026_Naroditsky_Memorial_Rapid_and_Blitz.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
-The world No. 2 and one of chess's most popular streamers. Nakamura became a grandmaster at 15, then the youngest American to do so, and has won five U.S. titles and the 2022 World Fischer Random Championship.
+One of the world's top players and one of chess's most popular streamers. Nakamura became a grandmaster at 15, then the youngest American to do so, and has won five U.S. titles and the 2022 World Fischer Random Championship.
 
 Since 2018 he has built a second career as a content creator on Twitch, YouTube and Kick, signing with esports organisations TSM, Misfits Gaming and now Team Falcons.
 

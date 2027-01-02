@@ -4,12 +4,12 @@ fideId: "497592"
 born: "2015-03-07"
 birthplace: "London, England"
 federation: "ENG"
-title: "FM"
+title: "IM"
 aliases:
   - "Bodhana Sivanandan"
 highlights:
   - "Silver at the 2026 Women's World Blitz, aged 11"
-  - "Youngest girl to earn the IM and WGM titles (2026, pending FIDE confirmation)"
+  - "Youngest girl to earn the IM and WGM titles (2026)"
   - "Took up chess during the 2020 lockdown"
 links:
   - label: "FIDE profile"
@@ -21,9 +21,9 @@ image:
   credit: "Yunfan Zhao / lichess.org, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ABodhana_Sivanandan_2026_Olympiad_02.jpg"
 reviewStatus: "published"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-02"
 ---
 
 An English player from London, born in 2015, who learned chess during the 2020 lockdown. Within 15 months the Guardian's chess columnist Leonard Barden was calling her exceptional.
 
-In 2026 she set the records for the youngest girl to earn both the International Master and the Woman Grandmaster title, both pending formal confirmation by FIDE. That December, in her first World Rapid and Blitz, she reached the final of the Women's World Blitz.
+In 2026 she set the records for the youngest girl to earn both the International Master and the Woman Grandmaster title. FIDE has since confirmed the International Master title. That December, in her first World Rapid and Blitz, she reached the final of the Women's World Blitz.

@@ -18,8 +18,8 @@ links:
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Alexander_Cherniaev"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 A grandmaster, born in 1969, who plays for England. He tied for first at the 94th Hastings Congress in 2019.
 
-On FIDE's December 2026 list: 91st in the blitz top 100.
+On FIDE's January 2027 list: 92nd in the blitz top 100.

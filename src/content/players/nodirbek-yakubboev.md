@@ -7,8 +7,8 @@ federation: "UZB"
 title: "GM"
 titleYear: 2019
 peakRating:
-  rating: 2691
-  month: "December 2025"
+  rating: 2698
+  month: "December 2026"
 aliases:
   - "Nodirbek Yakubboev"
 highlights:
@@ -26,7 +26,7 @@ image:
   credit: "TheBoburshokh, CC BY 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANodirbek_Yakubboev_at_the_46th_FIDE_Chess_Olympiad.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
 An Uzbek grandmaster from Tashkent. Yakubboev won the 2023 Qatar Masters in a playoff against Nodirbek Abdusattorov, and the 2024 UzChess Cup Masters as the bottom seed.

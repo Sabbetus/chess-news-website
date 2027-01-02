@@ -7,8 +7,8 @@ federation: "USA"
 title: "IM"
 titleYear: 2023
 peakRating:
-  rating: 2453
-  month: "September 2026"
+  rating: 2478
+  month: "January 2027"
 aliases:
   - "Alice Lee"
 highlights:
@@ -27,9 +27,9 @@ image:
   credit: "Stefan64, CC BY-SA 3.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AAliceLee23.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
 An American international master, born in 2009, and the youngest American woman ever to earn that title. She has won the Women's American Cup three times and the 2026 Women's Speed Chess Championship.
 
-At the 2026 Cairns Cup she finished runner-up and earned her first grandmaster norm at 16, among the five youngest women ever to do so. She reached her career-high rating and ranking, 2453 and No. 24 among women, in September 2026.
+At the 2026 Cairns Cup she finished runner-up and earned her first grandmaster norm at 16, among the five youngest women ever to do so. She was also runner-up at the 2026 U.S. Women's Championship, and is now the world's top-rated girl under 20.

@@ -4,8 +4,8 @@ fideId: "14210495"
 federation: "UZB"
 title: "GM"
 peakRating:
-  rating: 2555
-  month: "July 2026"
+  rating: 2566
+  month: "January 2027"
 aliases:
   - "Mukhammadzokhid Suyarov"
 highlights:
@@ -21,7 +21,7 @@ image:
   credit: "TheBoburshokh, CC0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AFIDE_Grand_Swiss_2025_Samarkand_Mukhammadzokhid_Suyarov.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 An Uzbek grandmaster, born in 2009, who beat four grandmasters at the 2024 UzChess Cup Futures. He qualified for the 2025 World Cup from the Asian Championship and in April 2026 won the Grenke Chess Open on tiebreaks.

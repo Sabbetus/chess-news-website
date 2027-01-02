@@ -28,7 +28,7 @@ nextEdition:
   sourceUrl: "https://en.chessbase.com/post/chess-calendar-2027"
   checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-27"
+updatedDate: "2027-01-02"
 ---
 
 The Women's World Cup was launched in 2021 as the women's counterpart to the open World Cup, and qualifies its top finishers for the Women's Candidates.
@@ -41,6 +41,6 @@ It has already produced a surprise winner: in 2025, 19-year-old Divya Deshmukh w
 
 **The format.** In 2025 it was a straight knockout: two classical games per match, then rapid, then blitz if the players were still level. From 2027 it starts with two Swiss pools of nine rounds, played at 45 minutes plus 30 seconds a move. The top eight from each pool go into a 16-player knockout with classical games.
 
-**What is at stake.** The top three in 2025 qualified for the [Women's Candidates](/events/womens-candidates-tournament/). The 2025 prize fund was about $690,000, with $50,000 for the winner.
+**What is at stake.** The top two in 2027 qualify for the 2028 [Women's Candidates](/events/womens-candidates-tournament/); in 2025 it was the top three. The 2025 prize fund was about $690,000, with $50,000 for the winner.
 
 *Part of the women's World Championship cycle: Women's World Cup → Women's [Grand Swiss](/events/fide-grand-swiss/) → [Women's Candidates](/events/womens-candidates-tournament/) → [Women's World Championship](/events/womens-world-chess-championship/).*

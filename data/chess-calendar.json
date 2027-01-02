@@ -1,6 +1,6 @@
 {
  "note": "Events without their own page (or single legs of one that has a page). The calendar page adds every event page's nextEdition itself, so don't repeat those here. Every event page must be on the calendar (user's rule, 2026-12-28; a test checks it): give an event with no dates yet a row in undated. laterThisCycle lists the pages whose next edition falls after this year.",
- "updated": "2026-12-28",
+ "updated": "2027-01-02",
  "year": 2027,
  "events": [
   {
@@ -20,6 +20,12 @@
    "end": "2027-01-14",
    "name": "European Senior Rapid and Blitz Championships",
    "place": "Monte Carlo, Monaco"
+  },
+  {
+   "start": "2027-01-23",
+   "end": "2027-01-31",
+   "name": "Floripa Open (Brazil Chess Series)",
+   "place": "Florianópolis, Brazil"
   },
   {
    "start": "2027-02-02",
@@ -112,6 +118,12 @@
    "event": "grand-chess-tour"
   },
   {
+   "start": "2027-06-29",
+   "end": "2027-07-07",
+   "name": "European Youth Team Championship",
+   "place": "Mamaia, Romania"
+  },
+  {
    "start": "2027-07-03",
    "end": "2027-07-05",
    "name": "Naroditsky Memorial, rapid and blitz",
@@ -122,6 +134,12 @@
    "end": "2027-07-21",
    "name": "FIDE World Cup U8-U12",
    "place": "Cali, Colombia"
+  },
+  {
+   "start": "2027-07-25",
+   "end": "2027-08-05",
+   "name": "European Junior Championship (U20)",
+   "place": "Novi Sad, Serbia"
   },
   {
    "start": "2027-08-01",
@@ -135,6 +153,18 @@
    "name": "Saint Louis Rapid & Blitz (Grand Chess Tour)",
    "place": "Saint Louis, United States",
    "event": "grand-chess-tour"
+  },
+  {
+   "start": "2027-08-25",
+   "end": "2027-08-30",
+   "name": "European Youth Rapid and Blitz Championships",
+   "place": "Terme Čatež, Slovenia"
+  },
+  {
+   "start": "2027-09-02",
+   "end": "2027-09-12",
+   "name": "Global Chess League",
+   "place": "to be announced"
   },
   {
    "start": "2027-09-26",
@@ -167,6 +197,24 @@
    "end": "2027-11-05",
    "name": "World Youth Championships (U13-U17)",
    "place": "Antalya, Türkiye"
+  },
+  {
+   "start": "2027-11-01",
+   "end": "2027-11-12",
+   "name": "European Youth Championship",
+   "place": "Rhodes, Greece"
+  },
+  {
+   "start": "2027-11-15",
+   "end": "2027-11-22",
+   "name": "World Cadet Championships (U8-U12)",
+   "place": "Medellín, Colombia"
+  },
+  {
+   "start": "2027-12-09",
+   "end": "2027-12-16",
+   "name": "World Rapid and Blitz Championships (U7-U17)",
+   "place": "Brežice, Slovenia"
   }
  ],
  "undated": [
@@ -240,6 +288,11 @@
    "when": "Not announced",
    "place": "Chennai, India",
    "event": "chennai-grand-masters"
+  },
+  {
+   "name": "FIDE Freestyle Chess World Championships",
+   "place": "Weissenhaus, Germany",
+   "when": "November or December"
   }
  ],
  "laterThisCycle": {

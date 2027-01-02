@@ -20,8 +20,12 @@ links:
     url: "https://ratings.fide.com/profile/2915138"
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Nurgyul_Salimova"
+image:
+  src: "../articles/_images/Nurgyul_Salimova_at_the_Women_s_Candidates_Tournament_2024_01.webp"
+  credit: "Eldar Azimov, CC BY-SA 4.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Nurgyul_Salimova_at_the_Women%27s_Candidates_Tournament_2024_01.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 A Bulgarian International Master and Woman Grandmaster from the village of Krepcha, taught by her grandfather at four. She won the Under 12 girls title at the 2015 World Youth Championship and the Bulgarian Women's Championship in 2017.

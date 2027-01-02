@@ -7,8 +7,8 @@ federation: "GER"
 title: "GM"
 titleYear: 2022
 peakRating:
-  rating: 2671
-  month: "May 2025"
+  rating: 2679
+  month: "January 2027"
 aliases:
   - "Frederik Svane"
 highlights:
@@ -25,7 +25,7 @@ image:
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AFrederik_Svane_in_2025.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
 A young German grandmaster with two Olympiad individual golds. Svane scored 8/9 on board five on his debut in 2024, and 8½/11 on board three in Samarkand in 2026, with a 2796 performance.

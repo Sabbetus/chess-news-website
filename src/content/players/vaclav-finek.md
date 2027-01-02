@@ -22,10 +22,10 @@ links:
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/V%C3%A1clav_Fin%C4%9Bk"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 A Czech grandmaster, born in 2010. He won the Czech Open on tiebreak in 2024 and the European under-14 title the same year, with 8/9.
 
-In 2026 he won the Prague Challengers undefeated, making his final grandmaster norm, tied for first with David Navara at the Czech Championship before finishing second on tiebreak, and won the Biel Generations Challenge. He is in the Tata Steel Challengers field for 2027.
+In 2026 he won the Prague Challengers undefeated, making his final grandmaster norm, tied for first with David Navara at the Czech Championship before finishing second on tiebreak, and won the Biel Generations Challenge. He is in the Tata Steel Challengers field for 2027. That December, aged 16, he beat Navara 3½-2½ in a rapid match in Prague.
 
-On FIDE's December 2026 list: 21st in the junior top 25.
+On FIDE's January 2027 list: 8th in the junior top 25, 18th in the rapid junior top 25, 20th in the blitz junior top 25.

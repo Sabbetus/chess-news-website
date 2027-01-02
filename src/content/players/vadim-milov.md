@@ -19,8 +19,12 @@ links:
     url: "https://ratings.fide.com/profile/1304364"
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Vadim_Milov"
+image:
+  src: "../articles/_images/Vadim_Milov.webp"
+  credit: "Andreas Kontokanis, CC BY 2.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Vadim_Milov.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 A Swiss grandmaster born in Ufa, who moved to Israel in 1992 and settled in Switzerland in 1996. That year he shared first at the Biel grandmaster tournament with the reigning FIDE world champion, Anatoly Karpov.

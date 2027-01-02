@@ -375,6 +375,10 @@
   too (user's call, 2026-12-18). Quoted posts sit after the paragraph about them
   (scripts/inline-tweets.mjs), else in the end block. The quarterly
   review keeps the account list current.
+  Silent accounts are tried again after all the others (2027-01-02: retrying
+  each at once had read 0-6 of 29 a day since 30 December). When the daily
+  log still shows few accounts read, that is the service, not the accounts:
+  don't drop any for it.
 
 - **Bold claims the source reasonably supports are fine** (user's call,
   2026-10-24). Don't flag or soften strong wording of what the source
@@ -448,7 +452,11 @@
   (user's rule, 2026-11-04; scheduled task "Monthly missing player pages",
   the 2nd of each month): every player in the open top 100 or the women's
   top list without a page gets one, fact-checked, with a photo, published
-  and pushed. Checking and updating the existing pages stays quarterly.
+  and pushed. Since 2027-01-02 it covers all 12 lists (open, women, juniors
+  and girls in classical, rapid and blitz; not Karjakin or players under the
+  Russian flag), and it starts with `python3 scripts/refresh_player_pages.py`,
+  which brings the existing pages' peaks and list places up to date. Checking
+  the career facts on the existing pages stays quarterly.
 
 - **No r/chess fan-buzz bonus** (user's call, 2026-12-10). Reddit
   blocks GitHub's and Cloudflare's addresses and no longer lets us create
@@ -901,14 +909,15 @@ clearly corrects the review, the streak moves on as proposed in the recap.
   80); and the Ramesh interview had a photo of chess pieces although he and
   four players in it have photos. Published: Ramesh on coaching Turkiye (20),
   Carlsen's second child (15). Guide: chess ratings. Dropped as covered:
-  FIDE's January rating list. No Rilton report: 1 January was a rest day.
+  FIDE's January rating list. Our own story: Azmaiparashvili, 66, Georgia's No. 1 after one game
+  (30, from FIDE's rating records). No Rilton report: 1 January was a rest day.
   Minor: "The Turks", pupils without first names, two filler lines. Kenya has
   no free photo of its champion, so the piece shows Faustino Oro, whom the
   headline names. Checked: every claim against Chess.com, ChessBase, FIDE and
   Mozzart Sport, photos, 14-day phrases, the built pages' automatic links.
   Fixed at the source: the scoring; person stories try the page photos of the
   others in the story before the neutral pool; India's GODL licence is
-  accepted.
+  accepted. The X watch's turns (above).
 - 2027-01-01: drafts/2027-01-01 clean (streak 0 -> 1). Run started by the
   morning check (07:52; 8 minutes; the cron came six minutes later and was
   skipped). X watch 0/29 (the story-leads run read 33/34). Drafted: our own

@@ -1962,3 +1962,38 @@ def test_social_copies_name_no_other_web_address():
         m = re.search(r'^socialCopy: (.*)$', path.read_text(encoding="utf-8"), re.M)
         if m:
             assert delink(m.group(1)) == m.group(1), path.name
+
+
+def test_x_watch_gives_silent_accounts_another_turn(monkeypatch):
+    # 2027-01-02: retrying each silent account at once read 0 of 29 accounts.
+    import x_watch
+
+    calls = []
+
+    def fetch(handle):
+        calls.append(handle)
+        return [{"id": handle}] if calls.count(handle) > 1 else []
+
+    monkeypatch.setattr(x_watch, "_cache", None)
+    monkeypatch.setattr(x_watch, "PAUSE_SECONDS", 0)
+    monkeypatch.setattr(x_watch, "_save_posts", lambda now: None)
+    monkeypatch.setattr(x_watch, "load_accounts", lambda: [{"handle": "a"}, {"handle": "b"}])
+    monkeypatch.setattr(x_watch, "_fetch", fetch)
+    monkeypatch.setattr(x_watch, "normalize", lambda raw, account: [{"id": account["handle"], "ts": 9e12, "quotable": True}])
+    assert {p["id"] for p in x_watch.all_recent_posts()} == {"a", "b"}
+    assert calls == ["a", "b", "a", "b"]
+    x_watch._cache = None
+
+
+def test_refresh_player_pages_follows_the_rating_list():
+    import refresh_player_pages as r
+
+    data = {"period": "2027-01", "players": [{"fideId": 1, "rank": 21, "rating": 2710, "federation": "IND", "title": "GM"}]}
+    page = ('---\nfideId: "1"\nfederation: "ENG"\ntitle: "GM"\npeakRating:\n  rating: 2700\n  month: "May 2026"\n'
+            'updatedDate: "2026-12-01"\n---\nA Indian grandmaster.\n\nOn FIDE\'s December 2026 list: 25th in the top 100.\n')
+    new, notes = r.refresh(page, data, "2027-01-02")
+    assert 'rating: 2710\n  month: "January 2027"' in new
+    assert "On FIDE's January 2027 list: 21st in the top 100." in new
+    assert "An Indian" in new and 'updatedDate: "2027-01-02"' in new
+    assert any("federation" in n for n in notes) and 'federation: "ENG"' in new  # reported, never changed
+    assert r.refresh(new, data, "2027-02-02")[0] == new

@@ -7,21 +7,21 @@ federation: "CHN"
 title: "IM"
 titleYear: 2023
 peakRating:
-  rating: 2462
-  month: "May 2026"
+  rating: 2471
+  month: "January 2027"
 aliases:
   - "Song Yuxin"
 highlights:
   - "Olympiad individual bronze in 2024, unbeaten"
   - "Second at the 2023 Chinese Women's Championship"
-  - "Career-high rating of 2462 (May 2026)"
+  - "Career-high rating of 2471 (January 2027)"
 links:
   - label: "FIDE profile"
     url: "https://ratings.fide.com/profile/8614300"
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Song_Yuxin"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
 A young Chinese international master, born in 2005. Song won silver at the 2018 World Youth Championship and was runner-up at the 2023 Chinese women's championship.

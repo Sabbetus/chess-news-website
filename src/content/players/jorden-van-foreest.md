@@ -29,11 +29,11 @@ image:
   credit: "Frans Peeters, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AJorden_van_Foreest_in_2025.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
 The Netherlands' No. 2 player, behind Anish Giri. Van Foreest won Tata Steel in 2021, beating Giri in an armageddon playoff to become the first Dutch winner since Jan Timman in 1985.
 
 He has won the Dutch championship twice, in 2016 and 2025, and worked as Magnus Carlsen's second for the 2021 World Championship match.
 
-2026 has been one of his best years: he finished third at Tata Steel, beat Carlsen at the TePe Sigeman tournament, and reached a career-high rating of 2736.
+2026 was one of his best years: he finished third at Tata Steel, beat Carlsen at the TePe Sigeman tournament, and reached a career-high rating of 2736.

@@ -20,7 +20,7 @@ const FEDERATIONS: Record<string, string> = {
   TUR: 'Türkiye', UKR: 'Ukraine', USA: 'United States', UZB: 'Uzbekistan', VIE: 'Vietnam',
   CRO: 'Croatia', SWE: 'Sweden', DEN: 'Denmark', FIN: 'Finland', ITA: 'Italy', PER: 'Peru',
   CUB: 'Cuba', ARG: 'Argentina', BRA: 'Brazil', CAN: 'Canada', GEO: 'Georgia', KAZ: 'Kazakhstan',
-  SUI: 'Switzerland', BEL: 'Belgium', LTU: 'Lithuania', LAT: 'Latvia', EST: 'Estonia', ISL: 'Iceland',
+  SUI: 'Switzerland', COL: 'Colombia', BEL: 'Belgium', LTU: 'Lithuania', LAT: 'Latvia', EST: 'Estonia', ISL: 'Iceland',
   ALB: 'Albania', AUS: 'Australia', BLR: 'Belarus', EGY: 'Egypt', MGL: 'Mongolia',
   PAN: 'Panama', PAR: 'Paraguay', UAE: 'United Arab Emirates', URU: 'Uruguay',
 };

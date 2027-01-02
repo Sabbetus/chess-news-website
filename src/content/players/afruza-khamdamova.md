@@ -4,7 +4,7 @@ fideId: "14210444"
 born: "2009-02-25"
 birthplace: "Surkhandarya, Uzbekistan"
 federation: "UZB"
-title: "WGM"
+title: "IM"
 titleYear: 2025
 peakRating:
   rating: 2447
@@ -25,9 +25,9 @@ image:
   credit: "TheBoburshokh, CC0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3A20260215_3rd_Al-Beruniy_Tashkent_2026_Khamdamova_Afruza.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-03"
+updatedDate: "2027-01-02"
 ---
 
-An Uzbek Woman Grandmaster and the first girl from Uzbekistan to win a World Youth title. She won the under-14 girls' title in 2023 with a perfect 10/10, after missing the first round because of visa problems, and the under-16 girls' title in 2024.
+An Uzbek International Master and the first girl from Uzbekistan to win a World Youth title. She won the under-14 girls' title in 2023 with a perfect 10/10, after missing the first round because of visa problems, and the under-16 girls' title in 2024.
 
-She became a Woman Grandmaster in 2025.
+She became a Woman Grandmaster in 2025 and has since added the International Master title.

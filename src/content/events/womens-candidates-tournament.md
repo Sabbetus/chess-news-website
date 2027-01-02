@@ -40,7 +40,7 @@ nextEdition:
   sourceUrl: "https://www.fide.com/fide-council-approves-qualification-paths-for-2028-candidates-tournaments/"
   checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-27"
+updatedDate: "2027-01-02"
 ---
 
 The Women's Candidates was first held in 1967 and ran until 1997, then disappeared while the women's title was decided by knockout events. It returned in 2019 and now uses the same eight-player, double round-robin format as the open Candidates.
@@ -49,7 +49,7 @@ Vaishali Rameshbabu won the 2026 edition in Cyprus, beating Kateryna Lagno in th
 
 ## How it works
 
-**Who plays.** Eight players. For 2026: the top three at the [Women's World Cup](/events/womens-world-cup/), the top two at the Women's [Grand Swiss](/events/fide-grand-swiss/), the top two in the Women's Grand Prix, and one more from a ranking of results in FIDE women's events.
+**Who plays.** Eight players. For 2028 there are two places each from the [Women's World Cup](/events/womens-world-cup/), the Women's [Grand Swiss](/events/fide-grand-swiss/), the Women's Grand Prix and the FIDE Women's Circuit, a ranking of results over 2026 and 2027.
 
 **The format.** A double round-robin: everyone plays everyone twice, once with each colour, over 14 rounds. Players have 90 minutes for 40 moves and 30 more for the rest of the game, with 30 seconds added per move. A tie for first goes to faster playoff games.
 

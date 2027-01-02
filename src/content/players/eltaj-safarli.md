@@ -25,10 +25,10 @@ image:
   credit: "TheBoburshokh, CC BY 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AEltaj_Safarli_in_August_2026.jpg"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 An Azerbaijani grandmaster from Baku, born in 1992, who won the world under-10 title in 2002 and the national championship in 2010 and 2016. His peak rating of 2694 in October 2016 made him world No. 46.
 
 He was part of Azerbaijan's silver-medal team at the 2011 European Team Championship. He is married to the German woman grandmaster Josefine Safarli.
 
-On FIDE's December 2026 list: 88th in the rapid top 100, 96th in the blitz top 100.
+On FIDE's January 2027 list: 86th in the rapid top 100, 97th in the blitz top 100.

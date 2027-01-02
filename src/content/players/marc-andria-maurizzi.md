@@ -7,8 +7,8 @@ federation: "FRA"
 title: "GM"
 titleYear: 2021
 peakRating:
-  rating: 2641
-  month: "November 2026"
+  rating: 2649
+  month: "January 2027"
 aliases:
   - "Marc'Andria Maurizzi"
   - "MarcAndria Maurizzi"
@@ -27,7 +27,7 @@ image:
   credit: "Stefan64, CC BY-SA 3.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AMarcandriaMaurizzi23.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-03"
+updatedDate: "2027-01-02"
 ---
 
 A French grandmaster from Bastia, Corsica. Maurizzi earned the title in 2021, a few days after turning 14, the youngest French player to do so.

@@ -21,8 +21,12 @@ links:
     url: "https://ratings.fide.com/profile/13301004"
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Karen_H._Grigoryan"
+image:
+  src: "../articles/_images/Karen_Grigoryan_2012.webp"
+  credit: "Andreas Kontokanis, CC BY-SA 2.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Karen_Grigoryan_2012.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 An Armenian grandmaster from Yerevan who holds the record for the highest performance rating in a classical tournament: 3103, from a perfect 9/9 at the 2019 Cidade de Famalicão open.

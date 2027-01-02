@@ -13,8 +13,8 @@ links:
   - label: "FIDE profile"
     url: "https://ratings.fide.com/profile/34608966"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 A German international master, born in 2011. In 2026, aged 14, he won the Biel Masters Open with 8/10 for a first GM norm and secured a second at the Fagernes GM tournament in October. He is in the Tata Steel Challengers field for 2027.
 
-On FIDE's December 2026 list: 15th in the blitz junior top 25.
+On FIDE's January 2027 list: 11th in the blitz junior top 25.

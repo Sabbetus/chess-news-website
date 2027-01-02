@@ -6,6 +6,10 @@ carlsen-wins-tenth-world-blitz-as-faulty-draw-claim-mars-bodhana-final.
 **A new article is due when** FIDE publishes what its investigation found, or
 changes the appeal rules.
 
+- **2027-01-02, second-hand.** The Guardian is reported to write that the English
+  Chess Federation plans an official protest over the ruling.
+  https://www.reddit.com/comments/1yys4h4/
+  Needed: the federation's own statement.
 - **2026-12-31, second-hand.** Lawrence Cooper quotes the Times of India: a FIDE
   official asked for an English Chess Federation fleece to be changed under the
   dress code. Used in fide-chief-calls-bodhana-ruling-a-serious-mistake.

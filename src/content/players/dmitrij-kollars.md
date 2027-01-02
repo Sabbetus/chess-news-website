@@ -12,6 +12,7 @@ peakRating:
 aliases:
   - "Dmitrij Kollars"
 highlights:
+  - "2026 European Blitz Champion"
   - "German Under-16 Champion (2015)"
   - "Grandmaster at 17 (2017)"
   - "Fourth at the World Under-16 Championship (2016)"
@@ -25,9 +26,9 @@ image:
   credit: "Krzysztof Szeląg, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3A2021-Dmitrij-Kollars.JPG"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 
 A German grandmaster from Bremen, born in 1999. He won the German under-16 title in 2015, the year he became an international master, and made his first grandmaster norm by winning a GM tournament in Jūrmala in 2016.
 
-Two more norms in 2017 brought him the grandmaster title at 17. He entered the FIDE top 100 on the December 2026 list, on 2628.
+Two more norms in 2017 brought him the grandmaster title at 17. He entered the FIDE top 100 on the December 2026 list, on 2628. That month he also won the European Blitz Championship in Portimão, unbeaten on 11/13.

@@ -63,12 +63,12 @@ image:
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ADing_Liren_46th_fide_chess_olympiad.jpg"
   caption: "Ding Liren at the 2026 Olympiad"
 reviewStatus: "published"
-updatedDate: "2026-10-03"
+updatedDate: "2027-01-02"
 ---
 
 The first official Olympiad was held in London in 1927, and it has been held every two years since 1950. Teams of four boards plus a reserve play eleven rounds in open and women's sections, and it is the one event where nearly every chess nation competes.
 
-The Soviet Union won almost every open title from 1952 to 1990. Since then the gold has spread: Russia, Ukraine, Armenia, China, the United States, and more recently India and Uzbekistan, who won at home in Samarkand in 2026.
+The Soviet Union won almost every open title from 1952 to 1990. Since then the gold has spread: Russia, Ukraine, Armenia, China, the United States, and more recently India and Uzbekistan, who won at home in Samarkand in 2026. Abu Dhabi hosts in 2028 and Astana in 2030.
 
 ## How it works
 

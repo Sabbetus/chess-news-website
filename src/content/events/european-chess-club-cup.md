@@ -69,12 +69,12 @@ nextEdition:
   checked: "2026-12-28"
   location: "Romania"
 reviewStatus: "published"
-updatedDate: "2026-12-27"
+updatedDate: "2027-01-02"
 ---
 
 The European Chess Club Cup grew out of the club competitions of the former Yugoslavia. A first edition was played in Belgrade in 1956, won by Partizan Belgrade, and it has been a regular event since 1976 and an annual one since 1992. A women's competition was added in 1996.
 
-What makes it unusual is the mix. The strongest professional clubs, built around world-class grandmasters, play in the same Swiss as ordinary club teams of amateurs, so a club player can meet an elite grandmaster across the board. The 2026 edition in Budva has 108 teams in the open section and 22 in the women's.
+What makes it unusual is the mix. The strongest professional clubs, built around world-class grandmasters, play in the same Swiss as ordinary club teams of amateurs, so a club player can meet an elite grandmaster across the board. The 2026 edition in Budva had 108 teams in the open section and 22 in the women's.
 
 The women's event is dominated by Cercle d'Echecs de Monte-Carlo, record winners with nine titles. In the open section, 1. Nový Bor of the Czech Republic has won three times (2013, 2022 and 2024).
 

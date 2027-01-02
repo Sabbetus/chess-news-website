@@ -17,8 +17,12 @@ links:
     url: "https://ratings.fide.com/profile/46626786"
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Pranav_Anand"
+image:
+  src: "../articles/_images/Pranav_Anand_2019_Karlsruhe.webp"
+  credit: "GFHund, CC BY-SA 4.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Pranav_Anand_2019_Karlsruhe.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 An Indian grandmaster from Tiruchirappalli. Pranav won the Under 16 section of the World Youth Championship in September 2022 and passed 2500 at the same event, completing the requirements for the grandmaster title.

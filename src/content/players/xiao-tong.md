@@ -7,8 +7,8 @@ federation: "CHN"
 title: "GM"
 titleYear: 2024
 peakRating:
-  rating: 2599
-  month: "July 2026"
+  rating: 2605
+  month: "December 2026"
 aliases:
   - "Xiao Tong"
   - "Tong Xiao"
@@ -22,7 +22,7 @@ links:
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Xiao_Tong_%28chess_player%29"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 A Chinese grandmaster from Qingdao, born in 2008. Xiao was the first player born in 2008 anywhere to earn the grandmaster title, and the fifth-youngest grandmaster in Chinese history.

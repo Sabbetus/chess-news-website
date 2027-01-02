@@ -33,9 +33,9 @@ nextEdition:
   sourceUrl: "https://openchessmenorca.com/?lang=en"
   checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-27"
+updatedDate: "2027-01-02"
 ---
 
 Open Chess Menorca was first held in 2022, when a 15-year-old Gukesh Dommaraju won it. He defended the title in 2023, and Indian players won each of the first three editions, with Arjun Erigaisi taking the third in 2024. It is played every April in Ciutadella, on the island of Menorca.
 
-The 2026 edition drew over 200 players, including 38 grandmasters, and added an invitational Masters. Abhimanyu Mishra won the open unbeaten, and Nihal Sarin won the Masters, beating world champion Gukesh twice.
+The 2026 edition drew over 200 players, including 38 grandmasters, and added an invitational Masters. Abhimanyu Mishra won the open unbeaten, and Nihal Sarin won the Masters, beating Gukesh, then world champion, twice.

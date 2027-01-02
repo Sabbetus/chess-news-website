@@ -35,7 +35,7 @@ nextEdition:
   sourceUrl: "https://calendar.fide.com/majorcalendar.php?show=showYear&page=2027"
   checked: "2026-12-28"
 reviewStatus: "published"
-updatedDate: "2026-12-27"
+updatedDate: "2027-01-02"
 ---
 
 The World Cup is chess's biggest knockout: over 200 players, drawn from continental championships and rating, play short matches over about three and a half weeks until one is left. Its top finishers qualify for the Candidates, which makes every late round a high-stakes affair.
@@ -48,6 +48,6 @@ Its knockout format makes upsets common, and the event has launched several care
 
 **The format.** A straight knockout. Each round is a two-game classical match; if it ends level, the players go to rapid games, then blitz, then a single sudden-death game. From 2027, FIDE switches to Swiss qualifying pools followed by a 16-player knockout.
 
-**What is at stake.** The top three qualify for the [Candidates](/events/candidates-tournament/). The 2025 prize fund was $2 million, with $120,000 for the winner.
+**What is at stake.** The top two in 2027 qualify for the 2028 [Candidates](/events/candidates-tournament/); in 2025 it was the top three. The 2025 prize fund was $2 million, with $120,000 for the winner.
 
 *Part of the World Championship cycle: World Cup → [Grand Swiss](/events/fide-grand-swiss/) → [Candidates](/events/candidates-tournament/) → [World Championship](/events/world-chess-championship/).*

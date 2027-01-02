@@ -5,8 +5,8 @@ born: "2013-10-14"
 federation: "ARG"
 title: "GM"
 peakRating:
-  rating: 2560
-  month: "October 2026"
+  rating: 2595
+  month: "January 2027"
 aliases:
   - "Faustino Oro"
 highlights:
@@ -24,7 +24,7 @@ image:
   credit: "Frans Peeters from Roosendaal, The Netherlands, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AFaustinoOroTata2025.jpg"
 reviewStatus: "published"
-updatedDate: "2026-12-12"
+updatedDate: "2027-01-02"
 ---
 
 An Argentine prodigy, born in 2013, nicknamed the "Messi of chess". At nine he became the youngest player to reach a 2300 rating, and in June 2024 the youngest International Master in history, at 10 years and 8 months, a record Roman Shogdzhiev broke in 2025.

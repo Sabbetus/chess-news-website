@@ -48,7 +48,7 @@ nextEdition:
   sourceUrl: "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/"
   checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-31"
+updatedDate: "2027-01-02"
 ---
 
 FIDE has held world championships in rapid and blitz alongside each other since 2012, usually in the last week of December. They are open to a large field of top players, which makes them some of the strongest events of the year.
@@ -59,6 +59,6 @@ Magnus Carlsen has dominated both, winning the rapid six times and the blitz ten
 
 **Who plays.** A large open field instead of a short invitation list. In 2025 the Open events took any player rated 2550 or higher, plus reigning national champions.
 
-**The format.** The rapid comes first, at 15 minutes plus 10 seconds a move. The Open is a 13-round [Swiss](/articles/swiss-system-tiebreaks/) and the women play 11 rounds in 2026, with a blitz playoff if there is a tie for first. The blitz follows at 3 minutes plus 2 seconds: 19 rounds in the Open and 15 for the women. The top four in each blitz event then play a knockout for the title.
+**The format.** The rapid comes first, at 15 minutes plus 10 seconds a move. The Open is a 13-round [Swiss](/articles/swiss-system-tiebreaks/) and the women played 11 rounds in 2026, with a blitz playoff if there is a tie for first. The blitz follows at 3 minutes plus 2 seconds: 19 rounds in the Open and 15 for the women. The top four in each blitz event then play a knockout for the title.
 
 **What is at stake.** Four world titles, two in the Open and two for women, and a combined prize fund of more than €1 million in 2026.

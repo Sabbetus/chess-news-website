@@ -20,8 +20,12 @@ links:
     url: "https://ratings.fide.com/profile/13401378"
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Gadir_Guseinov"
+image:
+  src: "../articles/_images/Gadir_Guseinov__29386865700_.webp"
+  credit: "Andreas Kontokanis, CC BY-SA 2.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Gadir_Guseinov_%2829386865700%29.jpg"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 An Azerbaijani grandmaster, born in 1986, who won the European under-10 championship in 1994. He won team gold with Azerbaijan at the European Team Championships of 2009 and 2013.
 

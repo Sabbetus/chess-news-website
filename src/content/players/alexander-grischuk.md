@@ -27,9 +27,9 @@ image:
   credit: "Andreas Kontokanis from Piraeus, Greece, CC BY-SA 2.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AGrischuk_Alexander_makes_his_move_%2830754960216%29.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
-A Russian grandmaster and three-time World Blitz Champion. Grischuk won the title the World Blitz Championship in 2006, 2012 and 2015. He reached a peak classical rating of 2810 in 2014.
+A Russian grandmaster and three-time World Blitz Champion. Grischuk won the title in 2006, 2012 and 2015. He reached a peak classical rating of 2810 in 2014.
 
 He has played five Candidates Tournaments, reaching the final in 2011, and won the Russian championship in 2009. With Russia he won Olympiad gold in 2000 and 2002, and three World Team Championships.

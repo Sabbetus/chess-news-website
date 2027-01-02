@@ -23,11 +23,15 @@ links:
     url: "https://ratings.fide.com/profile/2205530"
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Francisco_Vallejo_Pons"
+image:
+  src: "../articles/_images/Francisco_Vallejo_Pons_2011.webp"
+  credit: "Andreas Kontokanis, CC BY-SA 2.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Francisco_Vallejo_Pons_2011.jpg"
 reviewStatus: "published"
-updatedDate: "2026-12-02"
+updatedDate: "2027-01-02"
 ---
 A Spanish grandmaster from Menorca, born in 1982, who earned the title at 16 years and 9 months and won the world under-18 championship in 2000. He is a five-time Spanish champion.
 
 He won the Capablanca Memorial in 2001 and tied for first at the 2013 European Individual Championship. In 2006 he beat the reigning FIDE world champion Veselin Topalov with Black at Linares.
 
-On FIDE's December 2026 list: 36th in the rapid top 100.
+On FIDE's January 2027 list: 82nd in the top 100, 34th in the rapid top 100.

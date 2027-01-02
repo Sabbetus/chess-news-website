@@ -12,6 +12,16 @@ several notes below add up to one clear story, with FIDE's side.
 
 ## Notes not used yet
 
+- **2027-01-02, second-hand, figures to check in the document.** The Chess Wire
+  reads FIDE's 2027 budget, approved on 27 December: staff salaries EUR 3.8
+  million, up from 1.7; support for federations EUR 3 million, up from 0.45;
+  sponsorship EUR 14 million, 49% of the income.
+  https://x.com/thechesswirecom/status/2139029187700662733
+  Budget: https://doc.fide.com/docs/DOC/2026%20EGA/EGA_2026_2.pdf
+- **2027-01-02, second-hand.** The Chess Wire's reports of Turlov's remarks in
+  the Assembly's closing debate.
+  https://x.com/thechesswirecom/status/2138983684711624945
+  https://x.com/thechesswirecom/status/2138938355589025948
 - **2026-12-31, reported.** The Chess Wire reports that FIDE rejected a protest by the
   Ukrainian Chess Federation over Kurchatov School's entry, citing a post by Nielsen of
   23 December. Nielsen is the Ukrainian federation's deputy for international affairs.

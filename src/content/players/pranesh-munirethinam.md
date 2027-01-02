@@ -7,8 +7,8 @@ federation: "IND"
 title: "GM"
 titleYear: 2023
 peakRating:
-  rating: 2674
-  month: "September 2026"
+  rating: 2680
+  month: "December 2026"
 aliases:
   - "Pranesh Munirethinam"
   - "Pranesh M"
@@ -27,9 +27,9 @@ image:
   credit: "Yunfan Zhao / Lichess, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3APranesh_M_in_June_2026.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
 An Indian grandmaster from Karaikudi, coached by R.B. Ramesh. Pranesh became India's 79th grandmaster by winning the Rilton Cup in Stockholm in January 2023, the first event of that year's FIDE Circuit.
 
-He won the Challengers section of the 2025 Chennai Grand Masters with 6½/10, and reached his career-high rating of 2674 on the September 2026 list.
+He won the Challengers section of the 2025 Chennai Grand Masters with 6½/10, and reached his career-high rating of 2680 on the December 2026 list.

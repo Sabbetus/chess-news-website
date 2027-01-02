@@ -26,18 +26,18 @@ image:
 winners:
   - { year: 2026, names: ["Alireza Firouzja"] }
 reviewStatus: "published"
-updatedDate: "2026-12-25"
+updatedDate: "2027-01-02"
 ---
 
 The Total Chess World Championship Tour is a new series from the people behind Norway Chess. Its founder, Kjell Madland, also founded Norway Chess, and the organisers describe it as a world championship approved by FIDE. For the first time the world's top players compete across three chess disciplines, Fast Classic, rapid and blitz, to decide a combined champion.
 
-The first event is a pilot at the Anantara New York Palace Hotel in Budapest, from 10 to 20 November 2026. It has 24 players, a prize fund of US$650,000 and awards no Tour points. It opened with a nine-round blitz event, won by Magnus Carlsen on 7/9, followed by a Fast Classic group stage in four groups of six, with three points for a win and one for a draw. Only the four group winners play for the title, while the other places are decided in separate knockouts. Alireza Firouzja won the pilot, beating Anish Giri in an armageddon after the final's two sets were split.
+The first event was a pilot at the Anantara New York Palace Hotel in Budapest, from 10 to 20 November 2026. It had 24 players, a prize fund of US$650,000 and awarded no Tour points. It opened with a nine-round blitz event, won by Magnus Carlsen on 7/9, followed by a Fast Classic group stage in four groups of six, with three points for a win and one for a draw. Only the four group winners played for the title, while the other places were decided in separate knockouts. Alireza Firouzja won the pilot, beating Anish Giri in an armageddon after the final's two sets were split.
 
 The full Tour has four legs in 2027. The first is in Chennai in March, under a three-year agreement with the government of Tamil Nadu. The fourth and final leg is meant to crown the first FIDE World Combined Champion.
 
 ## How it works
 
-**Who plays.** Twenty-four players in the Budapest pilot, and in each of the first three Tour events in 2027. The four best on the Tour then meet in a final event.
+**Who plays.** Twenty-four players took part in the Budapest pilot, and the first three Tour events in 2027 have the same number. The four best on the Tour then meet in a final event.
 
 **The format.** All three speeds count, but not equally. In a pilot knockout match, one day's play was four blitz games, two rapid games and one Fast Classic. A win was worth 1 point in blitz, 4 in rapid and 8 in Fast Classic, with half for a draw. Each match had two such days, and the score went back to zero after the first. If the players won a day each, an armageddon game decided it, whatever the combined score. The organisers have said the final-event rules may change after Budapest. Our [guide to the pilot](/articles/total-chess-budapest-pilot-how-the-format-works/) has the details.
 

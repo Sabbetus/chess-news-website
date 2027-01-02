@@ -7,8 +7,8 @@ federation: "FID"
 title: "IM"
 titleYear: 2020
 peakRating:
-  rating: 2516
-  month: "December 2021"
+  rating: 2531
+  month: "January 2027"
 aliases:
   - "Polina Shuvalova"
 highlights:
@@ -26,7 +26,7 @@ image:
   credit: "Eteri Kublashvili, CC BY-SA 3.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3APolina_Shuvalova_Russian_Championship_Superfinal_2024.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
 A Russian international master, playing under the FIDE flag, who was world girls' under-18 and under-20 champion. She also tied for first at the Russian women's superfinal, losing the playoff to Aleksandra Goryachkina.

@@ -7,8 +7,8 @@ federation: "IRI"
 title: "GM"
 titleYear: 2024
 peakRating:
-  rating: 2597
-  month: "June 2026"
+  rating: 2598
+  month: "December 2026"
 aliases:
   - "Sina Movahed"
 highlights:
@@ -21,7 +21,7 @@ links:
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Sina_Movahed"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 An Iranian grandmaster from Ahvaz, born in 2010. Movahed won the World Youth Rapid Championship in 2020, held online during the pandemic, at the age of 10.

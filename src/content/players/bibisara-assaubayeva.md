@@ -26,9 +26,9 @@ image:
   credit: "TheBoburshokh, CC0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ABibisara_Assaubayeva.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
-Kazakhstan's top player and a three-time Women's World Blitz Champion. She became the youngest ever to win it in 2021, earning a Guinness World Record, and won it again in 2022 and 2025.
+Kazakhstan's top woman player and a three-time Women's World Blitz Champion. She became the youngest ever to win it in 2021, earning a Guinness World Record, and won it again in 2022 and 2025.
 
-In 2026 she finished second at the Women's Candidates in Cyprus and won Norway Chess Women. She became a grandmaster in 2025, and her partner is Javokhir Sindarov.
+In 2026 she led the FIDE Women's Circuit into December, finished second at the Women's Candidates in Cyprus and won Norway Chess Women. She became a grandmaster in 2025, and her partner is Javokhir Sindarov.

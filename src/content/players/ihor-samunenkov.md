@@ -6,8 +6,8 @@ birthplace: "Kyiv, Ukraine"
 federation: "UKR"
 title: "GM"
 peakRating:
-  rating: 2616
-  month: "July 2026"
+  rating: 2639
+  month: "January 2027"
 aliases:
   - "Ihor Samunenkov"
   - "Igor Samunenkov"
@@ -25,7 +25,7 @@ image:
   credit: "Yunfan Zhao / lichess.org, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AIhor_Samunenkov_2026_Olympiad.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 A Ukrainian grandmaster from Kyiv, born in 2009, who earned the title at 14 and is one of the youngest grandmasters in the world.

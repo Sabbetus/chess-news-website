@@ -15,7 +15,7 @@ highlights:
   - "2025 European Women's Rapid Champion"
   - "Olympiad individual gold on board two in 2022"
   - "Five-time Georgian Women's Champion"
-  - "Leads the 2026–27 FIDE Women's Circuit"
+  - "Early leader of the 2026–27 FIDE Women's Circuit"
 links:
   - label: "FIDE profile"
     url: "https://ratings.fide.com/profile/13602993"
@@ -26,9 +26,9 @@ image:
   credit: "Stefan64, CC BY-SA 4.0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3ANinoBatsiashvili17.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
 A Georgian grandmaster and five-time national women's champion. Batsiashvili became a grandmaster in 2018 and won individual gold on board two at the 2022 Olympiad.
 
-In January 2026 she won the European Women's Rapid Championship, taking the lead in the 2026–27 FIDE Women's Circuit.
+In January 2026 she won the European Women's Rapid Championship, taking the early lead in the 2026–27 FIDE Women's Circuit.

@@ -33,16 +33,16 @@ nextEdition:
   sourceUrl: "https://www.fide.com/fide-council-approves-qualification-paths-for-2028-candidates-tournaments/"
   checked: "2026-12-27"
 reviewStatus: "published"
-updatedDate: "2026-12-27"
+updatedDate: "2027-01-02"
 ---
 
 FIDE has used a Candidates stage to find the world champion's challenger since 1950. It began as a round-robin tournament, switched to knockout matches from 1965, and has settled since 2013 on its current form: eight players, each meeting every other twice.
 
-The field qualifies through the World Cup, the Grand Swiss, the FIDE Circuit and rating. Winning it usually means a title match within the year: Gukesh Dommaraju won in 2024 and took the title that December. Javokhir Sindarov won the 2026 edition with 10/14, the highest score in the current format.
+The field qualifies through the World Cup, the Grand Swiss, the FIDE Circuit and, for 2028, the Total Chess Tour. Winning it usually means a title match within the year: Gukesh Dommaraju won in 2024 and took the title that December. Javokhir Sindarov won the 2026 edition with 10/14, the highest score in the current format.
 
 ## How it works
 
-**Who plays.** Eight players, qualifying through the previous two years. For 2026: the top three at the [World Cup](/events/chess-world-cup/), the top two at the [Grand Swiss](/events/fide-grand-swiss/), two FIDE Circuit winners (a season-long ranking of players' best tournaments), and the highest-rated player not already in, with a minimum number of games played.
+**Who plays.** Eight players, qualifying through the previous two years. For 2028 there are two places each from the 2027 [World Cup](/events/chess-world-cup/), the 2027 [Grand Swiss](/events/fide-grand-swiss/), the 2026–27 FIDE Circuit (a ranking of players' best tournaments) and the 2026–27 [Total Chess Tour](/events/total-chess-world-championship-tour/). The place for the highest-rated player, used in 2026, is gone.
 
 **The format.** A double round-robin: everyone plays everyone twice, once with each colour, over 14 rounds. Classical time control, 120 minutes for 40 moves plus extra time after. A tie for first goes to faster playoff games.
 

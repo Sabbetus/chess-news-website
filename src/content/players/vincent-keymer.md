@@ -27,11 +27,11 @@ image:
   credit: "Ahmed0112, CC0, via Wikimedia Commons"
   sourceUrl: "https://commons.wikimedia.org/wiki/File%3AVincent_Keymer_2026_Norway_Chess.jpg"
 reviewStatus: "published"
-updatedDate: "2026-09-29"
+updatedDate: "2027-01-02"
 ---
 
-Germany's highest-rated player and a regular in the world top ten. Keymer was the world's top junior in January 2024 and reached a peak of 2776 in December 2025.
+Germany's highest-rated player who spent much of 2026 in the world top ten. Keymer was the world's top junior in January 2024 and reached a peak of 2776 in December 2025.
 
-2026 brought his biggest wins yet. He took the Grand Chess Tour's Super Chess Classic Romania with 6/9, ahead of Fabiano Caruana, and the Grenke Freestyle Open, which qualified him for the 2027 Freestyle World Championship. He also finished fourth at the 2026 Freestyle World Championship.
+2026 also brought his biggest wins yet. He took the Grand Chess Tour's Super Chess Classic Romania with 6/9, ahead of Fabiano Caruana, and the Grenke Freestyle Open, which qualified him for the 2027 Freestyle World Championship. He also finished fourth at the 2026 Freestyle World Championship.
 
 At Norway Chess he beat world champion Gukesh Dommaraju in classical, and he qualified for the Grand Chess Tour Finals, finishing fourth after losing his semi-final to Rameshbabu Praggnanandhaa.
