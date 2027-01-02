@@ -21,8 +21,12 @@ links:
     url: "https://ratings.fide.com/profile/605506"
   - label: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/%C3%89tienne_Bacrot"
+image:
+  src: "../articles/_images/Bacrot-29-4-17.webp"
+  credit: "Barnos, CC BY-SA 4.0, via Wikimedia Commons"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Bacrot-29-4-17.jpg"
 reviewStatus: "published"
-updatedDate: "2026-11-18"
+updatedDate: "2027-01-02"
 ---
 
 A French grandmaster from Lille who was a child prodigy: at 13 he beat former world champion Vasily Smyslov, and in 1997, at 14 years and 2 months, he became the youngest grandmaster in history until Ruslan Ponomariov broke the record that December.
